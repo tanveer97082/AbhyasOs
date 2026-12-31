@@ -1,0 +1,1127 @@
+{
+  "schemaVersion": "3.1.0",
+  "updatedAt": "2026-12-31T19:11:46.729Z",
+  "totals": {
+    "files": 1412,
+    "questions": 114438,
+    "distinctTags": 1018,
+    "totalTagAssignments": 3222577,
+    "avgTagsPerQuestion": 28.16,
+    "withUnit": 32241,
+    "withChapter": 113390,
+    "withTopic": 62105,
+    "withSubTopic": 61531,
+    "withSuperSubTopic": 35,
+    "pyqCount": 65848,
+    "repeatedPyq": 596,
+    "mediumCounts": {
+      "bilingual": 103741,
+      "en": 7283,
+      "ur-en": 1664,
+      "hi": 153,
+      "ur": 1597
+    }
+  },
+  "groups": {
+    "status": {
+      "distinct": 1,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "status:live",
+          114438
+        ]
+      ]
+    },
+    "medium": {
+      "distinct": 5,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "medium:bilingual",
+          103741
+        ],
+        [
+          "medium:en",
+          7283
+        ],
+        [
+          "medium:ur-en",
+          1664
+        ],
+        [
+          "medium:ur",
+          1597
+        ],
+        [
+          "medium:hi",
+          153
+        ]
+      ]
+    },
+    "has": {
+      "distinct": 7,
+      "totalAssignments": 280717,
+      "top": [
+        [
+          "has:explanation",
+          93356
+        ],
+        [
+          "has:options",
+          89479
+        ],
+        [
+          "has:formula",
+          72523
+        ],
+        [
+          "has:answer-points",
+          21339
+        ],
+        [
+          "has:hint",
+          3620
+        ],
+        [
+          "has:diagram",
+          212
+        ],
+        [
+          "has:variants",
+          188
+        ]
+      ]
+    },
+    "marks": {
+      "distinct": 4,
+      "totalAssignments": 110818,
+      "top": [
+        [
+          "marks:1",
+          89479
+        ],
+        [
+          "marks:2",
+          14761
+        ],
+        [
+          "marks:5",
+          6574
+        ],
+        [
+          "marks:3",
+          4
+        ]
+      ]
+    },
+    "section": {
+      "distinct": 2,
+      "totalAssignments": 110818,
+      "top": [
+        [
+          "section:objective",
+          89479
+        ],
+        [
+          "section:subjective",
+          21339
+        ]
+      ]
+    },
+    "type": {
+      "distinct": 4,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "type:mcq",
+          89479
+        ],
+        [
+          "type:short",
+          14765
+        ],
+        [
+          "type:long",
+          6574
+        ],
+        [
+          "type:expected2027",
+          3620
+        ]
+      ]
+    },
+    "general": {
+      "distinct": 60,
+      "totalAssignments": 494456,
+      "top": [
+        [
+          "mcq",
+          89195
+        ],
+        [
+          "ncert",
+          74249
+        ],
+        [
+          "pyq",
+          65848
+        ],
+        [
+          "concept",
+          35562
+        ],
+        [
+          "multi-exam",
+          22639
+        ],
+        [
+          "neet",
+          21332
+        ],
+        [
+          "jee-main",
+          21159
+        ],
+        [
+          "definition",
+          19497
+        ],
+        [
+          "multi-board",
+          17278
+        ],
+        [
+          "competitive",
+          12872
+        ],
+        [
+          "2-marks",
+          11963
+        ],
+        [
+          "foundation",
+          10923
+        ],
+        [
+          "board-official",
+          9860
+        ],
+        [
+          "high-yield",
+          9232
+        ],
+        [
+          "ncert-exemplar",
+          7013
+        ],
+        [
+          "numerical",
+          5874
+        ],
+        [
+          "vvi",
+          5472
+        ],
+        [
+          "expected-2027",
+          5436
+        ],
+        [
+          "board",
+          5254
+        ],
+        [
+          "5-marks",
+          5144
+        ]
+      ]
+    },
+    "skill": {
+      "distinct": 13,
+      "totalAssignments": 248774,
+      "top": [
+        [
+          "skill:formula",
+          67635
+        ],
+        [
+          "skill:concept",
+          62391
+        ],
+        [
+          "skill:hots",
+          47277
+        ],
+        [
+          "skill:definition",
+          20611
+        ],
+        [
+          "skill:reasoning",
+          18478
+        ],
+        [
+          "skill:recall",
+          12969
+        ],
+        [
+          "skill:assertion-reason",
+          5813
+        ],
+        [
+          "skill:application",
+          4885
+        ],
+        [
+          "skill:numerical",
+          4711
+        ],
+        [
+          "skill:comparison",
+          3146
+        ],
+        [
+          "skill:derivation",
+          472
+        ],
+        [
+          "skill:diagram-visual",
+          212
+        ],
+        [
+          "skill:case-analysis",
+          174
+        ]
+      ]
+    },
+    "subtype": {
+      "distinct": 10,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "subtype:concept",
+          62391
+        ],
+        [
+          "subtype:definition",
+          20611
+        ],
+        [
+          "subtype:statement",
+          12193
+        ],
+        [
+          "subtype:exemplar",
+          7074
+        ],
+        [
+          "subtype:assertion-reason",
+          5813
+        ],
+        [
+          "subtype:numerical",
+          4711
+        ],
+        [
+          "subtype:explanation",
+          787
+        ],
+        [
+          "subtype:derivation",
+          472
+        ],
+        [
+          "subtype:diagram",
+          212
+        ],
+        [
+          "subtype:case-based",
+          174
+        ]
+      ]
+    },
+    "pyq": {
+      "distinct": 25,
+      "totalAssignments": 181423,
+      "top": [
+        [
+          "pyq:recent",
+          58827
+        ],
+        [
+          "pyq:2025",
+          49563
+        ],
+        [
+          "pyq:neet",
+          19825
+        ],
+        [
+          "pyq:jee",
+          19797
+        ],
+        [
+          "pyq:bseb",
+          8580
+        ],
+        [
+          "pyq:2026",
+          5891
+        ],
+        [
+          "pyq:jnvst",
+          3304
+        ],
+        [
+          "pyq:olympiad_ntse",
+          2698
+        ],
+        [
+          "pyq:2023",
+          1861
+        ],
+        [
+          "pyq:2024",
+          1516
+        ],
+        [
+          "pyq:2021",
+          1157
+        ],
+        [
+          "pyq:2015",
+          1016
+        ],
+        [
+          "pyq:2018",
+          899
+        ],
+        [
+          "pyq:2019",
+          879
+        ],
+        [
+          "pyq:2012",
+          807
+        ],
+        [
+          "pyq:2014",
+          798
+        ],
+        [
+          "pyq:2016",
+          775
+        ],
+        [
+          "pyq:2013",
+          757
+        ],
+        [
+          "pyq:cbse",
+          655
+        ],
+        [
+          "pyq:repeated",
+          596
+        ]
+      ]
+    },
+    "board": {
+      "distinct": 3,
+      "totalAssignments": 131716,
+      "top": [
+        [
+          "board:bseb",
+          55915
+        ],
+        [
+          "board:all",
+          50053
+        ],
+        [
+          "board:cbse",
+          25748
+        ]
+      ]
+    },
+    "level": {
+      "distinct": 4,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "level:l2",
+          55794
+        ],
+        [
+          "level:l3",
+          46029
+        ],
+        [
+          "level:l1",
+          11367
+        ],
+        [
+          "level:l4",
+          1248
+        ]
+      ]
+    },
+    "exam": {
+      "distinct": 32,
+      "totalAssignments": 346667,
+      "top": [
+        [
+          "exam:jee-aligned",
+          54061
+        ],
+        [
+          "exam:neet-aligned",
+          52090
+        ],
+        [
+          "exam:cuet-aligned",
+          51254
+        ],
+        [
+          "exam:jee",
+          31305
+        ],
+        [
+          "exam:neet",
+          31285
+        ],
+        [
+          "exam:bseb-12",
+          30287
+        ],
+        [
+          "exam:cbse-12",
+          23713
+        ],
+        [
+          "exam:jnvst-aligned",
+          12150
+        ],
+        [
+          "exam:olympiad-aligned",
+          10144
+        ],
+        [
+          "exam:bseb-11",
+          5926
+        ],
+        [
+          "exam:ntse-aligned",
+          5562
+        ],
+        [
+          "exam:bseb-10",
+          4268
+        ],
+        [
+          "exam:bseb-09",
+          3971
+        ],
+        [
+          "exam:bseb-08",
+          3761
+        ],
+        [
+          "exam:bseb-07",
+          3731
+        ],
+        [
+          "exam:bseb-06",
+          3485
+        ],
+        [
+          "exam:jnvst",
+          3304
+        ],
+        [
+          "exam:olympiad_ntse",
+          2698
+        ],
+        [
+          "exam:cbse-11",
+          2171
+        ],
+        [
+          "exam:madarsa_alim",
+          1300
+        ]
+      ]
+    },
+    "class": {
+      "distinct": 8,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "class:12",
+          51254
+        ],
+        [
+          "class:11",
+          30235
+        ],
+        [
+          "class:multi",
+          7670
+        ],
+        [
+          "class:06",
+          6459
+        ],
+        [
+          "class:09",
+          6027
+        ],
+        [
+          "class:10",
+          4676
+        ],
+        [
+          "class:08",
+          4270
+        ],
+        [
+          "class:07",
+          3847
+        ]
+      ]
+    },
+    "diff": {
+      "distinct": 8,
+      "totalAssignments": 110818,
+      "top": [
+        [
+          "diff:ncert",
+          46116
+        ],
+        [
+          "diff:easy",
+          24848
+        ],
+        [
+          "diff:medium",
+          23594
+        ],
+        [
+          "diff:hard",
+          9082
+        ],
+        [
+          "diff:vvi",
+          5472
+        ],
+        [
+          "diff:normal",
+          1488
+        ],
+        [
+          "diff:board",
+          195
+        ],
+        [
+          "diff:entrance",
+          23
+        ]
+      ]
+    },
+    "source": {
+      "distinct": 22,
+      "totalAssignments": 136192,
+      "top": [
+        [
+          "source:ncert",
+          36449
+        ],
+        [
+          "source:sample",
+          33017
+        ],
+        [
+          "source:practice-bank",
+          14853
+        ],
+        [
+          "source:model-set",
+          11020
+        ],
+        [
+          "source:model-paper",
+          10564
+        ],
+        [
+          "source:exam-model-set",
+          9880
+        ],
+        [
+          "source:vvi",
+          5422
+        ],
+        [
+          "source:ncert-exemplar",
+          5093
+        ],
+        [
+          "source:jnvst",
+          2402
+        ],
+        [
+          "source:olympiad",
+          1761
+        ],
+        [
+          "source:bseb-pyq-bank",
+          1202
+        ],
+        [
+          "source:board-high-yield",
+          1095
+        ],
+        [
+          "source:board",
+          1042
+        ],
+        [
+          "source:pyq",
+          896
+        ],
+        [
+          "source:board-official",
+          704
+        ],
+        [
+          "source:practice",
+          350
+        ],
+        [
+          "source:handwritten-notes",
+          197
+        ],
+        [
+          "source:school-olympiad",
+          120
+        ],
+        [
+          "source:neet-pyq",
+          100
+        ],
+        [
+          "source:ncert-pyq",
+          21
+        ]
+      ]
+    },
+    "chapter": {
+      "distinct": 40,
+      "totalAssignments": 113200,
+      "top": [
+        [
+          "chapter:ch01",
+          23226
+        ],
+        [
+          "chapter:ch02",
+          13362
+        ],
+        [
+          "chapter:ch03",
+          7643
+        ],
+        [
+          "chapter:ch04",
+          7609
+        ],
+        [
+          "chapter:ch05",
+          7607
+        ],
+        [
+          "chapter:ch06",
+          7214
+        ],
+        [
+          "chapter:ch07",
+          5504
+        ],
+        [
+          "chapter:ch09",
+          5424
+        ],
+        [
+          "chapter:ch08",
+          5134
+        ],
+        [
+          "chapter:ch10",
+          4592
+        ],
+        [
+          "chapter:ch11",
+          4414
+        ],
+        [
+          "chapter:ch12",
+          4184
+        ],
+        [
+          "chapter:ch13",
+          4171
+        ],
+        [
+          "chapter:ch14",
+          3312
+        ],
+        [
+          "chapter:ch15",
+          2390
+        ],
+        [
+          "chapter:ch16",
+          1720
+        ],
+        [
+          "chapter:ch17",
+          878
+        ],
+        [
+          "chapter:ch18",
+          767
+        ],
+        [
+          "chapter:ch19",
+          656
+        ],
+        [
+          "chapter:ch20",
+          429
+        ]
+      ]
+    },
+    "subject": {
+      "distinct": 18,
+      "totalAssignments": 114438,
+      "top": [
+        [
+          "subject:physics",
+          21716
+        ],
+        [
+          "subject:chemistry",
+          21491
+        ],
+        [
+          "subject:mathematics",
+          20993
+        ],
+        [
+          "subject:biology",
+          13172
+        ],
+        [
+          "subject:english",
+          7877
+        ],
+        [
+          "subject:hindi",
+          7538
+        ],
+        [
+          "subject:quran",
+          5590
+        ],
+        [
+          "subject:urdu",
+          5438
+        ],
+        [
+          "subject:socialscience",
+          3575
+        ],
+        [
+          "subject:sanskrit",
+          2273
+        ],
+        [
+          "subject:politicalscience",
+          1089
+        ],
+        [
+          "subject:science",
+          839
+        ],
+        [
+          "subject:economics",
+          779
+        ],
+        [
+          "subject:history",
+          748
+        ],
+        [
+          "subject:arithmetic",
+          330
+        ],
+        [
+          "subject:language-english",
+          330
+        ],
+        [
+          "subject:language-hindi",
+          330
+        ],
+        [
+          "subject:mental-ability",
+          330
+        ]
+      ]
+    },
+    "topic": {
+      "distinct": 215,
+      "totalAssignments": 62105,
+      "top": [
+        [
+          "topic:1.1",
+          4327
+        ],
+        [
+          "topic:5.1",
+          3077
+        ],
+        [
+          "topic:2.1",
+          2738
+        ],
+        [
+          "topic:4.1",
+          2689
+        ],
+        [
+          "topic:3.1",
+          2661
+        ],
+        [
+          "topic:6.1",
+          2600
+        ],
+        [
+          "topic:1.2",
+          1998
+        ],
+        [
+          "topic:9.1",
+          1589
+        ],
+        [
+          "topic:7.1",
+          1556
+        ],
+        [
+          "topic:8.1",
+          1519
+        ],
+        [
+          "topic:11.1",
+          1401
+        ],
+        [
+          "topic:4.2",
+          1310
+        ],
+        [
+          "topic:6.2",
+          1267
+        ],
+        [
+          "topic:10.1",
+          1266
+        ],
+        [
+          "topic:12.1",
+          1184
+        ],
+        [
+          "topic:2.2",
+          1181
+        ],
+        [
+          "topic:3.2",
+          1141
+        ],
+        [
+          "topic:13.1",
+          1131
+        ],
+        [
+          "topic:1.4",
+          946
+        ],
+        [
+          "topic:1.3",
+          919
+        ]
+      ]
+    },
+    "unit": {
+      "distinct": 12,
+      "totalAssignments": 32241,
+      "top": [
+        [
+          "unit:u06",
+          3640
+        ],
+        [
+          "unit:u08",
+          3564
+        ],
+        [
+          "unit:u10",
+          3562
+        ],
+        [
+          "unit:u07",
+          3510
+        ],
+        [
+          "unit:u09",
+          3432
+        ],
+        [
+          "unit:u11",
+          3333
+        ],
+        [
+          "unit:u01",
+          2873
+        ],
+        [
+          "unit:u02",
+          2555
+        ],
+        [
+          "unit:u03",
+          2548
+        ],
+        [
+          "unit:u12",
+          2080
+        ],
+        [
+          "unit:u04",
+          832
+        ],
+        [
+          "unit:u05",
+          312
+        ]
+      ]
+    },
+    "subtopic": {
+      "distinct": 522,
+      "totalAssignments": 61531,
+      "top": [
+        [
+          "subtopic:1.1.1",
+          2430
+        ],
+        [
+          "subtopic:4.1.1",
+          1660
+        ],
+        [
+          "subtopic:5.1.1",
+          1641
+        ],
+        [
+          "subtopic:2.1.1",
+          1573
+        ],
+        [
+          "subtopic:3.1.1",
+          1396
+        ],
+        [
+          "subtopic:6.1.1",
+          1274
+        ],
+        [
+          "subtopic:1.2.1",
+          920
+        ],
+        [
+          "subtopic:4.2.1",
+          841
+        ],
+        [
+          "subtopic:2.2.1",
+          769
+        ],
+        [
+          "subtopic:6.1.2",
+          726
+        ],
+        [
+          "subtopic:1.1.3",
+          705
+        ],
+        [
+          "subtopic:7.1.1",
+          689
+        ],
+        [
+          "subtopic:8.1.1",
+          669
+        ],
+        [
+          "subtopic:3.2.1",
+          667
+        ],
+        [
+          "subtopic:9.1.1",
+          659
+        ],
+        [
+          "subtopic:3.1.2",
+          626
+        ],
+        [
+          "subtopic:11.1.1",
+          616
+        ],
+        [
+          "subtopic:1.2.2",
+          605
+        ],
+        [
+          "subtopic:1.1.2",
+          601
+        ],
+        [
+          "subtopic:5.1.4",
+          601
+        ]
+      ]
+    },
+    "supersubtopic": {
+      "distinct": 3,
+      "totalAssignments": 35,
+      "top": [
+        [
+          "supersubtopic:1.1.1.1",
+          16
+        ],
+        [
+          "supersubtopic:1.2.2.1",
+          11
+        ],
+        [
+          "supersubtopic:1.2.1.1",
+          8
+        ]
+      ]
+    }
+  }
+}

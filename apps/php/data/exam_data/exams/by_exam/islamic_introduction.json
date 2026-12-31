@@ -1,0 +1,67 @@
+{
+  "packId": "islamic_introduction",
+  "title": "Islamic Studies Entrance Exam — Madarsa/Darsgah",
+  "titleHi": "इस्लामी अध्ययन प्रवेश परीक्षा — मदरसा/दारगाह",
+  "description": "Class 5, 8, 11 — Quran, Hadith, Fiqh, Islamic History, Seerah, Arabic, Aqeedah, Akhlaq.",
+  "descriptionHi": "कक्षा 5, 8, 11 — कुरान, हदीस, फिक्ह, इस्लामी इतिहास, सीरत, अरबी, आकिदा, अखलाक।",
+  "examId": "islamic",
+  "targetClasses": [
+    5,
+    8,
+    11
+  ],
+  "tier": "foundation",
+  "examDate": "2027-06-10",
+  "totalMarks": 100,
+  "durationMinutes": 120,
+  "subjects": [
+    "quran",
+    "hadith",
+    "fiqh",
+    "history",
+    "seerah",
+    "arabic",
+    "aqeedah",
+    "akhlaq"
+  ],
+  "totalNotes": 56,
+  "totalPyqSets": 8,
+  "totalTestSets": 8,
+  "totalRevisionSheets": 8,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "120 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation before advancing"
+  ],
+  "tags": [
+    "hadith",
+    "competitive",
+    "quran",
+    "arabic",
+    "mcq",
+    "islamic",
+    "concept",
+    "pyq",
+    "definition",
+    "fiqh"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

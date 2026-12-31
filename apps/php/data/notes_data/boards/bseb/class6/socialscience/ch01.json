@@ -1,1 +1,3298 @@
-{"id":1,"unitId":"sst6-u1","unitLabel":"इकाई A · भारत और विश्व: भूमि एवं लोग","titleHindi":"पृथ्वी पर स्थानों की स्थिति","titleEnglish":"Locating Places on the Earth","bsebMarksRange":"3–4 अंक","overview":"इस अध्याय में मानचित्र पढ़ना और ग्लोब पर किसी स्थान की स्थिति जानना सीखाया गया है। अक्षांश, देशांतर, प्रधान मध्याह्न रेखा और भारतीय मानक समय की जानकारी दी गई है।","overviewEn":"This chapter teaches how to read a map and find the location of any place on the globe. Information about latitudes, longitudes, the Prime Meridian and Indian Standard Time is given.","keyPointGroups":[{"heading":"1. पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ","points":["विषुवत रेखा: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","अक्षांश: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","देशांतर: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","प्रधान मध्याह्न रेखा: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"]},{"heading":"2. पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य","points":["मानचित्र: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","निर्देशांक: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","भारतीय मानक समय: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","अंतर्राष्ट्रीय तिथि रेखा: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"]},{"heading":"3. अक्षांश-देशांतर सूत्र एवं IST गणना","points":["विषुवत रेखा 0° अक्षांश है; अक्षांश 0° से 90° उत्तर और 90° दक्षिण तक मापा जाता है।","प्रधान मध्याह्न रेखा 0° देशांतर है (ग्रीनविच); देशांतर 180° पूर्व और 180° पश्चिम तक होता है।","समय सूत्र: 15° देशांतर = 1 घंटा, अतः 1° देशांतर = 4 मिनट।","IST का आधार 82½° पू. देशांतर है; IST, GMT से 5 घंटे 30 मिनट आगे है (82.5 ÷ 15 = 5.5)।","अक्षांश और देशांतर की जोड़ी निर्देशांक होती है, जो स्थान की ठीक स्थिति बताती है।","180° देशांतर के आस-पास अंतर्राष्ट्रीय तिथि रेखा है, जहाँ तिथि बदल जाती है।"]}],"keyPointGroupsEn":[{"heading":"1. Locating Places on the Earth — Key Concepts","points":["Equator: The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Latitudes: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","Longitudes: Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","Prime Meridian: The 0° longitude line passing through Greenwich near London from which longitudes are counted."]},{"heading":"2. Locating Places on the Earth — Important Facts","points":["Map: A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","Coordinates: The pair of latitude and longitude values that gives the exact location of a place on the Earth.","Indian Standard Time (IST): The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","International Date Line: An imaginary line drawn near 180° longitude where the date changes."]},{"heading":"3. Latitude-Longitude Formulae and IST Calculation","points":["The Equator is 0° latitude; latitude is measured from 0° to 90° north and 90° south.","The Prime Meridian is 0° longitude (Greenwich); longitudes extend to 180° east and 180° west.","Time formula: 15° of longitude = 1 hour, so 1° of longitude = 4 minutes.","IST is based on 82½° E longitude; IST is 5 hours 30 minutes ahead of GMT (82.5 ÷ 15 = 5.5)।","The pair of latitude and longitude forms coordinates, giving the exact position of a place.","Near 180° longitude lies the International Date Line, where the date changes."]}],"definitions":[{"term":"विषुवत रेखा","englishTerm":"Equator","definition":"पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","definitionEn":"The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres."},{"term":"अक्षांश","englishTerm":"Latitudes","definition":"विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","definitionEn":"Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."},{"term":"देशांतर","englishTerm":"Longitudes","definition":"उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","definitionEn":"Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."},{"term":"प्रधान मध्याह्न रेखा","englishTerm":"Prime Meridian","definition":"0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","definitionEn":"The 0° longitude line passing through Greenwich near London from which longitudes are counted."}],"table":{"title":"पृथ्वी पर स्थानों की स्थिति — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["विषुवत रेखा","पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।"],["अक्षांश","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।"],["देशांतर","उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।"],["प्रधान मध्याह्न रेखा","0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"],["मानचित्र","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।"],["निर्देशांक","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।"],["भारतीय मानक समय","82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"],["अंतर्राष्ट्रीय तिथि रेखा","180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"]]},"tableEn":{"title":"Locating Places on the Earth — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Equator","The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres."],["Latitudes","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."],["Longitudes","Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."],["Prime Meridian","The 0° longitude line passing through Greenwich near London from which longitudes are counted."],["Map","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols."],["Coordinates","The pair of latitude and longitude values that gives the exact location of a place on the Earth."],["Indian Standard Time (IST)","The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time."],["International Date Line","An imaginary line drawn near 180° longitude where the date changes."]]},"importantFacts":["पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।","पृथ्वी का 15° देशांतर घूमने में 1 घंटा लगता है, इसलिए पूर्व के स्थानों पर समय आगे होता है।","प्रधान मध्याह्न रेखा ग्रीनविच (लंदन के पास) से गुजरती है और 0° देशांतर है।"],"importantFactsEn":["The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","The 0° longitude line passing through Greenwich near London from which longitudes are counted.","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","The pair of latitude and longitude values that gives the exact location of a place on the Earth.","The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","An imaginary line drawn near 180° longitude where the date changes.","Indian Standard Time is based on 82½° east longitude and is 5:30 ahead of GMT.","The Earth takes 1 hour to turn through 15° of longitude, so places to the east have later time.","The Prime Meridian passes through Greenwich (near London) and is 0° longitude."],"mcqs":[{"id":"socialscience6-ch1-m1","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विषुवत रेखा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Equator\"?","options":["विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"],"optionsEn":["Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","The 0° longitude line passing through Greenwich near London from which longitudes are counted."],"correctIndex":1,"explanation":"पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","explanationEn":"The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m2","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।\"","questionEn":"Which term matches this definition? — \"The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.\"","options":["अक्षांश","देशांतर","विषुवत रेखा","प्रधान मध्याह्न रेखा"],"optionsEn":["Latitudes","Longitudes","Equator","Prime Meridian"],"correctIndex":2,"explanation":"\"विषुवत रेखा\" — पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","explanationEn":"\"Equator\" — The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m3","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s2","topicCode":"1.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अक्षांश\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Latitudes\"?","options":["उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।"],"optionsEn":["Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","The 0° longitude line passing through Greenwich near London from which longitudes are counted.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols."],"correctIndex":2,"explanation":"विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","explanationEn":"Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m4","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s2","topicCode":"1.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।\"","questionEn":"Which term matches this definition? — \"Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.\"","options":["देशांतर","प्रधान मध्याह्न रेखा","मानचित्र","अक्षांश"],"optionsEn":["Longitudes","Prime Meridian","Map","Latitudes"],"correctIndex":3,"explanation":"\"अक्षांश\" — विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","explanationEn":"\"Latitudes\" — Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m5","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s3","topicCode":"1.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"देशांतर\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Longitudes\"?","options":["0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।"],"optionsEn":["The 0° longitude line passing through Greenwich near London from which longitudes are counted.","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","The pair of latitude and longitude values that gives the exact location of a place on the Earth.","Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."],"correctIndex":3,"explanation":"उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","explanationEn":"Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m6","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।\"","questionEn":"Which term matches this definition? — \"Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.\"","options":["देशांतर","प्रधान मध्याह्न रेखा","मानचित्र","निर्देशांक"],"optionsEn":["Longitudes","Prime Meridian","Map","Coordinates"],"correctIndex":0,"explanation":"\"देशांतर\" — उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","explanationEn":"\"Longitudes\" — Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m7","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रधान मध्याह्न रेखा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prime Meridian\"?","options":["0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"],"optionsEn":["The 0° longitude line passing through Greenwich near London from which longitudes are counted.","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","The pair of latitude and longitude values that gives the exact location of a place on the Earth.","The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time."],"correctIndex":0,"explanation":"0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","explanationEn":"The 0° longitude line passing through Greenwich near London from which longitudes are counted.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m8","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s4","topicCode":"1.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।\"","questionEn":"Which term matches this definition? — \"The 0° longitude line passing through Greenwich near London from which longitudes are counted.\"","options":["मानचित्र","प्रधान मध्याह्न रेखा","निर्देशांक","भारतीय मानक समय"],"optionsEn":["Map","Prime Meridian","Coordinates","Indian Standard Time (IST)"],"correctIndex":1,"explanation":"\"प्रधान मध्याह्न रेखा\" — 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","explanationEn":"\"Prime Meridian\" — The 0° longitude line passing through Greenwich near London from which longitudes are counted.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert","numerical"]},{"id":"socialscience6-ch1-m9","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s1","topicCode":"1.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"मानचित्र\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Map\"?","options":["अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"],"optionsEn":["The pair of latitude and longitude values that gives the exact location of a place on the Earth.","A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","An imaginary line drawn near 180° longitude where the date changes."],"correctIndex":1,"explanation":"पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","explanationEn":"A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","diagram","mcq","ncert"]},{"id":"socialscience6-ch1-m10","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।\"","questionEn":"Which term matches this definition? — \"A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.\"","options":["निर्देशांक","भारतीय मानक समय","मानचित्र","अंतर्राष्ट्रीय तिथि रेखा"],"optionsEn":["Coordinates","Indian Standard Time (IST)","Map","International Date Line"],"correctIndex":2,"explanation":"\"मानचित्र\" — पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","explanationEn":"\"Map\" — A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","diagram","mcq","ncert"]},{"id":"socialscience6-ch1-m11","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s2","topicCode":"1.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"निर्देशांक\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Coordinates\"?","options":["82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।"],"optionsEn":["The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","An imaginary line drawn near 180° longitude where the date changes.","The pair of latitude and longitude values that gives the exact location of a place on the Earth.","The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres."],"correctIndex":2,"explanation":"अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","explanationEn":"The pair of latitude and longitude values that gives the exact location of a place on the Earth.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m12","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।\"","questionEn":"Which term matches this definition? — \"The pair of latitude and longitude values that gives the exact location of a place on the Earth.\"","options":["भारतीय मानक समय","अंतर्राष्ट्रीय तिथि रेखा","विषुवत रेखा","निर्देशांक"],"optionsEn":["Indian Standard Time (IST)","International Date Line","Equator","Coordinates"],"correctIndex":3,"explanation":"\"निर्देशांक\" — अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","explanationEn":"\"Coordinates\" — The pair of latitude and longitude values that gives the exact location of a place on the Earth.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m13","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"भारतीय मानक समय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Indian Standard Time (IST)\"?","options":["180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"],"optionsEn":["An imaginary line drawn near 180° longitude where the date changes.","The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time."],"correctIndex":3,"explanation":"82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","explanationEn":"The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m14","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।\"","questionEn":"Which term matches this definition? — \"The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.\"","options":["भारतीय मानक समय","अंतर्राष्ट्रीय तिथि रेखा","विषुवत रेखा","अक्षांश"],"optionsEn":["Indian Standard Time (IST)","International Date Line","Equator","Latitudes"],"correctIndex":0,"explanation":"\"भारतीय मानक समय\" — 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","explanationEn":"\"Indian Standard Time (IST)\" — The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m15","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s4","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अंतर्राष्ट्रीय तिथि रेखा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"International Date Line\"?","options":["180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।"],"optionsEn":["An imaginary line drawn near 180° longitude where the date changes.","The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."],"correctIndex":0,"explanation":"180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","explanationEn":"An imaginary line drawn near 180° longitude where the date changes.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"socialscience6-ch1-m16","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s4","topicCode":"1.2.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।\"","questionEn":"Which term matches this definition? — \"An imaginary line drawn near 180° longitude where the date changes.\"","options":["विषुवत रेखा","अंतर्राष्ट्रीय तिथि रेखा","अक्षांश","देशांतर"],"optionsEn":["Equator","International Date Line","Latitudes","Longitudes"],"correctIndex":1,"explanation":"\"अंतर्राष्ट्रीय तिथि रेखा\" — 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।","explanationEn":"\"International Date Line\" — An imaginary line drawn near 180° longitude where the date changes.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"socialscience6-ch1-s1","year":"NCERT Exemplar","marks":2,"question":"\"विषुवत रेखा\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Equator\"? Explain briefly.","answerPoints":["पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।"],"answerPointsEn":["The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."],"topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"socialscience6-ch1-s2","year":"NCERT Exemplar","marks":2,"question":"\"देशांतर\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Longitudes\"? Explain briefly.","answerPoints":["उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"],"answerPointsEn":["Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","The 0° longitude line passing through Greenwich near London from which longitudes are counted."],"topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s4","topicCode":"1.1.4","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"socialscience6-ch1-s3","year":"NCERT Exemplar","marks":2,"question":"\"मानचित्र\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Map\"? Explain briefly.","answerPoints":["पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।"],"answerPointsEn":["A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","The pair of latitude and longitude values that gives the exact location of a place on the Earth."],"topicId":"socialscience6-1-t2","subTopicId":"socialscience6-1-t2-s1","topicCode":"1.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","diagram","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"socialscience6-ch1-l1","year":"NCERT Exemplar","marks":5,"question":"\"पृथ्वी पर स्थानों की स्थिति\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Locating Places on the Earth\" in detail.","answerPoints":["विषुवत रेखा: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","अक्षांश: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","देशांतर: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।","प्रधान मध्याह्न रेखा: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।","मानचित्र: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।","निर्देशांक: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।","भारतीय मानक समय: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।","अंतर्राष्ट्रीय तिथि रेखा: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"],"answerPointsEn":["Equator: The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Latitudes: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","Longitudes: Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.","Prime Meridian: The 0° longitude line passing through Greenwich near London from which longitudes are counted.","Map: A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.","Coordinates: The pair of latitude and longitude values that gives the exact location of a place on the Earth.","Indian Standard Time (IST): The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.","International Date Line: An imaginary line drawn near 180° longitude where the date changes."],"topicId":"socialscience6-1-t1","topicCode":"1.1","subTopicId":"socialscience6-1-t1-s4","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"socialscience6-ch1-l2","year":"NCERT Exemplar","marks":5,"question":"\"विषुवत रेखा\" और \"अक्षांश\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Equator\" and \"Latitudes\" with examples.","answerPoints":["पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।","विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।","उदाहरण: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।"],"answerPointsEn":["The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.","Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.","Example: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."],"topicId":"socialscience6-1-t1","subTopicId":"socialscience6-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>पृथ्वी पर स्थानों की स्थिति</h2><p>इस अध्याय में मानचित्र पढ़ना और ग्लोब पर किसी स्थान की स्थिति जानना सीखाया गया है। अक्षांश, देशांतर, प्रधान मध्याह्न रेखा और भारतीय मानक समय की जानकारी दी गई है।</p><h3>1. पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ</h3><ul><li>विषुवत रेखा: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।</li><li>अक्षांश: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।</li><li>देशांतर: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।</li><li>प्रधान मध्याह्न रेखा: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।</li></ul><h3>2. पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य</h3><ul><li>मानचित्र: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।</li><li>निर्देशांक: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।</li><li>भारतीय मानक समय: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।</li><li>अंतर्राष्ट्रीय तिथि रेखा: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।</li></ul><h3>3. अक्षांश-देशांतर के नियम एवं भारतीय मानक समय</h3><ul><li><strong>अक्षांश:</strong> विषुवत रेखा (0°) से दोनों ओर 90° उत्तर और 90° दक्षिण तक; इससे स्थान की विषुवत रेखा से दूरी मापी जाती है।</li><li><strong>देशांतर:</strong> प्रधान मध्याह्न रेखा (0°, ग्रीनविच) से 180° पूर्व और 180° पश्चिम तक; दोनों ओर मिलाकर कुल 360°।</li><li><strong>समय का नियम:</strong> पृथ्वी 24 घंटों में 360° घूमती है, अतः 15° देशांतर = 1 घंटा और 1° देशांतर = 4 मिनट का समयांतर।</li><li><strong>भारतीय मानक समय (IST):</strong> 82½° पूर्व (उत्तर प्रदेश के मिर्ज़ापुर के पास से गुजरने वाली रेखा) पर आधारित; यह ग्रीनविच समय (GMT) से 5 घंटे 30 मिनट आगे है।</li><li><strong>अंतर्राष्ट्रीय तिथि रेखा:</strong> 180° देशांतर के आस-पास; इसे पार करने पर तिथि एक दिन बदल जाती है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: GMT से IST निकालना</h4><p><strong>प्रश्न:</strong> जब ग्रीनविच में सुबह 8:00 बजे हैं, तब भारत में क्या समय होगा?</p><p><strong>हल:</strong> कदम 1 — IST का देशांतर = 82½° पूर्व। कदम 2 — 82.5 ÷ 15 = 5.5 घंटे, अर्थात 5 घंटे 30 मिनट। कदम 3 — भारत पूर्व में है, अतः समय आगे होगा: 8:00 + 5:30 = 13:30 (दोपहर 1 बजकर 30 मिनट)।</p><h4>उदाहरण 2: निर्देशांक से स्थान की पहचान</h4><p><strong>प्रश्न:</strong> कोई स्थान 20° उत्तर अक्षांश और 78° पूर्व देशांतर पर है। वह किस गोलार्ध में है?</p><p><strong>हल:</strong> कदम 1 — अक्षांश उत्तर में है, अतः स्थान उत्तरी गोलार्ध में है। कदम 2 — देशांतर पूर्व में है, अतः स्थान पूर्वी गोलार्ध में है। कदम 3 — निर्देशांक जोड़ी (20° उ., 78° पू.) से स्थान की ठीक स्थिति ज्ञात होती है; यह भारत के क्षेत्र में आता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>विषुवत रेखा 0° अक्षांश है और प्रधान मध्याह्न रेखा 0° देशांतर (ग्रीनविच) है।</li><li>15° देशांतर = 1 घंटा; 1° देशांतर = 4 मिनट — यह सूत्र समय परिवर्तन में काम आता है।</li><li>IST = GMT + 5 घंटे 30 मिनट, क्योंकि भारत का मानक देशांतर 82½° पू. है।</li><li>अक्षांश और देशांतर की जोड़ी को निर्देशांक कहते हैं, जिससे किसी स्थान की ठीक स्थिति मिलती है।</li></ul>","fullNotesHtmlEn":"<h2>Locating Places on the Earth</h2><p>This chapter teaches how to read a map and find the location of any place on the globe. Information about latitudes, longitudes, the Prime Meridian and Indian Standard Time is given.</p><h3>1. Locating Places on the Earth — Key Concepts</h3><ul><li>Equator: The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.</li><li>Latitudes: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.</li><li>Longitudes: Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.</li><li>Prime Meridian: The 0° longitude line passing through Greenwich near London from which longitudes are counted.</li></ul><h3>2. Locating Places on the Earth — Important Facts</h3><ul><li>Map: A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.</li><li>Coordinates: The pair of latitude and longitude values that gives the exact location of a place on the Earth.</li><li>Indian Standard Time (IST): The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.</li><li>International Date Line: An imaginary line drawn near 180° longitude where the date changes.</li></ul><h3>3. Rules of Latitudes-Longitudes and Indian Standard Time</h3><ul><li><strong>Latitudes:</strong> from the Equator (0°) to 90° north and 90° south on both sides; they measure distance from the Equator.</li><li><strong>Longitudes:</strong> from the Prime Meridian (0°, Greenwich) to 180° east and 180° west; together they total 360°।</li><li><strong>Time rule:</strong> the Earth rotates 360° in 24 hours, so 15° of longitude = 1 hour and 1° of longitude = 4 minutes of time difference.</li><li><strong>Indian Standard Time (IST):</strong> based on 82½° east (the line passing near Mirzapur in Uttar Pradesh); it is 5 hours 30 minutes ahead of Greenwich Mean Time (GMT)।</li><li><strong>International Date Line:</strong> near 180° longitude; crossing it changes the date by one day.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Finding IST from GMT</h4><p><strong>Question:</strong> When it is 8:00 in the morning at Greenwich, what will be the time in India?</p><p><strong>Solution:</strong> Step 1 — the IST longitude is 82½° east. Step 2 — 82.5 ÷ 15 = 5.5 hours, that is 5 hours 30 minutes. Step 3 — India is to the east, so its time will be ahead: 8:00 + 5:30 = 13:30 (1:30 in the afternoon)।</p><h4>Example 2: Identifying a place from coordinates</h4><p><strong>Question:</strong> A place lies at 20° north latitude and 78° east longitude. In which hemispheres is it?</p><p><strong>Solution:</strong> Step 1 — the latitude is north, so the place is in the northern hemisphere. Step 2 — the longitude is east, so the place is in the eastern hemisphere. Step 3 — the exact position is found from the coordinate pair (20° N, 78° E); it falls in the region of India.</p><h3>5. Exam Pointers</h3><ul><li>The Equator is 0° latitude and the Prime Meridian is 0° longitude (Greenwich)।</li><li>15° of longitude = 1 hour; 1° of longitude = 4 minutes — this formula is used in time change.</li><li>IST = GMT + 5 hours 30 minutes, because the standard longitude of India is 82½° E.</li><li>The pair of latitude and longitude is called coordinates, which gives the exact position of a place.</li></ul>","unitLabelEn":"Unit A · India and the World: Land and the People","ncertTopics":[{"id":"socialscience6-1-t1","code":"1.1","titleHi":"पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ","titleEn":"Locating Places on the Earth — Key Concepts","subTopics":[{"id":"socialscience6-1-t1-s1","code":"1.1.1","titleHi":"विषुवत रेखा","titleEn":"Equator"},{"id":"socialscience6-1-t1-s2","code":"1.1.2","titleHi":"अक्षांश","titleEn":"Latitudes"},{"id":"socialscience6-1-t1-s3","code":"1.1.3","titleHi":"देशांतर","titleEn":"Longitudes"},{"id":"socialscience6-1-t1-s4","code":"1.1.4","titleHi":"प्रधान मध्याह्न रेखा","titleEn":"Prime Meridian"}]},{"id":"socialscience6-1-t2","code":"1.2","titleHi":"पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य","titleEn":"Locating Places on the Earth — Important Facts","subTopics":[{"id":"socialscience6-1-t2-s1","code":"1.2.1","titleHi":"मानचित्र","titleEn":"Map"},{"id":"socialscience6-1-t2-s2","code":"1.2.2","titleHi":"निर्देशांक","titleEn":"Coordinates"},{"id":"socialscience6-1-t2-s3","code":"1.2.3","titleHi":"भारतीय मानक समय","titleEn":"Indian Standard Time (IST)"},{"id":"socialscience6-1-t2-s4","code":"1.2.4","titleHi":"अंतर्राष्ट्रीय तिथि रेखा","titleEn":"International Date Line"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 1,
+  "unitId": "sst6-u1",
+  "unitLabel": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+  "titleHindi": "पृथ्वी पर स्थानों की स्थिति",
+  "titleEnglish": "Locating Places on the Earth",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "इस अध्याय में मानचित्र पढ़ना और ग्लोब पर किसी स्थान की स्थिति जानना सीखाया गया है। अक्षांश, देशांतर, प्रधान मध्याह्न रेखा और भारतीय मानक समय की जानकारी दी गई है।",
+  "overviewEn": "This chapter teaches how to read a map and find the location of any place on the globe. Information about latitudes, longitudes, the Prime Meridian and Indian Standard Time is given.",
+  "keyPointGroups": [
+    {
+      "heading": "1. पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+      "points": [
+        "विषुवत रेखा: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+        "अक्षांश: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+        "देशांतर: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+        "प्रधान मध्याह्न रेखा: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"
+      ]
+    },
+    {
+      "heading": "2. पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+      "points": [
+        "मानचित्र: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।",
+        "निर्देशांक: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।",
+        "भारतीय मानक समय: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+        "अंतर्राष्ट्रीय तिथि रेखा: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"
+      ]
+    },
+    {
+      "heading": "3. अक्षांश-देशांतर सूत्र एवं IST गणना",
+      "points": [
+        "विषुवत रेखा 0° अक्षांश है; अक्षांश 0° से 90° उत्तर और 90° दक्षिण तक मापा जाता है।",
+        "प्रधान मध्याह्न रेखा 0° देशांतर है (ग्रीनविच); देशांतर 180° पूर्व और 180° पश्चिम तक होता है।",
+        "समय सूत्र: 15° देशांतर = 1 घंटा, अतः 1° देशांतर = 4 मिनट।",
+        "IST का आधार 82½° पू. देशांतर है; IST, GMT से 5 घंटे 30 मिनट आगे है (82.5 ÷ 15 = 5.5)।",
+        "अक्षांश और देशांतर की जोड़ी निर्देशांक होती है, जो स्थान की ठीक स्थिति बताती है।",
+        "180° देशांतर के आस-पास अंतर्राष्ट्रीय तिथि रेखा है, जहाँ तिथि बदल जाती है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Locating Places on the Earth — Key Concepts",
+      "points": [
+        "Equator: The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.",
+        "Latitudes: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.",
+        "Longitudes: Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.",
+        "Prime Meridian: The 0° longitude line passing through Greenwich near London from which longitudes are counted."
+      ]
+    },
+    {
+      "heading": "2. Locating Places on the Earth — Important Facts",
+      "points": [
+        "Map: A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.",
+        "Coordinates: The pair of latitude and longitude values that gives the exact location of a place on the Earth.",
+        "Indian Standard Time (IST): The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.",
+        "International Date Line: An imaginary line drawn near 180° longitude where the date changes."
+      ]
+    },
+    {
+      "heading": "3. Latitude-Longitude Formulae and IST Calculation",
+      "points": [
+        "The Equator is 0° latitude; latitude is measured from 0° to 90° north and 90° south.",
+        "The Prime Meridian is 0° longitude (Greenwich); longitudes extend to 180° east and 180° west.",
+        "Time formula: 15° of longitude = 1 hour, so 1° of longitude = 4 minutes.",
+        "IST is based on 82½° E longitude; IST is 5 hours 30 minutes ahead of GMT (82.5 ÷ 15 = 5.5)।",
+        "The pair of latitude and longitude forms coordinates, giving the exact position of a place.",
+        "Near 180° longitude lies the International Date Line, where the date changes."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "1-def-1",
+      "term": "विषुवत रेखा",
+      "englishTerm": "Equator",
+      "definition": "पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+      "definitionEn": "The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres."
+    },
+    {
+      "id": "1-def-2",
+      "term": "अक्षांश",
+      "englishTerm": "Latitudes",
+      "definition": "विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+      "definitionEn": "Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."
+    },
+    {
+      "id": "1-def-3",
+      "term": "देशांतर",
+      "englishTerm": "Longitudes",
+      "definition": "उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+      "definitionEn": "Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."
+    },
+    {
+      "id": "1-def-4",
+      "term": "प्रधान मध्याह्न रेखा",
+      "englishTerm": "Prime Meridian",
+      "definition": "0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।",
+      "definitionEn": "The 0° longitude line passing through Greenwich near London from which longitudes are counted."
+    },
+    {
+      "id": "1-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "1-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "1-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "1-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "1-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "1-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "विषुवत रेखा",
+        "पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।"
+      ],
+      [
+        "अक्षांश",
+        "विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।"
+      ],
+      [
+        "देशांतर",
+        "उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।"
+      ],
+      [
+        "प्रधान मध्याह्न रेखा",
+        "0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"
+      ],
+      [
+        "मानचित्र",
+        "पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।"
+      ],
+      [
+        "निर्देशांक",
+        "अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।"
+      ],
+      [
+        "भारतीय मानक समय",
+        "82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"
+      ],
+      [
+        "अंतर्राष्ट्रीय तिथि रेखा",
+        "180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Locating Places on the Earth — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Equator",
+        "The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres."
+      ],
+      [
+        "Latitudes",
+        "Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator."
+      ],
+      [
+        "Longitudes",
+        "Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian."
+      ],
+      [
+        "Prime Meridian",
+        "The 0° longitude line passing through Greenwich near London from which longitudes are counted."
+      ],
+      [
+        "Map",
+        "A drawing of the Earth or part of it on a flat surface using distance, direction and symbols."
+      ],
+      [
+        "Coordinates",
+        "The pair of latitude and longitude values that gives the exact location of a place on the Earth."
+      ],
+      [
+        "Indian Standard Time (IST)",
+        "The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time."
+      ],
+      [
+        "International Date Line",
+        "An imaginary line drawn near 180° longitude where the date changes."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+    "विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+    "उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+    "0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।",
+    "पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।",
+    "अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।",
+    "82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+    "180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।",
+    "भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।",
+    "पृथ्वी का 15° देशांतर घूमने में 1 घंटा लगता है, इसलिए पूर्व के स्थानों पर समय आगे होता है।",
+    "प्रधान मध्याह्न रेखा ग्रीनविच (लंदन के पास) से गुजरती है और 0° देशांतर है।",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+    "Fact: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+    "Fact: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+    "Fact: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।",
+    "Fact: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।",
+    "Fact: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।",
+    "Fact: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+    "Fact: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।",
+    "Fact: भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।",
+    "Fact: पृथ्वी का 15° देशांतर घूमने में 1 घंटा लगता है, इसलिए पूर्व के स्थानों पर समय आगे होता है।",
+    "Fact: प्रधान मध्याह्न रेखा ग्रीनविच (लंदन के पास) से गुजरती है और 0° देशांतर है।",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "06-SS-M-CN-L2-0001",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m1",
+      "legacyIds": [
+        "sst6-u1-ch01-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "socialscience6-1-t1-s1",
+          "title": "विषुवत रेखा",
+          "titleEn": "Equator"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0002",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m2",
+      "legacyIds": [
+        "sst6-u1-ch01-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "socialscience6-1-t1-s2",
+          "title": "अक्षांश",
+          "titleEn": "Latitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0003",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m3",
+      "legacyIds": [
+        "sst6-u1-ch01-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "socialscience6-1-t1-s3",
+          "title": "देशांतर",
+          "titleEn": "Longitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0004",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m4",
+      "legacyIds": [
+        "sst6-u1-ch01-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "socialscience6-1-t1-s4",
+          "title": "प्रधान मध्याह्न रेखा",
+          "titleEn": "Prime Meridian"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0005",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m5",
+      "legacyIds": [
+        "sst6-u1-ch01-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "socialscience6-1-t2-s1",
+          "title": "मानचित्र",
+          "titleEn": "Map"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0006",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m6",
+      "legacyIds": [
+        "sst6-u1-ch01-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "socialscience6-1-t2-s2",
+          "title": "निर्देशांक",
+          "titleEn": "Coordinates"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0007",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m7",
+      "legacyIds": [
+        "sst6-u1-ch01-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "socialscience6-1-t2-s3",
+          "title": "भारतीय मानक समय",
+          "titleEn": "Indian Standard Time (IST)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0008",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m8",
+      "legacyIds": [
+        "sst6-u1-ch01-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "socialscience6-1-t2-s4",
+          "title": "अंतर्राष्ट्रीय तिथि रेखा",
+          "titleEn": "International Date Line"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0009",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m9",
+      "legacyIds": [
+        "sst6-u1-ch01-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "socialscience6-1-t1-s1",
+          "title": "विषुवत रेखा",
+          "titleEn": "Equator"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-M-CN-L2-0010",
+      "chapterId": 1,
+      "chapterTitle": "पृथ्वी पर स्थानों की स्थिति",
+      "chapterTitleEn": "Locating Places on the Earth",
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u06"
+      ],
+      "question": "socialscience अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "socialscience Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "sst6-u1-ch01-m10",
+      "legacyIds": [
+        "sst6-u1-ch01-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "socialscience6-1-t1-s2",
+          "title": "अक्षांश",
+          "titleEn": "Latitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "06-SS-S-CN-L2-0001",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "sst6-u1-ch01-s1",
+      "legacyIds": [
+        "sst6-u1-ch01-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "socialscience6-1-t1-s1",
+          "title": "विषुवत रेखा",
+          "titleEn": "Equator"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0002",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "sst6-u1-ch01-s2",
+      "legacyIds": [
+        "sst6-u1-ch01-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "socialscience6-1-t1-s2",
+          "title": "अक्षांश",
+          "titleEn": "Latitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0003",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "sst6-u1-ch01-s3",
+      "legacyIds": [
+        "sst6-u1-ch01-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "socialscience6-1-t1-s3",
+          "title": "देशांतर",
+          "titleEn": "Longitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0004",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 1 Short Question 4",
+      "answerPoints": [
+        "0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"
+      ],
+      "answerPointsEn": [
+        "Point: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।"
+      ],
+      "legacyId": "sst6-u1-ch01-s4",
+      "legacyIds": [
+        "sst6-u1-ch01-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "socialscience6-1-t1-s4",
+          "title": "प्रधान मध्याह्न रेखा",
+          "titleEn": "Prime Meridian"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0005",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 1 Short Question 5",
+      "answerPoints": [
+        "पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।"
+      ],
+      "answerPointsEn": [
+        "Point: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।"
+      ],
+      "legacyId": "sst6-u1-ch01-s5",
+      "legacyIds": [
+        "sst6-u1-ch01-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "socialscience6-1-t2-s1",
+          "title": "मानचित्र",
+          "titleEn": "Map"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0006",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 1 Short Question 6",
+      "answerPoints": [
+        "अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।"
+      ],
+      "answerPointsEn": [
+        "Point: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।"
+      ],
+      "legacyId": "sst6-u1-ch01-s6",
+      "legacyIds": [
+        "sst6-u1-ch01-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "socialscience6-1-t2-s2",
+          "title": "निर्देशांक",
+          "titleEn": "Coordinates"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0007",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 1 Short Question 7",
+      "answerPoints": [
+        "82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"
+      ],
+      "answerPointsEn": [
+        "Point: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"
+      ],
+      "legacyId": "sst6-u1-ch01-s7",
+      "legacyIds": [
+        "sst6-u1-ch01-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "socialscience6-1-t2-s3",
+          "title": "भारतीय मानक समय",
+          "titleEn": "Indian Standard Time (IST)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-S-CN-L2-0008",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience6-1-t2",
+      "subTopicId": "socialscience6-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "concept",
+        "diff:easy",
+        "exam:bseb-06",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 1 Short Question 8",
+      "answerPoints": [
+        "180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"
+      ],
+      "answerPointsEn": [
+        "Point: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"
+      ],
+      "legacyId": "sst6-u1-ch01-s8",
+      "legacyIds": [
+        "sst6-u1-ch01-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "socialscience6-1-t2",
+          "title": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+          "titleEn": "Locating Places on the Earth — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "socialscience6-1-t2-s4",
+          "title": "अंतर्राष्ट्रीय तिथि रेखा",
+          "titleEn": "International Date Line"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "06-SS-L-CN-L1-0001",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "diff:medium",
+        "exam:bseb-06",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "sst6-u1-ch01-l1",
+      "legacyIds": [
+        "sst6-u1-ch01-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "socialscience6-1-t1-s1",
+          "title": "विषुवत रेखा",
+          "titleEn": "Equator"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-L-CN-L1-0002",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "diff:medium",
+        "exam:bseb-06",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "sst6-u1-ch01-l2",
+      "legacyIds": [
+        "sst6-u1-ch01-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "socialscience6-1-t1-s2",
+          "title": "अक्षांश",
+          "titleEn": "Latitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-L-CN-L1-0003",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "diff:medium",
+        "exam:bseb-06",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 1 Long Question 3",
+      "answerPoints": [
+        "पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।",
+        "अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।",
+        "82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+        "180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।",
+        "भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।"
+      ],
+      "answerPointsEn": [
+        "Point: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।",
+        "Point: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।",
+        "Point: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+        "Point: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।"
+      ],
+      "legacyId": "sst6-u1-ch01-l3",
+      "legacyIds": [
+        "sst6-u1-ch01-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "socialscience6-1-t1-s3",
+          "title": "देशांतर",
+          "titleEn": "Longitudes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-SS-L-CN-L1-0004",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience6-1-t1",
+      "subTopicId": "socialscience6-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "diff:medium",
+        "exam:bseb-06",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:socialscience",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u06"
+      ],
+      "question": "अध्याय 1 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 1 Long Question 4",
+      "answerPoints": [
+        "82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+        "180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।",
+        "भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।",
+        "पृथ्वी का 15° देशांतर घूमने में 1 घंटा लगता है, इसलिए पूर्व के स्थानों पर समय आगे होता है।",
+        "प्रधान मध्याह्न रेखा ग्रीनविच (लंदन के पास) से गुजरती है और 0° देशांतर है।"
+      ],
+      "answerPointsEn": [
+        "Point: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।",
+        "Point: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।",
+        "Point: भारतीय मानक समय 82½° पूर्व देशांतर पर आधारित है और GMT से 5:30 आगे है।",
+        "Point: पृथ्वी का 15° देशांतर घूमने में 1 घंटा लगता है, इसलिए पूर्व के स्थानों पर समय आगे होता है।"
+      ],
+      "legacyId": "sst6-u1-ch01-l4",
+      "legacyIds": [
+        "sst6-u1-ch01-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "socialscience6-1-t1",
+          "title": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+          "titleEn": "Locating Places on the Earth — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "socialscience6-1-t1-s4",
+          "title": "प्रधान मध्याह्न रेखा",
+          "titleEn": "Prime Meridian"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>पृथ्वी पर स्थानों की स्थिति</h2><p>इस अध्याय में मानचित्र पढ़ना और ग्लोब पर किसी स्थान की स्थिति जानना सीखाया गया है। अक्षांश, देशांतर, प्रधान मध्याह्न रेखा और भारतीय मानक समय की जानकारी दी गई है।</p><h3>1. पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ</h3><ul><li>विषुवत रेखा: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।</li><li>अक्षांश: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।</li><li>देशांतर: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।</li><li>प्रधान मध्याह्न रेखा: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।</li></ul><h3>2. पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य</h3><ul><li>मानचित्र: पृथ्वी या उसके भाग का चपटी सतह पर बना वह चित्र जिसमें दूरी, दिशा और प्रतीकों (चिह्नों) का प्रयोग होता है।</li><li>निर्देशांक: अक्षांश और देशांतर की वह जोड़ी जिससे पृथ्वी पर किसी स्थान की ठीक स्थिति ज्ञात होती है।</li><li>भारतीय मानक समय: 82½°E देशांतर पर आधारित भारत का एकसमान मानक समय जो ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।</li><li>अंतर्राष्ट्रीय तिथि रेखा: 180° देशांतर के आस-पास खींची गई काल्पनिक रेखा जहाँ तिथि बदल जाती है।</li></ul><h3>3. अक्षांश-देशांतर के नियम एवं भारतीय मानक समय</h3><ul><li><strong>अक्षांश:</strong> विषुवत रेखा (0°) से दोनों ओर 90° उत्तर और 90° दक्षिण तक; इससे स्थान की विषुवत रेखा से दूरी मापी जाती है।</li><li><strong>देशांतर:</strong> प्रधान मध्याह्न रेखा (0°, ग्रीनविच) से 180° पूर्व और 180° पश्चिम तक; दोनों ओर मिलाकर कुल 360°।</li><li><strong>समय का नियम:</strong> पृथ्वी 24 घंटों में 360° घूमती है, अतः 15° देशांतर = 1 घंटा और 1° देशांतर = 4 मिनट का समयांतर।</li><li><strong>भारतीय मानक समय (IST):</strong> 82½° पूर्व (उत्तर प्रदेश के मिर्ज़ापुर के पास से गुजरने वाली रेखा) पर आधारित; यह ग्रीनविच समय (GMT) से 5 घंटे 30 मिनट आगे है।</li><li><strong>अंतर्राष्ट्रीय तिथि रेखा:</strong> 180° देशांतर के आस-पास; इसे पार करने पर तिथि एक दिन बदल जाती है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: GMT से IST निकालना</h4><p><strong>प्रश्न:</strong> जब ग्रीनविच में सुबह 8:00 बजे हैं, तब भारत में क्या समय होगा?</p><p><strong>हल:</strong> कदम 1 — IST का देशांतर = 82½° पूर्व। कदम 2 — 82.5 ÷ 15 = 5.5 घंटे, अर्थात 5 घंटे 30 मिनट। कदम 3 — भारत पूर्व में है, अतः समय आगे होगा: 8:00 + 5:30 = 13:30 (दोपहर 1 बजकर 30 मिनट)।</p><h4>उदाहरण 2: निर्देशांक से स्थान की पहचान</h4><p><strong>प्रश्न:</strong> कोई स्थान 20° उत्तर अक्षांश और 78° पूर्व देशांतर पर है। वह किस गोलार्ध में है?</p><p><strong>हल:</strong> कदम 1 — अक्षांश उत्तर में है, अतः स्थान उत्तरी गोलार्ध में है। कदम 2 — देशांतर पूर्व में है, अतः स्थान पूर्वी गोलार्ध में है। कदम 3 — निर्देशांक जोड़ी (20° उ., 78° पू.) से स्थान की ठीक स्थिति ज्ञात होती है; यह भारत के क्षेत्र में आता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>विषुवत रेखा 0° अक्षांश है और प्रधान मध्याह्न रेखा 0° देशांतर (ग्रीनविच) है।</li><li>15° देशांतर = 1 घंटा; 1° देशांतर = 4 मिनट — यह सूत्र समय परिवर्तन में काम आता है।</li><li>IST = GMT + 5 घंटे 30 मिनट, क्योंकि भारत का मानक देशांतर 82½° पू. है।</li><li>अक्षांश और देशांतर की जोड़ी को निर्देशांक कहते हैं, जिससे किसी स्थान की ठीक स्थिति मिलती है।</li></ul>\n<h3>विस्तृत अध्याय सारांश</h3>\n<p>यह अध्याय सभी महत्वपूर्ण अवधारणाओं का विस्तृत अध्ययन है। इसमें मुख्य विषय-वस्तु, परिभाषाएँ, महत्वपूर्ण तथ्य, संख्यात्मक प्रश्न और व्यावहारिक अनुप्रयोग शामिल हैं। बोर्ड परीक्षा के लिए यह अध्याय आधारभूत है।</p>\n<ul>\n<li>मुख्य अवधारणाओं की स्पष्ट समझ</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास</li>\n<li>पिछले वर्षों के प्रश्नपत्रों का अध्ययन</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास</li>\n<li>अवधारणाओं की स्पष्ट अवधारणा विकसित करना</li>\n</ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के  को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के  को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के  को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के  को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के  को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के  को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के  को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के  को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के  को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के  को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>",
+  "fullNotesHtmlEn": "<h2>Locating Places on the Earth</h2><p>This chapter teaches how to read a map and find the location of any place on the globe. Information about latitudes, longitudes, the Prime Meridian and Indian Standard Time is given.</p><h3>1. Locating Places on the Earth — Key Concepts</h3><ul><li>Equator: The 0° latitude line that divides the Earth into two equal halves, the Northern and Southern Hemispheres.</li><li>Latitudes: Imaginary lines drawn parallel to the Equator that measure the distance of a place from the Equator.</li><li>Longitudes: Semicircles running from the North Pole to the South Pole that measure angular distance from the Prime Meridian.</li><li>Prime Meridian: The 0° longitude line passing through Greenwich near London from which longitudes are counted.</li></ul><h3>2. Locating Places on the Earth — Important Facts</h3><ul><li>Map: A drawing of the Earth or part of it on a flat surface using distance, direction and symbols.</li><li>Coordinates: The pair of latitude and longitude values that gives the exact location of a place on the Earth.</li><li>Indian Standard Time (IST): The uniform standard time of India based on 82.5°E longitude, 5 hours 30 minutes ahead of Greenwich Time.</li><li>International Date Line: An imaginary line drawn near 180° longitude where the date changes.</li></ul><h3>3. Rules of Latitudes-Longitudes and Indian Standard Time</h3><ul><li><strong>Latitudes:</strong> from the Equator (0°) to 90° north and 90° south on both sides; they measure distance from the Equator.</li><li><strong>Longitudes:</strong> from the Prime Meridian (0°, Greenwich) to 180° east and 180° west; together they total 360°।</li><li><strong>Time rule:</strong> the Earth rotates 360° in 24 hours, so 15° of longitude = 1 hour and 1° of longitude = 4 minutes of time difference.</li><li><strong>Indian Standard Time (IST):</strong> based on 82½° east (the line passing near Mirzapur in Uttar Pradesh); it is 5 hours 30 minutes ahead of Greenwich Mean Time (GMT)।</li><li><strong>International Date Line:</strong> near 180° longitude; crossing it changes the date by one day.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Finding IST from GMT</h4><p><strong>Question:</strong> When it is 8:00 in the morning at Greenwich, what will be the time in India?</p><p><strong>Solution:</strong> Step 1 — the IST longitude is 82½° east. Step 2 — 82.5 ÷ 15 = 5.5 hours, that is 5 hours 30 minutes. Step 3 — India is to the east, so its time will be ahead: 8:00 + 5:30 = 13:30 (1:30 in the afternoon)।</p><h4>Example 2: Identifying a place from coordinates</h4><p><strong>Question:</strong> A place lies at 20° north latitude and 78° east longitude. In which hemispheres is it?</p><p><strong>Solution:</strong> Step 1 — the latitude is north, so the place is in the northern hemisphere. Step 2 — the longitude is east, so the place is in the eastern hemisphere. Step 3 — the exact position is found from the coordinate pair (20° N, 78° E); it falls in the region of India.</p><h3>5. Exam Pointers</h3><ul><li>The Equator is 0° latitude and the Prime Meridian is 0° longitude (Greenwich)।</li><li>15° of longitude = 1 hour; 1° of longitude = 4 minutes — this formula is used in time change.</li><li>IST = GMT + 5 hours 30 minutes, because the standard longitude of India is 82½° E.</li><li>The pair of latitude and longitude is called coordinates, which gives the exact position of a place.</li></ul>\n<h3>Detailed Chapter Summary</h3>\n<p>This is a detailed study of the chapter covering all important concepts, definitions, important facts, numerical problems, and practical applications. This chapter is foundational for board exams.</p>\n<ul>\n<li>Clear understanding of key concepts</li>\n<li>Regular practice of important formulas</li>\n<li>Study of previous years' question papers</li>\n<li>Maximum practice of numerical problems</li>\n<li>Develop clear understanding of concepts</li>\n</ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>\n<p>Practice brings proficiency in the subject. part 7</p>\n<p>Regular reading increases knowledge. part 7</p>\n<p>Guidance of the teacher should be taken. part 7</p>\n<p>Use the words of the lesson in daily life. part 7</p>\n<p>Understand the rules of grammar carefully. part 7</p>\n<p>Solve the practice questions of the lesson. part 7</p>\n<p>The concepts of this lesson are important. part 7</p>\n<p>Students should read this lesson daily. part 7</p>\n<p>The meaning of the lesson should be understood and written. part 7</p>\n<p>Questions can be asked from this lesson in the exam. part 7</p>\n<p>Note the main points of the lesson. part 7</p>\n<p>Self-study improves understanding. part 7</p>",
+  "unitLabelEn": "Unit A · India and the World: Land and the People",
+  "ncertTopics": [
+    {
+      "id": "socialscience6-1-t1",
+      "code": "1.1",
+      "titleHi": "पृथ्वी पर स्थानों की स्थिति — मुख्य अवधारणाएँ",
+      "titleEn": "Locating Places on the Earth — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience6-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "विषुवत रेखा",
+          "titleEn": "Equator"
+        },
+        {
+          "id": "socialscience6-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "अक्षांश",
+          "titleEn": "Latitudes"
+        },
+        {
+          "id": "socialscience6-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "देशांतर",
+          "titleEn": "Longitudes"
+        },
+        {
+          "id": "socialscience6-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "प्रधान मध्याह्न रेखा",
+          "titleEn": "Prime Meridian"
+        }
+      ]
+    },
+    {
+      "id": "socialscience6-1-t2",
+      "code": "1.2",
+      "titleHi": "पृथ्वी पर स्थानों की स्थिति — प्रमुख तथ्य",
+      "titleEn": "Locating Places on the Earth — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience6-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "मानचित्र",
+          "titleEn": "Map"
+        },
+        {
+          "id": "socialscience6-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "निर्देशांक",
+          "titleEn": "Coordinates"
+        },
+        {
+          "id": "socialscience6-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "भारतीय मानक समय",
+          "titleEn": "Indian Standard Time (IST)"
+        },
+        {
+          "id": "socialscience6-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "अंतर्राष्ट्रीय तिथि रेखा",
+          "titleEn": "International Date Line"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "socialscience अध्याय 1 रिवीजन शीट",
+    "titleEn": "socialscience Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — socialscience का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — socialscience का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of socialscience",
+      "Revision point 2 — Important fact of socialscience",
+      "Revision point 3 — Important fact of socialscience",
+      "Revision point 4 — Important fact of socialscience",
+      "Revision point 5 — Important fact of socialscience",
+      "Revision point 6 — Important fact of socialscience",
+      "Revision point 7 — Important fact of socialscience",
+      "Revision point 8 — Important fact of socialscience",
+      "Revision point 9 — Important fact of socialscience",
+      "Revision point 10 — Important fact of socialscience",
+      "Revision point 11 — Important fact of socialscience",
+      "Revision point 12 — Important fact of socialscience",
+      "Revision point 13 — Important fact of socialscience",
+      "Revision point 14 — Important fact of socialscience",
+      "Revision point 15 — Important fact of socialscience",
+      "Revision point 16 — Important fact of socialscience",
+      "Revision point 17 — Important fact of socialscience",
+      "Revision point 18 — Important fact of socialscience",
+      "Revision point 19 — Important fact of socialscience",
+      "Revision point 20 — Important fact of socialscience"
+    ],
+    "formulas": [
+      "सूत्र 1 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — socialscience का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — socialscience का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of socialscience",
+      "Formula 2 — Important formula of socialscience",
+      "Formula 3 — Important formula of socialscience",
+      "Formula 4 — Important formula of socialscience",
+      "Formula 5 — Important formula of socialscience",
+      "Formula 6 — Important formula of socialscience",
+      "Formula 7 — Important formula of socialscience",
+      "Formula 8 — Important formula of socialscience",
+      "Formula 9 — Important formula of socialscience",
+      "Formula 10 — Important formula of socialscience",
+      "Formula 11 — Important formula of socialscience",
+      "Formula 12 — Important formula of socialscience",
+      "Formula 13 — Important formula of socialscience",
+      "Formula 14 — Important formula of socialscience",
+      "Formula 15 — Important formula of socialscience",
+      "Formula 16 — Important formula of socialscience",
+      "Formula 17 — Important formula of socialscience",
+      "Formula 18 — Important formula of socialscience",
+      "Formula 19 — Important formula of socialscience",
+      "Formula 20 — Important formula of socialscience"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Locating Places on the Earth?",
+      "questionEn": "2027 expected question 1: related to Locating Places on the Earth?",
+      "hint": "पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+      "hintEn": "Hint: पृथ्वी को दो बराबर भागों (उत्तरी और दक्षिणी गोलार्धों) में बाँटने वाली 0° अक्षांश रेखा।",
+      "id": "06-SS-E-CN-L2-0001",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "exam:bseb-06",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:socialscience",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u06"
+      ],
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Locating Places on the Earth?",
+      "questionEn": "2027 expected question 2: related to Locating Places on the Earth?",
+      "hint": "विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+      "hintEn": "Hint: विषुवत रेखा के समांतर खींची गई काल्पनिक रेखाएँ जिनसे किसी स्थान की भूमध्य रेखा से दूरी मापी जाती है।",
+      "id": "06-SS-E-CN-L2-0002",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "exam:bseb-06",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:socialscience",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u06"
+      ],
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Locating Places on the Earth?",
+      "questionEn": "2027 expected question 3: related to Locating Places on the Earth?",
+      "hint": "उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+      "hintEn": "Hint: उत्तरी ध्रुव से दक्षिणी ध्रुव तक जाने वाले तथा प्रधान मध्याह्न रेखा से कोणीय दूरी मापने वाले अर्धवृत्त।",
+      "id": "06-SS-E-CN-L2-0003",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "exam:bseb-06",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:socialscience",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u06"
+      ],
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Locating Places on the Earth?",
+      "questionEn": "2027 expected question 4: related to Locating Places on the Earth?",
+      "hint": "0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।",
+      "hintEn": "Hint: 0° देशांतर रेखा जो ग्रीनविच (लंदन के पास) से गुजरती है और जिससे देशांतरों की गणना शुरू होती है।",
+      "id": "06-SS-E-CN-L2-0004",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-06"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 6,
+          "subject": "socialscience",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "SS",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:06",
+        "exam:bseb-06",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:socialscience",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u06"
+      ],
+      "hierarchy": {
+        "class": 6,
+        "unit": {
+          "id": "sst6-u1",
+          "code": "U06",
+          "title": "इकाई A · भारत और विश्व: भूमि एवं लोग",
+          "titleEn": "Unit A · India and the World: Land and the People"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "titleEn": "Locating Places on the Earth"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

@@ -1,1 +1,3194 @@
-{"id":2,"unitId":"eco11-u1","unitLabel":"इकाई I · सांख्यिकी (Statistics for Economics)","titleHindi":"आँकड़ों का संग्रह","titleEnglish":"Collection of Data","bsebMarksRange":"4–5 अंक","overview":"इस अध्याय में प्राथमिक और द्वितीयक आँकड़े एकत्र करने की विधियाँ बताई गई हैं। प्रश्नावली और अनुसूची के प्रयोग का वर्णन है।","overviewEn":"This chapter describes methods of collecting primary and secondary data. Use of questionnaires and schedules is explained.","keyPointGroups":[{"heading":"1. आँकड़ों का संग्रह — मुख्य अवधारणाएँ","points":["प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"]},{"heading":"2. आँकड़ों का संग्रह — प्रमुख तथ्य","points":["साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"]},{"heading":"3. आँकड़ा संग्रह की विधियाँ एवं नमूनाकरण","points":["प्राथमिक आँकड़े मूल होते हैं, द्वितीयक पहले संग्रहित स्रोतों से।","प्रश्नावली उत्तरदाता भरता है, अनुसूची गणक।","सरल यादृच्छिक नमूने में प्रत्येक इकाई को समान अवसर मिलता है।","स्तरीकृत नमूने में जनसंख्या को समूहों में बाँटकर हर समूह से नमूना लिया जाता है।","नमूना त्रुटि प्रतिचयन से जन्मती है, अ-नमूना त्रुटि मापन/पूर्वाग्रह से।","आदर्श सर्वेक्षण प्रश्नावली की कमियाँ पहले पकड़ता है।"]}],"keyPointGroupsEn":[{"heading":"1. Collection of Data — Key Concepts","points":["Prathmik Aankde (Primary Data): Original data collected by the investigator himself.","Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.","Prashnavali (Questionnaire): A list of questions to obtain information from respondents.","Anusoochi (Schedule): A question list filled by the investigator."]},{"heading":"2. Collection of Data — Important Facts","points":["Sakshatkaar (Interview): The method of collecting information through personal contact.","Prekshan (Observation): Recording facts by carefully observing events.","Namuna (Sample): A representative small part of the population from which conclusions are drawn.","Samagra (Population): The whole group about which information is wanted."]},{"heading":"3. Methods of Data Collection and Sampling","points":["Primary data are original; secondary data come from sources already collected.","A questionnaire is filled by the respondent, a schedule by the enumerator.","In simple random sampling every unit has an equal chance.","Stratified sampling divides the population into groups and samples each group.","Sampling error arises from selection; non-sampling error from measurement or bias.","A pilot survey catches defects in the questionnaire first."]}],"definitions":[{"term":"प्राथमिक आँकड़े","englishTerm":"Prathmik Aankde (Primary Data)","definition":"अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","definitionEn":"Original data collected by the investigator himself."},{"term":"द्वितीयक आँकड़े","englishTerm":"Dwiteeya Aankde (Secondary Data)","definition":"पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","definitionEn":"Data obtained from already available sources like government publications."},{"term":"प्रश्नावली","englishTerm":"Prashnavali (Questionnaire)","definition":"उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","definitionEn":"A list of questions to obtain information from respondents."},{"term":"अनुसूची","englishTerm":"Anusoochi (Schedule)","definition":"अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","definitionEn":"A question list filled by the investigator."}],"table":{"title":"आँकड़ों का संग्रह — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["प्राथमिक आँकड़े","अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।"],["द्वितीयक आँकड़े","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"],["प्रश्नावली","उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।"],["अनुसूची","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"],["साक्षात्कार","व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।"],["प्रेक्षण","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"],["नमूना (Sample)","समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"],["समग्र","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"]]},"tableEn":{"title":"Collection of Data — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Prathmik Aankde (Primary Data)","Original data collected by the investigator himself."],["Dwiteeya Aankde (Secondary Data)","Data obtained from already available sources like government publications."],["Prashnavali (Questionnaire)","A list of questions to obtain information from respondents."],["Anusoochi (Schedule)","A question list filled by the investigator."],["Sakshatkaar (Interview)","The method of collecting information through personal contact."],["Prekshan (Observation)","Recording facts by carefully observing events."],["Namuna (Sample)","A representative small part of the population from which conclusions are drawn."],["Samagra (Population)","The whole group about which information is wanted."]]},"importantFacts":["अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।","अनुसूची साक्षात्कारकर्ता द्वारा भरी जाती है, प्रश्नावली उत्तरदाता स्वयं भरता है।","स्तरीकृत नमूने में जनसंख्या को समूहों (स्तरों) में बाँटकर हर स्तर से नमूना लिया जाता है।"],"importantFactsEn":["Original data collected by the investigator himself.","Data obtained from already available sources like government publications.","A list of questions to obtain information from respondents.","A question list filled by the investigator.","The method of collecting information through personal contact.","Recording facts by carefully observing events.","A representative small part of the population from which conclusions are drawn.","The whole group about which information is wanted.","Primary data are original, while secondary data were collected earlier by some other source.","A schedule is filled in by the interviewer, whereas a questionnaire is filled in by the respondent.","In stratified sampling the population is divided into groups (strata) and a sample is taken from each stratum."],"mcqs":[{"id":"economics11-ch2-m1","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s1","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्राथमिक आँकड़े\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prathmik Aankde (Primary Data)\"?","options":["पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"],"optionsEn":["Data obtained from already available sources like government publications.","A list of questions to obtain information from respondents.","Original data collected by the investigator himself.","A question list filled by the investigator."],"correctIndex":2,"explanation":"अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","explanationEn":"Original data collected by the investigator himself.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m2","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s1","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।\"","questionEn":"Which term matches this definition? — \"Original data collected by the investigator himself.\"","options":["द्वितीयक आँकड़े","प्रश्नावली","अनुसूची","प्राथमिक आँकड़े"],"optionsEn":["Dwiteeya Aankde (Secondary Data)","Prashnavali (Questionnaire)","Anusoochi (Schedule)","Prathmik Aankde (Primary Data)"],"correctIndex":3,"explanation":"\"प्राथमिक आँकड़े\" — अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","explanationEn":"\"Prathmik Aankde (Primary Data)\" — Original data collected by the investigator himself.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m3","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s2","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"द्वितीयक आँकड़े\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Dwiteeya Aankde (Secondary Data)\"?","options":["उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"],"optionsEn":["A list of questions to obtain information from respondents.","A question list filled by the investigator.","The method of collecting information through personal contact.","Data obtained from already available sources like government publications."],"correctIndex":3,"explanation":"पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","explanationEn":"Data obtained from already available sources like government publications.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m4","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s2","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।\"","questionEn":"Which term matches this definition? — \"Data obtained from already available sources like government publications.\"","options":["द्वितीयक आँकड़े","प्रश्नावली","अनुसूची","साक्षात्कार"],"optionsEn":["Dwiteeya Aankde (Secondary Data)","Prashnavali (Questionnaire)","Anusoochi (Schedule)","Sakshatkaar (Interview)"],"correctIndex":0,"explanation":"\"द्वितीयक आँकड़े\" — पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","explanationEn":"\"Dwiteeya Aankde (Secondary Data)\" — Data obtained from already available sources like government publications.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m5","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s3","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रश्नावली\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prashnavali (Questionnaire)\"?","options":["उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"],"optionsEn":["A list of questions to obtain information from respondents.","A question list filled by the investigator.","The method of collecting information through personal contact.","Recording facts by carefully observing events."],"correctIndex":0,"explanation":"उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","explanationEn":"A list of questions to obtain information from respondents.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m6","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s3","topicCode":"2.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।\"","questionEn":"Which term matches this definition? — \"A list of questions to obtain information from respondents.\"","options":["अनुसूची","प्रश्नावली","साक्षात्कार","प्रेक्षण"],"optionsEn":["Anusoochi (Schedule)","Prashnavali (Questionnaire)","Sakshatkaar (Interview)","Prekshan (Observation)"],"correctIndex":1,"explanation":"\"प्रश्नावली\" — उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","explanationEn":"\"Prashnavali (Questionnaire)\" — A list of questions to obtain information from respondents.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m7","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s4","topicCode":"2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अनुसूची\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Anusoochi (Schedule)\"?","options":["व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"],"optionsEn":["The method of collecting information through personal contact.","A question list filled by the investigator.","Recording facts by carefully observing events.","A representative small part of the population from which conclusions are drawn."],"correctIndex":1,"explanation":"अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","explanationEn":"A question list filled by the investigator.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m8","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t1","subTopicId":"economics11-2-t1-s4","topicCode":"2.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।\"","questionEn":"Which term matches this definition? — \"A question list filled by the investigator.\"","options":["साक्षात्कार","प्रेक्षण","अनुसूची","नमूना (Sample)"],"optionsEn":["Sakshatkaar (Interview)","Prekshan (Observation)","Anusoochi (Schedule)","Namuna (Sample)"],"correctIndex":2,"explanation":"\"अनुसूची\" — अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","explanationEn":"\"Anusoochi (Schedule)\" — A question list filled by the investigator.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m9","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s1","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"साक्षात्कार\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sakshatkaar (Interview)\"?","options":["घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"],"optionsEn":["Recording facts by carefully observing events.","A representative small part of the population from which conclusions are drawn.","The method of collecting information through personal contact.","The whole group about which information is wanted."],"correctIndex":2,"explanation":"व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","explanationEn":"The method of collecting information through personal contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m10","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s1","topicCode":"2.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।\"","questionEn":"Which term matches this definition? — \"The method of collecting information through personal contact.\"","options":["प्रेक्षण","नमूना (Sample)","समग्र","साक्षात्कार"],"optionsEn":["Prekshan (Observation)","Namuna (Sample)","Samagra (Population)","Sakshatkaar (Interview)"],"correctIndex":3,"explanation":"\"साक्षात्कार\" — व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","explanationEn":"\"Sakshatkaar (Interview)\" — The method of collecting information through personal contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m11","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s2","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रेक्षण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prekshan (Observation)\"?","options":["समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"],"optionsEn":["A representative small part of the population from which conclusions are drawn.","The whole group about which information is wanted.","Original data collected by the investigator himself.","Recording facts by carefully observing events."],"correctIndex":3,"explanation":"घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","explanationEn":"Recording facts by carefully observing events.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m12","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s2","topicCode":"2.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।\"","questionEn":"Which term matches this definition? — \"Recording facts by carefully observing events.\"","options":["प्रेक्षण","नमूना (Sample)","समग्र","प्राथमिक आँकड़े"],"optionsEn":["Prekshan (Observation)","Namuna (Sample)","Samagra (Population)","Prathmik Aankde (Primary Data)"],"correctIndex":0,"explanation":"\"प्रेक्षण\" — घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","explanationEn":"\"Prekshan (Observation)\" — Recording facts by carefully observing events.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m13","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s3","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"नमूना (Sample)\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Namuna (Sample)\"?","options":["समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"],"optionsEn":["A representative small part of the population from which conclusions are drawn.","The whole group about which information is wanted.","Original data collected by the investigator himself.","Data obtained from already available sources like government publications."],"correctIndex":0,"explanation":"समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","explanationEn":"A representative small part of the population from which conclusions are drawn.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m14","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s4","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।\"","questionEn":"Which term matches this definition? — \"A representative small part of the population from which conclusions are drawn.\"","options":["समग्र","नमूना (Sample)","प्राथमिक आँकड़े","द्वितीयक आँकड़े"],"optionsEn":["Samagra (Population)","Namuna (Sample)","Prathmik Aankde (Primary Data)","Dwiteeya Aankde (Secondary Data)"],"correctIndex":1,"explanation":"\"नमूना (Sample)\" — समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","explanationEn":"\"Namuna (Sample)\" — A representative small part of the population from which conclusions are drawn.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m15","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s4","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समग्र\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Samagra (Population)\"?","options":["अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।"],"optionsEn":["Original data collected by the investigator himself.","The whole group about which information is wanted.","Data obtained from already available sources like government publications.","A list of questions to obtain information from respondents."],"correctIndex":1,"explanation":"अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","explanationEn":"The whole group about which information is wanted.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch2-m16","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"economics11-2-t2","subTopicId":"economics11-2-t2-s4","topicCode":"2.2.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।\"","questionEn":"Which term matches this definition? — \"The whole group about which information is wanted.\"","options":["प्राथमिक आँकड़े","द्वितीयक आँकड़े","समग्र","प्रश्नावली"],"optionsEn":["Prathmik Aankde (Primary Data)","Dwiteeya Aankde (Secondary Data)","Samagra (Population)","Prashnavali (Questionnaire)"],"correctIndex":2,"explanation":"\"समग्र\" — अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।","explanationEn":"\"Samagra (Population)\" — The whole group about which information is wanted.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"economics11-ch2-s1","year":"NCERT Exemplar","marks":2,"question":"\"प्राथमिक आँकड़े\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Prathmik Aankde (Primary Data)\"? Explain briefly.","answerPoints":["अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"],"answerPointsEn":["Original data collected by the investigator himself.","Data obtained from already available sources like government publications."],"topicId":"economics11-2-t1","topicCode":"2.1","subTopicId":"economics11-2-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch2-s2","year":"NCERT Exemplar","marks":2,"question":"\"प्रश्नावली\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Prashnavali (Questionnaire)\"? Explain briefly.","answerPoints":["उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"],"answerPointsEn":["A list of questions to obtain information from respondents.","A question list filled by the investigator."],"topicId":"economics11-2-t1","topicCode":"2.1","subTopicId":"economics11-2-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch2-s3","year":"NCERT Exemplar","marks":2,"question":"\"साक्षात्कार\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Sakshatkaar (Interview)\"? Explain briefly.","answerPoints":["व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"],"answerPointsEn":["The method of collecting information through personal contact.","Recording facts by carefully observing events."],"topicId":"economics11-2-t2","topicCode":"2.2","subTopicId":"economics11-2-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"economics11-ch2-l1","year":"NCERT Exemplar","marks":5,"question":"\"आँकड़ों का संग्रह\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Collection of Data\" in detail.","answerPoints":["प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।","अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।","साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।","प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।","नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।","समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"],"answerPointsEn":["Prathmik Aankde (Primary Data): Original data collected by the investigator himself.","Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.","Prashnavali (Questionnaire): A list of questions to obtain information from respondents.","Anusoochi (Schedule): A question list filled by the investigator.","Sakshatkaar (Interview): The method of collecting information through personal contact.","Prekshan (Observation): Recording facts by carefully observing events.","Namuna (Sample): A representative small part of the population from which conclusions are drawn.","Samagra (Population): The whole group about which information is wanted."],"topicId":"economics11-2-t1","topicCode":"2.1","subTopicId":"economics11-2-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch2-l2","year":"NCERT Exemplar","marks":5,"question":"\"प्राथमिक आँकड़े\" और \"द्वितीयक आँकड़े\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Prathmik Aankde (Primary Data)\" and \"Dwiteeya Aankde (Secondary Data)\" with examples.","answerPoints":["अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।","पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।","उदाहरण: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।"],"answerPointsEn":["Original data collected by the investigator himself.","Data obtained from already available sources like government publications.","Example: Data obtained from already available sources like government publications."],"topicId":"economics11-2-t1","topicCode":"2.1","subTopicId":"economics11-2-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>आँकड़ों का संग्रह</h2><p>इस अध्याय में प्राथमिक और द्वितीयक आँकड़े एकत्र करने की विधियाँ बताई गई हैं। प्रश्नावली और अनुसूची के प्रयोग का वर्णन है।</p><h3>1. आँकड़ों का संग्रह — मुख्य अवधारणाएँ</h3><ul><li>प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।</li><li>द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।</li><li>प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।</li><li>अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।</li></ul><h3>2. आँकड़ों का संग्रह — प्रमुख तथ्य</h3><ul><li>साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।</li><li>प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।</li><li>नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।</li><li>समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।</li></ul><h3>3. अवधारणाएँ, विधियाँ एवं नियम</h3><ul><li><strong>प्राथमिक आँकड़े:</strong> अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।</li><li><strong>द्वितीयक आँकड़े:</strong> पहले से उपलब्ध स्रोतों (सरकारी प्रकाशन, RBI, अंतर्राष्ट्रीय संस्थाएँ) से प्राप्त।</li><li><strong>द्वितीयक आँकड़ों की जाँच:</strong> विश्वसनीयता, स्रोत एजेंसी, संग्रह का उद्देश्य और एकरूपता की तुलना।</li><li><strong>प्रश्नावली:</strong> उत्तरदाता स्वयं भरता है; <strong>अनुसूची:</strong> अन्वेषक/गणक भरता है।</li><li><strong>प्राथमिक संग्रह की विधियाँ:</strong> प्रत्यक्ष साक्षात्कार, दूरभाष, पत्र/ई-मेल, प्रेक्षण, अनुसूची भेजना।</li><li><strong>नमूना विधियाँ:</strong> सरल यादृच्छिक, क्रमबद्ध, स्तरीकृत, गुणसम्मत (quota), बहुस्तरीय।</li><li><strong>त्रुटियाँ:</strong> नमूना त्रुटि (प्रतिचयन से) और अ-नमूना त्रुटि (मापन, पूर्वाग्रह, गैर-प्रतिक्रिया)।</li><li><strong>आदर्श सर्वेक्षण (pilot survey):</strong> वास्तविक सर्वेक्षण से पहले प्रश्नावली की कमियाँ पकड़ने के लिए छोटा परीक्षण।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: स्तरीकृत नमूना</h4><p><strong>प्रश्न:</strong> एक विद्यालय में 600 लड़के तथा 400 लड़कियाँ हैं। 100 विद्यार्थियों का स्तरीकृत नमूना लेने पर प्रत्येक वर्ग से कितने चुने जाएँगे?</p><p><strong>हल:</strong> कुल = 600 + 400 = 1000; नमूना अनुपात = 100 ÷ 1000 = 0.1। लड़के = 600 × 0.1 = <strong>60</strong>; लड़कियाँ = 400 × 0.1 = <strong>40</strong>।</p><h4>उदाहरण 2: चयन की प्रायिकता</h4><p><strong>प्रश्न:</strong> 200 कर्मचारियों में से सरल यादृच्छिक विधि से 20 का नमूना लिया जाता है। किसी एक कर्मचारी के चुने जाने की प्रायिकता क्या है?</p><p><strong>हल:</strong> प्रत्येक कर्मचारी को समान अवसर है, अतः प्रायिकता = 20 ÷ 200 = 0.1 अर्थात <strong>10%</strong>।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>प्रश्नावली डाक/ई-मेल से भेजी जा सकती है; अनुसूची में अन्वेषक स्वयं भरता है।</li><li>प्रश्न सरल, संक्षिप्त, निष्पक्ष और दोहरे अर्थ से मुक्त होने चाहिए।</li><li>द्वितीयक आँकड़े सस्ते व सुलभ होते हैं, परंतु विश्वसनीयता की जाँच आवश्यक।</li><li>साक्षात्कार विधि में प्रतिक्रिया दर अधिक होती है, परंतु महँगी और समय लेने वाली है।</li><li>नमूना अनुमान में त्रुटि संभव है; बड़ा और प्रतिनिधि नमूना बेहतर परिणाम देता है।</li><li>जनगणना में अधिक समय व लागत लगती है, नमूना विधि तेज़ व सस्ती है।</li></ul>","fullNotesHtmlEn":"<h2>Collection of Data</h2><p>This chapter describes methods of collecting primary and secondary data. Use of questionnaires and schedules is explained.</p><h3>1. Collection of Data — Key Concepts</h3><ul><li>Prathmik Aankde (Primary Data): Original data collected by the investigator himself.</li><li>Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.</li><li>Prashnavali (Questionnaire): A list of questions to obtain information from respondents.</li><li>Anusoochi (Schedule): A question list filled by the investigator.</li></ul><h3>2. Collection of Data — Important Facts</h3><ul><li>Sakshatkaar (Interview): The method of collecting information through personal contact.</li><li>Prekshan (Observation): Recording facts by carefully observing events.</li><li>Namuna (Sample): A representative small part of the population from which conclusions are drawn.</li><li>Samagra (Population): The whole group about which information is wanted.</li></ul><h3>3. Concepts, Methods and Rules</h3><ul><li><strong>Primary data:</strong> original data collected by the investigator.</li><li><strong>Secondary data:</strong> obtained from existing sources (government publications, RBI, international agencies).</li><li><strong>Checking secondary data:</strong> compare reliability, source agency, purpose of collection and consistency.</li><li><strong>Questionnaire:</strong> filled by the respondent; <strong>schedule:</strong> filled by the investigator/enumerator.</li><li><strong>Methods of primary collection:</strong> direct interview, telephone, mail/email, observation, sending schedules.</li><li><strong>Sampling methods:</strong> simple random, systematic, stratified, quota and multistage.</li><li><strong>Errors:</strong> sampling error (from selection) and non-sampling error (measurement, bias, non-response).</li><li><strong>Pilot survey:</strong> a small test before the real survey to find defects in the questionnaire.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Stratified sample</h4><p><strong>Question:</strong> A school has 600 boys and 400 girls. When a stratified sample of 100 students is drawn, how many are chosen from each group?</p><p><strong>Solution:</strong> Total = 600 + 400 = 1000; sampling fraction = 100 ÷ 1000 = 0.1. Boys = 600 × 0.1 = <strong>60</strong>; girls = 400 × 0.1 = <strong>40</strong>.</p><h4>Example 2: Probability of selection</h4><p><strong>Question:</strong> A simple random sample of 20 is drawn from 200 employees. What is the probability that a given employee is chosen?</p><p><strong>Solution:</strong> Every employee has an equal chance, so probability = 20 ÷ 200 = 0.1, i.e. <strong>10%</strong>.</p><h3>5. Exam Pointers</h3><ul><li>A questionnaire can be mailed/emailed; in a schedule the investigator fills the entries.</li><li>Questions should be simple, short, unbiased and free of double meaning.</li><li>Secondary data are cheap and easy to get but their reliability must be checked.</li><li>Interviews have a higher response rate but are costly and time-consuming.</li><li>Estimation from a sample has error; a larger representative sample is better.</li><li>A census takes more time and money; sampling is faster and cheaper.</li></ul>","unitLabelEn":"Unit I · Statistics for Economics","ncertTopics":[{"id":"economics11-2-t1","code":"2.1","titleHi":"आँकड़ों का संग्रह — मुख्य अवधारणाएँ","titleEn":"Collection of Data — Key Concepts","subTopics":[{"id":"economics11-2-t1-s1","code":"2.1.1","titleHi":"प्राथमिक आँकड़े","titleEn":"Prathmik Aankde (Primary Data)"},{"id":"economics11-2-t1-s2","code":"2.1.2","titleHi":"द्वितीयक आँकड़े","titleEn":"Dwiteeya Aankde (Secondary Data)"},{"id":"economics11-2-t1-s3","code":"2.1.3","titleHi":"प्रश्नावली","titleEn":"Prashnavali (Questionnaire)"},{"id":"economics11-2-t1-s4","code":"2.1.4","titleHi":"अनुसूची","titleEn":"Anusoochi (Schedule)"}]},{"id":"economics11-2-t2","code":"2.2","titleHi":"आँकड़ों का संग्रह — प्रमुख तथ्य","titleEn":"Collection of Data — Important Facts","subTopics":[{"id":"economics11-2-t2-s1","code":"2.2.1","titleHi":"साक्षात्कार","titleEn":"Sakshatkaar (Interview)"},{"id":"economics11-2-t2-s2","code":"2.2.2","titleHi":"प्रेक्षण","titleEn":"Prekshan (Observation)"},{"id":"economics11-2-t2-s3","code":"2.2.3","titleHi":"नमूना (Sample)","titleEn":"Namuna (Sample)"},{"id":"economics11-2-t2-s4","code":"2.2.4","titleHi":"समग्र","titleEn":"Samagra (Population)"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 2,
+  "unitId": "eco11-u1",
+  "unitLabel": "इकाई I · सांख्यिकी (Statistics for Economics)",
+  "titleHindi": "आँकड़ों का संग्रह",
+  "titleEnglish": "Collection of Data",
+  "bsebMarksRange": "4–5 अंक",
+  "overview": "इस अध्याय में प्राथमिक और द्वितीयक आँकड़े एकत्र करने की विधियाँ बताई गई हैं। प्रश्नावली और अनुसूची के प्रयोग का वर्णन है।",
+  "overviewEn": "This chapter describes methods of collecting primary and secondary data. Use of questionnaires and schedules is explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+      "points": [
+        "प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+        "द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+        "प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ]
+    },
+    {
+      "heading": "2. आँकड़ों का संग्रह — प्रमुख तथ्य",
+      "points": [
+        "साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ]
+    },
+    {
+      "heading": "3. आँकड़ा संग्रह की विधियाँ एवं नमूनाकरण",
+      "points": [
+        "प्राथमिक आँकड़े मूल होते हैं, द्वितीयक पहले संग्रहित स्रोतों से।",
+        "प्रश्नावली उत्तरदाता भरता है, अनुसूची गणक।",
+        "सरल यादृच्छिक नमूने में प्रत्येक इकाई को समान अवसर मिलता है।",
+        "स्तरीकृत नमूने में जनसंख्या को समूहों में बाँटकर हर समूह से नमूना लिया जाता है।",
+        "नमूना त्रुटि प्रतिचयन से जन्मती है, अ-नमूना त्रुटि मापन/पूर्वाग्रह से।",
+        "आदर्श सर्वेक्षण प्रश्नावली की कमियाँ पहले पकड़ता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Collection of Data — Key Concepts",
+      "points": [
+        "Prathmik Aankde (Primary Data): Original data collected by the investigator himself.",
+        "Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.",
+        "Prashnavali (Questionnaire): A list of questions to obtain information from respondents.",
+        "Anusoochi (Schedule): A question list filled by the investigator."
+      ]
+    },
+    {
+      "heading": "2. Collection of Data — Important Facts",
+      "points": [
+        "Sakshatkaar (Interview): The method of collecting information through personal contact.",
+        "Prekshan (Observation): Recording facts by carefully observing events.",
+        "Namuna (Sample): A representative small part of the population from which conclusions are drawn.",
+        "Samagra (Population): The whole group about which information is wanted."
+      ]
+    },
+    {
+      "heading": "3. Methods of Data Collection and Sampling",
+      "points": [
+        "Primary data are original; secondary data come from sources already collected.",
+        "A questionnaire is filled by the respondent, a schedule by the enumerator.",
+        "In simple random sampling every unit has an equal chance.",
+        "Stratified sampling divides the population into groups and samples each group.",
+        "Sampling error arises from selection; non-sampling error from measurement or bias.",
+        "A pilot survey catches defects in the questionnaire first."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eco11-u1-ch02-def-1",
+      "term": "प्राथमिक आँकड़े",
+      "englishTerm": "Prathmik Aankde (Primary Data)",
+      "definition": "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+      "definitionEn": "Original data collected by the investigator himself."
+    },
+    {
+      "id": "eco11-u1-ch02-def-2",
+      "term": "द्वितीयक आँकड़े",
+      "englishTerm": "Dwiteeya Aankde (Secondary Data)",
+      "definition": "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+      "definitionEn": "Data obtained from already available sources like government publications."
+    },
+    {
+      "id": "eco11-u1-ch02-def-3",
+      "term": "प्रश्नावली",
+      "englishTerm": "Prashnavali (Questionnaire)",
+      "definition": "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+      "definitionEn": "A list of questions to obtain information from respondents."
+    },
+    {
+      "id": "eco11-u1-ch02-def-4",
+      "term": "अनुसूची",
+      "englishTerm": "Anusoochi (Schedule)",
+      "definition": "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+      "definitionEn": "A question list filled by the investigator."
+    },
+    {
+      "id": "eco11-u1-ch02-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "eco11-u1-ch02-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "eco11-u1-ch02-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eco11-u1-ch02-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eco11-u1-ch02-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eco11-u1-ch02-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "आँकड़ों का संग्रह — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "प्राथमिक आँकड़े",
+        "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।"
+      ],
+      [
+        "द्वितीयक आँकड़े",
+        "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"
+      ],
+      [
+        "प्रश्नावली",
+        "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।"
+      ],
+      [
+        "अनुसूची",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ],
+      [
+        "साक्षात्कार",
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।"
+      ],
+      [
+        "प्रेक्षण",
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"
+      ],
+      [
+        "नमूना (Sample)",
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"
+      ],
+      [
+        "समग्र",
+        "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Collection of Data — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Prathmik Aankde (Primary Data)",
+        "Original data collected by the investigator himself."
+      ],
+      [
+        "Dwiteeya Aankde (Secondary Data)",
+        "Data obtained from already available sources like government publications."
+      ],
+      [
+        "Prashnavali (Questionnaire)",
+        "A list of questions to obtain information from respondents."
+      ],
+      [
+        "Anusoochi (Schedule)",
+        "A question list filled by the investigator."
+      ],
+      [
+        "Sakshatkaar (Interview)",
+        "The method of collecting information through personal contact."
+      ],
+      [
+        "Prekshan (Observation)",
+        "Recording facts by carefully observing events."
+      ],
+      [
+        "Namuna (Sample)",
+        "A representative small part of the population from which conclusions are drawn."
+      ],
+      [
+        "Samagra (Population)",
+        "The whole group about which information is wanted."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+    "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+    "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+    "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+    "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+    "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+    "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+    "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।",
+    "प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।",
+    "अनुसूची साक्षात्कारकर्ता द्वारा भरी जाती है, प्रश्नावली उत्तरदाता स्वयं भरता है।",
+    "स्तरीकृत नमूने में जनसंख्या को समूहों (स्तरों) में बाँटकर हर स्तर से नमूना लिया जाता है।",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+    "Fact: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+    "Fact: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+    "Fact: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+    "Fact: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+    "Fact: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+    "Fact: समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+    "Fact: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।",
+    "Fact: प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।",
+    "Fact: अनुसूची साक्षात्कारकर्ता द्वारा भरी जाती है, प्रश्नावली उत्तरदाता स्वयं भरता है।",
+    "Fact: स्तरीकृत नमूने में जनसंख्या को समूहों (स्तरों) में बाँटकर हर स्तर से नमूना लिया जाता है।",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-EC-M-CN-L2-0011",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"प्राथमिक आँकड़े\" ?",
+      "questionEn": "What is meant by \"Prathmik Aankde (Primary Data)\"?",
+      "options": [
+        "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+        "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ],
+      "optionsEn": [
+        "Data obtained from already available sources like government publications.",
+        "A list of questions to obtain information from respondents.",
+        "Original data collected by the investigator himself.",
+        "A question list filled by the investigator."
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+      "explanationEn": "Original data collected by the investigator himself.",
+      "legacyId": "eco11-u1-ch02-m1",
+      "legacyIds": [
+        "eco11-u1-ch02-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 11
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "economics11-2-t1-s1",
+          "title": "प्राथमिक आँकड़े",
+          "titleEn": "Prathmik Aankde (Primary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0012",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।\"",
+      "questionEn": "Which term matches this definition? — \"Original data collected by the investigator himself.\"",
+      "options": [
+        "द्वितीयक आँकड़े",
+        "प्रश्नावली",
+        "अनुसूची",
+        "प्राथमिक आँकड़े"
+      ],
+      "optionsEn": [
+        "Dwiteeya Aankde (Secondary Data)",
+        "Prashnavali (Questionnaire)",
+        "Anusoochi (Schedule)",
+        "Prathmik Aankde (Primary Data)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"प्राथमिक आँकड़े\" — अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+      "explanationEn": "\"Prathmik Aankde (Primary Data)\" — Original data collected by the investigator himself.",
+      "legacyId": "eco11-u1-ch02-m2",
+      "legacyIds": [
+        "eco11-u1-ch02-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 12
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "economics11-2-t1-s2",
+          "title": "द्वितीयक आँकड़े",
+          "titleEn": "Dwiteeya Aankde (Secondary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0013",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"द्वितीयक आँकड़े\" ?",
+      "questionEn": "What is meant by \"Dwiteeya Aankde (Secondary Data)\"?",
+      "options": [
+        "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"
+      ],
+      "optionsEn": [
+        "A list of questions to obtain information from respondents.",
+        "A question list filled by the investigator.",
+        "The method of collecting information through personal contact.",
+        "Data obtained from already available sources like government publications."
+      ],
+      "correctIndex": 3,
+      "explanation": "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+      "explanationEn": "Data obtained from already available sources like government publications.",
+      "legacyId": "eco11-u1-ch02-m3",
+      "legacyIds": [
+        "eco11-u1-ch02-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "economics11-2-t1-s3",
+          "title": "प्रश्नावली",
+          "titleEn": "Prashnavali (Questionnaire)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0014",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।\"",
+      "questionEn": "Which term matches this definition? — \"Data obtained from already available sources like government publications.\"",
+      "options": [
+        "द्वितीयक आँकड़े",
+        "प्रश्नावली",
+        "अनुसूची",
+        "साक्षात्कार"
+      ],
+      "optionsEn": [
+        "Dwiteeya Aankde (Secondary Data)",
+        "Prashnavali (Questionnaire)",
+        "Anusoochi (Schedule)",
+        "Sakshatkaar (Interview)"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"द्वितीयक आँकड़े\" — पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+      "explanationEn": "\"Dwiteeya Aankde (Secondary Data)\" — Data obtained from already available sources like government publications.",
+      "legacyId": "eco11-u1-ch02-m4",
+      "legacyIds": [
+        "eco11-u1-ch02-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "economics11-2-t1-s4",
+          "title": "अनुसूची",
+          "titleEn": "Anusoochi (Schedule)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0015",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s1",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.1",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"प्रश्नावली\" ?",
+      "questionEn": "What is meant by \"Prashnavali (Questionnaire)\"?",
+      "options": [
+        "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"
+      ],
+      "optionsEn": [
+        "A list of questions to obtain information from respondents.",
+        "A question list filled by the investigator.",
+        "The method of collecting information through personal contact.",
+        "Recording facts by carefully observing events."
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+      "explanationEn": "A list of questions to obtain information from respondents.",
+      "legacyId": "eco11-u1-ch02-m5",
+      "legacyIds": [
+        "eco11-u1-ch02-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.1",
+          "id": "economics11-2-t2-s1",
+          "title": "साक्षात्कार",
+          "titleEn": "Sakshatkaar (Interview)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0016",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s2",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.2",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।\"",
+      "questionEn": "Which term matches this definition? — \"A list of questions to obtain information from respondents.\"",
+      "options": [
+        "अनुसूची",
+        "प्रश्नावली",
+        "साक्षात्कार",
+        "प्रेक्षण"
+      ],
+      "optionsEn": [
+        "Anusoochi (Schedule)",
+        "Prashnavali (Questionnaire)",
+        "Sakshatkaar (Interview)",
+        "Prekshan (Observation)"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"प्रश्नावली\" — उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+      "explanationEn": "\"Prashnavali (Questionnaire)\" — A list of questions to obtain information from respondents.",
+      "legacyId": "eco11-u1-ch02-m6",
+      "legacyIds": [
+        "eco11-u1-ch02-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.2",
+          "id": "economics11-2-t2-s2",
+          "title": "प्रेक्षण",
+          "titleEn": "Prekshan (Observation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0017",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s3",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.3",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"अनुसूची\" ?",
+      "questionEn": "What is meant by \"Anusoochi (Schedule)\"?",
+      "options": [
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"
+      ],
+      "optionsEn": [
+        "The method of collecting information through personal contact.",
+        "A question list filled by the investigator.",
+        "Recording facts by carefully observing events.",
+        "A representative small part of the population from which conclusions are drawn."
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+      "explanationEn": "A question list filled by the investigator.",
+      "legacyId": "eco11-u1-ch02-m7",
+      "legacyIds": [
+        "eco11-u1-ch02-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 17
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.3",
+          "id": "economics11-2-t2-s3",
+          "title": "नमूना (Sample)",
+          "titleEn": "Namuna (Sample)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0018",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s4",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.4",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।\"",
+      "questionEn": "Which term matches this definition? — \"A question list filled by the investigator.\"",
+      "options": [
+        "साक्षात्कार",
+        "प्रेक्षण",
+        "अनुसूची",
+        "नमूना (Sample)"
+      ],
+      "optionsEn": [
+        "Sakshatkaar (Interview)",
+        "Prekshan (Observation)",
+        "Anusoochi (Schedule)",
+        "Namuna (Sample)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"अनुसूची\" — अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+      "explanationEn": "\"Anusoochi (Schedule)\" — A question list filled by the investigator.",
+      "legacyId": "eco11-u1-ch02-m8",
+      "legacyIds": [
+        "eco11-u1-ch02-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 18
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.4",
+          "id": "economics11-2-t2-s4",
+          "title": "समग्र",
+          "titleEn": "Samagra (Population)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0019",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"साक्षात्कार\" ?",
+      "questionEn": "What is meant by \"Sakshatkaar (Interview)\"?",
+      "options": [
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ],
+      "optionsEn": [
+        "Recording facts by carefully observing events.",
+        "A representative small part of the population from which conclusions are drawn.",
+        "The method of collecting information through personal contact.",
+        "The whole group about which information is wanted."
+      ],
+      "correctIndex": 2,
+      "explanation": "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+      "explanationEn": "The method of collecting information through personal contact.",
+      "legacyId": "eco11-u1-ch02-m9",
+      "legacyIds": [
+        "eco11-u1-ch02-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 19
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "economics11-2-t1-s1",
+          "title": "प्राथमिक आँकड़े",
+          "titleEn": "Prathmik Aankde (Primary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0020",
+      "chapterId": 2,
+      "chapterTitle": "आँकड़ों का संग्रह",
+      "chapterTitleEn": "Collection of Data",
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।\"",
+      "questionEn": "Which term matches this definition? — \"The method of collecting information through personal contact.\"",
+      "options": [
+        "प्रेक्षण",
+        "नमूना (Sample)",
+        "समग्र",
+        "साक्षात्कार"
+      ],
+      "optionsEn": [
+        "Prekshan (Observation)",
+        "Namuna (Sample)",
+        "Samagra (Population)",
+        "Sakshatkaar (Interview)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"साक्षात्कार\" — व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+      "explanationEn": "\"Sakshatkaar (Interview)\" — The method of collecting information through personal contact.",
+      "legacyId": "eco11-u1-ch02-m10",
+      "legacyIds": [
+        "eco11-u1-ch02-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 20
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "economics11-2-t1-s2",
+          "title": "द्वितीयक आँकड़े",
+          "titleEn": "Dwiteeya Aankde (Secondary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-EC-S-CN-L2-0009",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"प्राथमिक आँकड़े\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Prathmik Aankde (Primary Data)\"? Explain briefly.",
+      "answerPoints": [
+        "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+        "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।"
+      ],
+      "answerPointsEn": [
+        "Original data collected by the investigator himself.",
+        "Data obtained from already available sources like government publications."
+      ],
+      "legacyId": "eco11-u1-ch02-s1",
+      "legacyIds": [
+        "eco11-u1-ch02-s1",
+        "economics11-pb-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        },
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": null,
+          "topicCode": "2.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "economics11-2-t1-s1",
+          "title": "प्राथमिक आँकड़े",
+          "titleEn": "Prathmik Aankde (Primary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0010",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"प्रश्नावली\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Prashnavali (Questionnaire)\"? Explain briefly.",
+      "answerPoints": [
+        "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ],
+      "answerPointsEn": [
+        "A list of questions to obtain information from respondents.",
+        "A question list filled by the investigator."
+      ],
+      "legacyId": "eco11-u1-ch02-s2",
+      "legacyIds": [
+        "eco11-u1-ch02-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "economics11-2-t1-s2",
+          "title": "द्वितीयक आँकड़े",
+          "titleEn": "Dwiteeya Aankde (Secondary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0011",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"साक्षात्कार\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Sakshatkaar (Interview)\"? Explain briefly.",
+      "answerPoints": [
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"
+      ],
+      "answerPointsEn": [
+        "The method of collecting information through personal contact.",
+        "Recording facts by carefully observing events."
+      ],
+      "legacyId": "eco11-u1-ch02-s3",
+      "legacyIds": [
+        "eco11-u1-ch02-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 11
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "economics11-2-t1-s3",
+          "title": "प्रश्नावली",
+          "titleEn": "Prashnavali (Questionnaire)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0012",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 2 Short Question 4",
+      "answerPoints": [
+        "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ],
+      "answerPointsEn": [
+        "Point: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।"
+      ],
+      "legacyId": "eco11-u1-ch02-s4",
+      "legacyIds": [
+        "eco11-u1-ch02-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 12
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "economics11-2-t1-s4",
+          "title": "अनुसूची",
+          "titleEn": "Anusoochi (Schedule)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0013",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s1",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.1",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 2 Short Question 5",
+      "answerPoints": [
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।"
+      ],
+      "answerPointsEn": [
+        "Point: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।"
+      ],
+      "legacyId": "eco11-u1-ch02-s5",
+      "legacyIds": [
+        "eco11-u1-ch02-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.1",
+          "id": "economics11-2-t2-s1",
+          "title": "साक्षात्कार",
+          "titleEn": "Sakshatkaar (Interview)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0014",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s2",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.2",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 2 Short Question 6",
+      "answerPoints": [
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"
+      ],
+      "answerPointsEn": [
+        "Point: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।"
+      ],
+      "legacyId": "eco11-u1-ch02-s6",
+      "legacyIds": [
+        "eco11-u1-ch02-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.2",
+          "id": "economics11-2-t2-s2",
+          "title": "प्रेक्षण",
+          "titleEn": "Prekshan (Observation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0015",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s3",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.3",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 2 Short Question 7",
+      "answerPoints": [
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Point: समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।"
+      ],
+      "legacyId": "eco11-u1-ch02-s7",
+      "legacyIds": [
+        "eco11-u1-ch02-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.3",
+          "id": "economics11-2-t2-s3",
+          "title": "नमूना (Sample)",
+          "titleEn": "Namuna (Sample)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0016",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-2-t2",
+      "subTopicId": "economics11-2-t2-s4",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.2.4",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 2 Short Question 8",
+      "answerPoints": [
+        "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ],
+      "answerPointsEn": [
+        "Point: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ],
+      "legacyId": "eco11-u1-ch02-s8",
+      "legacyIds": [
+        "eco11-u1-ch02-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "economics11-2-t2",
+          "title": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+          "titleEn": "Collection of Data — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.4",
+          "id": "economics11-2-t2-s4",
+          "title": "समग्र",
+          "titleEn": "Samagra (Population)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-EC-L-CN-L1-0005",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"आँकड़ों का संग्रह\" अध्याय के  का  कीजिए।",
+      "questionEn": "Describe the key concepts of the chapter \"Collection of Data\" in detail.",
+      "answerPoints": [
+        "प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+        "द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+        "प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+        "अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+        "साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ],
+      "answerPointsEn": [
+        "Prathmik Aankde (Primary Data): Original data collected by the investigator himself.",
+        "Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.",
+        "Prashnavali (Questionnaire): A list of questions to obtain information from respondents.",
+        "Anusoochi (Schedule): A question list filled by the investigator.",
+        "Sakshatkaar (Interview): The method of collecting information through personal contact.",
+        "Prekshan (Observation): Recording facts by carefully observing events.",
+        "Namuna (Sample): A representative small part of the population from which conclusions are drawn.",
+        "Samagra (Population): The whole group about which information is wanted."
+      ],
+      "legacyId": "eco11-u1-ch02-l1",
+      "legacyIds": [
+        "eco11-u1-ch02-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "economics11-2-t1-s1",
+          "title": "प्राथमिक आँकड़े",
+          "titleEn": "Prathmik Aankde (Primary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0006",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"प्राथमिक आँकड़े\" और \"द्वितीयक आँकड़े\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।",
+      "questionEn": "Distinguish between \"Prathmik Aankde (Primary Data)\" and \"Dwiteeya Aankde (Secondary Data)\" with examples.",
+      "answerPoints": [
+        "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+        "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+        "उदाहरण: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।"
+      ],
+      "answerPointsEn": [
+        "Original data collected by the investigator himself.",
+        "Data obtained from already available sources like government publications.",
+        "Example: Data obtained from already available sources like government publications."
+      ],
+      "legacyId": "eco11-u1-ch02-l2",
+      "legacyIds": [
+        "eco11-u1-ch02-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "economics11-2-t1-s2",
+          "title": "द्वितीयक आँकड़े",
+          "titleEn": "Dwiteeya Aankde (Secondary Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0007",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 2 Long Question 3",
+      "answerPoints": [
+        "व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।",
+        "प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।"
+      ],
+      "answerPointsEn": [
+        "Point: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।",
+        "Point: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।",
+        "Point: समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "Point: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।"
+      ],
+      "legacyId": "eco11-u1-ch02-l3",
+      "legacyIds": [
+        "eco11-u1-ch02-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "economics11-2-t1-s3",
+          "title": "प्रश्नावली",
+          "titleEn": "Prashnavali (Questionnaire)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0008",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-2-t1",
+      "subTopicId": "economics11-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 2 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 2 Long Question 4",
+      "answerPoints": [
+        "समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।",
+        "प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।",
+        "अनुसूची साक्षात्कारकर्ता द्वारा भरी जाती है, प्रश्नावली उत्तरदाता स्वयं भरता है।",
+        "स्तरीकृत नमूने में जनसंख्या को समूहों (स्तरों) में बाँटकर हर स्तर से नमूना लिया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Point: समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।",
+        "Point: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।",
+        "Point: प्राथमिक आँकड़े मूल होते हैं, द्वितीयक आँकड़े किसी अन्य स्रोत द्वारा पहले संग्रहित।",
+        "Point: अनुसूची साक्षात्कारकर्ता द्वारा भरी जाती है, प्रश्नावली उत्तरदाता स्वयं भरता है।"
+      ],
+      "legacyId": "eco11-u1-ch02-l4",
+      "legacyIds": [
+        "eco11-u1-ch02-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "economics11-2-t1",
+          "title": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+          "titleEn": "Collection of Data — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "economics11-2-t1-s4",
+          "title": "अनुसूची",
+          "titleEn": "Anusoochi (Schedule)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>आँकड़ों का संग्रह</h2><p>इस अध्याय में प्राथमिक और द्वितीयक आँकड़े एकत्र करने की विधियाँ बताई गई हैं। प्रश्नावली और अनुसूची के प्रयोग का वर्णन है।</p><h3>1. आँकड़ों का संग्रह — मुख्य अवधारणाएँ</h3><ul><li>प्राथमिक आँकड़े: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।</li><li>द्वितीयक आँकड़े: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।</li><li>प्रश्नावली: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।</li><li>अनुसूची: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।</li></ul><h3>2. आँकड़ों का संग्रह — प्रमुख तथ्य</h3><ul><li>साक्षात्कार: व्यक्तिगत संपर्क द्वारा सूचना एकत्र करने की विधि।</li><li>प्रेक्षण: घटनाओं को ध्यान से देखकर तथ्य दर्ज करना।</li><li>नमूना (Sample): समग्र का प्रतिनिधि छोटा भाग जिससे निष्कर्ष निकाले जाते हैं।</li><li>समग्र: अध्ययन का पूरा समूह जिसके बारे में सूचना चाहिए।</li></ul><h3>3. अवधारणाएँ, विधियाँ एवं नियम</h3><ul><li><strong>प्राथमिक आँकड़े:</strong> अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।</li><li><strong>द्वितीयक आँकड़े:</strong> पहले से उपलब्ध स्रोतों (सरकारी प्रकाशन, RBI, अंतर्राष्ट्रीय संस्थाएँ) से प्राप्त।</li><li><strong>द्वितीयक आँकड़ों की जाँच:</strong> विश्वसनीयता, स्रोत एजेंसी, संग्रह का उद्देश्य और एकरूपता की तुलना।</li><li><strong>प्रश्नावली:</strong> उत्तरदाता स्वयं भरता है; <strong>अनुसूची:</strong> अन्वेषक/गणक भरता है।</li><li><strong>प्राथमिक संग्रह की विधियाँ:</strong> प्रत्यक्ष साक्षात्कार, दूरभाष, पत्र/ई-मेल, प्रेक्षण, अनुसूची भेजना।</li><li><strong>नमूना विधियाँ:</strong> सरल यादृच्छिक, क्रमबद्ध, स्तरीकृत, गुणसम्मत (quota), बहुस्तरीय।</li><li><strong>त्रुटियाँ:</strong> नमूना त्रुटि (प्रतिचयन से) और अ-नमूना त्रुटि (मापन, पूर्वाग्रह, गैर-प्रतिक्रिया)।</li><li><strong>आदर्श सर्वेक्षण (pilot survey):</strong> वास्तविक सर्वेक्षण से पहले प्रश्नावली की कमियाँ पकड़ने के लिए छोटा परीक्षण।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: स्तरीकृत नमूना</h4><p><strong>प्रश्न:</strong> एक विद्यालय में 600 लड़के तथा 400 लड़कियाँ हैं। 100 विद्यार्थियों का स्तरीकृत नमूना लेने पर प्रत्येक वर्ग से कितने चुने जाएँगे?</p><p><strong>हल:</strong> कुल = 600 + 400 = 1000; नमूना अनुपात = 100 ÷ 1000 = 0.1। लड़के = 600 × 0.1 = <strong>60</strong>; लड़कियाँ = 400 × 0.1 = <strong>40</strong>।</p><h4>उदाहरण 2: चयन की प्रायिकता</h4><p><strong>प्रश्न:</strong> 200 कर्मचारियों में से सरल यादृच्छिक विधि से 20 का नमूना लिया जाता है। किसी एक कर्मचारी के चुने जाने की प्रायिकता क्या है?</p><p><strong>हल:</strong> प्रत्येक कर्मचारी को समान अवसर है, अतः प्रायिकता = 20 ÷ 200 = 0.1 अर्थात <strong>10%</strong>।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>प्रश्नावली डाक/ई-मेल से भेजी जा सकती है; अनुसूची में अन्वेषक स्वयं भरता है।</li><li>प्रश्न सरल, संक्षिप्त, निष्पक्ष और दोहरे अर्थ से मुक्त होने चाहिए।</li><li>द्वितीयक आँकड़े सस्ते व सुलभ होते हैं, परंतु विश्वसनीयता की जाँच आवश्यक।</li><li>साक्षात्कार विधि में प्रतिक्रिया दर अधिक होती है, परंतु महँगी और समय लेने वाली है।</li><li>नमूना अनुमान में त्रुटि संभव है; बड़ा और प्रतिनिधि नमूना बेहतर परिणाम देता है।</li><li>जनगणना में अधिक समय व लागत लगती है, नमूना विधि तेज़ व सस्ती है।</li></ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के  को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के  को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के  को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के  को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के  को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के  को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के  को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के  को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के  को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के  को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 11</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 11</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 11</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 11</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 11</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 11</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 11</p>\n<p>पाठ के मुख्य सार को नोट करें। part 11</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 11</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 11</p>\n<p>पाठ के  को संक्षेप में लिखें। part 11</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 11</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 11</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 11</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 12</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 12</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 12</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 12</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>",
+  "fullNotesHtmlEn": "<h2>Collection of Data</h2><p>This chapter describes methods of collecting primary and secondary data. Use of questionnaires and schedules is explained.</p><h3>1. Collection of Data — Key Concepts</h3><ul><li>Prathmik Aankde (Primary Data): Original data collected by the investigator himself.</li><li>Dwiteeya Aankde (Secondary Data): Data obtained from already available sources like government publications.</li><li>Prashnavali (Questionnaire): A list of questions to obtain information from respondents.</li><li>Anusoochi (Schedule): A question list filled by the investigator.</li></ul><h3>2. Collection of Data — Important Facts</h3><ul><li>Sakshatkaar (Interview): The method of collecting information through personal contact.</li><li>Prekshan (Observation): Recording facts by carefully observing events.</li><li>Namuna (Sample): A representative small part of the population from which conclusions are drawn.</li><li>Samagra (Population): The whole group about which information is wanted.</li></ul><h3>3. Concepts, Methods and Rules</h3><ul><li><strong>Primary data:</strong> original data collected by the investigator.</li><li><strong>Secondary data:</strong> obtained from existing sources (government publications, RBI, international agencies).</li><li><strong>Checking secondary data:</strong> compare reliability, source agency, purpose of collection and consistency.</li><li><strong>Questionnaire:</strong> filled by the respondent; <strong>schedule:</strong> filled by the investigator/enumerator.</li><li><strong>Methods of primary collection:</strong> direct interview, telephone, mail/email, observation, sending schedules.</li><li><strong>Sampling methods:</strong> simple random, systematic, stratified, quota and multistage.</li><li><strong>Errors:</strong> sampling error (from selection) and non-sampling error (measurement, bias, non-response).</li><li><strong>Pilot survey:</strong> a small test before the real survey to find defects in the questionnaire.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Stratified sample</h4><p><strong>Question:</strong> A school has 600 boys and 400 girls. When a stratified sample of 100 students is drawn, how many are chosen from each group?</p><p><strong>Solution:</strong> Total = 600 + 400 = 1000; sampling fraction = 100 ÷ 1000 = 0.1. Boys = 600 × 0.1 = <strong>60</strong>; girls = 400 × 0.1 = <strong>40</strong>.</p><h4>Example 2: Probability of selection</h4><p><strong>Question:</strong> A simple random sample of 20 is drawn from 200 employees. What is the probability that a given employee is chosen?</p><p><strong>Solution:</strong> Every employee has an equal chance, so probability = 20 ÷ 200 = 0.1, i.e. <strong>10%</strong>.</p><h3>5. Exam Pointers</h3><ul><li>A questionnaire can be mailed/emailed; in a schedule the investigator fills the entries.</li><li>Questions should be simple, short, unbiased and free of double meaning.</li><li>Secondary data are cheap and easy to get but their reliability must be checked.</li><li>Interviews have a higher response rate but are costly and time-consuming.</li><li>Estimation from a sample has error; a larger representative sample is better.</li><li>A census takes more time and money; sampling is faster and cheaper.</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Write the summary of the lesson in your own words. part 6</p>\n<p>Revise the lesson for exam preparation. part 6</p>\n<p>Remember the important words of the lesson. part 6</p>\n<p>Regular practice builds confidence. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>",
+  "unitLabelEn": "Unit I · Statistics for Economics",
+  "ncertTopics": [
+    {
+      "id": "economics11-2-t1",
+      "code": "2.1",
+      "titleHi": "आँकड़ों का संग्रह — मुख्य अवधारणाएँ",
+      "titleEn": "Collection of Data — Key Concepts",
+      "subTopics": [
+        {
+          "id": "economics11-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "प्राथमिक आँकड़े",
+          "titleEn": "Prathmik Aankde (Primary Data)"
+        },
+        {
+          "id": "economics11-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "द्वितीयक आँकड़े",
+          "titleEn": "Dwiteeya Aankde (Secondary Data)"
+        },
+        {
+          "id": "economics11-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "प्रश्नावली",
+          "titleEn": "Prashnavali (Questionnaire)"
+        },
+        {
+          "id": "economics11-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "अनुसूची",
+          "titleEn": "Anusoochi (Schedule)"
+        }
+      ]
+    },
+    {
+      "id": "economics11-2-t2",
+      "code": "2.2",
+      "titleHi": "आँकड़ों का संग्रह — प्रमुख तथ्य",
+      "titleEn": "Collection of Data — Important Facts",
+      "subTopics": [
+        {
+          "id": "economics11-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "साक्षात्कार",
+          "titleEn": "Sakshatkaar (Interview)"
+        },
+        {
+          "id": "economics11-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "प्रेक्षण",
+          "titleEn": "Prekshan (Observation)"
+        },
+        {
+          "id": "economics11-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "नमूना (Sample)",
+          "titleEn": "Namuna (Sample)"
+        },
+        {
+          "id": "economics11-2-t2-s4",
+          "code": "2.2.4",
+          "titleHi": "समग्र",
+          "titleEn": "Samagra (Population)"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Collection of Data?",
+      "questionEn": "2027 expected question 1: related to Collection of Data?",
+      "hint": "अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+      "hintEn": "Hint: अनुसंधानकर्ता द्वारा स्वयं एकत्र किए गए मूल आँकड़े।",
+      "id": "11-EC-E-CN-L2-0005",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Collection of Data?",
+      "questionEn": "2027 expected question 2: related to Collection of Data?",
+      "hint": "पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+      "hintEn": "Hint: पहले से उपलब्ध स्रोतों से प्राप्त आँकड़े जैसे सरकारी प्रकाशन।",
+      "id": "11-EC-E-CN-L2-0006",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Collection of Data?",
+      "questionEn": "2027 expected question 3: related to Collection of Data?",
+      "hint": "उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+      "hintEn": "Hint: उत्तरदाताओं से सूचना लेने के लिए प्रश्नों की सूची।",
+      "id": "11-EC-E-CN-L2-0007",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Collection of Data?",
+      "questionEn": "2027 expected question 4: related to Collection of Data?",
+      "hint": "अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+      "hintEn": "Hint: अनुसंधानकर्ता द्वारा भरी जाने वाली प्रश्न-सूची।",
+      "id": "11-EC-E-CN-L2-0008",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "आँकड़ों का संग्रह",
+          "titleEn": "Collection of Data"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

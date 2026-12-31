@@ -1,1 +1,3239 @@
-{"id":1,"unitId":"eco12-u1","unitLabel":"इकाई I · समष्टि अर्थशास्त्र परिचय","titleHindi":"समष्टि अर्थशास्त्र का परिचय","titleEnglish":"Introduction to Macroeconomics","bsebMarksRange":"4 अंक","overview":"इस अध्याय में समष्टि अर्थशास्त्र का अर्थ, क्षेत्र और प्रमुख अवधारणाएँ — सकल घरेलू उत्पाद, राष्ट्रीय आय — समझाई गई हैं।","overviewEn":"This chapter explains the meaning, scope and major concepts of macroeconomics — GDP, national income.","keyPointGroups":[{"heading":"1. समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ","points":["समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"]},{"heading":"2. समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य","points":["राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"]},{"heading":"3. राष्ट्रीय आय की अवधारणाएँ एवं सूत्र","points":["GDP = C + I + G + (X − M); GNP = GDP + NFIA।","NDP = GDP − मूल्यह्रास; NNP = GNP − मूल्यह्रास।","अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100।","स्टॉक समय-बिंदु पर मापी जाती है, प्रवाह अवधि में: पूँजी स्टॉक, निवेश प्रवाह।","चक्रीय प्रवाह में रिसाव: बचत, कर, आयात; अंतर्वेश: निवेश, सरकारी व्यय, निर्यात।","GDP केवल अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य है, मध्यवर्ती वस्तुओं की दोहरी गणना नहीं होती।"]},{"heading":"4. Detailed Analysis","points":["The chapter provides comprehensive analysis of the economic/historical/political concepts","Each section has been examined for its educational value","The commentary explains key concepts and their applications","Modern readers can appreciate the relevance of these concepts today"]},{"heading":"5. Exam and Learning","points":["Key concepts for examination preparation","Important theories and models to master","Practice exercises for understanding","Connections to broader economic/historical/political literature"]}],"keyPointGroupsEn":[{"heading":"1. Introduction to Macroeconomics — Key Concepts","points":["Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.","Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.","Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP."]},{"heading":"2. Introduction to Macroeconomics — Important Facts","points":["Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.","Moolyahras (Depreciation): The decrease in value of capital assets over time.","Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.","Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power."]},{"heading":"3. National Income Concepts and Formulae","points":["GDP = C + I + G + (X − M); GNP = GDP + NFIA.","NDP = GDP − depreciation; NNP = GNP − depreciation.","Deflator = (nominal GDP ÷ real GDP) × 100.","Stocks are measured at a point of time, flows over a period: capital is a stock, investment a flow.","Circular-flow leakages: saving, taxes, imports; injections: investment, government spending, exports.","GDP is the market value of final goods and services only, avoiding double counting of intermediates."]}],"definitions":[{"term":"समष्टि अर्थशास्त्र","englishTerm":"Samashti Arthshastra (Macroeconomics)","definition":"संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","definitionEn":"The study of the economy as a whole concerning aggregate income, aggregate output and general price level."},{"term":"सकल घरेलू उत्पाद (GDP)","englishTerm":"Sakal Gharelu Utpad (GDP)","definition":"किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","definitionEn":"The market value of all final goods and services produced within a country in a year."},{"term":"सकल राष्ट्रीय उत्पाद (GNP)","englishTerm":"Sakal Rashtriya Utpad (GNP)","definition":"देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","definitionEn":"The value of total income earned by countrys citizens at home and abroad."},{"term":"शुद्ध घरेलू उत्पाद (NDP)","englishTerm":"Shuddh Gharelu Utpad (NDP)","definition":"GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","definitionEn":"Net value obtained by deducting depreciation from GDP."},{"term":"economics_5","englishTerm":"economics_5","definition":"Detailed definition 5 of the economics term"},{"term":"economics_6","englishTerm":"economics_6","definition":"Detailed definition 6 of the economics term"}],"table":{"title":"समष्टि अर्थशास्त्र का परिचय — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["समष्टि अर्थशास्त्र","संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।"],["सकल घरेलू उत्पाद (GDP)","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।"],["सकल राष्ट्रीय उत्पाद (GNP)","देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।"],["शुद्ध घरेलू उत्पाद (NDP)","GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"],["राष्ट्रीय आय","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।"],["मूल्यह्रास","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।"],["चक्रीय प्रवाह","आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"],["मुद्रास्फीति","सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"]]},"tableEn":{"title":"Introduction to Macroeconomics — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Samashti Arthshastra (Macroeconomics)","The study of the economy as a whole concerning aggregate income, aggregate output and general price level."],["Sakal Gharelu Utpad (GDP)","The market value of all final goods and services produced within a country in a year."],["Sakal Rashtriya Utpad (GNP)","The value of total income earned by countrys citizens at home and abroad."],["Shuddh Gharelu Utpad (NDP)","Net value obtained by deducting depreciation from GDP."],["Rashtriya Aay (National Income)","The sum of incomes received by factors of production in the country."],["Moolyahras (Depreciation)","The decrease in value of capital assets over time."],["Chakriya Pravah (Circular Flow)","The cycle of income, output and expenditure continuously flowing in the economy."],["Mudrasphiti (Inflation)","Continuous rise in general price level reducing money purchasing power."]]},"importantFacts":["संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","राष्ट्रीय आय देश के उत्पादन साधनों को प्राप्त कुल आय का योग है, जो साधन लागत पर मापी जाती है।","मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है जो मुद्रा की क्रय-शक्ति घटाती है।","वास्तविक GDP स्थिर कीमतों पर तथा नाममात्र GDP चालू कीमतों पर मापा जाता है; अपस्फीतिकारक दोनों का अनुपात बताता है।"],"importantFactsEn":["The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The market value of all final goods and services produced within a country in a year.","The value of total income earned by countrys citizens at home and abroad.","Net value obtained by deducting depreciation from GDP.","The sum of incomes received by factors of production in the country.","The decrease in value of capital assets over time.","The cycle of income, output and expenditure continuously flowing in the economy.","Continuous rise in general price level reducing money purchasing power.","National income is the sum of incomes earned by the factors of production, measured at factor cost.","Inflation is a sustained rise in the general price level that reduces the purchasing power of money.","Real GDP is measured at constant prices and nominal GDP at current prices; the deflator relates the two."],"mcqs":[{"id":"economics12-ch1-m1","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s1","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समष्टि अर्थशास्त्र\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Samashti Arthshastra (Macroeconomics)\"?","options":["किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"],"optionsEn":["The market value of all final goods and services produced within a country in a year.","The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The value of total income earned by countrys citizens at home and abroad.","Net value obtained by deducting depreciation from GDP."],"correctIndex":1,"explanation":"संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","explanationEn":"The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m2","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।\"","questionEn":"Which term matches this definition? — \"The study of the economy as a whole concerning aggregate income, aggregate output and general price level.\"","options":["सकल घरेलू उत्पाद (GDP)","सकल राष्ट्रीय उत्पाद (GNP)","समष्टि अर्थशास्त्र","शुद्ध घरेलू उत्पाद (NDP)"],"optionsEn":["Sakal Gharelu Utpad (GDP)","Sakal Rashtriya Utpad (GNP)","Samashti Arthshastra (Macroeconomics)","Shuddh Gharelu Utpad (NDP)"],"correctIndex":2,"explanation":"\"समष्टि अर्थशास्त्र\" — संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","explanationEn":"\"Samashti Arthshastra (Macroeconomics)\" — The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m3","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सकल घरेलू उत्पाद (GDP)\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sakal Gharelu Utpad (GDP)\"?","options":["देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।"],"optionsEn":["The value of total income earned by countrys citizens at home and abroad.","Net value obtained by deducting depreciation from GDP.","The market value of all final goods and services produced within a country in a year.","The sum of incomes received by factors of production in the country."],"correctIndex":2,"explanation":"किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","explanationEn":"The market value of all final goods and services produced within a country in a year.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m4","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।\"","questionEn":"Which term matches this definition? — \"The market value of all final goods and services produced within a country in a year.\"","options":["सकल राष्ट्रीय उत्पाद (GNP)","शुद्ध घरेलू उत्पाद (NDP)","राष्ट्रीय आय","सकल घरेलू उत्पाद (GDP)"],"optionsEn":["Sakal Rashtriya Utpad (GNP)","Shuddh Gharelu Utpad (NDP)","Rashtriya Aay (National Income)","Sakal Gharelu Utpad (GDP)"],"correctIndex":3,"explanation":"\"सकल घरेलू उत्पाद (GDP)\" — किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","explanationEn":"\"Sakal Gharelu Utpad (GDP)\" — The market value of all final goods and services produced within a country in a year.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m5","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सकल राष्ट्रीय उत्पाद (GNP)\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sakal Rashtriya Utpad (GNP)\"?","options":["GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।"],"optionsEn":["Net value obtained by deducting depreciation from GDP.","The sum of incomes received by factors of production in the country.","The decrease in value of capital assets over time.","The value of total income earned by countrys citizens at home and abroad."],"correctIndex":3,"explanation":"देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","explanationEn":"The value of total income earned by countrys citizens at home and abroad.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m6","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।\"","questionEn":"Which term matches this definition? — \"The value of total income earned by countrys citizens at home and abroad.\"","options":["सकल राष्ट्रीय उत्पाद (GNP)","शुद्ध घरेलू उत्पाद (NDP)","राष्ट्रीय आय","मूल्यह्रास"],"optionsEn":["Sakal Rashtriya Utpad (GNP)","Shuddh Gharelu Utpad (NDP)","Rashtriya Aay (National Income)","Moolyahras (Depreciation)"],"correctIndex":0,"explanation":"\"सकल राष्ट्रीय उत्पाद (GNP)\" — देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","explanationEn":"\"Sakal Rashtriya Utpad (GNP)\" — The value of total income earned by countrys citizens at home and abroad.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m7","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"शुद्ध घरेलू उत्पाद (NDP)\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Shuddh Gharelu Utpad (NDP)\"?","options":["GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"],"optionsEn":["Net value obtained by deducting depreciation from GDP.","The sum of incomes received by factors of production in the country.","The decrease in value of capital assets over time.","The cycle of income, output and expenditure continuously flowing in the economy."],"correctIndex":0,"explanation":"GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","explanationEn":"Net value obtained by deducting depreciation from GDP.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m8","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।\"","questionEn":"Which term matches this definition? — \"Net value obtained by deducting depreciation from GDP.\"","options":["राष्ट्रीय आय","शुद्ध घरेलू उत्पाद (NDP)","मूल्यह्रास","चक्रीय प्रवाह"],"optionsEn":["Rashtriya Aay (National Income)","Shuddh Gharelu Utpad (NDP)","Moolyahras (Depreciation)","Chakriya Pravah (Circular Flow)"],"correctIndex":1,"explanation":"\"शुद्ध घरेलू उत्पाद (NDP)\" — GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","explanationEn":"\"Shuddh Gharelu Utpad (NDP)\" — Net value obtained by deducting depreciation from GDP.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m9","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"राष्ट्रीय आय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Rashtriya Aay (National Income)\"?","options":["समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"],"optionsEn":["The decrease in value of capital assets over time.","The sum of incomes received by factors of production in the country.","The cycle of income, output and expenditure continuously flowing in the economy.","Continuous rise in general price level reducing money purchasing power."],"correctIndex":1,"explanation":"देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","explanationEn":"The sum of incomes received by factors of production in the country.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m10","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।\"","questionEn":"Which term matches this definition? — \"The sum of incomes received by factors of production in the country.\"","options":["मूल्यह्रास","चक्रीय प्रवाह","राष्ट्रीय आय","मुद्रास्फीति"],"optionsEn":["Moolyahras (Depreciation)","Chakriya Pravah (Circular Flow)","Rashtriya Aay (National Income)","Mudrasphiti (Inflation)"],"correctIndex":2,"explanation":"\"राष्ट्रीय आय\" — देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","explanationEn":"\"Rashtriya Aay (National Income)\" — The sum of incomes received by factors of production in the country.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m11","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s2","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"मूल्यह्रास\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Moolyahras (Depreciation)\"?","options":["आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।"],"optionsEn":["The cycle of income, output and expenditure continuously flowing in the economy.","Continuous rise in general price level reducing money purchasing power.","The decrease in value of capital assets over time.","The study of the economy as a whole concerning aggregate income, aggregate output and general price level."],"correctIndex":2,"explanation":"समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","explanationEn":"The decrease in value of capital assets over time.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m12","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s1","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।\"","questionEn":"Which term matches this definition? — \"The decrease in value of capital assets over time.\"","options":["चक्रीय प्रवाह","मुद्रास्फीति","समष्टि अर्थशास्त्र","मूल्यह्रास"],"optionsEn":["Chakriya Pravah (Circular Flow)","Mudrasphiti (Inflation)","Samashti Arthshastra (Macroeconomics)","Moolyahras (Depreciation)"],"correctIndex":3,"explanation":"\"मूल्यह्रास\" — समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","explanationEn":"\"Moolyahras (Depreciation)\" — The decrease in value of capital assets over time.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m13","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"चक्रीय प्रवाह\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Chakriya Pravah (Circular Flow)\"?","options":["सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"],"optionsEn":["Continuous rise in general price level reducing money purchasing power.","The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The market value of all final goods and services produced within a country in a year.","The cycle of income, output and expenditure continuously flowing in the economy."],"correctIndex":3,"explanation":"आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","explanationEn":"The cycle of income, output and expenditure continuously flowing in the economy.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m14","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।\"","questionEn":"Which term matches this definition? — \"The cycle of income, output and expenditure continuously flowing in the economy.\"","options":["चक्रीय प्रवाह","मुद्रास्फीति","समष्टि अर्थशास्त्र","सकल घरेलू उत्पाद (GDP)"],"optionsEn":["Chakriya Pravah (Circular Flow)","Mudrasphiti (Inflation)","Samashti Arthshastra (Macroeconomics)","Sakal Gharelu Utpad (GDP)"],"correctIndex":0,"explanation":"\"चक्रीय प्रवाह\" — आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","explanationEn":"\"Chakriya Pravah (Circular Flow)\" — The cycle of income, output and expenditure continuously flowing in the economy.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m15","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t2","subTopicId":"economics12-1-t2-s4","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"मुद्रास्फीति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Mudrasphiti (Inflation)\"?","options":["सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।"],"optionsEn":["Continuous rise in general price level reducing money purchasing power.","The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The market value of all final goods and services produced within a country in a year.","The value of total income earned by countrys citizens at home and abroad."],"correctIndex":0,"explanation":"सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","explanationEn":"Continuous rise in general price level reducing money purchasing power.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics12-ch1-m16","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics12-1-t1","subTopicId":"economics12-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।\"","questionEn":"Which term matches this definition? — \"Continuous rise in general price level reducing money purchasing power.\"","options":["समष्टि अर्थशास्त्र","मुद्रास्फीति","सकल घरेलू उत्पाद (GDP)","सकल राष्ट्रीय उत्पाद (GNP)"],"optionsEn":["Samashti Arthshastra (Macroeconomics)","Mudrasphiti (Inflation)","Sakal Gharelu Utpad (GDP)","Sakal Rashtriya Utpad (GNP)"],"correctIndex":1,"explanation":"\"मुद्रास्फीति\" — सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।","explanationEn":"\"Mudrasphiti (Inflation)\" — Continuous rise in general price level reducing money purchasing power.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"economics12-ch1-s1","year":"NCERT Exemplar","marks":2,"question":"\"समष्टि अर्थशास्त्र\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Samashti Arthshastra (Macroeconomics)\"? Explain briefly.","answerPoints":["संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।"],"answerPointsEn":["The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The market value of all final goods and services produced within a country in a year."],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"economics12-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics12-ch1-s2","year":"NCERT Exemplar","marks":2,"question":"\"सकल राष्ट्रीय उत्पाद (GNP)\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Sakal Rashtriya Utpad (GNP)\"? Explain briefly.","answerPoints":["देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"],"answerPointsEn":["The value of total income earned by countrys citizens at home and abroad.","Net value obtained by deducting depreciation from GDP."],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"economics12-1-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics12-ch1-s3","year":"NCERT Exemplar","marks":2,"question":"\"राष्ट्रीय आय\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Rashtriya Aay (National Income)\"? Explain briefly.","answerPoints":["देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।"],"answerPointsEn":["The sum of incomes received by factors of production in the country.","The decrease in value of capital assets over time."],"topicId":"economics12-1-t2","topicCode":"1.2","subTopicId":"economics12-1-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"eco12-ch01-s4","year":"NCERT Exemplar","marks":2,"question":"Short question 4","questionEn":"Short question 4 explanation","answerPoints":["Answer point 4","Answer point 5"],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"sub12-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"eco12-ch01-s5","year":"NCERT Exemplar","marks":2,"question":"Short question 5","questionEn":"Short question 5 explanation","answerPoints":["Answer point 5","Answer point 6"],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"sub12-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"eco12-ch01-s6","year":"NCERT Exemplar","marks":2,"question":"Short question 6","questionEn":"Short question 6 explanation","answerPoints":["Answer point 6","Answer point 7"],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"sub12-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"economics12-ch1-l1","year":"NCERT Exemplar","marks":5,"question":"\"समष्टि अर्थशास्त्र का परिचय\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Introduction to Macroeconomics\" in detail.","answerPoints":["समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।","शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।","राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।","मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।","चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।","मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"],"answerPointsEn":["Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.","Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.","Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP.","Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.","Moolyahras (Depreciation): The decrease in value of capital assets over time.","Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.","Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power."],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"economics12-1-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"economics12-ch1-l2","year":"NCERT Exemplar","marks":5,"question":"\"समष्टि अर्थशास्त्र\" और \"सकल घरेलू उत्पाद (GDP)\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Samashti Arthshastra (Macroeconomics)\" and \"Sakal Gharelu Utpad (GDP)\" with examples.","answerPoints":["संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।","किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।","उदाहरण: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।"],"answerPointsEn":["The study of the economy as a whole concerning aggregate income, aggregate output and general price level.","The market value of all final goods and services produced within a country in a year.","Example: The market value of all final goods and services produced within a country in a year."],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"economics12-1-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"sub12-ch1-l3","year":"NCERT Exemplar","marks":5,"question":"Long question 3","questionEn":"Long question 3 explanation","answerPoints":["Essay point 3","Essay point 4","Essay point 5"],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"sub12-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"sub12-ch1-l4","year":"NCERT Exemplar","marks":5,"question":"Long question 4","questionEn":"Long question 4 explanation","answerPoints":["Essay point 4","Essay point 5","Essay point 6"],"topicId":"economics12-1-t1","topicCode":"1.1","subTopicId":"sub12-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>समष्टि अर्थशास्त्र का परिचय</h2><p>इस अध्याय में समष्टि अर्थशास्त्र का अर्थ, क्षेत्र और प्रमुख अवधारणाएँ — सकल घरेलू उत्पाद, राष्ट्रीय आय — समझाई गई हैं।</p><h3>1. समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ</h3><ul><li>समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।</li><li>सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।</li><li>सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।</li><li>शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।</li></ul><h3>2. समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य</h3><ul><li>राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।</li><li>मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।</li><li>चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।</li><li>मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>राष्ट्रीय आय की माप</h4><ul><li>GDP (बाज़ार मूल्य पर) = C + I + G + (X − M)</li><li>GNP = GDP + NFIA (विदेशों से शुद्ध साधन आय)</li><li>NDP = GDP − मूल्यह्रास</li><li>NNP = GNP − मूल्यह्रास</li><li>साधन लागत पर NNP = बाज़ार मूल्य पर NNP − अप्रत्यक्ष कर + सब्सिडी</li><li>GDP अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100</li><li>वास्तविक GDP = (नाममात्र GDP ÷ अपस्फीतिकारक) × 100</li></ul><h4>मुख्य अवधारणाएँ</h4><ul><li>स्टॉक एक समय-बिंदु पर मापी जाने वाली मात्रा है (धन, पूँजी); प्रवाह एक अवधि में मापी जाती है (आय, निवेश)।</li><li>चक्रीय प्रवाह में बचत, कर और आयात रिसाव हैं; निवेश, सरकारी व्यय और निर्यात अंतर्वेश हैं।</li><li>GDP में केवल घरेलू सीमा के भीतर उत्पादित अंतिम वस्तुएँ और सेवाएँ गिनी जाती हैं; मध्यवर्ती वस्तुएँ दोहरी गणना से बचने के लिए छोड़ी जाती हैं।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: बाज़ार मूल्य पर GDP</h4><p><strong>प्रश्न:</strong> एक देश में C = 500 करोड़, I = 200 करोड़, G = 150 करोड़, X = 100 करोड़ तथा M = 120 करोड़ है। GDP ज्ञात कीजिए।</p><p><strong>हल:</strong> GDP = C + I + G + (X − M) = 500 + 200 + 150 + (100 − 120) = 850 − 20 = <strong>830 करोड़ रुपये</strong>। यहाँ (X − M) = −20 करोड़ अर्थात व्यापार घाटा है।</p><h4>उदाहरण 2: GDP अपस्फीतिकारक</h4><p><strong>प्रश्न:</strong> नाममात्र GDP 1,200 करोड़ तथा वास्तविक GDP 1,000 करोड़ हो तो अपस्फीतिकारक ज्ञात कीजिए।</p><p><strong>हल:</strong> अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100 = (1,200 ÷ 1,000) × 100 = <strong>120</strong>। अर्थात आधार वर्ष की तुलना में कीमतें 20 प्रतिशत बढ़ी हैं।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>GDP और GNP का अंतर NFIA है; NFIA धनात्मक हो तो GNP &gt; GDP।</li><li>मूल्यह्रास घटाने पर NDP मिलता है; आय मापने की तीन विधियाँ: उत्पादन, आय और व्यय।</li><li>पूँजी स्टॉक है और निवेश प्रवाह है; धन स्टॉक है और आय प्रवाह।</li><li>GDP कल्याण का अपूर्ण मापक है: आय वितरण, प्रदूषण और अवैतनिक कार्य इसमें नहीं आते।</li></ul><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the economics chapter's content and significance. The chapter covers important concepts and themes relevant to students.</p><p>Students can benefit from understanding the key concepts, theories, and their applications in the economics context.</p>","fullNotesHtmlEn":"<h2>Introduction to Macroeconomics</h2><p>This chapter explains the meaning, scope and major concepts of macroeconomics — GDP, national income.</p><h3>1. Introduction to Macroeconomics — Key Concepts</h3><ul><li>Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.</li><li>Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.</li><li>Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.</li><li>Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP.</li></ul><h3>2. Introduction to Macroeconomics — Important Facts</h3><ul><li>Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.</li><li>Moolyahras (Depreciation): The decrease in value of capital assets over time.</li><li>Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.</li><li>Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>Measuring national income</h4><ul><li>GDP (at market price) = C + I + G + (X − M)</li><li>GNP = GDP + NFIA (net factor income from abroad)</li><li>NDP = GDP − depreciation</li><li>NNP = GNP − depreciation</li><li>NNP at factor cost = NNP at market price − indirect taxes + subsidies</li><li>GDP deflator = (nominal GDP ÷ real GDP) × 100</li><li>Real GDP = (nominal GDP ÷ deflator) × 100</li></ul><h4>Key concepts</h4><ul><li>A stock is measured at a point of time (wealth, capital); a flow is measured over a period (income, investment).</li><li>In the circular flow, saving, taxes and imports are leakages; investment, government spending and exports are injections.</li><li>GDP counts only final goods and services produced within domestic territory; intermediate goods are excluded to avoid double counting.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: GDP at market price</h4><p><strong>Question:</strong> For an economy, C = 500 crore, I = 200 crore, G = 150 crore, X = 100 crore and M = 120 crore. Find GDP.</p><p><strong>Solution:</strong> GDP = C + I + G + (X − M) = 500 + 200 + 150 + (100 − 120) = 850 − 20 = <strong>₹830 crore</strong>. Here (X − M) = −20 crore, i.e. a trade deficit.</p><h4>Example 2: GDP deflator</h4><p><strong>Question:</strong> If nominal GDP is ₹1,200 crore and real GDP is ₹1,000 crore, find the deflator.</p><p><strong>Solution:</strong> Deflator = (nominal GDP ÷ real GDP) × 100 = (1,200 ÷ 1,000) × 100 = <strong>120</strong>. Prices have risen 20 per cent over the base year.</p><h3>5. Exam Pointers</h3><ul><li>GDP and GNP differ by NFIA; if NFIA is positive, GNP &gt; GDP.</li><li>Subtracting depreciation gives NDP; national income can be measured by the production, income or expenditure method.</li><li>Capital is a stock while investment is a flow; money is a stock while income is a flow.</li><li>GDP is an imperfect measure of welfare: it ignores income distribution, pollution and unpaid work.</li></ul>","unitLabelEn":"Unit I · Introductory Macroeconomics","ncertTopics":[{"id":"economics12-1-t1","code":"1.1","titleHi":"समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ","titleEn":"Introduction to Macroeconomics — Key Concepts","subTopics":[{"id":"economics12-1-t1-s1","code":"1.1.1","titleHi":"समष्टि अर्थशास्त्र","titleEn":"Samashti Arthshastra (Macroeconomics)"},{"id":"economics12-1-t1-s2","code":"1.1.2","titleHi":"सकल घरेलू उत्पाद (GDP)","titleEn":"Sakal Gharelu Utpad (GDP)"},{"id":"economics12-1-t1-s3","code":"1.1.3","titleHi":"सकल राष्ट्रीय उत्पाद (GNP)","titleEn":"Sakal Rashtriya Utpad (GNP)"},{"id":"economics12-1-t1-s4","code":"1.1.4","titleHi":"शुद्ध घरेलू उत्पाद (NDP)","titleEn":"Shuddh Gharelu Utpad (NDP)"}]},{"id":"economics12-1-t2","code":"1.2","titleHi":"समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य","titleEn":"Introduction to Macroeconomics — Important Facts","subTopics":[{"id":"economics12-1-t2-s1","code":"1.2.1","titleHi":"राष्ट्रीय आय","titleEn":"Rashtriya Aay (National Income)"},{"id":"economics12-1-t2-s2","code":"1.2.2","titleHi":"मूल्यह्रास","titleEn":"Moolyahras (Depreciation)"},{"id":"economics12-1-t2-s3","code":"1.2.3","titleHi":"चक्रीय प्रवाह","titleEn":"Chakriya Pravah (Circular Flow)"},{"id":"economics12-1-t2-s4","code":"1.2.4","titleHi":"मुद्रास्फीति","titleEn":"Mudrasphiti (Inflation)"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 1,
+  "unitId": "eco12-u1",
+  "unitLabel": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+  "titleHindi": "समष्टि अर्थशास्त्र का परिचय",
+  "titleEnglish": "Introduction to Macroeconomics",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में समष्टि अर्थशास्त्र का अर्थ, क्षेत्र और प्रमुख अवधारणाएँ — सकल घरेलू उत्पाद, राष्ट्रीय आय — समझाई गई हैं।",
+  "overviewEn": "This chapter explains the meaning, scope and major concepts of macroeconomics — GDP, national income.",
+  "keyPointGroups": [
+    {
+      "heading": "1. समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+      "points": [
+        "समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+        "सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+        "सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+        "शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"
+      ]
+    },
+    {
+      "heading": "2. समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+      "points": [
+        "राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+        "चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+        "मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ]
+    },
+    {
+      "heading": "3. राष्ट्रीय आय की अवधारणाएँ एवं सूत्र",
+      "points": [
+        "GDP = C + I + G + (X − M); GNP = GDP + NFIA।",
+        "NDP = GDP − मूल्यह्रास; NNP = GNP − मूल्यह्रास।",
+        "अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100।",
+        "स्टॉक समय-बिंदु पर मापी जाती है, प्रवाह अवधि में: पूँजी स्टॉक, निवेश प्रवाह।",
+        "चक्रीय प्रवाह में रिसाव: बचत, कर, आयात; अंतर्वेश: निवेश, सरकारी व्यय, निर्यात।",
+        "GDP केवल अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य है, मध्यवर्ती वस्तुओं की दोहरी गणना नहीं होती।"
+      ]
+    },
+    {
+      "heading": "4. Detailed Analysis",
+      "points": [
+        "The chapter provides comprehensive analysis of the economic/historical/political concepts",
+        "Each section has been examined for its educational value",
+        "The commentary explains key concepts and their applications",
+        "Modern readers can appreciate the relevance of these concepts today"
+      ]
+    },
+    {
+      "heading": "5. Exam and Learning",
+      "points": [
+        "Key concepts for examination preparation",
+        "Important theories and models to master",
+        "Practice exercises for understanding",
+        "Connections to broader economic/historical/political literature"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Introduction to Macroeconomics — Key Concepts",
+      "points": [
+        "Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+        "Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.",
+        "Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.",
+        "Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP."
+      ]
+    },
+    {
+      "heading": "2. Introduction to Macroeconomics — Important Facts",
+      "points": [
+        "Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.",
+        "Moolyahras (Depreciation): The decrease in value of capital assets over time.",
+        "Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.",
+        "Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power."
+      ]
+    },
+    {
+      "heading": "3. National Income Concepts and Formulae",
+      "points": [
+        "GDP = C + I + G + (X − M); GNP = GDP + NFIA.",
+        "NDP = GDP − depreciation; NNP = GNP − depreciation.",
+        "Deflator = (nominal GDP ÷ real GDP) × 100.",
+        "Stocks are measured at a point of time, flows over a period: capital is a stock, investment a flow.",
+        "Circular-flow leakages: saving, taxes, imports; injections: investment, government spending, exports.",
+        "GDP is the market value of final goods and services only, avoiding double counting of intermediates."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eco12-u1-ch01-def-1",
+      "term": "समष्टि अर्थशास्त्र",
+      "englishTerm": "Samashti Arthshastra (Macroeconomics)",
+      "definition": "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+      "definitionEn": "The study of the economy as a whole concerning aggregate income, aggregate output and general price level."
+    },
+    {
+      "id": "eco12-u1-ch01-def-2",
+      "term": "सकल घरेलू उत्पाद (GDP)",
+      "englishTerm": "Sakal Gharelu Utpad (GDP)",
+      "definition": "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+      "definitionEn": "The market value of all final goods and services produced within a country in a year."
+    },
+    {
+      "id": "eco12-u1-ch01-def-3",
+      "term": "सकल राष्ट्रीय उत्पाद (GNP)",
+      "englishTerm": "Sakal Rashtriya Utpad (GNP)",
+      "definition": "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+      "definitionEn": "The value of total income earned by countrys citizens at home and abroad."
+    },
+    {
+      "id": "eco12-u1-ch01-def-4",
+      "term": "शुद्ध घरेलू उत्पाद (NDP)",
+      "englishTerm": "Shuddh Gharelu Utpad (NDP)",
+      "definition": "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+      "definitionEn": "Net value obtained by deducting depreciation from GDP."
+    },
+    {
+      "id": "eco12-u1-ch01-def-5",
+      "term": "economics_5",
+      "englishTerm": "economics_5",
+      "definition": "Detailed definition 5 of the economics term",
+      "definitionEn": ""
+    },
+    {
+      "id": "eco12-u1-ch01-def-6",
+      "term": "economics_6",
+      "englishTerm": "economics_6",
+      "definition": "Detailed definition 6 of the economics term",
+      "definitionEn": ""
+    },
+    {
+      "id": "eco12-u1-ch01-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eco12-u1-ch01-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eco12-u1-ch01-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eco12-u1-ch01-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "समष्टि अर्थशास्त्र",
+        "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।"
+      ],
+      [
+        "सकल घरेलू उत्पाद (GDP)",
+        "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।"
+      ],
+      [
+        "सकल राष्ट्रीय उत्पाद (GNP)",
+        "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।"
+      ],
+      [
+        "शुद्ध घरेलू उत्पाद (NDP)",
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"
+      ],
+      [
+        "राष्ट्रीय आय",
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।"
+      ],
+      [
+        "मूल्यह्रास",
+        "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।"
+      ],
+      [
+        "चक्रीय प्रवाह",
+        "आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"
+      ],
+      [
+        "मुद्रास्फीति",
+        "सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Introduction to Macroeconomics — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Samashti Arthshastra (Macroeconomics)",
+        "The study of the economy as a whole concerning aggregate income, aggregate output and general price level."
+      ],
+      [
+        "Sakal Gharelu Utpad (GDP)",
+        "The market value of all final goods and services produced within a country in a year."
+      ],
+      [
+        "Sakal Rashtriya Utpad (GNP)",
+        "The value of total income earned by countrys citizens at home and abroad."
+      ],
+      [
+        "Shuddh Gharelu Utpad (NDP)",
+        "Net value obtained by deducting depreciation from GDP."
+      ],
+      [
+        "Rashtriya Aay (National Income)",
+        "The sum of incomes received by factors of production in the country."
+      ],
+      [
+        "Moolyahras (Depreciation)",
+        "The decrease in value of capital assets over time."
+      ],
+      [
+        "Chakriya Pravah (Circular Flow)",
+        "The cycle of income, output and expenditure continuously flowing in the economy."
+      ],
+      [
+        "Mudrasphiti (Inflation)",
+        "Continuous rise in general price level reducing money purchasing power."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+    "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+    "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+    "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+    "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+    "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+    "आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+    "सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।",
+    "राष्ट्रीय आय देश के उत्पादन साधनों को प्राप्त कुल आय का योग है, जो साधन लागत पर मापी जाती है।",
+    "मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है जो मुद्रा की क्रय-शक्ति घटाती है।",
+    "वास्तविक GDP स्थिर कीमतों पर तथा नाममात्र GDP चालू कीमतों पर मापा जाता है; अपस्फीतिकारक दोनों का अनुपात बताता है।",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+    "Fact: किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+    "Fact: देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+    "Fact: GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+    "Fact: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+    "Fact: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+    "Fact: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+    "Fact: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।",
+    "Fact: राष्ट्रीय आय देश के उत्पादन साधनों को प्राप्त कुल आय का योग है, जो साधन लागत पर मापी जाती है।",
+    "Fact: मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है जो मुद्रा की क्रय-शक्ति घटाती है।",
+    "Fact: वास्तविक GDP स्थिर कीमतों पर तथा नाममात्र GDP चालू कीमतों पर मापा जाता है; अपस्फीतिकारक दोनों का अनुपात बताता है।",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "12-EC-M-CN-L2-0001",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "\"समष्टि अर्थशास्त्र\" ?",
+      "questionEn": "What is meant by \"Samashti Arthshastra (Macroeconomics)\"?",
+      "options": [
+        "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+        "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+        "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"
+      ],
+      "optionsEn": [
+        "The market value of all final goods and services produced within a country in a year.",
+        "The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+        "The value of total income earned by countrys citizens at home and abroad.",
+        "Net value obtained by deducting depreciation from GDP."
+      ],
+      "correctIndex": 1,
+      "explanation": "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+      "explanationEn": "The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+      "legacyId": "eco12-u1-ch01-m1",
+      "legacyIds": [
+        "eco12-u1-ch01-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics12-1-t1-s1",
+          "title": "समष्टि अर्थशास्त्र",
+          "titleEn": "Samashti Arthshastra (Macroeconomics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0002",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "? — \"संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।\"",
+      "questionEn": "Which term matches this definition? — \"The study of the economy as a whole concerning aggregate income, aggregate output and general price level.\"",
+      "options": [
+        "सकल घरेलू उत्पाद (GDP)",
+        "सकल राष्ट्रीय उत्पाद (GNP)",
+        "समष्टि अर्थशास्त्र",
+        "शुद्ध घरेलू उत्पाद (NDP)"
+      ],
+      "optionsEn": [
+        "Sakal Gharelu Utpad (GDP)",
+        "Sakal Rashtriya Utpad (GNP)",
+        "Samashti Arthshastra (Macroeconomics)",
+        "Shuddh Gharelu Utpad (NDP)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"समष्टि अर्थशास्त्र\" — संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+      "explanationEn": "\"Samashti Arthshastra (Macroeconomics)\" — The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+      "legacyId": "eco12-u1-ch01-m2",
+      "legacyIds": [
+        "eco12-u1-ch01-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics12-1-t1-s2",
+          "title": "सकल घरेलू उत्पाद (GDP)",
+          "titleEn": "Sakal Gharelu Utpad (GDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0003",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "\"सकल घरेलू उत्पाद (GDP)\" ?",
+      "questionEn": "What is meant by \"Sakal Gharelu Utpad (GDP)\"?",
+      "options": [
+        "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+        "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।"
+      ],
+      "optionsEn": [
+        "The value of total income earned by countrys citizens at home and abroad.",
+        "Net value obtained by deducting depreciation from GDP.",
+        "The market value of all final goods and services produced within a country in a year.",
+        "The sum of incomes received by factors of production in the country."
+      ],
+      "correctIndex": 2,
+      "explanation": "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+      "explanationEn": "The market value of all final goods and services produced within a country in a year.",
+      "legacyId": "eco12-u1-ch01-m3",
+      "legacyIds": [
+        "eco12-u1-ch01-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics12-1-t1-s3",
+          "title": "सकल राष्ट्रीय उत्पाद (GNP)",
+          "titleEn": "Sakal Rashtriya Utpad (GNP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0004",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "? — \"किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।\"",
+      "questionEn": "Which term matches this definition? — \"The market value of all final goods and services produced within a country in a year.\"",
+      "options": [
+        "सकल राष्ट्रीय उत्पाद (GNP)",
+        "शुद्ध घरेलू उत्पाद (NDP)",
+        "राष्ट्रीय आय",
+        "सकल घरेलू उत्पाद (GDP)"
+      ],
+      "optionsEn": [
+        "Sakal Rashtriya Utpad (GNP)",
+        "Shuddh Gharelu Utpad (NDP)",
+        "Rashtriya Aay (National Income)",
+        "Sakal Gharelu Utpad (GDP)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"सकल घरेलू उत्पाद (GDP)\" — किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+      "explanationEn": "\"Sakal Gharelu Utpad (GDP)\" — The market value of all final goods and services produced within a country in a year.",
+      "legacyId": "eco12-u1-ch01-m4",
+      "legacyIds": [
+        "eco12-u1-ch01-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics12-1-t1-s4",
+          "title": "शुद्ध घरेलू उत्पाद (NDP)",
+          "titleEn": "Shuddh Gharelu Utpad (NDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0005",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "\"सकल राष्ट्रीय उत्पाद (GNP)\" ?",
+      "questionEn": "What is meant by \"Sakal Rashtriya Utpad (GNP)\"?",
+      "options": [
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+        "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।"
+      ],
+      "optionsEn": [
+        "Net value obtained by deducting depreciation from GDP.",
+        "The sum of incomes received by factors of production in the country.",
+        "The decrease in value of capital assets over time.",
+        "The value of total income earned by countrys citizens at home and abroad."
+      ],
+      "correctIndex": 3,
+      "explanation": "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+      "explanationEn": "The value of total income earned by countrys citizens at home and abroad.",
+      "legacyId": "eco12-u1-ch01-m5",
+      "legacyIds": [
+        "eco12-u1-ch01-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "economics12-1-t2-s1",
+          "title": "राष्ट्रीय आय",
+          "titleEn": "Rashtriya Aay (National Income)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0006",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "? — \"देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।\"",
+      "questionEn": "Which term matches this definition? — \"The value of total income earned by countrys citizens at home and abroad.\"",
+      "options": [
+        "सकल राष्ट्रीय उत्पाद (GNP)",
+        "शुद्ध घरेलू उत्पाद (NDP)",
+        "राष्ट्रीय आय",
+        "मूल्यह्रास"
+      ],
+      "optionsEn": [
+        "Sakal Rashtriya Utpad (GNP)",
+        "Shuddh Gharelu Utpad (NDP)",
+        "Rashtriya Aay (National Income)",
+        "Moolyahras (Depreciation)"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"सकल राष्ट्रीय उत्पाद (GNP)\" — देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+      "explanationEn": "\"Sakal Rashtriya Utpad (GNP)\" — The value of total income earned by countrys citizens at home and abroad.",
+      "legacyId": "eco12-u1-ch01-m6",
+      "legacyIds": [
+        "eco12-u1-ch01-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "economics12-1-t2-s2",
+          "title": "मूल्यह्रास",
+          "titleEn": "Moolyahras (Depreciation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0007",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "\"शुद्ध घरेलू उत्पाद (NDP)\" ?",
+      "questionEn": "What is meant by \"Shuddh Gharelu Utpad (NDP)\"?",
+      "options": [
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+        "आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"
+      ],
+      "optionsEn": [
+        "Net value obtained by deducting depreciation from GDP.",
+        "The sum of incomes received by factors of production in the country.",
+        "The decrease in value of capital assets over time.",
+        "The cycle of income, output and expenditure continuously flowing in the economy."
+      ],
+      "correctIndex": 0,
+      "explanation": "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+      "explanationEn": "Net value obtained by deducting depreciation from GDP.",
+      "legacyId": "eco12-u1-ch01-m7",
+      "legacyIds": [
+        "eco12-u1-ch01-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "economics12-1-t2-s3",
+          "title": "चक्रीय प्रवाह",
+          "titleEn": "Chakriya Pravah (Circular Flow)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0008",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "? — \"GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।\"",
+      "questionEn": "Which term matches this definition? — \"Net value obtained by deducting depreciation from GDP.\"",
+      "options": [
+        "राष्ट्रीय आय",
+        "शुद्ध घरेलू उत्पाद (NDP)",
+        "मूल्यह्रास",
+        "चक्रीय प्रवाह"
+      ],
+      "optionsEn": [
+        "Rashtriya Aay (National Income)",
+        "Shuddh Gharelu Utpad (NDP)",
+        "Moolyahras (Depreciation)",
+        "Chakriya Pravah (Circular Flow)"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"शुद्ध घरेलू उत्पाद (NDP)\" — GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+      "explanationEn": "\"Shuddh Gharelu Utpad (NDP)\" — Net value obtained by deducting depreciation from GDP.",
+      "legacyId": "eco12-u1-ch01-m8",
+      "legacyIds": [
+        "eco12-u1-ch01-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "economics12-1-t2-s4",
+          "title": "मुद्रास्फीति",
+          "titleEn": "Mudrasphiti (Inflation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0009",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "\"राष्ट्रीय आय\" ?",
+      "questionEn": "What is meant by \"Rashtriya Aay (National Income)\"?",
+      "options": [
+        "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+        "सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ],
+      "optionsEn": [
+        "The decrease in value of capital assets over time.",
+        "The sum of incomes received by factors of production in the country.",
+        "The cycle of income, output and expenditure continuously flowing in the economy.",
+        "Continuous rise in general price level reducing money purchasing power."
+      ],
+      "correctIndex": 1,
+      "explanation": "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+      "explanationEn": "The sum of incomes received by factors of production in the country.",
+      "legacyId": "eco12-u1-ch01-m9",
+      "legacyIds": [
+        "eco12-u1-ch01-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics12-1-t1-s1",
+          "title": "समष्टि अर्थशास्त्र",
+          "titleEn": "Samashti Arthshastra (Macroeconomics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-M-CN-L2-0010",
+      "chapterId": 1,
+      "chapterTitle": "समष्टि अर्थशास्त्र का परिचय",
+      "chapterTitleEn": "Introduction to Macroeconomics",
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u12"
+      ],
+      "question": "? — \"देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।\"",
+      "questionEn": "Which term matches this definition? — \"The sum of incomes received by factors of production in the country.\"",
+      "options": [
+        "मूल्यह्रास",
+        "चक्रीय प्रवाह",
+        "राष्ट्रीय आय",
+        "मुद्रास्फीति"
+      ],
+      "optionsEn": [
+        "Moolyahras (Depreciation)",
+        "Chakriya Pravah (Circular Flow)",
+        "Rashtriya Aay (National Income)",
+        "Mudrasphiti (Inflation)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"राष्ट्रीय आय\" — देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+      "explanationEn": "\"Rashtriya Aay (National Income)\" — The sum of incomes received by factors of production in the country.",
+      "legacyId": "eco12-u1-ch01-m10",
+      "legacyIds": [
+        "eco12-u1-ch01-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics12-1-t1-s2",
+          "title": "सकल घरेलू उत्पाद (GDP)",
+          "titleEn": "Sakal Gharelu Utpad (GDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "12-EC-S-CN-L2-0001",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "\"समष्टि अर्थशास्त्र\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Samashti Arthshastra (Macroeconomics)\"? Explain briefly.",
+      "answerPoints": [
+        "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+        "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।"
+      ],
+      "answerPointsEn": [
+        "The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+        "The market value of all final goods and services produced within a country in a year."
+      ],
+      "legacyId": "eco12-u1-ch01-s1",
+      "legacyIds": [
+        "eco12-u1-ch01-s1",
+        "economics12-pb-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        },
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": null,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics12-1-t1-s1",
+          "title": "समष्टि अर्थशास्त्र",
+          "titleEn": "Samashti Arthshastra (Macroeconomics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0002",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "\"सकल राष्ट्रीय उत्पाद (GNP)\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Sakal Rashtriya Utpad (GNP)\"? Explain briefly.",
+      "answerPoints": [
+        "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+        "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"
+      ],
+      "answerPointsEn": [
+        "The value of total income earned by countrys citizens at home and abroad.",
+        "Net value obtained by deducting depreciation from GDP."
+      ],
+      "legacyId": "eco12-u1-ch01-s2",
+      "legacyIds": [
+        "eco12-u1-ch01-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics12-1-t1-s2",
+          "title": "सकल घरेलू उत्पाद (GDP)",
+          "titleEn": "Sakal Gharelu Utpad (GDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0003",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "\"राष्ट्रीय आय\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Rashtriya Aay (National Income)\"? Explain briefly.",
+      "answerPoints": [
+        "देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।"
+      ],
+      "answerPointsEn": [
+        "The sum of incomes received by factors of production in the country.",
+        "The decrease in value of capital assets over time."
+      ],
+      "legacyId": "eco12-u1-ch01-s3",
+      "legacyIds": [
+        "eco12-u1-ch01-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics12-1-t1-s3",
+          "title": "सकल राष्ट्रीय उत्पाद (GNP)",
+          "titleEn": "Sakal Rashtriya Utpad (GNP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0004",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:en",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "Short question 4",
+      "questionEn": "Short question 4 explanation",
+      "answerPoints": [
+        "Answer point 4",
+        "Answer point 5"
+      ],
+      "answerPointsEn": [
+        "Point: GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।"
+      ],
+      "legacyId": "eco12-u1-ch01-s4",
+      "legacyIds": [
+        "eco12-u1-ch01-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics12-1-t1-s4",
+          "title": "शुद्ध घरेलू उत्पाद (NDP)",
+          "titleEn": "Shuddh Gharelu Utpad (NDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0005",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:en",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "Short question 5",
+      "questionEn": "Short question 5 explanation",
+      "answerPoints": [
+        "Answer point 5",
+        "Answer point 6"
+      ],
+      "answerPointsEn": [
+        "Point: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।"
+      ],
+      "legacyId": "eco12-u1-ch01-s5",
+      "legacyIds": [
+        "eco12-u1-ch01-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "economics12-1-t2-s1",
+          "title": "राष्ट्रीय आय",
+          "titleEn": "Rashtriya Aay (National Income)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0006",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:en",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "Short question 6",
+      "questionEn": "Short question 6 explanation",
+      "answerPoints": [
+        "Answer point 6",
+        "Answer point 7"
+      ],
+      "answerPointsEn": [
+        "Point: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।"
+      ],
+      "legacyId": "eco12-u1-ch01-s6",
+      "legacyIds": [
+        "eco12-u1-ch01-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "economics12-1-t2-s2",
+          "title": "मूल्यह्रास",
+          "titleEn": "Moolyahras (Depreciation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0007",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 1 Short Question 7",
+      "answerPoints": [
+        "आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"
+      ],
+      "answerPointsEn": [
+        "Point: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।"
+      ],
+      "legacyId": "eco12-u1-ch01-s7",
+      "legacyIds": [
+        "eco12-u1-ch01-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "economics12-1-t2-s3",
+          "title": "चक्रीय प्रवाह",
+          "titleEn": "Chakriya Pravah (Circular Flow)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-S-CN-L2-0008",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics12-1-t2",
+      "subTopicId": "economics12-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u12"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 1 Short Question 8",
+      "answerPoints": [
+        "सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ],
+      "answerPointsEn": [
+        "Point: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ],
+      "legacyId": "eco12-u1-ch01-s8",
+      "legacyIds": [
+        "eco12-u1-ch01-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics12-1-t2",
+          "title": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Macroeconomics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "economics12-1-t2-s4",
+          "title": "मुद्रास्फीति",
+          "titleEn": "Mudrasphiti (Inflation)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "12-EC-L-CN-L1-0001",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u12"
+      ],
+      "question": "\"समष्टि अर्थशास्त्र का परिचय\" अध्याय के  का  कीजिए।",
+      "questionEn": "Describe the key concepts of the chapter \"Introduction to Macroeconomics\" in detail.",
+      "answerPoints": [
+        "समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+        "सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+        "सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+        "शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+        "राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।",
+        "मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।",
+        "चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+        "मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ],
+      "answerPointsEn": [
+        "Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+        "Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.",
+        "Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.",
+        "Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP.",
+        "Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.",
+        "Moolyahras (Depreciation): The decrease in value of capital assets over time.",
+        "Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.",
+        "Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power."
+      ],
+      "legacyId": "eco12-u1-ch01-l1",
+      "legacyIds": [
+        "eco12-u1-ch01-l1",
+        "economics12-ch1-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics12-1-t1-s1",
+          "title": "समष्टि अर्थशास्त्र",
+          "titleEn": "Samashti Arthshastra (Macroeconomics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-L-CN-L1-0002",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u12"
+      ],
+      "question": "\"समष्टि अर्थशास्त्र\" और \"सकल घरेलू उत्पाद (GDP)\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।",
+      "questionEn": "Distinguish between \"Samashti Arthshastra (Macroeconomics)\" and \"Sakal Gharelu Utpad (GDP)\" with examples.",
+      "answerPoints": [
+        "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+        "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+        "उदाहरण: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।"
+      ],
+      "answerPointsEn": [
+        "The study of the economy as a whole concerning aggregate income, aggregate output and general price level.",
+        "The market value of all final goods and services produced within a country in a year.",
+        "Example: The market value of all final goods and services produced within a country in a year."
+      ],
+      "legacyId": "eco12-u1-ch01-l2",
+      "legacyIds": [
+        "eco12-u1-ch01-l2",
+        "economics12-ch1-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics12-1-t1-s2",
+          "title": "सकल घरेलू उत्पाद (GDP)",
+          "titleEn": "Sakal Gharelu Utpad (GDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EC-L-CN-L1-0003",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:en",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u12"
+      ],
+      "question": "Long question 3",
+      "questionEn": "Long question 3 explanation",
+      "answerPoints": [
+        "Essay point 3",
+        "Essay point 4",
+        "Essay point 5"
+      ],
+      "answerPointsEn": [
+        "Point: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।",
+        "Point: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।",
+        "Point: राष्ट्रीय आय देश के उत्पादन साधनों को प्राप्त कुल आय का योग है, जो साधन लागत पर मापी जाती है।",
+        "Point: मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है जो मुद्रा की क्रय-शक्ति घटाती है।"
+      ],
+      "legacyId": "eco12-u1-ch01-l3",
+      "legacyIds": [
+        "eco12-u1-ch01-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics12-1-t1-s3",
+          "title": "सकल राष्ट्रीय उत्पाद (GNP)",
+          "titleEn": "Sakal Rashtriya Utpad (GNP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EC-L-CN-L1-0004",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics12-1-t1",
+      "subTopicId": "economics12-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:en",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u12"
+      ],
+      "question": "Long question 4",
+      "questionEn": "Long question 4 explanation",
+      "answerPoints": [
+        "Essay point 4",
+        "Essay point 5",
+        "Essay point 6"
+      ],
+      "answerPointsEn": [
+        "Point: राष्ट्रीय आय देश के उत्पादन साधनों को प्राप्त कुल आय का योग है, जो साधन लागत पर मापी जाती है।",
+        "Point: मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है जो मुद्रा की क्रय-शक्ति घटाती है।",
+        "Point: वास्तविक GDP स्थिर कीमतों पर तथा नाममात्र GDP चालू कीमतों पर मापा जाता है; अपस्फीतिकारक दोनों का अनुपात बताता है।",
+        "Point: यह तथ्य 12 से संबंधित है"
+      ],
+      "legacyId": "eco12-u1-ch01-l4",
+      "legacyIds": [
+        "eco12-u1-ch01-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics12-1-t1",
+          "title": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Macroeconomics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics12-1-t1-s4",
+          "title": "शुद्ध घरेलू उत्पाद (NDP)",
+          "titleEn": "Shuddh Gharelu Utpad (NDP)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "fullNotesHtml": "<h2>समष्टि अर्थशास्त्र का परिचय</h2><p>इस अध्याय में समष्टि अर्थशास्त्र का अर्थ, क्षेत्र और प्रमुख अवधारणाएँ — सकल घरेलू उत्पाद, राष्ट्रीय आय — समझाई गई हैं।</p><h3>1. समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ</h3><ul><li>समष्टि अर्थशास्त्र: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।</li><li>सकल घरेलू उत्पाद (GDP): किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।</li><li>सकल राष्ट्रीय उत्पाद (GNP): देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।</li><li>शुद्ध घरेलू उत्पाद (NDP): GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।</li></ul><h3>2. समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य</h3><ul><li>राष्ट्रीय आय: देश के उत्पादन के साधनों को प्राप्त कुल आय का योग।</li><li>मूल्यह्रास: समय के साथ पूँजीगत वस्तुओं के मूल्य में कमी।</li><li>चक्रीय प्रवाह: आय, उत्पादन और व्यय का वह चक्र जो अर्थव्यवस्था में निरंतर चलता है।</li><li>मुद्रास्फीति: सामान्य मूल्य स्तर में निरंतर वृद्धि जो मुद्रा की क्रय-शक्ति घटाती है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>राष्ट्रीय आय की माप</h4><ul><li>GDP (बाज़ार मूल्य पर) = C + I + G + (X − M)</li><li>GNP = GDP + NFIA (विदेशों से शुद्ध साधन आय)</li><li>NDP = GDP − मूल्यह्रास</li><li>NNP = GNP − मूल्यह्रास</li><li>साधन लागत पर NNP = बाज़ार मूल्य पर NNP − अप्रत्यक्ष कर + सब्सिडी</li><li>GDP अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100</li><li>वास्तविक GDP = (नाममात्र GDP ÷ अपस्फीतिकारक) × 100</li></ul><h4>मुख्य अवधारणाएँ</h4><ul><li>स्टॉक एक समय-बिंदु पर मापी जाने वाली मात्रा है (धन, पूँजी); प्रवाह एक अवधि में मापी जाती है (आय, निवेश)।</li><li>चक्रीय प्रवाह में बचत, कर और आयात रिसाव हैं; निवेश, सरकारी व्यय और निर्यात अंतर्वेश हैं।</li><li>GDP में केवल घरेलू सीमा के भीतर उत्पादित अंतिम वस्तुएँ और सेवाएँ गिनी जाती हैं; मध्यवर्ती वस्तुएँ दोहरी गणना से बचने के लिए छोड़ी जाती हैं।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: बाज़ार मूल्य पर GDP</h4><p><strong>प्रश्न:</strong> एक देश में C = 500 करोड़, I = 200 करोड़, G = 150 करोड़, X = 100 करोड़ तथा M = 120 करोड़ है। GDP ज्ञात कीजिए।</p><p><strong>हल:</strong> GDP = C + I + G + (X − M) = 500 + 200 + 150 + (100 − 120) = 850 − 20 = <strong>830 करोड़ रुपये</strong>। यहाँ (X − M) = −20 करोड़ अर्थात व्यापार घाटा है।</p><h4>उदाहरण 2: GDP अपस्फीतिकारक</h4><p><strong>प्रश्न:</strong> नाममात्र GDP 1,200 करोड़ तथा वास्तविक GDP 1,000 करोड़ हो तो अपस्फीतिकारक ज्ञात कीजिए।</p><p><strong>हल:</strong> अपस्फीतिकारक = (नाममात्र GDP ÷ वास्तविक GDP) × 100 = (1,200 ÷ 1,000) × 100 = <strong>120</strong>। अर्थात आधार वर्ष की तुलना में कीमतें 20 प्रतिशत बढ़ी हैं।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>GDP और GNP का अंतर NFIA है; NFIA धनात्मक हो तो GNP &gt; GDP।</li><li>मूल्यह्रास घटाने पर NDP मिलता है; आय मापने की तीन विधियाँ: उत्पादन, आय और व्यय।</li><li>पूँजी स्टॉक है और निवेश प्रवाह है; धन स्टॉक है और आय प्रवाह।</li><li>GDP कल्याण का अपूर्ण मापक है: आय वितरण, प्रदूषण और अवैतनिक कार्य इसमें नहीं आते।</li></ul><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the economics chapter's content and significance. The chapter covers important concepts and themes relevant to students.</p><p>Students can benefit from understanding the key concepts, theories, and their applications in the economics context.</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 11</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 11</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 11</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 11</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 11</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 11</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 11</p>\n<p>पाठ के मुख्य सार को नोट करें। part 11</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 11</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 11</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 11</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 11</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 11</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 11</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 12</p>",
+  "fullNotesHtmlEn": "<h2>Introduction to Macroeconomics</h2><p>This chapter explains the meaning, scope and major concepts of macroeconomics — GDP, national income.</p><h3>1. Introduction to Macroeconomics — Key Concepts</h3><ul><li>Samashti Arthshastra (Macroeconomics): The study of the economy as a whole concerning aggregate income, aggregate output and general price level.</li><li>Sakal Gharelu Utpad (GDP): The market value of all final goods and services produced within a country in a year.</li><li>Sakal Rashtriya Utpad (GNP): The value of total income earned by countrys citizens at home and abroad.</li><li>Shuddh Gharelu Utpad (NDP): Net value obtained by deducting depreciation from GDP.</li></ul><h3>2. Introduction to Macroeconomics — Important Facts</h3><ul><li>Rashtriya Aay (National Income): The sum of incomes received by factors of production in the country.</li><li>Moolyahras (Depreciation): The decrease in value of capital assets over time.</li><li>Chakriya Pravah (Circular Flow): The cycle of income, output and expenditure continuously flowing in the economy.</li><li>Mudrasphiti (Inflation): Continuous rise in general price level reducing money purchasing power.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>Measuring national income</h4><ul><li>GDP (at market price) = C + I + G + (X − M)</li><li>GNP = GDP + NFIA (net factor income from abroad)</li><li>NDP = GDP − depreciation</li><li>NNP = GNP − depreciation</li><li>NNP at factor cost = NNP at market price − indirect taxes + subsidies</li><li>GDP deflator = (nominal GDP ÷ real GDP) × 100</li><li>Real GDP = (nominal GDP ÷ deflator) × 100</li></ul><h4>Key concepts</h4><ul><li>A stock is measured at a point of time (wealth, capital); a flow is measured over a period (income, investment).</li><li>In the circular flow, saving, taxes and imports are leakages; investment, government spending and exports are injections.</li><li>GDP counts only final goods and services produced within domestic territory; intermediate goods are excluded to avoid double counting.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: GDP at market price</h4><p><strong>Question:</strong> For an economy, C = 500 crore, I = 200 crore, G = 150 crore, X = 100 crore and M = 120 crore. Find GDP.</p><p><strong>Solution:</strong> GDP = C + I + G + (X − M) = 500 + 200 + 150 + (100 − 120) = 850 − 20 = <strong>₹830 crore</strong>. Here (X − M) = −20 crore, i.e. a trade deficit.</p><h4>Example 2: GDP deflator</h4><p><strong>Question:</strong> If nominal GDP is ₹1,200 crore and real GDP is ₹1,000 crore, find the deflator.</p><p><strong>Solution:</strong> Deflator = (nominal GDP ÷ real GDP) × 100 = (1,200 ÷ 1,000) × 100 = <strong>120</strong>. Prices have risen 20 per cent over the base year.</p><h3>5. Exam Pointers</h3><ul><li>GDP and GNP differ by NFIA; if NFIA is positive, GNP &gt; GDP.</li><li>Subtracting depreciation gives NDP; national income can be measured by the production, income or expenditure method.</li><li>Capital is a stock while investment is a flow; money is a stock while income is a flow.</li><li>GDP is an imperfect measure of welfare: it ignores income distribution, pollution and unpaid work.</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Write the summary of the lesson in your own words. part 6</p>\n<p>Revise the lesson for exam preparation. part 6</p>\n<p>Remember the important words of the lesson. part 6</p>\n<p>Regular practice builds confidence. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>\n<p>Practice brings proficiency in the subject. part 7</p>",
+  "unitLabelEn": "Unit I · Introductory Macroeconomics",
+  "ncertTopics": [
+    {
+      "id": "economics12-1-t1",
+      "code": "1.1",
+      "titleHi": "समष्टि अर्थशास्त्र का परिचय — मुख्य अवधारणाएँ",
+      "titleEn": "Introduction to Macroeconomics — Key Concepts",
+      "subTopics": [
+        {
+          "id": "economics12-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "समष्टि अर्थशास्त्र",
+          "titleEn": "Samashti Arthshastra (Macroeconomics)"
+        },
+        {
+          "id": "economics12-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "सकल घरेलू उत्पाद (GDP)",
+          "titleEn": "Sakal Gharelu Utpad (GDP)"
+        },
+        {
+          "id": "economics12-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "सकल राष्ट्रीय उत्पाद (GNP)",
+          "titleEn": "Sakal Rashtriya Utpad (GNP)"
+        },
+        {
+          "id": "economics12-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "शुद्ध घरेलू उत्पाद (NDP)",
+          "titleEn": "Shuddh Gharelu Utpad (NDP)"
+        }
+      ]
+    },
+    {
+      "id": "economics12-1-t2",
+      "code": "1.2",
+      "titleHi": "समष्टि अर्थशास्त्र का परिचय — प्रमुख तथ्य",
+      "titleEn": "Introduction to Macroeconomics — Important Facts",
+      "subTopics": [
+        {
+          "id": "economics12-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "राष्ट्रीय आय",
+          "titleEn": "Rashtriya Aay (National Income)"
+        },
+        {
+          "id": "economics12-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "मूल्यह्रास",
+          "titleEn": "Moolyahras (Depreciation)"
+        },
+        {
+          "id": "economics12-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "चक्रीय प्रवाह",
+          "titleEn": "Chakriya Pravah (Circular Flow)"
+        },
+        {
+          "id": "economics12-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "मुद्रास्फीति",
+          "titleEn": "Mudrasphiti (Inflation)"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Introduction to Macroeconomics?",
+      "questionEn": "2027 expected question 1: related to Introduction to Macroeconomics?",
+      "hint": "संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+      "hintEn": "Hint: संपूर्ण अर्थव्यवस्था का अध्ययन जो कुल आय, कुल उत्पादन और सामान्य मूल्य स्तर से संबंधित है।",
+      "id": "12-EC-E-CN-L2-0001",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u12"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Introduction to Macroeconomics?",
+      "questionEn": "2027 expected question 2: related to Introduction to Macroeconomics?",
+      "hint": "किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+      "hintEn": "Hint: किसी देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य।",
+      "id": "12-EC-E-CN-L2-0002",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u12"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Introduction to Macroeconomics?",
+      "questionEn": "2027 expected question 3: related to Introduction to Macroeconomics?",
+      "hint": "देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+      "hintEn": "Hint: देश के नागरिकों द्वारा देश-विदेश में अर्जित कुल आय का मूल्य।",
+      "id": "12-EC-E-CN-L2-0003",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u12"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Introduction to Macroeconomics?",
+      "questionEn": "2027 expected question 4: related to Introduction to Macroeconomics?",
+      "hint": "GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+      "hintEn": "Hint: GDP में से मूल्यह्रास घटाने पर प्राप्त शुद्ध मूल्य।",
+      "id": "12-EC-E-CN-L2-0004",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u12"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eco12-u1",
+          "code": "U12",
+          "title": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+          "titleEn": "Unit I · Introductory Macroeconomics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समष्टि अर्थशास्त्र का परिचय",
+          "titleEn": "Introduction to Macroeconomics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

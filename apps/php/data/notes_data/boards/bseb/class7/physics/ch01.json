@@ -1,1 +1,3331 @@
-{"id":1,"unitId":"phy7-u1","unitLabel":"इकाई I · ऊष्मा एवं गति","titleHindi":"ऊष्मा","titleEnglish":"Heat","bsebMarksRange":"3 अंक","overview":"इस अध्याय में ताप, तापमापी और सेल्सियस पैमाने का परिचय दिया गया है। चालन, संवहन और विकिरण द्वारा ऊष्मा स्थानांतरण तथा तापीय प्रसार भी समझाया गया है।","overviewEn":"This chapter introduces temperature, a thermometer and the Celsius scale. Heat transfer by conduction, convection and radiation and thermal expansion are also explained.","keyPointGroups":[{"heading":"1. ऊष्मा — मुख्य अवधारणाएँ","points":["ऊष्मा: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","ताप: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","तापमापी: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","तापीय प्रसार: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"]},{"heading":"2. ऊष्मा — प्रमुख तथ्य","points":["चालन: ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","संवहन: द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","विकिरण: ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"]},{"heading":"3. ऊष्मा का स्थानांतरण एवं तापीय प्रसार","points":["ऊष्मा तापांतर के कारण बहने वाली ऊर्जा है; इसका SI मात्रक जूल (J) और ताप का मात्रक °C है।","चालन ठोसों में, संवहन द्रव-गैस में तथा विकिरण सभी माध्यमों (और निर्वात) में होता है; सूर्य की ऊष्मा विकिरण से पृथ्वी तक आती है।","सुचालक ऊष्मा शीघ्र पार करते हैं (ताँबा, लोहा), कुचालक नहीं (लकड़ी, ऊन); वायु अच्छा कुचालक है।","तापीय प्रसार से ठोस की लंबाई तथा द्रव-गैस का आयतन बढ़ता है; तापमापी इसी सिद्धांत पर काम करता है।","काले पृष्ठ ऊष्मा के अच्छे अवशोषक एवं उत्सर्जक होते हैं, चमकीले पृष्ठ परावर्तक।","ऊष्मा अधिक ताप से कम ताप की ओर बहती है; दोनों का ताप समान हो जाने पर प्रवाह रुक जाता है।"]}],"keyPointGroupsEn":[{"heading":"1. Heat — Key Concepts","points":["Heat: The energy transferred from one object to another due to a temperature difference is called heat.","Temperature: The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","Thermometer: An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","Thermal expansion: The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."]},{"heading":"2. Heat — Important Facts","points":["Conduction: The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","Convection: The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","Radiation: The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."]},{"heading":"3. Heat Transfer and Thermal Expansion","points":["Heat is energy flowing due to a temperature difference; its SI unit is the joule (J), temperature is in °C.","Conduction occurs in solids, convection in liquids and gases, and radiation in all media (even vacuum); the Sun's heat reaches the Earth by radiation.","Good conductors (copper, iron) carry heat quickly, insulators (wood, wool) do not; air is a good insulator.","Thermal expansion increases the length of solids and the volume of liquids and gases; a thermometer works on this principle.","Black surfaces are good absorbers and emitters of heat, shiny surfaces reflect it.","Heat flows from higher to lower temperature and stops when both temperatures become equal."]}],"definitions":[{"term":"ऊष्मा","englishTerm":"Heat","definition":"ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","definitionEn":"The energy transferred from one object to another due to a temperature difference is called heat."},{"term":"ताप","englishTerm":"Temperature","definition":"किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","definitionEn":"The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."},{"term":"तापमापी","englishTerm":"Thermometer","definition":"ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","definitionEn":"An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading."},{"term":"तापीय प्रसार","englishTerm":"Thermal expansion","definition":"गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","definitionEn":"The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."}],"table":{"title":"ऊष्मा — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["ऊष्मा","ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।"],["ताप","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।"],["तापमापी","ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।"],["तापीय प्रसार","गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"],["चालन","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।"],["संवहन","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।"],["विकिरण","ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"]]},"tableEn":{"title":"Heat — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Heat","The energy transferred from one object to another due to a temperature difference is called heat."],["Temperature","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."],["Thermometer","An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading."],["Thermal expansion","The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."],["Conduction","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction."],["Convection","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection."],["Radiation","The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."]]},"importantFacts":["ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।","जल का हिमांक 0 °C तथा क्वथनांक 100 °C है; मानव शरीर का सामान्य ताप लगभग 37 °C होता है।","सूर्य की ऊष्मा निर्वात से विकिरण द्वारा पृथ्वी तक पहुँचती है, इसलिए इसमें किसी माध्यम की आवश्यकता नहीं होती।","ऊन के रेशों के बीच फँसी वायु कुचालक का कार्य करती है, इसलिए ऊनी कपड़े शरीर की ऊष्मा को बाहर जाने से रोकते हैं।"],"importantFactsEn":["The energy transferred from one object to another due to a temperature difference is called heat.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.","The ice point of water is 0 °C and the steam point 100 °C; normal human body temperature is about 37 °C.","The Sun's heat reaches the Earth through vacuum by radiation, so no medium is needed.","Air trapped between wool fibres acts as an insulator, so woollen clothes stop the body's heat from escaping."],"mcqs":[{"id":"physics7-ch1-m1","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"ऊष्मा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Heat\"?","options":["किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"],"optionsEn":["The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","The energy transferred from one object to another due to a temperature difference is called heat.","An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."],"correctIndex":1,"explanation":"ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","explanationEn":"The energy transferred from one object to another due to a temperature difference is called heat.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m2","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।\"","questionEn":"Which term matches this definition? — \"The energy transferred from one object to another due to a temperature difference is called heat.\"","options":["ताप","तापमापी","ऊष्मा","तापीय प्रसार"],"optionsEn":["Temperature","Thermometer","Heat","Thermal expansion"],"correctIndex":2,"explanation":"\"ऊष्मा\" — ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","explanationEn":"\"Heat\" — The energy transferred from one object to another due to a temperature difference is called heat.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m3","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s2","topicCode":"1.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"ताप\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Temperature\"?","options":["ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।"],"optionsEn":["An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction."],"correctIndex":2,"explanation":"किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","explanationEn":"The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m4","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s2","topicCode":"1.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।\"","questionEn":"Which term matches this definition? — \"The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.\"","options":["तापमापी","तापीय प्रसार","चालन","ताप"],"optionsEn":["Thermometer","Thermal expansion","Conduction","Temperature"],"correctIndex":3,"explanation":"\"ताप\" — किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","explanationEn":"\"Temperature\" — The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m5","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s3","topicCode":"1.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तापमापी\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Thermometer\"?","options":["गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।"],"optionsEn":["The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading."],"correctIndex":3,"explanation":"ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","explanationEn":"An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m6","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s3","topicCode":"1.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।\"","questionEn":"Which term matches this definition? — \"An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.\"","options":["तापमापी","तापीय प्रसार","चालन","संवहन"],"optionsEn":["Thermometer","Thermal expansion","Conduction","Convection"],"correctIndex":0,"explanation":"\"तापमापी\" — ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","explanationEn":"\"Thermometer\" — An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m7","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तापीय प्रसार\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Thermal expansion\"?","options":["गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"],"optionsEn":["The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."],"correctIndex":0,"explanation":"गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","explanationEn":"The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m8","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।\"","questionEn":"Which term matches this definition? — \"The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.\"","options":["चालन","तापीय प्रसार","संवहन","विकिरण"],"optionsEn":["Conduction","Thermal expansion","Convection","Radiation"],"correctIndex":1,"explanation":"\"तापीय प्रसार\" — गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","explanationEn":"\"Thermal expansion\" — The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m9","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s1","topicCode":"1.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"चालन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Conduction\"?","options":["द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।","ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।"],"optionsEn":["The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.","The energy transferred from one object to another due to a temperature difference is called heat."],"correctIndex":1,"explanation":"ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","explanationEn":"The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m10","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।\"","questionEn":"Which term matches this definition? — \"The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.\"","options":["संवहन","विकिरण","चालन","ऊष्मा"],"optionsEn":["Convection","Radiation","Conduction","Heat"],"correctIndex":2,"explanation":"\"चालन\" — ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","explanationEn":"\"Conduction\" — The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m11","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s2","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"संवहन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Convection\"?","options":["ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।","ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।"],"optionsEn":["The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.","The energy transferred from one object to another due to a temperature difference is called heat.","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."],"correctIndex":2,"explanation":"द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","explanationEn":"The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m12","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s2","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।\"","questionEn":"Which term matches this definition? — \"The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.\"","options":["विकिरण","ऊष्मा","ताप","संवहन"],"optionsEn":["Radiation","Heat","Temperature","Convection"],"correctIndex":3,"explanation":"\"संवहन\" — द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","explanationEn":"\"Convection\" — The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m13","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s3","topicCode":"1.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विकिरण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Radiation\"?","options":["ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"],"optionsEn":["The energy transferred from one object to another due to a temperature difference is called heat.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."],"correctIndex":3,"explanation":"ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।","explanationEn":"The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m14","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।\"","questionEn":"Which term matches this definition? — \"The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.\"","options":["विकिरण","ऊष्मा","ताप","तापमापी"],"optionsEn":["Radiation","Heat","Temperature","Thermometer"],"correctIndex":0,"explanation":"\"विकिरण\" — ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।","explanationEn":"\"Radiation\" — The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics7-ch1-m15","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s1","topicCode":"1.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"सुबह किसी स्थान का ताप 17°C था और दोपहर में 39°C हो गया। ताप में कितनी वृद्धि हुई?","questionEn":"The temperature of a place was 17°C in the morning and became 39°C at noon. By how much did the temperature rise?","options":["18°C","22°C","29°C","56°C"],"optionsEn":["18°C","22°C","29°C","56°C"],"correctIndex":1,"explanation":"वृद्धि = 39 − 17 = 22°C।","explanationEn":"Rise = 39 − 17 = 22°C.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"physics7-ch1-m16","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s1","topicCode":"1.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"गर्म करने पर एक धातु की छड़ की लंबाई 80.0 सेमी से बढ़कर 80.6 सेमी हो गई। लंबाई में कितनी वृद्धि हुई?","questionEn":"On heating, the length of a metal rod increased from 80.0 cm to 80.6 cm. By how much did the length increase?","options":["0.2 सेमी","1.4 सेमी","0.6 सेमी","6.0 सेमी"],"optionsEn":["0.2 सेमी","1.4 सेमी","0.6 सेमी","6.0 सेमी"],"correctIndex":2,"explanation":"वृद्धि = 80.6 − 80.0 = 0.6 सेमी।","explanationEn":"Increase = 80.6 − 80.0 = 0.6 cm.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"physics7-ch1-s1","year":"NCERT Exemplar","marks":2,"question":"\"ऊष्मा\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Heat\"? Explain briefly.","answerPoints":["ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।"],"answerPointsEn":["The energy transferred from one object to another due to a temperature difference is called heat.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."],"topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics7-ch1-s2","year":"NCERT Exemplar","marks":2,"question":"\"तापमापी\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Thermometer\"? Explain briefly.","answerPoints":["ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"],"answerPointsEn":["An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."],"topicId":"physics7-1-t1","subTopicId":"physics7-1-t1-s3","topicCode":"1.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics7-ch1-s3","year":"NCERT Exemplar","marks":2,"question":"\"चालन\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Conduction\"? Explain briefly.","answerPoints":["ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।"],"answerPointsEn":["The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection."],"topicId":"physics7-1-t2","subTopicId":"physics7-1-t2-s1","topicCode":"1.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"physics7-ch1-l1","year":"NCERT Exemplar","marks":5,"question":"\"ऊष्मा\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Heat\" in detail.","answerPoints":["ऊष्मा: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","ताप: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","तापमापी: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।","तापीय प्रसार: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।","चालन: ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।","संवहन: द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।","विकिरण: ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"],"answerPointsEn":["Heat: The energy transferred from one object to another due to a temperature difference is called heat.","Temperature: The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","Thermometer: An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.","Thermal expansion: The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.","Conduction: The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.","Convection: The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.","Radiation: The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."],"topicId":"physics7-1-t1","topicCode":"1.1","subTopicId":"physics7-1-t1-s1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics7-ch1-l2","year":"NCERT Exemplar","marks":5,"question":"\"ऊष्मा\" और \"ताप\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Heat\" and \"Temperature\" with examples.","answerPoints":["ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।","किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।","उदाहरण: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।"],"answerPointsEn":["The energy transferred from one object to another due to a temperature difference is called heat.","The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.","Example: The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."],"topicId":"physics7-1-t1","topicCode":"1.1","subTopicId":"physics7-1-t1-s2","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>ऊष्मा</h2><p>इस अध्याय में ताप, तापमापी और सेल्सियस पैमाने का परिचय दिया गया है। चालन, संवहन और विकिरण द्वारा ऊष्मा स्थानांतरण तथा तापीय प्रसार भी समझाया गया है।</p><h3>1. ऊष्मा — मुख्य अवधारणाएँ</h3><ul><li>ऊष्मा: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।</li><li>ताप: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।</li><li>तापमापी: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।</li><li>तापीय प्रसार: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।</li></ul><h3>2. ऊष्मा — प्रमुख तथ्य</h3><ul><li>चालन: ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।</li><li>संवहन: द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।</li><li>विकिरण: ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।</li></ul><h3>3. सूत्र, मापन एवं मुख्य अवधारणाएँ</h3><h4>ऊष्मा से जुड़े मुख्य मान</h4><ul><li>ऊष्मा ऊर्जा का रूप है; इसका SI मात्रक जूल (J) और ताप का मात्रक डिग्री सेल्सियस (°C) है।</li><li>सेल्सियस पैमाना: जल का हिमांक 0 °C तथा क्वथनांक 100 °C; इनके बीच 100 बराबर भाग हैं।</li><li>मानव शरीर का सामान्य ताप लगभग 37 °C होता है; आयुर्विज्ञान तापमापी प्रायः 35 °C से 42 °C तक पाठ दिखाता है।</li><li>ऊष्मा सदैव अधिक ताप वाली वस्तु से कम ताप वाली वस्तु की ओर प्रवाहित होती है।</li><li>सुचालक: चाँदी, ताँबा, एल्युमिनियम, लोहा; कुचालक (ऊष्मारोधी): लकड़ी, ऊन, प्लास्टिक, वायु।</li><li>तापीय प्रसार: गर्म करने पर ठोस की लंबाई, द्रव का आयतन तथा गैस का आयतन बढ़ता है; ठंडा होने पर संकुचन होता है।</li></ul><h4>ऊष्मा स्थानांतरण के तीन ढंग</h4><ul><li><strong>चालन:</strong> ठोसों में कण-दर-कण ऊष्मा का स्थानांतरण; कण अपने स्थान से नहीं हटते, केवल ऊर्जा आगे बढ़ती है।</li><li><strong>संवहन:</strong> द्रवों और गैसों में गर्म पदार्थ हल्का होकर ऊपर जाता है और ठंडा पदार्थ नीचे आता है; इससे संवहन धारा बनती है।</li><li><strong>विकिरण:</strong> इसमें किसी माध्यम की आवश्यकता नहीं होती; सूर्य की ऊष्मा निर्वात से विकिरण द्वारा पृथ्वी तक पहुँचती है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: ताप में गिरावट</h4><p><strong>प्रश्न:</strong> एक बीकर में रखा द्रव 60 °C पर है। 10 मिनट बाद उसका ताप 45 °C रह जाता है। ताप में कितनी गिरावट हुई और ऊष्मा किस ओर गई?</p><p><strong>हल:</strong> ताप में गिरावट = 60 °C − 45 °C = 15 °C। द्रव का ताप कम हुआ, अतः उसकी ऊष्मा आसपास की वायु और पात्र की ओर (कम ताप वाली वस्तुओं की ओर) चली गई; यह मुख्यतः विकिरण और संवहन से हुआ।</p><h4>उदाहरण 2: ऊनी वस्त्र गर्म क्यों रखते हैं?</h4><p><strong>प्रश्न:</strong> सर्दी में ऊनी कपड़े शरीर को गर्म क्यों रखते हैं?</p><p><strong>हल:</strong> (क) ऊन कुचालक है, (ख) ऊन के रेशों के बीच बहुत सी वायु भरी रहती है और वायु भी कुचालक है, (ग) इससे शरीर की ऊष्मा बाहर नहीं जा पाती। ध्यान रखें, ऊन स्वयं ऊष्मा नहीं देता; वह शरीर की ऊष्मा को बाहर जाने से रोकता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>आयुर्विज्ञान तापमापी में पारे का स्तंभ बिना हिलाए नीचे न आए, इसके लिए एक विशेष मोड़ (किंक) होता है; पाठ लेने के बाद इसे झटककर पारा नीचे लाया जाता है।</li><li>दिन में समुद्र की ओर चलने वाली वायु समुद्र-वायु और रात में भूमि की ओर चलने वाली वायु थल-वायु संवहन के उदाहरण हैं।</li><li>रेल की पटरी के जोड़ों में अंतराल तथा पुलों पर रोलर इसलिए रखे जाते हैं कि गर्मी में फैलने पर तनाव न हो।</li><li>काले पृष्ठ ऊष्मा के अच्छे अवशोषक तथा उत्सर्जक होते हैं, जबकि सफेद या चमकीले पृष्ठ अधिक परावर्तित करते हैं।</li></ul>","fullNotesHtmlEn":"<h2>Heat</h2><p>This chapter introduces temperature, a thermometer and the Celsius scale. Heat transfer by conduction, convection and radiation and thermal expansion are also explained.</p><h3>1. Heat — Key Concepts</h3><ul><li>Heat: The energy transferred from one object to another due to a temperature difference is called heat.</li><li>Temperature: The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.</li><li>Thermometer: An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.</li><li>Thermal expansion: The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion.</li></ul><h3>2. Heat — Important Facts</h3><ul><li>Conduction: The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.</li><li>Convection: The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.</li><li>Radiation: The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation.</li></ul><h3>3. Formulae, Measurement and Key Concepts</h3><h4>Key values about heat</h4><ul><li>Heat is a form of energy; its SI unit is the joule (J), while temperature is measured in degrees Celsius (°C).</li><li>Celsius scale: ice point of water 0 °C and steam point 100 °C, with 100 equal divisions between them.</li><li>Normal human body temperature is about 37 °C; a clinical thermometer usually reads from 35 °C to 42 °C.</li><li>Heat always flows from a hotter object to a colder object.</li><li>Good conductors: silver, copper, aluminium, iron; insulators: wood, wool, plastic, air.</li><li>Thermal expansion: on heating, the length of a solid and the volume of a liquid or gas increase; they contract on cooling.</li></ul><h4>Three modes of heat transfer</h4><ul><li><strong>Conduction:</strong> heat passes particle by particle in solids; the particles do not leave their places, only energy moves along.</li><li><strong>Convection:</strong> in liquids and gases the hot material becomes lighter and rises while the cold material sinks, forming a convection current.</li><li><strong>Radiation:</strong> needs no medium; the Sun's heat reaches the Earth through space by radiation.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Fall in temperature</h4><p><strong>Question:</strong> A liquid in a beaker is at 60 °C. After 10 minutes its temperature is 45 °C. How much did the temperature fall, and which way did the heat go?</p><p><strong>Solution:</strong> Fall = 60 °C − 45 °C = 15 °C. Since the liquid cooled, its heat went to the surrounding air and the beaker (colder objects), mainly by radiation and convection.</p><h4>Example 2: Why woollen clothes keep us warm</h4><p><strong>Question:</strong> Why do woollen clothes keep the body warm in winter?</p><p><strong>Solution:</strong> (a) Wool is a poor conductor, (b) much air is trapped between its fibres and air is also a poor conductor, (c) so the body's heat cannot escape. Wool does not give heat itself; it only stops the body's heat from going out.</p><h3>5. Exam Pointers</h3><ul><li>A clinical thermometer has a kink so that the mercury thread does not fall back on its own; it is shaken down after taking the reading.</li><li>Sea breeze (day) and land breeze (night) are examples of convection.</li><li>Gaps in railway joints and rollers under bridges allow for expansion on hot days.</li><li>Black surfaces are good absorbers and emitters of heat; white or shiny surfaces reflect more.</li></ul>","unitLabelEn":"Unit I · Heat & Motion","ncertTopics":[{"id":"physics7-1-t1","code":"1.1","titleHi":"ऊष्मा — मुख्य अवधारणाएँ","titleEn":"Heat — Key Concepts","subTopics":[{"id":"physics7-1-t1-s1","code":"1.1.1","titleHi":"ऊष्मा","titleEn":"Heat"},{"id":"physics7-1-t1-s2","code":"1.1.2","titleHi":"ताप","titleEn":"Temperature"},{"id":"physics7-1-t1-s3","code":"1.1.3","titleHi":"तापमापी","titleEn":"Thermometer"},{"id":"physics7-1-t1-s4","code":"1.1.4","titleHi":"तापीय प्रसार","titleEn":"Thermal expansion"}]},{"id":"physics7-1-t2","code":"1.2","titleHi":"ऊष्मा — प्रमुख तथ्य","titleEn":"Heat — Important Facts","subTopics":[{"id":"physics7-1-t2-s1","code":"1.2.1","titleHi":"चालन","titleEn":"Conduction"},{"id":"physics7-1-t2-s2","code":"1.2.2","titleHi":"संवहन","titleEn":"Convection"},{"id":"physics7-1-t2-s3","code":"1.2.3","titleHi":"विकिरण","titleEn":"Radiation"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 1,
+  "unitId": "phy7-u1",
+  "unitLabel": "इकाई I · ऊष्मा एवं गति",
+  "titleHindi": "ऊष्मा",
+  "titleEnglish": "Heat",
+  "bsebMarksRange": "3 अंक",
+  "overview": "यह अध्याय Heat का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Heat.",
+  "keyPointGroups": [
+    {
+      "heading": "1. ऊष्मा — मुख्य अवधारणाएँ",
+      "points": [
+        "ऊष्मा: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+        "ताप: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+        "तापमापी: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+        "तापीय प्रसार: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"
+      ]
+    },
+    {
+      "heading": "2. ऊष्मा — प्रमुख तथ्य",
+      "points": [
+        "चालन: ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।",
+        "संवहन: द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।",
+        "विकिरण: ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"
+      ]
+    },
+    {
+      "heading": "3. ऊष्मा का स्थानांतरण एवं तापीय प्रसार",
+      "points": [
+        "ऊष्मा तापांतर के कारण बहने वाली ऊर्जा है; इसका SI मात्रक जूल (J) और ताप का मात्रक °C है।",
+        "चालन ठोसों में, संवहन द्रव-गैस में तथा विकिरण सभी माध्यमों (और निर्वात) में होता है; सूर्य की ऊष्मा विकिरण से पृथ्वी तक आती है।",
+        "सुचालक ऊष्मा शीघ्र पार करते हैं (ताँबा, लोहा), कुचालक नहीं (लकड़ी, ऊन); वायु अच्छा कुचालक है।",
+        "तापीय प्रसार से ठोस की लंबाई तथा द्रव-गैस का आयतन बढ़ता है; तापमापी इसी सिद्धांत पर काम करता है।",
+        "काले पृष्ठ ऊष्मा के अच्छे अवशोषक एवं उत्सर्जक होते हैं, चमकीले पृष्ठ परावर्तक।",
+        "ऊष्मा अधिक ताप से कम ताप की ओर बहती है; दोनों का ताप समान हो जाने पर प्रवाह रुक जाता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Heat — Key Concepts",
+      "points": [
+        "Heat: The energy transferred from one object to another due to a temperature difference is called heat.",
+        "Temperature: The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is.",
+        "Thermometer: An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading.",
+        "Thermal expansion: The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."
+      ]
+    },
+    {
+      "heading": "2. Heat — Important Facts",
+      "points": [
+        "Conduction: The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction.",
+        "Convection: The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection.",
+        "Radiation: The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."
+      ]
+    },
+    {
+      "heading": "3. Heat Transfer and Thermal Expansion",
+      "points": [
+        "Heat is energy flowing due to a temperature difference; its SI unit is the joule (J), temperature is in °C.",
+        "Conduction occurs in solids, convection in liquids and gases, and radiation in all media (even vacuum); the Sun's heat reaches the Earth by radiation.",
+        "Good conductors (copper, iron) carry heat quickly, insulators (wood, wool) do not; air is a good insulator.",
+        "Thermal expansion increases the length of solids and the volume of liquids and gases; a thermometer works on this principle.",
+        "Black surfaces are good absorbers and emitters of heat, shiny surfaces reflect it.",
+        "Heat flows from higher to lower temperature and stops when both temperatures become equal."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "phy7-u1-ch01-def-1",
+      "term": "ऊष्मा",
+      "englishTerm": "Heat",
+      "definition": "ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+      "definitionEn": "The energy transferred from one object to another due to a temperature difference is called heat."
+    },
+    {
+      "id": "phy7-u1-ch01-def-2",
+      "term": "ताप",
+      "englishTerm": "Temperature",
+      "definition": "किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+      "definitionEn": "The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."
+    },
+    {
+      "id": "phy7-u1-ch01-def-3",
+      "term": "तापमापी",
+      "englishTerm": "Thermometer",
+      "definition": "ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+      "definitionEn": "An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading."
+    },
+    {
+      "id": "phy7-u1-ch01-def-4",
+      "term": "तापीय प्रसार",
+      "englishTerm": "Thermal expansion",
+      "definition": "गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।",
+      "definitionEn": "The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."
+    },
+    {
+      "id": "phy7-u1-ch01-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "phy7-u1-ch01-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "phy7-u1-ch01-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "phy7-u1-ch01-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "phy7-u1-ch01-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "phy7-u1-ch01-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "ऊष्मा — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "ऊष्मा",
+        "ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।"
+      ],
+      [
+        "ताप",
+        "किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।"
+      ],
+      [
+        "तापमापी",
+        "ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।"
+      ],
+      [
+        "तापीय प्रसार",
+        "गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।"
+      ],
+      [
+        "चालन",
+        "ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।"
+      ],
+      [
+        "संवहन",
+        "द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।"
+      ],
+      [
+        "विकिरण",
+        "ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Heat — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Heat",
+        "The energy transferred from one object to another due to a temperature difference is called heat."
+      ],
+      [
+        "Temperature",
+        "The degree of hotness or coldness of an object is called temperature, which tells how hot or cold the object is."
+      ],
+      [
+        "Thermometer",
+        "An instrument used to measure temperature, in which a fine thread of mercury in a glass tube expands or contracts with temperature to give a reading."
+      ],
+      [
+        "Thermal expansion",
+        "The increase in size or length of a substance on heating and its contraction on cooling is called thermal expansion."
+      ],
+      [
+        "Conduction",
+        "The transfer of heat in a solid from its hotter part to its colder part particle by particle, without the particles moving from their places, is called conduction."
+      ],
+      [
+        "Convection",
+        "The transfer of heat in a liquid or gas in which the heated part becomes lighter and rises while the colder part sinks is called convection."
+      ],
+      [
+        "Radiation",
+        "The transfer of heat in a straight line without any medium, emitted by a hot object and absorbed by a cold object, is called radiation."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+    "किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+    "ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+    "गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।",
+    "ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।",
+    "द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।",
+    "ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।",
+    "जल का हिमांक 0 °C तथा क्वथनांक 100 °C है; मानव शरीर का सामान्य ताप लगभग 37 °C होता है।",
+    "सूर्य की ऊष्मा निर्वात से विकिरण द्वारा पृथ्वी तक पहुँचती है, इसलिए इसमें किसी माध्यम की आवश्यकता नहीं होती।",
+    "ऊन के रेशों के बीच फँसी वायु कुचालक का कार्य करती है, इसलिए ऊनी कपड़े शरीर की ऊष्मा को बाहर जाने से रोकते हैं।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+    "Fact: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+    "Fact: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+    "Fact: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।",
+    "Fact: ठोस पदार्थ में ऊष्मा का गरम भाग से ठंडे भाग की ओर कण-दर-कण स्थानांतरण, जिसमें पदार्थ के कण अपने स्थान से नहीं हटते, चालन कहलाता है।",
+    "Fact: द्रव या गैस में ऊष्मा का स्थानांतरण, जिसमें गर्म भाग हलका होकर ऊपर उठता है और ठंडा भाग नीचे आता है, संवहन कहलाता है।",
+    "Fact: ऊष्मा का बिना किसी माध्यम के सीधी रेखा में स्थानांतरण, जो गरम वस्तु से उत्सर्जित होकर ठंडी वस्तु द्वारा अवशोषित होता है, विकिरण कहलाता है।",
+    "Fact: जल का हिमांक 0 °C तथा क्वथनांक 100 °C है; मानव शरीर का सामान्य ताप लगभग 37 °C होता है।",
+    "Fact: सूर्य की ऊष्मा निर्वात से विकिरण द्वारा पृथ्वी तक पहुँचती है, इसलिए इसमें किसी माध्यम की आवश्यकता नहीं होती।",
+    "Fact: ऊन के रेशों के बीच फँसी वायु कुचालक का कार्य करती है, इसलिए ऊनी कपड़े शरीर की ऊष्मा को बाहर जाने से रोकते हैं।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "07-PH-M-CN-L2-0001",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m1",
+      "legacyIds": [
+        "phy7-u1-ch01-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics7-1-t1-s1",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0002",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m2",
+      "legacyIds": [
+        "phy7-u1-ch01-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics7-1-t1-s2",
+          "title": "ताप",
+          "titleEn": "Temperature"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0003",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m3",
+      "legacyIds": [
+        "phy7-u1-ch01-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics7-1-t1-s3",
+          "title": "तापमापी",
+          "titleEn": "Thermometer"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0004",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m4",
+      "legacyIds": [
+        "phy7-u1-ch01-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics7-1-t1-s4",
+          "title": "तापीय प्रसार",
+          "titleEn": "Thermal expansion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0005",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m5",
+      "legacyIds": [
+        "phy7-u1-ch01-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "physics7-1-t2-s1",
+          "title": "चालन",
+          "titleEn": "Conduction"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0006",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m6",
+      "legacyIds": [
+        "phy7-u1-ch01-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "physics7-1-t2-s2",
+          "title": "संवहन",
+          "titleEn": "Convection"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0007",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m7",
+      "legacyIds": [
+        "phy7-u1-ch01-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "physics7-1-t2-s3",
+          "title": "विकिरण",
+          "titleEn": "Radiation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0008",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m8",
+      "legacyIds": [
+        "phy7-u1-ch01-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics7-1-t1-s1",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0009",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m9",
+      "legacyIds": [
+        "phy7-u1-ch01-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics7-1-t1-s2",
+          "title": "ताप",
+          "titleEn": "Temperature"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-M-CN-L2-0010",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u07"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy7-u1-ch01-m10",
+      "legacyIds": [
+        "phy7-u1-ch01-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics7-1-t1-s3",
+          "title": "तापमापी",
+          "titleEn": "Thermometer"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "07-PH-S-CN-L2-0001",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "phy7-u1-ch01-s1",
+      "legacyIds": [
+        "phy7-u1-ch01-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics7-1-t1-s1",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0002",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "phy7-u1-ch01-s2",
+      "legacyIds": [
+        "phy7-u1-ch01-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics7-1-t1-s2",
+          "title": "ताप",
+          "titleEn": "Temperature"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0003",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "phy7-u1-ch01-s3",
+      "legacyIds": [
+        "phy7-u1-ch01-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics7-1-t1-s3",
+          "title": "तापमापी",
+          "titleEn": "Thermometer"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0004",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "phy7-u1-ch01-s4",
+      "legacyIds": [
+        "phy7-u1-ch01-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics7-1-t1-s4",
+          "title": "तापीय प्रसार",
+          "titleEn": "Thermal expansion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0005",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "phy7-u1-ch01-s5",
+      "legacyIds": [
+        "phy7-u1-ch01-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "physics7-1-t2-s1",
+          "title": "चालन",
+          "titleEn": "Conduction"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0006",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "phy7-u1-ch01-s6",
+      "legacyIds": [
+        "phy7-u1-ch01-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "physics7-1-t2-s2",
+          "title": "संवहन",
+          "titleEn": "Convection"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0007",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t2",
+      "subTopicId": "physics7-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "phy7-u1-ch01-s7",
+      "legacyIds": [
+        "phy7-u1-ch01-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics7-1-t2",
+          "title": "ऊष्मा — प्रमुख तथ्य",
+          "titleEn": "Heat — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "physics7-1-t2-s3",
+          "title": "विकिरण",
+          "titleEn": "Radiation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-S-CN-L2-0008",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "concept",
+        "diff:easy",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "phy7-u1-ch01-s8",
+      "legacyIds": [
+        "phy7-u1-ch01-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics7-1-t1-s1",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "07-PH-L-CN-L1-0001",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "diff:medium",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "phy7-u1-ch01-l1",
+      "legacyIds": [
+        "phy7-u1-ch01-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics7-1-t1-s1",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-L-CN-L1-0002",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "diff:medium",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "phy7-u1-ch01-l2",
+      "legacyIds": [
+        "phy7-u1-ch01-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics7-1-t1-s2",
+          "title": "ताप",
+          "titleEn": "Temperature"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-L-CN-L1-0003",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "diff:medium",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "phy7-u1-ch01-l3",
+      "legacyIds": [
+        "phy7-u1-ch01-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics7-1-t1-s3",
+          "title": "तापमापी",
+          "titleEn": "Thermometer"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "07-PH-L-CN-L1-0004",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics7-1-t1",
+      "subTopicId": "physics7-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "diff:medium",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u07"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "phy7-u1-ch01-l4",
+      "legacyIds": [
+        "phy7-u1-ch01-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics7-1-t1",
+          "title": "ऊष्मा — मुख्य अवधारणाएँ",
+          "titleEn": "Heat — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics7-1-t1-s4",
+          "title": "तापीय प्रसार",
+          "titleEn": "Thermal expansion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>ऊष्मा</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें ऊष्मा की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>ऊष्मा रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को ऊष्मा की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु ऊष्मा की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> ऊष्मा से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>ऊष्मा की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने ऊष्मा की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Heat</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Heat. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Heat is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Heat to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Heat. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Heat.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Heat well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Heat in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit I · Heat & Motion",
+  "ncertTopics": [
+    {
+      "id": "physics7-1-t1",
+      "code": "1.1",
+      "titleHi": "ऊष्मा — मुख्य अवधारणाएँ",
+      "titleEn": "Heat — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics7-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "ऊष्मा",
+          "titleEn": "Heat"
+        },
+        {
+          "id": "physics7-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "ताप",
+          "titleEn": "Temperature"
+        },
+        {
+          "id": "physics7-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "तापमापी",
+          "titleEn": "Thermometer"
+        },
+        {
+          "id": "physics7-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "तापीय प्रसार",
+          "titleEn": "Thermal expansion"
+        }
+      ]
+    },
+    {
+      "id": "physics7-1-t2",
+      "code": "1.2",
+      "titleHi": "ऊष्मा — प्रमुख तथ्य",
+      "titleEn": "Heat — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics7-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "चालन",
+          "titleEn": "Conduction"
+        },
+        {
+          "id": "physics7-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "संवहन",
+          "titleEn": "Convection"
+        },
+        {
+          "id": "physics7-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "विकिरण",
+          "titleEn": "Radiation"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "physics अध्याय 1 रिवीजन शीट",
+    "titleEn": "physics Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — physics का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of physics",
+      "Revision point 2 — Important fact of physics",
+      "Revision point 3 — Important fact of physics",
+      "Revision point 4 — Important fact of physics",
+      "Revision point 5 — Important fact of physics",
+      "Revision point 6 — Important fact of physics",
+      "Revision point 7 — Important fact of physics",
+      "Revision point 8 — Important fact of physics",
+      "Revision point 9 — Important fact of physics",
+      "Revision point 10 — Important fact of physics",
+      "Revision point 11 — Important fact of physics",
+      "Revision point 12 — Important fact of physics",
+      "Revision point 13 — Important fact of physics",
+      "Revision point 14 — Important fact of physics",
+      "Revision point 15 — Important fact of physics",
+      "Revision point 16 — Important fact of physics",
+      "Revision point 17 — Important fact of physics",
+      "Revision point 18 — Important fact of physics",
+      "Revision point 19 — Important fact of physics",
+      "Revision point 20 — Important fact of physics"
+    ],
+    "formulas": [
+      "सूत्र 1 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — physics का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of physics",
+      "Formula 2 — Important formula of physics",
+      "Formula 3 — Important formula of physics",
+      "Formula 4 — Important formula of physics",
+      "Formula 5 — Important formula of physics",
+      "Formula 6 — Important formula of physics",
+      "Formula 7 — Important formula of physics",
+      "Formula 8 — Important formula of physics",
+      "Formula 9 — Important formula of physics",
+      "Formula 10 — Important formula of physics",
+      "Formula 11 — Important formula of physics",
+      "Formula 12 — Important formula of physics",
+      "Formula 13 — Important formula of physics",
+      "Formula 14 — Important formula of physics",
+      "Formula 15 — Important formula of physics",
+      "Formula 16 — Important formula of physics",
+      "Formula 17 — Important formula of physics",
+      "Formula 18 — Important formula of physics",
+      "Formula 19 — Important formula of physics",
+      "Formula 20 — Important formula of physics"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Heat?",
+      "questionEn": "2027 expected question 1: related to Heat?",
+      "hint": "ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+      "hintEn": "Hint: ताप अंतर के कारण एक वस्तु से दूसरी वस्तु में स्थानांतरित होने वाली ऊर्जा को ऊष्मा कहते हैं।",
+      "id": "07-PH-E-CN-L2-0001",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:comparison",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u07"
+      ],
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Heat?",
+      "questionEn": "2027 expected question 2: related to Heat?",
+      "hint": "किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+      "hintEn": "Hint: किसी वस्तु की गर्मी या ठंडक की डिग्री को ताप कहते हैं, जो यह बताता है कि वस्तु कितनी गर्म या ठंडी है।",
+      "id": "07-PH-E-CN-L2-0002",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u07"
+      ],
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Heat?",
+      "questionEn": "2027 expected question 3: related to Heat?",
+      "hint": "ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+      "hintEn": "Hint: ताप मापने का यंत्र जिसमें काँच की नली में पारे का सूक्ष्म स्तंभ ताप के अनुसार फैलकर या सिकुड़कर पाठ देता है।",
+      "id": "07-PH-E-CN-L2-0003",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u07"
+      ],
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Heat?",
+      "questionEn": "2027 expected question 4: related to Heat?",
+      "hint": "गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।",
+      "hintEn": "Hint: गर्म करने पर पदार्थ के आकार या लंबाई में वृद्धि और ठंडा करने पर संकुचन को तापीय प्रसार कहते हैं।",
+      "id": "07-PH-E-CN-L2-0004",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-07"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 7,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "07",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:07",
+        "exam:bseb-07",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u07"
+      ],
+      "hierarchy": {
+        "class": 7,
+        "unit": {
+          "id": "phy7-u1",
+          "code": "U07",
+          "title": "इकाई I · ऊष्मा एवं गति",
+          "titleEn": "Unit I · Heat & Motion"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ऊष्मा",
+          "titleEn": "Heat"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

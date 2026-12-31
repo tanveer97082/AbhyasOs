@@ -1,0 +1,93 @@
+{
+  "packId": "olympiad_ntse_introduction",
+  "title": "Olympiad & NTSE - Complete Introduction",
+  "titleHi": "ओलंपियाड और एनटीएसई - पूर्ण परिचय",
+  "description": "Comprehensive guide to Olympiad and NTSE exams including exam patterns, syllabus, marking scheme, and preparation strategy for Physics, Chemistry, Biology, and Mathematics.",
+  "descriptionHi": "ओलंपियाड और एनटीएसई परीक्षाओं की व्यापक मार्गदर्शिका जिसमें परीक्षा पैटर्न, पाठ्यक्रम, अंकन योजना और भौतिकी, रसायन, जीव विज्ञान और गणित के लिए तैयारी रणनीति शामिल है।",
+  "examsCovered": [
+    "olympiad",
+    "ntse",
+    "nstse",
+    "iomo",
+    "iom",
+    "iob",
+    "ioq"
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "biology",
+    "mathematics"
+  ],
+  "classes": [
+    "class11",
+    "class12"
+  ],
+  "totalSets": 24,
+  "totalQuestions": 1200,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "90-180 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect (varies by exam)",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "syllabusOverview": {
+    "physics": [
+      "Mechanics",
+      "Thermodynamics",
+      "Electromagnetism",
+      "Modern Physics",
+      "Optics",
+      "Oscillations and Waves"
+    ],
+    "chemistry": [
+      "Basic Concepts",
+      "Structure of Atom",
+      "Classification of Elements",
+      "Chemical Bonding",
+      "Thermodynamics",
+      "Equilibrium"
+    ],
+    "biology": [
+      "The Living World",
+      "Biological Classification",
+      "Plant Kingdom",
+      "Animal Kingdom",
+      "Cell Structure",
+      "Cell Cycle and Division"
+    ],
+    "mathematics": [
+      "Sets",
+      "Relations and Functions",
+      "Trigonometric Functions",
+      "Mathematical Induction",
+      "Complex Numbers",
+      "Linear Inequalities"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation in Class 11 before Class 12"
+  ],
+  "tags": [
+    "olympiad",
+    "ntse",
+    "introduction",
+    "guide",
+    "competitive"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

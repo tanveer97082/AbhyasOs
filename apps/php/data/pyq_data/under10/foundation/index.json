@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.1.0",
+  "examId": "foundation",
+  "source": "pyq_data/under10/foundation/under10_pyq_sets.json",
+  "modelSets": "pyq_data/under10/foundation/model_sets.json",
+  "introduction": "../introduction.json",
+  "taxonomy": "../taxonomy.json",
+  "totals": {
+    "files": 12,
+    "mcqs": 300,
+    "shortQuestions": 37,
+    "longQuestions": 25
+  },
+  "chapters": [
+    {
+      "file": "class6/science/ch01.json",
+      "classId": "class6",
+      "subjectId": "science",
+      "chapterId": 1,
+      "title": "कक्षा 6 Science Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class6/mathematics/ch01.json",
+      "classId": "class6",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "title": "कक्षा 6 Mathematics Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class6/english/ch01.json",
+      "classId": "class6",
+      "subjectId": "english",
+      "chapterId": 1,
+      "title": "कक्षा 6 English Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class6/hindi/ch01.json",
+      "classId": "class6",
+      "subjectId": "hindi",
+      "chapterId": 1,
+      "title": "कक्षा 6 Hindi Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class7/science/ch01.json",
+      "classId": "class7",
+      "subjectId": "science",
+      "chapterId": 1,
+      "title": "कक्षा 7 Science Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class7/mathematics/ch01.json",
+      "classId": "class7",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "title": "कक्षा 7 Mathematics Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class7/english/ch01.json",
+      "classId": "class7",
+      "subjectId": "english",
+      "chapterId": 1,
+      "title": "कक्षा 7 English Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class7/hindi/ch01.json",
+      "classId": "class7",
+      "subjectId": "hindi",
+      "chapterId": 1,
+      "title": "कक्षा 7 Hindi Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class8/science/ch01.json",
+      "classId": "class8",
+      "subjectId": "science",
+      "chapterId": 1,
+      "title": "Class 8 Science Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "class8/mathematics/ch01.json",
+      "classId": "class8",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "title": "कक्षा 8 Mathematics Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class8/english/ch01.json",
+      "classId": "class8",
+      "subjectId": "english",
+      "chapterId": 1,
+      "title": "कक्षा 8 English Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "class8/hindi/ch01.json",
+      "classId": "class8",
+      "subjectId": "hindi",
+      "chapterId": 1,
+      "title": "कक्षा 8 Hindi Foundation PYQ 2025",
+      "titleEn": "",
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 25,
+      "shortCount": 3,
+      "longCount": 2
+    }
+  ]
+}

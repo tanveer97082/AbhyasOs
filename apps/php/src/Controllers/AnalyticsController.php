@@ -30,7 +30,7 @@ final class AnalyticsController
         $pdo = Database::pdo();
 
         $attemptsStmt = $pdo->prepare(
-            'SELECT id, class_id, subject_id, tier, chapter_ids_json, total_questions,
+            'SELECT id, class_id, subject_id, tier, chapter_ids_json, answer_key_json, total_questions,
                     correct_count, wrong_count, skipped_count, score, max_score,
                     accuracy_pct, duration_sec, submitted_at
              FROM quiz_attempts
@@ -42,14 +42,176 @@ final class AnalyticsController
         $rawAttempts = $attemptsStmt->fetchAll();
 
         $attempts = [];
+        $poolCache = [];
+        $tagBuckets = [
+            'byLevel' => [],
+            'byPyq' => [],
+            'bySubtype' => [],
+            'bySkill' => [],
+            'byMedium' => [],
+            'byExamAligned' => [],
+            'byTopic' => [],
+            'bySubTopic' => [],
+            'bySuperSubTopic' => [],
+        ];
+        $bumpBucket = static function (array &$bucket, string $key, string $label, bool $isCorrect, bool $isSkipped): void {
+            if ($key === '') {
+                return;
+            }
+            if (!isset($bucket[$key])) {
+                $bucket[$key] = ['key' => $key, 'label' => $label !== '' ? $label : $key, 'total' => 0, 'correct' => 0, 'wrong' => 0, 'skipped' => 0, 'accuracyPct' => 0.0];
+            }
+            $bucket[$key]['total']++;
+            if ($isSkipped) {
+                $bucket[$key]['skipped']++;
+            } elseif ($isCorrect) {
+                $bucket[$key]['correct']++;
+            } else {
+                $bucket[$key]['wrong']++;
+            }
+        };
+
         foreach ($rawAttempts as $a) {
             $sid = (string) ($a['subject_id'] ?? '');
             $cid = (string) ($a['class_id'] ?? $userClass);
             $meta = $this->notes->resolveTopicMeta($sid, '', $cid);
             $a['subjectNameEn'] = $meta['subjectNameEn'];
             $a['subjectNameHi'] = $meta['subjectNameHi'];
+
+            // Aggregate tag & 4-level hierarchy intelligence from answer_key_json without returning raw answer key
+            $akRaw = (string) ($a['answer_key_json'] ?? '');
+            unset($a['answer_key_json']);
+            if ($akRaw !== '') {
+                $ak = json_decode($akRaw, true);
+                if (is_array($ak) && $ak !== []) {
+                    $poolKey = "{$cid}|{$sid}";
+                    if (!array_key_exists($poolKey, $poolCache)) {
+                        $idx = [];
+                        try {
+                            foreach ($this->notes->collectQuizPool($cid, $sid) as $qObj) {
+                                if (!is_array($qObj)) {
+                                    continue;
+                                }
+                                if (!empty($qObj['id'])) {
+                                    $idx[(string) $qObj['id']] = $qObj;
+                                }
+                                if (!empty($qObj['legacyId'])) {
+                                    $idx[(string) $qObj['legacyId']] = $qObj;
+                                }
+                            }
+                        } catch (\Throwable) {
+                            $idx = [];
+                        }
+                        $poolCache[$poolKey] = $idx;
+                    }
+                    $qIndex = $poolCache[$poolKey];
+                    foreach ($ak as $qid => $ansMeta) {
+                        if (!is_array($ansMeta)) {
+                            continue;
+                        }
+                        $outcome = (string) ($ansMeta['outcome'] ?? '');
+                        if ($outcome === '') {
+                            $sel = $ansMeta['selectedIndex'] ?? null;
+                            $corIdx = $ansMeta['correctIndex'] ?? null;
+                            if ($sel === null || $sel === '' || (int) $sel < 0) {
+                                $outcome = 'skipped';
+                            } elseif ($corIdx !== null && (int) $sel === (int) $corIdx) {
+                                $outcome = 'correct';
+                            } else {
+                                $outcome = 'wrong';
+                            }
+                        }
+                        $isCor = ($outcome === 'correct');
+                        $isSkp = ($outcome === 'skipped');
+                        $qObj = $qIndex[(string) $qid] ?? null;
+                        if (!is_array($qObj)) {
+                            continue;
+                        }
+                        $idMeta = is_array($qObj['idMeta'] ?? null) ? $qObj['idMeta'] : [];
+                        $tags = is_array($qObj['tags'] ?? null) ? $qObj['tags'] : [];
+                        $hier = is_array($qObj['hierarchy'] ?? null) ? $qObj['hierarchy'] : [];
+                        $pyq = is_array($qObj['pyq'] ?? null) ? $qObj['pyq'] : [];
+
+                        $lvl = strtoupper((string) ($idMeta['level'] ?? ''));
+                        if ($lvl !== '') {
+                            $lvlLbl = match ($lvl) {
+                                'L1' => 'L1 · Easy',
+                                'L2' => 'L2 · Board',
+                                'L3' => 'L3 · HOTS',
+                                'L4' => 'L4 · Entrance',
+                                default => $lvl,
+                            };
+                            $bumpBucket($tagBuckets['byLevel'], $lvl, $lvlLbl, $isCor, $isSkp);
+                        }
+
+                        $isPyq = !empty($pyq['isPyq']) || in_array('pyq', $tags, true);
+                        $bumpBucket($tagBuckets['byPyq'], $isPyq ? 'pyq' : 'practice', $isPyq ? 'PYQ Questions' : 'Practice / Non-PYQ', $isCor, $isSkp);
+                        if (!empty($pyq['repeated']) || in_array('pyq:repeated', $tags, true)) {
+                            $bumpBucket($tagBuckets['byPyq'], 'repeated', 'Repeated PYQ (2+ yrs)', $isCor, $isSkp);
+                        }
+
+                        $med = (string) ($qObj['medium'] ?? '');
+                        if ($med !== '') {
+                            $bumpBucket($tagBuckets['byMedium'], $med, strtoupper($med), $isCor, $isSkp);
+                        }
+
+                        foreach ($tags as $tg) {
+                            $tStr = (string) $tg;
+                            if (str_starts_with($tStr, 'subtype:')) {
+                                $val = substr($tStr, 8);
+                                $bumpBucket($tagBuckets['bySubtype'], $val, ucwords(str_replace('-', ' ', $val)), $isCor, $isSkp);
+                            } elseif (str_starts_with($tStr, 'skill:')) {
+                                $val = substr($tStr, 6);
+                                $bumpBucket($tagBuckets['bySkill'], $val, ucwords(str_replace('-', ' ', $val)), $isCor, $isSkp);
+                            } elseif (str_starts_with($tStr, 'exam:') && str_ends_with($tStr, '-aligned')) {
+                                $val = substr($tStr, 5);
+                                $bumpBucket($tagBuckets['byExamAligned'], $val, strtoupper(str_replace('-aligned', '', $val)) . ' Aligned', $isCor, $isSkp);
+                            }
+                        }
+
+                        if (is_array($hier['topic'] ?? null) && !empty($hier['topic']['code'])) {
+                            $tc = (string) $hier['topic']['code'];
+                            $tl = trim($tc . ' · ' . (string) ($hier['topic']['titleEn'] ?? $hier['topic']['title'] ?? ''));
+                            $bumpBucket($tagBuckets['byTopic'], $tc, $tl, $isCor, $isSkp);
+                        }
+                        if (is_array($hier['subTopic'] ?? null) && !empty($hier['subTopic']['code'])) {
+                            $stc = (string) $hier['subTopic']['code'];
+                            $stl = trim($stc . ' · ' . (string) ($hier['subTopic']['titleEn'] ?? $hier['subTopic']['title'] ?? ''));
+                            $bumpBucket($tagBuckets['bySubTopic'], $stc, $stl, $isCor, $isSkp);
+                        }
+                        if (is_array($hier['superSubTopic'] ?? null) && !empty($hier['superSubTopic']['code'])) {
+                            $ssc = (string) $hier['superSubTopic']['code'];
+                            $ssl = trim($ssc . ' · ' . (string) ($hier['superSubTopic']['titleEn'] ?? $hier['superSubTopic']['title'] ?? ''));
+                            $bumpBucket($tagBuckets['bySuperSubTopic'], $ssc, $ssl, $isCor, $isSkp);
+                        }
+                    }
+                }
+            }
             $attempts[] = $a;
         }
+
+        $finalizeBucket = static function (array $bucket, int $limit = 12): array {
+            $out = [];
+            foreach ($bucket as $row) {
+                $att = $row['correct'] + $row['wrong'];
+                $row['attempted'] = $att;
+                $row['accuracyPct'] = $att > 0 ? round(($row['correct'] / $att) * 100, 1) : 0.0;
+                $out[] = $row;
+            }
+            usort($out, static fn (array $x, array $y): int => $x['accuracyPct'] <=> $y['accuracyPct']);
+            return array_slice($out, 0, $limit);
+        };
+        $tagAnalytics = [
+            'byLevel' => $finalizeBucket($tagBuckets['byLevel'], 8),
+            'byPyq' => $finalizeBucket($tagBuckets['byPyq'], 6),
+            'bySubtype' => $finalizeBucket($tagBuckets['bySubtype'], 12),
+            'bySkill' => $finalizeBucket($tagBuckets['bySkill'], 12),
+            'byMedium' => $finalizeBucket($tagBuckets['byMedium'], 6),
+            'byExamAligned' => $finalizeBucket($tagBuckets['byExamAligned'], 8),
+            'byTopic' => $finalizeBucket($tagBuckets['byTopic'], 15),
+            'bySubTopic' => $finalizeBucket($tagBuckets['bySubTopic'], 15),
+            'bySuperSubTopic' => $finalizeBucket($tagBuckets['bySuperSubTopic'], 10),
+        ];
 
         // Topic-wise / chapter-wise accuracy breakdown
         $topicStmt = $pdo->prepare(
@@ -161,6 +323,7 @@ final class AnalyticsController
             'attempts' => $attempts,
             'chapterBreakdown' => $chapterBreakdown,
             'weakAreas' => array_slice($weakAreas, 0, 20),
+            'tagAnalytics' => $tagAnalytics,
         ]);
     }
 

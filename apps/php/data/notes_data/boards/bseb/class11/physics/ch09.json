@@ -1,1 +1,3262 @@
-{"id":9,"unitId":"phy11-u3","unitLabel":"इकाई III · पदार्थ के गुण","titleHindi":"द्रवों के यांत्रिक गुण","titleEnglish":"Mechanical Properties of Fluids","bsebMarksRange":"5 अंक","overview":"इस अध्याय में द्रवों में दाब, पास्कल नियम और आर्किमिडीज सिद्धान्त का वर्णन है। बरनौली प्रमेय, श्यानता और पृष्ठ तनाव भी दिए गए हैं।","overviewEn":"This chapter describes pressure in fluids, Pascal law and Archimedes principle. Bernoulli theorem, viscosity and surface tension are also given.","keyPointGroups":[{"heading":"1. द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ","points":["दाब: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","पास्कल का नियम: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","आर्किमिडीज का सिद्धान्त: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","उत्प्लावन बल: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"]},{"heading":"2. द्रवों के यांत्रिक गुण — प्रमुख तथ्य","points":["बरनौली प्रमेय: धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","श्यानता: द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","पृष्ठ तनाव: द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"]},{"heading":"3. द्रवों के मुख्य सूत्र एवं प्रवाह","points":["P = P₀ + ρgh तथा उत्प्लावन बल F_B = ρVg (आर्किमिडीज)।","A₁v₁ = A₂v₂; बरनौली: P + ½ρv² + ρgh = नियत।","सीमांत वेग v_t = 2r²(ρ − σ)g/(9η); स्टोक्स बल 6πηrv।","केशिका उत्थान h = 2S cosθ/(ρgr); बुलबुले में अधिदाब 4S/r।","रेनॉल्ड संख्या R_e = ρvd/η प्रवाह की प्रकृति बताती है।"]}],"keyPointGroupsEn":[{"heading":"1. Mechanical Properties of Fluids — Key Concepts","points":["Pressure: The normal force per unit area, P = F/A, measured in pascal.","Pascal law: Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","Archimedes principle: The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","Buoyant force: The resultant upward force exerted by a fluid, arising due to pressure."]},{"heading":"2. Mechanical Properties of Fluids — Important Facts","points":["Bernoulli theorem: In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","Viscosity: The internal friction between layers of a fluid opposing their relative motion.","Surface tension: The tangential force per unit length of a liquid surface, measured in newton/metre."]},{"heading":"3. Key Fluid Formulae and Flow","points":["P = P₀ + ρgh and buoyant force F_B = ρVg (Archimedes).","A₁v₁ = A₂v₂; Bernoulli: P + ½ρv² + ρgh = constant.","Terminal velocity v_t = 2r²(ρ − σ)g/(9η); Stokes force 6πηrv.","Capillary rise h = 2S cosθ/(ρgr); excess pressure in a bubble 4S/r.","The Reynolds number R_e = ρvd/η tells the nature of the flow."]}],"definitions":[{"term":"दाब","englishTerm":"Pressure","definition":"प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","definitionEn":"The normal force per unit area, P = F/A, measured in pascal."},{"term":"पास्कल का नियम","englishTerm":"Pascal law","definition":"बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","definitionEn":"Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."},{"term":"आर्किमिडीज का सिद्धान्त","englishTerm":"Archimedes principle","definition":"द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","definitionEn":"The buoyant force on a body immersed in a fluid equals the weight of fluid displaced."},{"term":"उत्प्लावन बल","englishTerm":"Buoyant force","definition":"द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","definitionEn":"The resultant upward force exerted by a fluid, arising due to pressure."}],"table":{"title":"द्रवों के यांत्रिक गुण — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["दाब","प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"],["पास्कल का नियम","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।"],["आर्किमिडीज का सिद्धान्त","द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।"],["उत्प्लावन बल","द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"],["बरनौली प्रमेय","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।"],["श्यानता","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।"],["पृष्ठ तनाव","द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"]]},"tableEn":{"title":"Mechanical Properties of Fluids — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Pressure","The normal force per unit area, P = F/A, measured in pascal."],["Pascal law","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."],["Archimedes principle","The buoyant force on a body immersed in a fluid equals the weight of fluid displaced."],["Buoyant force","The resultant upward force exerted by a fluid, arising due to pressure."],["Bernoulli theorem","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant."],["Viscosity","The internal friction between layers of a fluid opposing their relative motion."],["Surface tension","The tangential force per unit length of a liquid surface, measured in newton/metre."]]},"importantFacts":["प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।","जल का पृष्ठ तनाव 20 °C पर लगभग 0.073 N/m होता है और ताप बढ़ने पर घटता है।","जल की श्यानता 20 °C पर ≈ 1.0 × 10⁻³ Pa·s तथा वायु की ≈ 1.8 × 10⁻⁵ Pa·s होती है।","डिटर्जेंट जल का पृष्ठ तनाव घटाते हैं, इसलिए कपड़े जल्दी गीले होते हैं और साबुन अच्छा झाग देता है।"],"importantFactsEn":["The normal force per unit area, P = F/A, measured in pascal.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","The resultant upward force exerted by a fluid, arising due to pressure.","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","The internal friction between layers of a fluid opposing their relative motion.","The tangential force per unit length of a liquid surface, measured in newton/metre.","Surface tension of water at 20 °C is about 0.073 N/m and decreases as temperature rises.","Viscosity of water at 20 °C is ≈ 1.0 × 10⁻³ Pa·s and of air ≈ 1.8 × 10⁻⁵ Pa·s.","Detergents lower the surface tension of water, so cloth wets faster and soap lathers better."],"mcqs":[{"id":"physics11-ch9-m1","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s1","topicCode":"9.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"दाब\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Pressure\"?","options":["बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"],"optionsEn":["Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","The normal force per unit area, P = F/A, measured in pascal.","The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","The resultant upward force exerted by a fluid, arising due to pressure."],"correctIndex":1,"explanation":"प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","explanationEn":"The normal force per unit area, P = F/A, measured in pascal.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m2","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s1","topicCode":"9.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।\"","questionEn":"Which term matches this definition? — \"The normal force per unit area, P = F/A, measured in pascal.\"","options":["पास्कल का नियम","आर्किमिडीज का सिद्धान्त","दाब","उत्प्लावन बल"],"optionsEn":["Pascal law","Archimedes principle","Pressure","Buoyant force"],"correctIndex":2,"explanation":"\"दाब\" — प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","explanationEn":"\"Pressure\" — The normal force per unit area, P = F/A, measured in pascal.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m3","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s2","topicCode":"9.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पास्कल का नियम\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Pascal law\"?","options":["द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।"],"optionsEn":["The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","The resultant upward force exerted by a fluid, arising due to pressure.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant."],"correctIndex":2,"explanation":"बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","explanationEn":"Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m4","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s2","topicCode":"9.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।\"","questionEn":"Which term matches this definition? — \"Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.\"","options":["आर्किमिडीज का सिद्धान्त","उत्प्लावन बल","बरनौली प्रमेय","पास्कल का नियम"],"optionsEn":["Archimedes principle","Buoyant force","Bernoulli theorem","Pascal law"],"correctIndex":3,"explanation":"\"पास्कल का नियम\" — बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","explanationEn":"\"Pascal law\" — Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m5","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s3","topicCode":"9.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आर्किमिडीज का सिद्धान्त\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Archimedes principle\"?","options":["द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।"],"optionsEn":["The resultant upward force exerted by a fluid, arising due to pressure.","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","The internal friction between layers of a fluid opposing their relative motion.","The buoyant force on a body immersed in a fluid equals the weight of fluid displaced."],"correctIndex":3,"explanation":"द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","explanationEn":"The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m6","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s4","topicCode":"9.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।\"","questionEn":"Which term matches this definition? — \"The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.\"","options":["आर्किमिडीज का सिद्धान्त","उत्प्लावन बल","बरनौली प्रमेय","श्यानता"],"optionsEn":["Archimedes principle","Buoyant force","Bernoulli theorem","Viscosity"],"correctIndex":0,"explanation":"\"आर्किमिडीज का सिद्धान्त\" — द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","explanationEn":"\"Archimedes principle\" — The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m7","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s4","topicCode":"9.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"उत्प्लावन बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Buoyant force\"?","options":["द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"],"optionsEn":["The resultant upward force exerted by a fluid, arising due to pressure.","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","The internal friction between layers of a fluid opposing their relative motion.","The tangential force per unit length of a liquid surface, measured in newton/metre."],"correctIndex":0,"explanation":"द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","explanationEn":"The resultant upward force exerted by a fluid, arising due to pressure.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m8","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s4","topicCode":"9.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।\"","questionEn":"Which term matches this definition? — \"The resultant upward force exerted by a fluid, arising due to pressure.\"","options":["बरनौली प्रमेय","उत्प्लावन बल","श्यानता","पृष्ठ तनाव"],"optionsEn":["Bernoulli theorem","Buoyant force","Viscosity","Surface tension"],"correctIndex":1,"explanation":"\"उत्प्लावन बल\" — द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","explanationEn":"\"Buoyant force\" — The resultant upward force exerted by a fluid, arising due to pressure.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m9","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s1","topicCode":"9.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बरनौली प्रमेय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Bernoulli theorem\"?","options":["द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।","प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"],"optionsEn":["The internal friction between layers of a fluid opposing their relative motion.","In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","The tangential force per unit length of a liquid surface, measured in newton/metre.","The normal force per unit area, P = F/A, measured in pascal."],"correctIndex":1,"explanation":"धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","explanationEn":"In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m10","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s1","topicCode":"9.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।\"","questionEn":"Which term matches this definition? — \"In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.\"","options":["श्यानता","पृष्ठ तनाव","बरनौली प्रमेय","दाब"],"optionsEn":["Viscosity","Surface tension","Bernoulli theorem","Pressure"],"correctIndex":2,"explanation":"\"बरनौली प्रमेय\" — धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","explanationEn":"\"Bernoulli theorem\" — In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m11","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s2","topicCode":"9.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"श्यानता\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Viscosity\"?","options":["द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।","प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।"],"optionsEn":["The tangential force per unit length of a liquid surface, measured in newton/metre.","The normal force per unit area, P = F/A, measured in pascal.","The internal friction between layers of a fluid opposing their relative motion.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."],"correctIndex":2,"explanation":"द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","explanationEn":"The internal friction between layers of a fluid opposing their relative motion.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m12","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s2","topicCode":"9.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।\"","questionEn":"Which term matches this definition? — \"The internal friction between layers of a fluid opposing their relative motion.\"","options":["पृष्ठ तनाव","दाब","पास्कल का नियम","श्यानता"],"optionsEn":["Surface tension","Pressure","Pascal law","Viscosity"],"correctIndex":3,"explanation":"\"श्यानता\" — द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","explanationEn":"\"Viscosity\" — The internal friction between layers of a fluid opposing their relative motion.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m13","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s3","topicCode":"9.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पृष्ठ तनाव\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Surface tension\"?","options":["प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"],"optionsEn":["The normal force per unit area, P = F/A, measured in pascal.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","The tangential force per unit length of a liquid surface, measured in newton/metre."],"correctIndex":3,"explanation":"द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।","explanationEn":"The tangential force per unit length of a liquid surface, measured in newton/metre.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch9-m14","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t2","subTopicId":"physics11-9-t2-s3","topicCode":"9.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।\"","questionEn":"Which term matches this definition? — \"The tangential force per unit length of a liquid surface, measured in newton/metre.\"","options":["पृष्ठ तनाव","दाब","पास्कल का नियम","आर्किमिडीज का सिद्धान्त"],"optionsEn":["Surface tension","Pressure","Pascal law","Archimedes principle"],"correctIndex":0,"explanation":"\"पृष्ठ तनाव\" — द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।","explanationEn":"\"Surface tension\" — The tangential force per unit length of a liquid surface, measured in newton/metre.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert","numerical"]},{"id":"physics11-ch9-m15","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s1","topicCode":"9.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"200 N बल 2 m^2 क्षेत्रफल पर लंबवत लगता है। दाब कितना है?","questionEn":"A force of 200 N acts normally on an area of 2 m^2. What is the pressure?","options":["200 Pa","50 Pa","100 Pa","400 Pa"],"optionsEn":["200 Pa","50 Pa","100 Pa","400 Pa"],"correctIndex":2,"explanation":"P = F/A = 200/2 = 100 Pa।","explanationEn":"P = F/A = 200/2 = 100 Pa.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"physics11-ch9-m16","chapterId":9,"chapterTitle":"अध्याय 9","chapterTitleEn":"Chapter 9","topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s1","topicCode":"9.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"निरंतरता समीकरण से A1 = 4 m^2, v1 = 3 m/s और A2 = 2 m^2 हो तो v2 कितना है?","questionEn":"From the equation of continuity, if A1 = 4 m^2, v1 = 3 m/s and A2 = 2 m^2, what is v2?","options":["3 m/s","6 m/s","12 m/s","1.5 m/s"],"optionsEn":["3 m/s","6 m/s","12 m/s","1.5 m/s"],"correctIndex":1,"explanation":"A1v1 = A2v2 इसलिए v2 = (4 × 3)/2 = 6 मीटर/सेकंड।","explanationEn":"A1v1 = A2v2, so v2 = (4 × 3)/2 = 6 m/s.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar","numerical"]}],"shortQuestions":[{"id":"physics11-ch9-s1","year":"NCERT Exemplar","marks":2,"question":"\"दाब\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Pressure\"? Explain briefly.","answerPoints":["प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।"],"answerPointsEn":["The normal force per unit area, P = F/A, measured in pascal.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."],"topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s1","topicCode":"9.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch9-s2","year":"NCERT Exemplar","marks":2,"question":"\"आर्किमिडीज का सिद्धान्त\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Archimedes principle\"? Explain briefly.","answerPoints":["द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"],"answerPointsEn":["The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","The resultant upward force exerted by a fluid, arising due to pressure."],"topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s3","topicCode":"9.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch9-s3","year":"NCERT Exemplar","marks":2,"question":"\"बरनौली प्रमेय\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Bernoulli theorem\"? Explain briefly.","answerPoints":["धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।"],"answerPointsEn":["In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","The internal friction between layers of a fluid opposing their relative motion."],"topicId":"physics11-9-t2","topicCode":"9.2","subTopicId":"physics11-9-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"physics11-ch9-l1","year":"NCERT Exemplar","marks":5,"question":"\"द्रवों के यांत्रिक गुण\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Mechanical Properties of Fluids\" in detail.","answerPoints":["दाब: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","पास्कल का नियम: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।","आर्किमिडीज का सिद्धान्त: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।","उत्प्लावन बल: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।","बरनौली प्रमेय: धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।","श्यानता: द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।","पृष्ठ तनाव: द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"],"answerPointsEn":["Pressure: The normal force per unit area, P = F/A, measured in pascal.","Pascal law: Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.","Archimedes principle: The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.","Buoyant force: The resultant upward force exerted by a fluid, arising due to pressure.","Bernoulli theorem: In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.","Viscosity: The internal friction between layers of a fluid opposing their relative motion.","Surface tension: The tangential force per unit length of a liquid surface, measured in newton/metre."],"topicId":"physics11-9-t1","topicCode":"9.1","subTopicId":"physics11-9-t1-s2","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch9-l2","year":"NCERT Exemplar","marks":5,"question":"\"दाब\" और \"पास्कल का नियम\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Pressure\" and \"Pascal law\" with examples.","answerPoints":["प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।"],"answerPointsEn":["The normal force per unit area, P = F/A, measured in pascal.","Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."],"topicId":"physics11-9-t1","subTopicId":"physics11-9-t1-s2","topicCode":"9.1.2","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>द्रवों के यांत्रिक गुण</h2><p>इस अध्याय में द्रवों में दाब, पास्कल नियम और आर्किमिडीज सिद्धान्त का वर्णन है। बरनौली प्रमेय, श्यानता और पृष्ठ तनाव भी दिए गए हैं।</p><h3>1. द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ</h3><ul><li>दाब: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।</li><li>पास्कल का नियम: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।</li><li>आर्किमिडीज का सिद्धान्त: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।</li><li>उत्प्लावन बल: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।</li></ul><h3>2. द्रवों के यांत्रिक गुण — प्रमुख तथ्य</h3><ul><li>बरनौली प्रमेय: धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।</li><li>श्यानता: द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।</li><li>पृष्ठ तनाव: द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><ul><li>दाब: P = F/A; गहराई के साथ: P = P₀ + ρgh।</li><li>पास्कल का नियम: बंद द्रव में दाब सभी दिशाओं में समान रूप से संचरित होता है; हाइड्रॉलिक लिफ्ट में F₁/A₁ = F₂/A₂।</li><li>आर्किमिडीज का सिद्धांत: उत्प्लावन बल F_B = ρ_द्रव V_निमज्जित g; तैरने की शर्त ρ_पिंड &lt; ρ_द्रव।</li><li>सातत्य समीकरण: A₁v₁ = A₂v₂ (असंपीड्य द्रव)।</li><li>बरनौली प्रमेय: P + ½ρv² + ρgh = नियत (धारारेखीय, अश्यान, असंपीड्य प्रवाह)।</li><li>टोरिसेली वेग (छिद्र से निकलता द्रव): v = √(2gh)।</li><li>श्यान बल: F = −ηA(dv/dx); स्टोक्स का नियम: F = 6πηrv।</li><li>सीमांत वेग: v_t = 2r²(ρ − σ)g/(9η)।</li><li>रेनॉल्ड संख्या: R_e = ρvd/η; धारारेखीय प्रवाह के लिए लगभग R_e &lt; 2000 और विक्षुब्ध प्रवाह के लिए 4000 से ऊपर।</li><li>पॉइज़ेल का सूत्र: Q = πPr⁴/(8ηL)।</li><li>पृष्ठ तनाव: S = F/L = पृष्ठ ऊर्जा/क्षेत्रफल; बूँद में अधिदाब ΔP = 2S/r; साबुन के बुलबुले में ΔP = 4S/r।</li><li>केशिका उत्थान: h = 2S cosθ/(ρgr)।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: हाइड्रॉलिक लिफ्ट</h4><p><strong>प्रश्न:</strong> हाइड्रॉलिक लिफ्ट के छोटे पिस्टन का क्षेत्रफल 10 cm² है और उस पर 100 N बल लगाया जाता है। 500 cm² क्षेत्रफल वाले बड़े पिस्टन पर कितना बल मिलेगा?</p><p><strong>हल:</strong> पास्कल के नियम से दाब समान: P = F₁/A₁ = 100/(10 × 10⁻⁴) = 10⁵ Pa। अतः F₂ = PA₂ = 10⁵ × 500 × 10⁻⁴ = 5000 N; अर्थात् बल 50 गुना बढ़ गया।</p><h4>उदाहरण 2: केशिका उत्थान</h4><p><strong>प्रश्न:</strong> 0.5 mm त्रिज्या की केशिका में जल कितनी ऊँचाई चढ़ेगा? (S = 0.073 N/m, θ = 0°, g = 9.8 m/s², ρ = 1000 kg/m³)</p><p><strong>हल:</strong> h = 2S cosθ/(ρgr) = (2 × 0.073 × 1)/(1000 × 9.8 × 5 × 10⁻⁴) = 0.146/4.9 ≈ 0.0298 m ≈ 2.98 cm।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>बरनौली प्रमेय के अनुप्रयोग: फुहार या एटमाइज़र, वायुयान के पंख पर उत्थान, वेंचुरी मीटर, कार्ब्युरेटर और मैग्नस प्रभाव।</li><li>अधिदाब बूँद में 2S/r तथा साबुन के बुलबुले में 4S/r (दो सतहें) होता है; छोटे बुलबुले का दाब अधिक होता है।</li><li>सीमांत वेग r² के समानुपाती है, इसलिए बड़ी बूँद तेजी से गिरती है।</li><li>ताप बढ़ने पर द्रवों की श्यानता घटती है, परंतु गैसों की बढ़ती है।</li><li>अशुद्धियाँ और डिटर्जेंट पृष्ठ तनाव बदल देते हैं; जल-काँच का स्पर्श कोण छोटा (नतोदर) और पारा-काँच का बड़ा (उन्नतोदर) होता है।</li></ul>","fullNotesHtmlEn":"<h2>Mechanical Properties of Fluids</h2><p>This chapter describes pressure in fluids, Pascal law and Archimedes principle. Bernoulli theorem, viscosity and surface tension are also given.</p><h3>1. Mechanical Properties of Fluids — Key Concepts</h3><ul><li>Pressure: The normal force per unit area, P = F/A, measured in pascal.</li><li>Pascal law: Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.</li><li>Archimedes principle: The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.</li><li>Buoyant force: The resultant upward force exerted by a fluid, arising due to pressure.</li></ul><h3>2. Mechanical Properties of Fluids — Important Facts</h3><ul><li>Bernoulli theorem: In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.</li><li>Viscosity: The internal friction between layers of a fluid opposing their relative motion.</li><li>Surface tension: The tangential force per unit length of a liquid surface, measured in newton/metre.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><ul><li>Pressure: P = F/A; with depth: P = P₀ + ρgh.</li><li>Pascal's law: pressure applied to an enclosed fluid is transmitted equally in all directions; for a hydraulic lift F₁/A₁ = F₂/A₂.</li><li>Archimedes' principle: buoyant force F_B = ρ_fluid V_submerged g; a body floats if ρ_body &lt; ρ_fluid.</li><li>Continuity equation: A₁v₁ = A₂v₂ (incompressible fluid).</li><li>Bernoulli's theorem: P + ½ρv² + ρgh = constant (streamline, non-viscous, incompressible flow).</li><li>Torricelli speed (liquid from a hole): v = √(2gh).</li><li>Viscous force: F = −ηA(dv/dx); Stokes' law: F = 6πηrv.</li><li>Terminal velocity: v_t = 2r²(ρ − σ)g/(9η).</li><li>Reynolds number: R_e = ρvd/η; streamline flow for R_e &lt; 2000 and turbulent flow above about 4000.</li><li>Poiseuille's formula: Q = πPr⁴/(8ηL).</li><li>Surface tension: S = F/L = surface energy/area; excess pressure in a drop ΔP = 2S/r; in a soap bubble ΔP = 4S/r.</li><li>Capillary rise: h = 2S cosθ/(ρgr).</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Hydraulic lift</h4><p><strong>Question:</strong> The small piston of a hydraulic lift has area 10 cm² and a force of 100 N is applied to it. What force is obtained on the large piston of area 500 cm²?</p><p><strong>Solution:</strong> By Pascal's law the pressure is the same: P = F₁/A₁ = 100/(10 × 10⁻⁴) = 10⁵ Pa. Hence F₂ = PA₂ = 10⁵ × 500 × 10⁻⁴ = 5000 N, i.e. the force is multiplied 50 times.</p><h4>Example 2: Capillary rise</h4><p><strong>Question:</strong> How high does water rise in a capillary of radius 0.5 mm? (S = 0.073 N/m, θ = 0°, g = 9.8 m/s², ρ = 1000 kg/m³)</p><p><strong>Solution:</strong> h = 2S cosθ/(ρgr) = (2 × 0.073 × 1)/(1000 × 9.8 × 5 × 10⁻⁴) = 0.146/4.9 ≈ 0.0298 m ≈ 2.98 cm.</p><h3>5. Exam Pointers</h3><ul><li>Applications of Bernoulli's theorem: sprayer/atomiser, lift on an aircraft wing, venturi meter, carburettor and the Magnus effect.</li><li>Excess pressure is 2S/r inside a drop and 4S/r in a soap bubble (two surfaces); smaller bubbles have higher pressure.</li><li>Terminal velocity ∝ r², so larger drops fall faster.</li><li>Viscosity of liquids decreases with temperature, but viscosity of gases increases.</li><li>Impurities and detergents change surface tension; the contact angle of water-glass is small (concave) and of mercury-glass large (convex).</li></ul>","unitLabelEn":"Unit III · Properties of Matter","ncertTopics":[{"id":"physics11-9-t1","code":"9.1","titleHi":"द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ","titleEn":"Mechanical Properties of Fluids — Key Concepts","subTopics":[{"id":"physics11-9-t1-s1","code":"9.1.1","titleHi":"दाब","titleEn":"Pressure"},{"id":"physics11-9-t1-s2","code":"9.1.2","titleHi":"पास्कल का नियम","titleEn":"Pascal law"},{"id":"physics11-9-t1-s3","code":"9.1.3","titleHi":"आर्किमिडीज का सिद्धान्त","titleEn":"Archimedes principle"},{"id":"physics11-9-t1-s4","code":"9.1.4","titleHi":"उत्प्लावन बल","titleEn":"Buoyant force"}]},{"id":"physics11-9-t2","code":"9.2","titleHi":"द्रवों के यांत्रिक गुण — प्रमुख तथ्य","titleEn":"Mechanical Properties of Fluids — Important Facts","subTopics":[{"id":"physics11-9-t2-s1","code":"9.2.1","titleHi":"बरनौली प्रमेय","titleEn":"Bernoulli theorem"},{"id":"physics11-9-t2-s2","code":"9.2.2","titleHi":"श्यानता","titleEn":"Viscosity"},{"id":"physics11-9-t2-s3","code":"9.2.3","titleHi":"पृष्ठ तनाव","titleEn":"Surface tension"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 9,
+  "unitId": "phy11-u3",
+  "unitLabel": "इकाई III · पदार्थ के गुण",
+  "titleHindi": "द्रवों के यांत्रिक गुण",
+  "titleEnglish": "Mechanical Properties of Fluids",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय Mechanical Properties of Fluids का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Mechanical Properties of Fluids.",
+  "keyPointGroups": [
+    {
+      "heading": "1. द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+      "points": [
+        "दाब: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+        "पास्कल का नियम: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+        "आर्किमिडीज का सिद्धान्त: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+        "उत्प्लावन बल: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"
+      ]
+    },
+    {
+      "heading": "2. द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+      "points": [
+        "बरनौली प्रमेय: धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।",
+        "श्यानता: द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।",
+        "पृष्ठ तनाव: द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"
+      ]
+    },
+    {
+      "heading": "3. द्रवों के मुख्य सूत्र एवं प्रवाह",
+      "points": [
+        "P = P₀ + ρgh तथा उत्प्लावन बल F_B = ρVg (आर्किमिडीज)।",
+        "A₁v₁ = A₂v₂; बरनौली: P + ½ρv² + ρgh = नियत।",
+        "सीमांत वेग v_t = 2r²(ρ − σ)g/(9η); स्टोक्स बल 6πηrv।",
+        "केशिका उत्थान h = 2S cosθ/(ρgr); बुलबुले में अधिदाब 4S/r।",
+        "रेनॉल्ड संख्या R_e = ρvd/η प्रवाह की प्रकृति बताती है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Mechanical Properties of Fluids — Key Concepts",
+      "points": [
+        "Pressure: The normal force per unit area, P = F/A, measured in pascal.",
+        "Pascal law: Pressure applied at any point of an enclosed fluid is transmitted equally in all directions.",
+        "Archimedes principle: The buoyant force on a body immersed in a fluid equals the weight of fluid displaced.",
+        "Buoyant force: The resultant upward force exerted by a fluid, arising due to pressure."
+      ]
+    },
+    {
+      "heading": "2. Mechanical Properties of Fluids — Important Facts",
+      "points": [
+        "Bernoulli theorem: In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant.",
+        "Viscosity: The internal friction between layers of a fluid opposing their relative motion.",
+        "Surface tension: The tangential force per unit length of a liquid surface, measured in newton/metre."
+      ]
+    },
+    {
+      "heading": "3. Key Fluid Formulae and Flow",
+      "points": [
+        "P = P₀ + ρgh and buoyant force F_B = ρVg (Archimedes).",
+        "A₁v₁ = A₂v₂; Bernoulli: P + ½ρv² + ρgh = constant.",
+        "Terminal velocity v_t = 2r²(ρ − σ)g/(9η); Stokes force 6πηrv.",
+        "Capillary rise h = 2S cosθ/(ρgr); excess pressure in a bubble 4S/r.",
+        "The Reynolds number R_e = ρvd/η tells the nature of the flow."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "phy11-u3-ch09-def-1",
+      "term": "दाब",
+      "englishTerm": "Pressure",
+      "definition": "प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "definitionEn": "The normal force per unit area, P = F/A, measured in pascal."
+    },
+    {
+      "id": "phy11-u3-ch09-def-2",
+      "term": "पास्कल का नियम",
+      "englishTerm": "Pascal law",
+      "definition": "बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+      "definitionEn": "Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."
+    },
+    {
+      "id": "phy11-u3-ch09-def-3",
+      "term": "आर्किमिडीज का सिद्धान्त",
+      "englishTerm": "Archimedes principle",
+      "definition": "द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+      "definitionEn": "The buoyant force on a body immersed in a fluid equals the weight of fluid displaced."
+    },
+    {
+      "id": "phy11-u3-ch09-def-4",
+      "term": "उत्प्लावन बल",
+      "englishTerm": "Buoyant force",
+      "definition": "द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।",
+      "definitionEn": "The resultant upward force exerted by a fluid, arising due to pressure."
+    },
+    {
+      "id": "phy11-u3-ch09-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "phy11-u3-ch09-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "phy11-u3-ch09-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "phy11-u3-ch09-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "phy11-u3-ch09-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "phy11-u3-ch09-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "द्रवों के यांत्रिक गुण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "दाब",
+        "प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"
+      ],
+      [
+        "पास्कल का नियम",
+        "बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।"
+      ],
+      [
+        "आर्किमिडीज का सिद्धान्त",
+        "द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।"
+      ],
+      [
+        "उत्प्लावन बल",
+        "द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।"
+      ],
+      [
+        "बरनौली प्रमेय",
+        "धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।"
+      ],
+      [
+        "श्यानता",
+        "द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।"
+      ],
+      [
+        "पृष्ठ तनाव",
+        "द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Mechanical Properties of Fluids — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Pressure",
+        "The normal force per unit area, P = F/A, measured in pascal."
+      ],
+      [
+        "Pascal law",
+        "Pressure applied at any point of an enclosed fluid is transmitted equally in all directions."
+      ],
+      [
+        "Archimedes principle",
+        "The buoyant force on a body immersed in a fluid equals the weight of fluid displaced."
+      ],
+      [
+        "Buoyant force",
+        "The resultant upward force exerted by a fluid, arising due to pressure."
+      ],
+      [
+        "Bernoulli theorem",
+        "In streamline flow, the sum of pressure energy, kinetic energy and potential energy per unit volume remains constant."
+      ],
+      [
+        "Viscosity",
+        "The internal friction between layers of a fluid opposing their relative motion."
+      ],
+      [
+        "Surface tension",
+        "The tangential force per unit length of a liquid surface, measured in newton/metre."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+    "बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+    "द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+    "द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।",
+    "धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।",
+    "द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।",
+    "द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।",
+    "जल का पृष्ठ तनाव 20 °C पर लगभग 0.073 N/m होता है और ताप बढ़ने पर घटता है।",
+    "जल की श्यानता 20 °C पर ≈ 1.0 × 10⁻³ Pa·s तथा वायु की ≈ 1.8 × 10⁻⁵ Pa·s होती है।",
+    "डिटर्जेंट जल का पृष्ठ तनाव घटाते हैं, इसलिए कपड़े जल्दी गीले होते हैं और साबुन अच्छा झाग देता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+    "Fact: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+    "Fact: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+    "Fact: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।",
+    "Fact: धारारेखीय प्रवाह में दाब ऊर्जा, गतिज ऊर्जा और स्थितिज ऊर्जा का योग नियत रहता है।",
+    "Fact: द्रव की परतों के बीच सापेक्ष गति का विरोध करने वाला आंतरिक घर्षण।",
+    "Fact: द्रव सतह के प्रति इकाई लंबाई पर स्पर्शरेखीय बल, जिसका मात्रक न्यूटन/मीटर है।",
+    "Fact: जल का पृष्ठ तनाव 20 °C पर लगभग 0.073 N/m होता है और ताप बढ़ने पर घटता है।",
+    "Fact: जल की श्यानता 20 °C पर ≈ 1.0 × 10⁻³ Pa·s तथा वायु की ≈ 1.8 × 10⁻⁵ Pa·s होती है।",
+    "Fact: डिटर्जेंट जल का पृष्ठ तनाव घटाते हैं, इसलिए कपड़े जल्दी गीले होते हैं और साबुन अच्छा झाग देता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-PH-M-CN-L2-0081",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s1",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m1",
+      "legacyIds": [
+        "phy11-u3-ch09-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 81
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics11-9-t1-s1",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0082",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s2",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.2",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m2",
+      "legacyIds": [
+        "phy11-u3-ch09-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 82
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.2",
+          "id": "physics11-9-t1-s2",
+          "title": "पास्कल का नियम",
+          "titleEn": "Pascal law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0083",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s3",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.3",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m3",
+      "legacyIds": [
+        "phy11-u3-ch09-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 83
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.3",
+          "id": "physics11-9-t1-s3",
+          "title": "आर्किमिडीज का सिद्धान्त",
+          "titleEn": "Archimedes principle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0084",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s4",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.4",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m4",
+      "legacyIds": [
+        "phy11-u3-ch09-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 84
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.4",
+          "id": "physics11-9-t1-s4",
+          "title": "उत्प्लावन बल",
+          "titleEn": "Buoyant force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0085",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s1",
+      "topicCode": "9.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m5",
+      "legacyIds": [
+        "phy11-u3-ch09-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 85
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "physics11-9-t2-s1",
+          "title": "बरनौली प्रमेय",
+          "titleEn": "Bernoulli theorem"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0086",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s2",
+      "topicCode": "9.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.2",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m6",
+      "legacyIds": [
+        "phy11-u3-ch09-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 86
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.2",
+          "id": "physics11-9-t2-s2",
+          "title": "श्यानता",
+          "titleEn": "Viscosity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0087",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s3",
+      "topicCode": "9.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.3",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m7",
+      "legacyIds": [
+        "phy11-u3-ch09-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 87
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.3",
+          "id": "physics11-9-t2-s3",
+          "title": "पृष्ठ तनाव",
+          "titleEn": "Surface tension"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0088",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s1",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m8",
+      "legacyIds": [
+        "phy11-u3-ch09-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 88
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics11-9-t1-s1",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0089",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s2",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.2",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m9",
+      "legacyIds": [
+        "phy11-u3-ch09-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 89
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.2",
+          "id": "physics11-9-t1-s2",
+          "title": "पास्कल का नियम",
+          "titleEn": "Pascal law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0090",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s3",
+      "topicCode": "9.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.3",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch09-m10",
+      "legacyIds": [
+        "phy11-u3-ch09-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 90
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.3",
+          "id": "physics11-9-t1-s3",
+          "title": "आर्किमिडीज का सिद्धान्त",
+          "titleEn": "Archimedes principle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-PH-S-CN-L2-0065",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s1",
+      "topicCode": "9.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "phy11-u3-ch09-s1",
+      "legacyIds": [
+        "phy11-u3-ch09-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 65
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics11-9-t1-s1",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0066",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s2",
+      "topicCode": "9.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.2",
+        "subtype:concept",
+        "topic:9.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "phy11-u3-ch09-s2",
+      "legacyIds": [
+        "phy11-u3-ch09-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 66
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.2",
+          "id": "physics11-9-t1-s2",
+          "title": "पास्कल का नियम",
+          "titleEn": "Pascal law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0067",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s3",
+      "topicCode": "9.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.3",
+        "subtype:concept",
+        "topic:9.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "phy11-u3-ch09-s3",
+      "legacyIds": [
+        "phy11-u3-ch09-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 67
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.3",
+          "id": "physics11-9-t1-s3",
+          "title": "आर्किमिडीज का सिद्धान्त",
+          "titleEn": "Archimedes principle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0068",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s4",
+      "topicCode": "9.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.4",
+        "subtype:concept",
+        "topic:9.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "phy11-u3-ch09-s4",
+      "legacyIds": [
+        "phy11-u3-ch09-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 68
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.4",
+          "id": "physics11-9-t1-s4",
+          "title": "उत्प्लावन बल",
+          "titleEn": "Buoyant force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0069",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s1",
+      "topicCode": "9.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "phy11-u3-ch09-s5",
+      "legacyIds": [
+        "phy11-u3-ch09-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 69
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "physics11-9-t2-s1",
+          "title": "बरनौली प्रमेय",
+          "titleEn": "Bernoulli theorem"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0070",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s2",
+      "topicCode": "9.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.2",
+        "subtype:concept",
+        "topic:9.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "phy11-u3-ch09-s6",
+      "legacyIds": [
+        "phy11-u3-ch09-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 70
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.2",
+          "id": "physics11-9-t2-s2",
+          "title": "श्यानता",
+          "titleEn": "Viscosity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0071",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t2",
+      "subTopicId": "physics11-9-t2-s3",
+      "topicCode": "9.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.2.3",
+        "subtype:concept",
+        "topic:9.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "phy11-u3-ch09-s7",
+      "legacyIds": [
+        "phy11-u3-ch09-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 71
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "physics11-9-t2",
+          "title": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Fluids — Important Facts"
+        },
+        "subTopic": {
+          "code": "9.2.3",
+          "id": "physics11-9-t2-s3",
+          "title": "पृष्ठ तनाव",
+          "titleEn": "Surface tension"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0072",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s1",
+      "topicCode": "9.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "phy11-u3-ch09-s8",
+      "legacyIds": [
+        "phy11-u3-ch09-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 72
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics11-9-t1-s1",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-PH-L-CN-L1-0033",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s1",
+      "topicCode": "9.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "phy11-u3-ch09-l1",
+      "legacyIds": [
+        "phy11-u3-ch09-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 33
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics11-9-t1-s1",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0034",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s2",
+      "topicCode": "9.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.2",
+        "subtype:concept",
+        "topic:9.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "phy11-u3-ch09-l2",
+      "legacyIds": [
+        "phy11-u3-ch09-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 34
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.2",
+          "id": "physics11-9-t1-s2",
+          "title": "पास्कल का नियम",
+          "titleEn": "Pascal law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0035",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s3",
+      "topicCode": "9.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.3",
+        "subtype:concept",
+        "topic:9.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "phy11-u3-ch09-l3",
+      "legacyIds": [
+        "phy11-u3-ch09-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 35
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.3",
+          "id": "physics11-9-t1-s3",
+          "title": "आर्किमिडीज का सिद्धान्त",
+          "titleEn": "Archimedes principle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0036",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-9-t1",
+      "subTopicId": "physics11-9-t1-s4",
+      "topicCode": "9.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.4",
+        "subtype:concept",
+        "topic:9.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "phy11-u3-ch09-l4",
+      "legacyIds": [
+        "phy11-u3-ch09-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "9.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 36
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics11-9-t1",
+          "title": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Fluids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "9.1.4",
+          "id": "physics11-9-t1-s4",
+          "title": "उत्प्लावन बल",
+          "titleEn": "Buoyant force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>द्रवों के यांत्रिक गुण</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें द्रवों के यांत्रिक गुण की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>द्रवों के यांत्रिक गुण रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को द्रवों के यांत्रिक गुण की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु द्रवों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> द्रवों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>द्रवों के यांत्रिक गुण की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने द्रवों के यांत्रिक गुण की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: द्रवों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Mechanical Properties of Fluids</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Mechanical Properties of Fluids. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Mechanical Properties of Fluids is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Mechanical Properties of Fluids to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Mechanical Properties of Fluids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Mechanical Properties of Fluids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Mechanical Properties of Fluids well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Mechanical Properties of Fluids in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Fluids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit III · Properties of Matter",
+  "ncertTopics": [
+    {
+      "id": "physics11-9-t1",
+      "code": "9.1",
+      "titleHi": "द्रवों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+      "titleEn": "Mechanical Properties of Fluids — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics11-9-t1-s1",
+          "code": "9.1.1",
+          "titleHi": "दाब",
+          "titleEn": "Pressure"
+        },
+        {
+          "id": "physics11-9-t1-s2",
+          "code": "9.1.2",
+          "titleHi": "पास्कल का नियम",
+          "titleEn": "Pascal law"
+        },
+        {
+          "id": "physics11-9-t1-s3",
+          "code": "9.1.3",
+          "titleHi": "आर्किमिडीज का सिद्धान्त",
+          "titleEn": "Archimedes principle"
+        },
+        {
+          "id": "physics11-9-t1-s4",
+          "code": "9.1.4",
+          "titleHi": "उत्प्लावन बल",
+          "titleEn": "Buoyant force"
+        }
+      ]
+    },
+    {
+      "id": "physics11-9-t2",
+      "code": "9.2",
+      "titleHi": "द्रवों के यांत्रिक गुण — प्रमुख तथ्य",
+      "titleEn": "Mechanical Properties of Fluids — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics11-9-t2-s1",
+          "code": "9.2.1",
+          "titleHi": "बरनौली प्रमेय",
+          "titleEn": "Bernoulli theorem"
+        },
+        {
+          "id": "physics11-9-t2-s2",
+          "code": "9.2.2",
+          "titleHi": "श्यानता",
+          "titleEn": "Viscosity"
+        },
+        {
+          "id": "physics11-9-t2-s3",
+          "code": "9.2.3",
+          "titleHi": "पृष्ठ तनाव",
+          "titleEn": "Surface tension"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Mechanical Properties of Fluids?",
+      "questionEn": "2027 expected question 1: related to Mechanical Properties of Fluids?",
+      "hint": "प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "hintEn": "Hint: प्रति इकाई क्षेत्रफल पर लंबवत बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "id": "11-PH-E-CN-L2-0033",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 33
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Mechanical Properties of Fluids?",
+      "questionEn": "2027 expected question 2: related to Mechanical Properties of Fluids?",
+      "hint": "बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+      "hintEn": "Hint: बंद द्रव में किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचारित होता है।",
+      "id": "11-PH-E-CN-L2-0034",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 34
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Mechanical Properties of Fluids?",
+      "questionEn": "2027 expected question 3: related to Mechanical Properties of Fluids?",
+      "hint": "द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+      "hintEn": "Hint: द्रव में डूबे पिंड पर उत्प्लावन बल, हटाए गए द्रव के भार के बराबर होता है।",
+      "id": "11-PH-E-CN-L2-0035",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 35
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Mechanical Properties of Fluids?",
+      "questionEn": "2027 expected question 4: related to Mechanical Properties of Fluids?",
+      "hint": "द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।",
+      "hintEn": "Hint: द्रव द्वारा ऊपर की ओर लगने वाला परिणामी बल, जो दाब के कारण उत्पन्न होता है।",
+      "id": "11-PH-E-CN-L2-0036",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 36
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch09",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

@@ -42,6 +42,16 @@ declare(strict_types=1);
     </div>
   </div>
 
+  <div class="card stack section" id="anaTagIntelCard">
+    <div class="actions" style="justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+      <h2 id="anaTagIntelHeading" style="margin:0;">Tag &amp; Hierarchy Intelligence</h2>
+      <span class="muted" id="anaTagIntelSub" style="font-size:12.5px;">Level · PYQ · Subtype · Skill · Exam Alignment · Medium · Topic / Sub-Topic</span>
+    </div>
+    <div id="anaTagIntelBody" class="grid-2" style="gap:16px; margin-top:10px;">
+      <p class="muted">Sign in and complete a CBT mock to unlock tag &amp; hierarchy accuracy analytics.</p>
+    </div>
+  </div>
+
   <div class="card stack section">
     <h2 id="anaAttemptsHeading">Past Quiz Attempts</h2>
     <p class="muted" id="anaAttemptsHint" style="margin:0; font-size:12.5px;">Click any attempt row to review questions, answers, and solutions.</p>

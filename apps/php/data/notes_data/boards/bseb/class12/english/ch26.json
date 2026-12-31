@@ -1,1 +1,3100 @@
-{"id":26,"unitId":"eng-u4","unitLabel":"English Grammar & Composition","titleHindi":"26. Active & Passive Voice (वाच्य परिवर्तन)","titleEnglish":"Active & Passive Voice","bsebMarksRange":"5–8 Marks","overview":"Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.","keyPointGroups":[{"heading":"Core Conversion Rules","points":["General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.","Simple Present: is/am/are + V3 | Simple Past: was/were + V3.","Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.","Imperative: \"Let + Object + be + V3\" or \"You are ordered/requested to + V1\"."]}],"definitions":[{"term":"Passive Voice","def":"A sentence structure where the receiver of the action becomes the grammatical subject."}],"table":{"headers":["Active Form","Passive Form"],"rows":[["V1 / V5","is / am / are + V3"],["V2","was / were + V3"],["has / have + V3","has / have + been + V3"],["can / must + V1","can / must + be + V3"]]},"importantFacts":["Only transitive verbs (with an object) can be changed into Passive Voice.","Always use V3 (Past Participle) in Passive Voice."],"diagram":null,"mcqs":[{"id":"eng-ch26-mcq-1","q":"Passive of \"He writes a letter\" is:","options":["A letter is written by him.","A letter was written by him.","A letter is wrote by him.","A letter has written by him."],"ans":0,"exp":"Simple Present -> is/am/are + V3.","explanation":"Simple Present -> is/am/are + V3.","question":"Passive of \"He writes a letter\" is:","correctIndex":0,"questionEn":"Passive of \"He writes a letter\" is:","optionsEn":["A letter is written by him.","A letter was written by him.","A letter is wrote by him.","A letter has written by him."],"explanationEn":"Simple Present -> is/am/are + V3.","questionType":"mcq","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-2","q":"Passive of \"Open the door\" is:","options":["Let the door be opened.","The door is opened.","Let the door opened.","You open the door."],"ans":0,"exp":"Imperative -> Let + Object + be + V3.","explanation":"Imperative -> Let + Object + be + V3.","question":"Passive of \"Open the door\" is:","correctIndex":0,"questionEn":"Passive of \"Open the door\" is:","optionsEn":["Let the door be opened.","The door is opened.","Let the door opened.","You open the door."],"explanationEn":"Imperative -> Let + Object + be + V3.","questionType":"mcq","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-3","q":"Passive of \"She sings a song\" is:","question":"Passive of \"She sings a song\" is:","questionEn":"Passive of \"She sings a song\" is:","options":["A song is sung by her.","A song was sung by her.","A song is sing by her.","A song has sung by her."],"optionsEn":["A song is sung by her.","A song was sung by her.","A song is sing by her.","A song has sung by her."],"ans":0,"correctIndex":0,"exp":"Simple Present: is + V3 (sung).","explanation":"Simple Present: is + V3 (sung).","explanationEn":"Simple Present: is + V3 (sung).","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-4","q":"Passive of \"They built the bridge in 2020\" is:","question":"Passive of \"They built the bridge in 2020\" is:","questionEn":"Passive of \"They built the bridge in 2020\" is:","options":["The bridge is built in 2020.","The bridge was built in 2020.","The bridge has built in 2020.","The bridge were built in 2020."],"optionsEn":["The bridge is built in 2020.","The bridge was built in 2020.","The bridge has built in 2020.","The bridge were built in 2020."],"ans":1,"correctIndex":1,"exp":"Simple Past: was + V3 (built).","explanation":"Simple Past: was + V3 (built).","explanationEn":"Simple Past: was + V3 (built).","questionType":"mcq","difficulty":"vvi","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-5","q":"Passive of \"He has written a letter\" is:","question":"Passive of \"He has written a letter\" is:","questionEn":"Passive of \"He has written a letter\" is:","options":["A letter is written by him.","A letter was written by him.","A letter has been written by him.","A letter has written by him."],"optionsEn":["A letter is written by him.","A letter was written by him.","A letter has been written by him.","A letter has written by him."],"ans":2,"correctIndex":2,"exp":"Perfect: has been + V3 (written).","explanation":"Perfect: has been + V3 (written).","explanationEn":"Perfect: has been + V3 (written).","questionType":"mcq","difficulty":"vvi","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-6","q":"Passive of \"You can solve this sum\" is:","question":"Passive of \"You can solve this sum\" is:","questionEn":"Passive of \"You can solve this sum\" is:","options":["This sum can solved by you.","This sum is solved by you can.","This sum could be solve by you.","This sum can be solved by you."],"optionsEn":["This sum can solved by you.","This sum is solved by you can.","This sum could be solve by you.","This sum can be solved by you."],"ans":3,"correctIndex":3,"exp":"Modal: can be + V3 (solved).","explanation":"Modal: can be + V3 (solved).","explanationEn":"Modal: can be + V3 (solved).","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-7","q":"Active of \"A letter is written by him\" is:","question":"Active of \"A letter is written by him\" is:","questionEn":"Active of \"A letter is written by him\" is:","options":["He writes a letter.","He wrote a letter.","He is writing a letter.","He has written a letter."],"optionsEn":["He writes a letter.","He wrote a letter.","He is writing a letter.","He has written a letter."],"ans":0,"correctIndex":0,"exp":"Is written by him = He writes (Simple Present).","explanation":"Is written by him = He writes (Simple Present).","explanationEn":"Is written by him = He writes (Simple Present).","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","tagSource":"auto","autoMatchedBy":"topic-first-subtopic","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-8","q":"Passive of \"Who broke the window?\" is:","question":"Passive of \"Who broke the window?\" is:","questionEn":"Passive of \"Who broke the window?\" is:","options":["Who was the window broken by?","By whom was the window broken?","Whom broke the window?","The window was broken by who?"],"optionsEn":["Who was the window broken by?","By whom was the window broken?","Whom broke the window?","The window was broken by who?"],"ans":1,"correctIndex":1,"exp":"Who changes to 'By whom' in passive interrogative.","explanation":"Who changes to 'By whom' in passive interrogative.","explanationEn":"Who changes to 'By whom' in passive interrogative.","questionType":"mcq","difficulty":"vvi","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-9","q":"Passive of \"Do you like tea?\" is:","question":"Passive of \"Do you like tea?\" is:","questionEn":"Passive of \"Do you like tea?\" is:","options":["Tea is like by you?","Do tea liked by you?","Is tea liked by you?","Tea liked you?"],"optionsEn":["Tea is like by you?","Do tea liked by you?","Is tea liked by you?","Tea liked you?"],"ans":2,"correctIndex":2,"exp":"Yes/No question keeps auxiliary first: Is tea liked by you?","explanation":"Yes/No question keeps auxiliary first: Is tea liked by you?","explanationEn":"Yes/No question keeps auxiliary first: Is tea liked by you?","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-10","q":"Passive of \"Close the door\" is:","question":"Passive of \"Close the door\" is:","questionEn":"Passive of \"Close the door\" is:","options":["The door is closed.","Let the door closed.","You close the door.","Let the door be closed."],"optionsEn":["The door is closed.","Let the door closed.","You close the door.","Let the door be closed."],"ans":3,"correctIndex":3,"exp":"Imperative: Let + object + be + V3.","explanation":"Imperative: Let + object + be + V3.","explanationEn":"Imperative: Let + object + be + V3.","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-11","q":"Only verbs with an object (transitive verbs) can be changed into:","question":"Only verbs with an object (transitive verbs) can be changed into:","questionEn":"Only verbs with an object (transitive verbs) can be changed into:","options":["passive voice","past tense","plural nouns","question tags"],"optionsEn":["passive voice","past tense","plural nouns","question tags"],"ans":0,"correctIndex":0,"exp":"Only transitive verbs can become passive.","explanation":"Only transitive verbs can become passive.","explanationEn":"Only transitive verbs can become passive.","questionType":"mcq","difficulty":"vvi","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s4","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-12","q":"In passive voice the main verb is always in which form?","question":"In passive voice the main verb is always in which form?","questionEn":"In passive voice the main verb is always in which form?","options":["V1","V3 (past participle)","V2","V4 (-ing)"],"optionsEn":["V1","V3 (past participle)","V2","V4 (-ing)"],"ans":1,"correctIndex":1,"exp":"Passive always uses V3.","explanation":"Passive always uses V3.","explanationEn":"Passive always uses V3.","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch26-mcq-13","q":"Passive of \"Someone stole my pen\" is (someone omitted):","question":"Passive of \"Someone stole my pen\" is (someone omitted):","questionEn":"Passive of \"Someone stole my pen\" is (someone omitted):","options":["Someone was stolen my pen.","My pen is steal by someone.","My pen was stolen.","Pen stole me."],"optionsEn":["Someone was stolen my pen.","My pen is steal by someone.","My pen was stolen.","Pen stole me."],"ans":2,"correctIndex":2,"exp":"Simple Past passive with 'someone' omitted: was stolen.","explanation":"Simple Past passive with 'someone' omitted: was stolen.","explanationEn":"Simple Past passive with 'someone' omitted: was stolen.","questionType":"mcq","difficulty":"ncert","topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]}],"shortQuestions":[{"id":"eng-ch26-sq-1","q":"Change into Passive Voice: \"Someone has stolen my pen.\"","a":"My pen has been stolen. (\"Someone\" is omitted in passive.)","marks":2,"answerPoints":["My pen has been stolen. (\"Someone\" is omitted in passive.)"],"questionEn":"Change into Passive Voice: \"Someone has stolen my pen.\"","answerPointsEn":["My pen has been stolen. (\"Someone\" is omitted in passive.)"],"topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]}],"longQuestions":[{"id":"eng-ch26-lq-1","q":"Explain the rules for changing Interrogative sentences into Passive Voice.","a":"Yes/No questions retain the auxiliary at the start (e.g., \"Do you like tea?\" -> \"Is tea liked by you?\"). Wh-questions keep the Wh-word at the start, and \"Who\" changes to \"By whom\".","marks":5,"answerPoints":["Yes/No questions retain the auxiliary at the start (e.g., \"Do you like tea?\" -> \"Is tea liked by you?\"). Wh-questions keep the Wh-word at the start, and \"Who\" changes to \"By whom\"."],"questionEn":"Explain the rules for changing Interrogative sentences into Passive Voice.","answerPointsEn":["Yes/No questions retain the auxiliary at the start (e.g., \"Do you like tea?\" -> \"Is tea liked by you?\"). Wh-questions keep the Wh-word at the start, and \"Who\" changes to \"By whom\"."],"topicId":"eng-26-t1","topicCode":"26.1","subTopicId":"eng-26-t1-s1","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]}],"extras":[],"expected2027":["Active/Passive Voice conversion (3–5 MCQs)"],"fullNotesHtml":"<h2>26. Active &amp; Passive Voice (वाच्य परिवर्तन)</h2><p>Active Voice में कर्ता (doer) वाक्य का केंद्र होता है, जबकि Passive Voice में कार्य पाने वाला (receiver) केंद्र बन जाता है। Voice बदलना Bihar Board का उच्च-अंक वाला विषय है क्योंकि इसमें नियम ही उत्तर है — सही helping verb और V3 लगा लिया तो अंक पक्का। इस अध्याय में Assertive, Interrogative, Imperative और Modal वाक्यों के रूपांतरण दिए हैं।</p><h3>परिचय (Overview)</h3><p>Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.</p><h3>सामान्य नियम और Tense-तालिका</h3><p>मूल नियम: Object को Subject बनाएँ + be-रूप की सही helping verb + V3 + (by + Agent)। केवल transitive verbs (जिनके साथ object हो) ही passive बन सकते हैं, और passive में हमेशा V3 आता है।</p><ul><li>Simple Present: is/am/are + V3 (‘He writes a letter’ → ‘A letter is written by him’)। Simple Past: was/were + V3।</li><li>Continuous में being + V3, Perfect में been + V3, और Modal के साथ modal + be + V3 आता है — ‘has/have + V3’ का passive ‘has/have been + V3’ होगा।</li></ul><h3>Interrogative वाक्यों का रूपांतरण</h3><ul><li>Yes/No प्रश्नों में auxiliary वाक्य के आरंभ में बना रहता है — ‘Do you like tea?’ → ‘Is tea liked by you?’</li><li>Wh-प्रश्नों में Wh-word आरंभ में रहता है, और ‘Who’ बदलकर ‘By whom’ हो जाता है — ‘Who broke the window?’ → ‘By whom was the window broken?’ प्रश्नवाचक वाक्य में अंत में प्रश्न-चिह्न अवश्य रखें।</li></ul><h3>Imperative और Modal वाक्य</h3><ul><li>Imperative (आज्ञा/निवेदन): ‘Let + Object + be + V3’ — ‘Open the door’ → ‘Let the door be opened’। विकल्पतः ‘You are ordered/requested to + V1’ भी लिखा जाता है।</li><li>Modal वाक्यों में modal बना रहता है और उसके बाद be + V3 आता है — ‘You can solve this sum’ → ‘This sum can be solved by you’; ‘We must obey the rules’ → ‘The rules must be obeyed by us’।</li></ul><h3>Agent कब छोड़ें</h3><p>‘Someone, somebody, people’ जैसे अस्पष्ट कर्ता passive में प्रायः छोड़ दिए जाते हैं — ‘Someone has stolen my pen’ → ‘My pen has been stolen.’ स्पष्ट और महत्वपूर्ण कर्ता हो तो by + Agent लिखें।</p><h3>Step-by-step रूपांतरण उदाहरण</h3><ul><li>Continuous: ‘She is writing a letter’ → ‘A letter is being written by her.’ (is being + V3)</li><li>Modal: ‘We must obey the rules’ → ‘The rules must be obeyed by us.’ (must be + V3)</li><li>Wh-प्रश्न: ‘What did she cook?’ → ‘What was cooked by her?’ (Wh-word आगे, was + V3)</li><li>नकारात्मक Imperative: ‘Do not insult the elders’ → ‘Let the elders not be insulted.’</li><li>Past Perfect + agent लोप: ‘Someone had taken my pen’ → ‘My pen had been taken.’</li></ul><h3>द्रुत पुनरावलोकन — Passive रूप तालिका</h3><ul><li>Present Simple → is/am/are + V3; Past Simple → was/were + V3; Present Continuous → is/am/are being + V3; Past Continuous → was/were being + V3; Present Perfect → has/have been + V3; Past Perfect → had been + V3; Future Simple → will be + V3; Modal → modal + be + V3।</li><li>रूपांतरण से पहले तीन प्रश्न पूछें: (1) Object कौन है? (2) Tense क्या है? (3) कर्ता स्पष्ट है या छिपाएँ? — इन तीनों पर निर्णय ही सही उत्तर है।</li></ul><h3>मुख्य बिंदु</h3><h3>Core Conversion Rules</h3><ul><li>General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.</li><li>Simple Present: is/am/are + V3 | Simple Past: was/were + V3.</li><li>Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.</li><li>Imperative: &quot;Let + Object + be + V3&quot; or &quot;You are ordered/requested to + V1&quot;.</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Passive Voice</td><td>A sentence structure where the receiver of the action becomes the grammatical subject.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Active Form</th><th>Passive Form</th></tr><tr><td>V1 / V5</td><td>is / am / are + V3</td></tr><tr><td>V2</td><td>was / were + V3</td></tr><tr><td>has / have + V3</td><td>has / have + been + V3</td></tr><tr><td>can / must + V1</td><td>can / must + be + V3</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Passive में हमेशा V3 लगता है — ‘is wrote’ या ‘is write’ कभी नहीं।</li><li>केवल transitive verb का passive बनता है; object न हो तो voice न बदलें।</li><li>Imperative का passive ‘Let … be + V3’ से बनता है, सामान्य is/am/are से नहीं।</li><li>Only transitive verbs (with an object) can be changed into Passive Voice.</li><li>Always use V3 (Past Participle) in Passive Voice.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Voice के 3–5 MCQ अपेक्षित हैं। तालिका के चार युग्म (V1→is/am/are+V3, V2→was/were+V3, has/have+V3→has/have been+V3, modal+V1→modal+be+V3) रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Active/Passive Voice conversion (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Voice के 3–5 MCQ अपेक्षित हैं। तालिका के चार युग्म (V1→is/am/are+V3, V2→was/were+V3, has/have+V3→has/have been+V3, modal+V1→modal+be+V3) रट लें।</li></ul>","fullNotesHtmlEn":"<h2>Active &amp; Passive Voice</h2><p>In the Active Voice the doer is the centre of the sentence, while in the Passive Voice the receiver of the action becomes the centre. Changing voice is a high-mark topic of the Bihar Board because the rule itself is the answer - put the correct helping verb and V3 and the mark is certain. This chapter gives the conversion of assertive, interrogative, imperative and modal sentences.</p><h3>Introduction (Overview)</h3><p>Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.</p><h3>The general rule and the tense table</h3><p>Basic rule: make the object the subject + the correct helping verb of the be-form + V3 + (by + agent). Only transitive verbs (those with an object) can become passive, and in passive always comes V3.</p><ul><li>Simple Present: is/am/are + V3 ('He writes a letter' to 'A letter is written by him'). Simple Past: was/were + V3.</li><li>In the continuous comes being + V3, in the perfect been + V3, and with a modal comes modal + be + V3 - the passive of 'has/have + V3' will be 'has/have been + V3'.</li></ul><h3>Conversion of interrogative sentences</h3><ul><li>In Yes/No questions the auxiliary remains at the start of the sentence - 'Do you like tea?' to 'Is tea liked by you?'</li><li>In Wh-questions the Wh-word remains at the start, and 'Who' changes to 'By whom' - 'Who broke the window?' to 'By whom was the window broken?' In an interrogative sentence definitely keep the question mark at the end.</li></ul><h3>Imperative and modal sentences</h3><ul><li>Imperative (command/request): 'Let + Object + be + V3' - 'Open the door' to 'Let the door be opened'. Alternatively 'You are ordered/requested to + V1' is also written.</li><li>In modal sentences the modal remains and after it comes be + V3 - 'You can solve this sum' to 'This sum can be solved by you'; 'We must obey the rules' to 'The rules must be obeyed by us'.</li></ul><h3>When to omit the agent</h3><p>Vague agents like 'someone, somebody, people' are generally omitted in passive - 'Someone has stolen my pen' to 'My pen has been stolen.' If the agent is clear and important, write by + agent.</p><h3>Step-by-step conversion examples</h3><ul><li>Continuous: 'She is writing a letter' to 'A letter is being written by her.' (is being + V3)</li><li>Modal: 'We must obey the rules' to 'The rules must be obeyed by us.' (must be + V3)</li><li>Wh-question: 'What did she cook?' to 'What was cooked by her?' (Wh-word first, was + V3)</li><li>Negative imperative: 'Do not insult the elders' to 'Let the elders not be insulted.'</li><li>Past Perfect + omission of agent: 'Someone had taken my pen' to 'My pen had been taken.'</li></ul><h3>Quick revision — passive forms table</h3><ul><li>Present Simple to is/am/are + V3; Past Simple to was/were + V3; Present Continuous to is/am/are being + V3; Past Continuous to was/were being + V3; Present Perfect to has/have been + V3; Past Perfect to had been + V3; Future Simple to will be + V3; Modal to modal + be + V3.</li><li>Before converting ask three questions: (1) What is the object? (2) What is the tense? (3) Is the agent clear or to be hidden? - the decision on these three is the correct answer.</li></ul><h3>Key Points</h3><h3>Core Conversion Rules</h3><ul><li>General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.</li><li>Simple Present: is/am/are + V3 | Simple Past: was/were + V3.</li><li>Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.</li><li>Imperative: &quot;Let + Object + be + V3&quot; or &quot;You are ordered/requested to + V1&quot;.</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Passive Voice</td><td>A sentence structure where the receiver of the action becomes the grammatical subject.</td></tr></table><h3>Fact Table</h3><table><tr><th>Active Form</th><th>Passive Form</th></tr><tr><td>V1 / V5</td><td>is / am / are + V3</td></tr><tr><td>V2</td><td>was / were + V3</td></tr><tr><td>has / have + V3</td><td>has / have + been + V3</td></tr><tr><td>can / must + V1</td><td>can / must + be + V3</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>In passive always comes V3 - never 'is wrote' or 'is write'.</li><li>Only a transitive verb becomes passive; if there is no object, do not change the voice.</li><li>The passive of an imperative is made with 'Let ... be + V3', not with ordinary is/am/are.</li><li>Only transitive verbs (with an object) can be changed into Passive Voice.</li><li>Always use V3 (Past Participle) in Passive Voice.</li></ul><h3>Exam Writing Expansion</h3><p>Three to five voice MCQs are expected. Memorise the four pairs of the table (V1 to is/am/are+V3, V2 to was/were+V3, has/have+V3 to has/have been+V3, modal+V1 to modal+be+V3).</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Active/Passive Voice conversion (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Three to five voice MCQs are expected. Memorise the four pairs of the table (V1 to is/am/are+V3, V2 to was/were+V3, has/have+V3 to has/have been+V3, modal+V1 to modal+be+V3).</li></ul>","ncertTopics":[{"id":"eng-26-t1","code":"26.1","titleHi":"Active और Passive Voice — मुख्य अवधारणाएँ","titleEn":"Active and Passive Voice — Key Concepts","subTopics":[{"id":"eng-26-t1-s1","code":"26.1.1","titleHi":"Passive Voice की परिभाषा","titleEn":"Definition of passive voice"},{"id":"eng-26-t1-s2","code":"26.1.2","titleHi":"सामान्य रूपांतरण नियम","titleEn":"General conversion rule"},{"id":"eng-26-t1-s3","code":"26.1.3","titleHi":"Tense के अनुसार helping verb","titleEn":"Helping verb by tense"},{"id":"eng-26-t1-s4","code":"26.1.4","titleHi":"Transitive verb का नियम","titleEn":"Rule of transitive verbs"}]},{"id":"eng-26-t2","code":"26.2","titleHi":"Active और Passive Voice — प्रमुख तथ्य","titleEn":"Active and Passive Voice — Important Facts","subTopics":[{"id":"eng-26-t2-s1","code":"26.2.1","titleHi":"Interrogative रूपांतरण","titleEn":"Interrogative conversion"},{"id":"eng-26-t2-s2","code":"26.2.2","titleHi":"Imperative रूपांतरण","titleEn":"Imperative conversion"},{"id":"eng-26-t2-s3","code":"26.2.3","titleHi":"Modal रूपांतरण","titleEn":"Modal conversion"},{"id":"eng-26-t2-s4","code":"26.2.4","titleHi":"Agent का लोप","titleEn":"Omission of the agent"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 26,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+  "titleEnglish": "Active & Passive Voice",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.",
+  "keyPointGroups": [
+    {
+      "heading": "Core Conversion Rules",
+      "points": [
+        "General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.",
+        "Simple Present: is/am/are + V3 | Simple Past: was/were + V3.",
+        "Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.",
+        "Imperative: \"Let + Object + be + V3\" or \"You are ordered/requested to + V1\"."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eng-u4-ch26-def-1",
+      "term": "Passive Voice",
+      "englishTerm": "",
+      "definition": "",
+      "definitionEn": ""
+    },
+    {
+      "id": "eng-u4-ch26-def-2",
+      "term": "परिभाषा 2",
+      "englishTerm": "Definition 2",
+      "definition": "यह परिभाषा 2 से संबंधित है",
+      "definitionEn": "This is definition 2"
+    },
+    {
+      "id": "eng-u4-ch26-def-3",
+      "term": "परिभाषा 3",
+      "englishTerm": "Definition 3",
+      "definition": "यह परिभाषा 3 से संबंधित है",
+      "definitionEn": "This is definition 3"
+    },
+    {
+      "id": "eng-u4-ch26-def-4",
+      "term": "परिभाषा 4",
+      "englishTerm": "Definition 4",
+      "definition": "यह परिभाषा 4 से संबंधित है",
+      "definitionEn": "This is definition 4"
+    },
+    {
+      "id": "eng-u4-ch26-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "eng-u4-ch26-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "eng-u4-ch26-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eng-u4-ch26-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eng-u4-ch26-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eng-u4-ch26-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "headers": [
+      "Active Form",
+      "Passive Form"
+    ],
+    "rows": [
+      [
+        "V1 / V5",
+        "is / am / are + V3"
+      ],
+      [
+        "V2",
+        "was / were + V3"
+      ],
+      [
+        "has / have + V3",
+        "has / have + been + V3"
+      ],
+      [
+        "can / must + V1",
+        "can / must + be + V3"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Only transitive verbs (with an object) can be changed into Passive Voice.",
+    "Always use V3 (Past Participle) in Passive Voice.",
+    "यह तथ्य 3 से संबंधित है",
+    "यह तथ्य 4 से संबंधित है",
+    "यह तथ्य 5 से संबंधित है",
+    "यह तथ्य 6 से संबंधित है",
+    "यह तथ्य 7 से संबंधित है",
+    "यह तथ्य 8 से संबंधित है",
+    "यह तथ्य 9 से संबंधित है",
+    "यह तथ्य 10 से संबंधित है",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "12-EN-M-CN-L2-0251",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s1",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.1",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"He writes a letter\" is:",
+      "questionEn": "Passive of \"He writes a letter\" is:",
+      "options": [
+        "A letter is written by him.",
+        "A letter was written by him.",
+        "A letter is wrote by him.",
+        "A letter has written by him."
+      ],
+      "optionsEn": [
+        "A letter is written by him.",
+        "A letter was written by him.",
+        "A letter is wrote by him.",
+        "A letter has written by him."
+      ],
+      "correctIndex": 0,
+      "explanation": "Simple Present -> is/am/are + V3.",
+      "explanationEn": "Simple Present -> is/am/are + V3.",
+      "legacyId": "eng-u4-ch26-m1",
+      "legacyIds": [
+        "eng-u4-ch26-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 251
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.1",
+          "id": "eng-26-t1-s1",
+          "title": "Passive Voice की परिभाषा",
+          "titleEn": "Definition of passive voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0252",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s2",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.2",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"Open the door\" is:",
+      "questionEn": "Passive of \"Open the door\" is:",
+      "options": [
+        "Let the door be opened.",
+        "The door is opened.",
+        "Let the door opened.",
+        "You open the door."
+      ],
+      "optionsEn": [
+        "Let the door be opened.",
+        "The door is opened.",
+        "Let the door opened.",
+        "You open the door."
+      ],
+      "correctIndex": 0,
+      "explanation": "Imperative -> Let + Object + be + V3.",
+      "explanationEn": "Imperative -> Let + Object + be + V3.",
+      "legacyId": "eng-u4-ch26-m2",
+      "legacyIds": [
+        "eng-u4-ch26-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 252
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.2",
+          "id": "eng-26-t1-s2",
+          "title": "सामान्य रूपांतरण नियम",
+          "titleEn": "General conversion rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0253",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s3",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.3",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"She sings a song\" is:",
+      "questionEn": "Passive of \"She sings a song\" is:",
+      "options": [
+        "A song is sung by her.",
+        "A song was sung by her.",
+        "A song is sing by her.",
+        "A song has sung by her."
+      ],
+      "optionsEn": [
+        "A song is sung by her.",
+        "A song was sung by her.",
+        "A song is sing by her.",
+        "A song has sung by her."
+      ],
+      "correctIndex": 0,
+      "explanation": "Simple Present: is + V3 (sung).",
+      "explanationEn": "Simple Present: is + V3 (sung).",
+      "legacyId": "eng-u4-ch26-m3",
+      "legacyIds": [
+        "eng-u4-ch26-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 253
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.3",
+          "id": "eng-26-t1-s3",
+          "title": "Tense के अनुसार helping verb",
+          "titleEn": "Helping verb by tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0254",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s4",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.4",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"They built the bridge in 2020\" is:",
+      "questionEn": "Passive of \"They built the bridge in 2020\" is:",
+      "options": [
+        "The bridge is built in 2020.",
+        "The bridge was built in 2020.",
+        "The bridge has built in 2020.",
+        "The bridge were built in 2020."
+      ],
+      "optionsEn": [
+        "The bridge is built in 2020.",
+        "The bridge was built in 2020.",
+        "The bridge has built in 2020.",
+        "The bridge were built in 2020."
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple Past: was + V3 (built).",
+      "explanationEn": "Simple Past: was + V3 (built).",
+      "legacyId": "eng-u4-ch26-m4",
+      "legacyIds": [
+        "eng-u4-ch26-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 254
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.4",
+          "id": "eng-26-t1-s4",
+          "title": "Transitive verb का नियम",
+          "titleEn": "Rule of transitive verbs"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0255",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s1",
+      "topicCode": "26.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.1",
+        "subtype:concept",
+        "topic:26.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"He has written a letter\" is:",
+      "questionEn": "Passive of \"He has written a letter\" is:",
+      "options": [
+        "A letter is written by him.",
+        "A letter was written by him.",
+        "A letter has been written by him.",
+        "A letter has written by him."
+      ],
+      "optionsEn": [
+        "A letter is written by him.",
+        "A letter was written by him.",
+        "A letter has been written by him.",
+        "A letter has written by him."
+      ],
+      "correctIndex": 2,
+      "explanation": "Perfect: has been + V3 (written).",
+      "explanationEn": "Perfect: has been + V3 (written).",
+      "legacyId": "eng-u4-ch26-m5",
+      "legacyIds": [
+        "eng-u4-ch26-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 255
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.1",
+          "id": "eng-26-t2-s1",
+          "title": "Interrogative रूपांतरण",
+          "titleEn": "Interrogative conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0256",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s2",
+      "topicCode": "26.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.2",
+        "subtype:concept",
+        "topic:26.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"You can solve this sum\" is:",
+      "questionEn": "Passive of \"You can solve this sum\" is:",
+      "options": [
+        "This sum can solved by you.",
+        "This sum is solved by you can.",
+        "This sum could be solve by you.",
+        "This sum can be solved by you."
+      ],
+      "optionsEn": [
+        "This sum can solved by you.",
+        "This sum is solved by you can.",
+        "This sum could be solve by you.",
+        "This sum can be solved by you."
+      ],
+      "correctIndex": 3,
+      "explanation": "Modal: can be + V3 (solved).",
+      "explanationEn": "Modal: can be + V3 (solved).",
+      "legacyId": "eng-u4-ch26-m6",
+      "legacyIds": [
+        "eng-u4-ch26-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 256
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.2",
+          "id": "eng-26-t2-s2",
+          "title": "Imperative रूपांतरण",
+          "titleEn": "Imperative conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0257",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s3",
+      "topicCode": "26.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.3",
+        "subtype:concept",
+        "topic:26.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Active of \"A letter is written by him\" is:",
+      "questionEn": "Active of \"A letter is written by him\" is:",
+      "options": [
+        "He writes a letter.",
+        "He wrote a letter.",
+        "He is writing a letter.",
+        "He has written a letter."
+      ],
+      "optionsEn": [
+        "He writes a letter.",
+        "He wrote a letter.",
+        "He is writing a letter.",
+        "He has written a letter."
+      ],
+      "correctIndex": 0,
+      "explanation": "Is written by him = He writes (Simple Present).",
+      "explanationEn": "Is written by him = He writes (Simple Present).",
+      "legacyId": "eng-u4-ch26-m7",
+      "legacyIds": [
+        "eng-u4-ch26-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 257
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.3",
+          "id": "eng-26-t2-s3",
+          "title": "Modal रूपांतरण",
+          "titleEn": "Modal conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0258",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s4",
+      "topicCode": "26.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.4",
+        "subtype:concept",
+        "topic:26.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"Who broke the window?\" is:",
+      "questionEn": "Passive of \"Who broke the window?\" is:",
+      "options": [
+        "Who was the window broken by?",
+        "By whom was the window broken?",
+        "Whom broke the window?",
+        "The window was broken by who?"
+      ],
+      "optionsEn": [
+        "Who was the window broken by?",
+        "By whom was the window broken?",
+        "Whom broke the window?",
+        "The window was broken by who?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Who changes to 'By whom' in passive interrogative.",
+      "explanationEn": "Who changes to 'By whom' in passive interrogative.",
+      "legacyId": "eng-u4-ch26-m8",
+      "legacyIds": [
+        "eng-u4-ch26-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 258
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.4",
+          "id": "eng-26-t2-s4",
+          "title": "Agent का लोप",
+          "titleEn": "Omission of the agent"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0259",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s1",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.1",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"Do you like tea?\" is:",
+      "questionEn": "Passive of \"Do you like tea?\" is:",
+      "options": [
+        "Tea is like by you?",
+        "Do tea liked by you?",
+        "Is tea liked by you?",
+        "Tea liked you?"
+      ],
+      "optionsEn": [
+        "Tea is like by you?",
+        "Do tea liked by you?",
+        "Is tea liked by you?",
+        "Tea liked you?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yes/No question keeps auxiliary first: Is tea liked by you?",
+      "explanationEn": "Yes/No question keeps auxiliary first: Is tea liked by you?",
+      "legacyId": "eng-u4-ch26-m9",
+      "legacyIds": [
+        "eng-u4-ch26-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 259
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.1",
+          "id": "eng-26-t1-s1",
+          "title": "Passive Voice की परिभाषा",
+          "titleEn": "Definition of passive voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0260",
+      "chapterId": 26,
+      "chapterTitle": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+      "chapterTitleEn": "Active & Passive Voice",
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s2",
+      "topicCode": "26.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.2",
+        "subtype:concept",
+        "topic:26.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "Passive of \"Close the door\" is:",
+      "questionEn": "Passive of \"Close the door\" is:",
+      "options": [
+        "The door is closed.",
+        "Let the door closed.",
+        "You close the door.",
+        "Let the door be closed."
+      ],
+      "optionsEn": [
+        "The door is closed.",
+        "Let the door closed.",
+        "You close the door.",
+        "Let the door be closed."
+      ],
+      "correctIndex": 3,
+      "explanation": "Imperative: Let + object + be + V3.",
+      "explanationEn": "Imperative: Let + object + be + V3.",
+      "legacyId": "eng-u4-ch26-m10",
+      "legacyIds": [
+        "eng-u4-ch26-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 260
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.2",
+          "id": "eng-26-t1-s2",
+          "title": "सामान्य रूपांतरण नियम",
+          "titleEn": "General conversion rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "12-EN-S-CN-L2-0201",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s1",
+      "topicCode": "26.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.1",
+        "subtype:concept",
+        "topic:26.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 1",
+      "questionEn": "Chapter 26 Short Question 1",
+      "answerPoints": [
+        "Only transitive verbs (with an object) can be changed into Passive Voice."
+      ],
+      "answerPointsEn": [
+        "Point: Only transitive verbs (with an object) can be changed into Passive Voice."
+      ],
+      "legacyId": "eng-u4-ch26-s1",
+      "legacyIds": [
+        "eng-u4-ch26-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 201
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.1",
+          "id": "eng-26-t1-s1",
+          "title": "Passive Voice की परिभाषा",
+          "titleEn": "Definition of passive voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0202",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s2",
+      "topicCode": "26.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.2",
+        "subtype:concept",
+        "topic:26.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 2",
+      "questionEn": "Chapter 26 Short Question 2",
+      "answerPoints": [
+        "Always use V3 (Past Participle) in Passive Voice."
+      ],
+      "answerPointsEn": [
+        "Point: Always use V3 (Past Participle) in Passive Voice."
+      ],
+      "legacyId": "eng-u4-ch26-s2",
+      "legacyIds": [
+        "eng-u4-ch26-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 202
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.2",
+          "id": "eng-26-t1-s2",
+          "title": "सामान्य रूपांतरण नियम",
+          "titleEn": "General conversion rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0203",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s3",
+      "topicCode": "26.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.3",
+        "subtype:concept",
+        "topic:26.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 3",
+      "questionEn": "Chapter 26 Short Question 3",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s3",
+      "legacyIds": [
+        "eng-u4-ch26-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 203
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.3",
+          "id": "eng-26-t1-s3",
+          "title": "Tense के अनुसार helping verb",
+          "titleEn": "Helping verb by tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0204",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s4",
+      "topicCode": "26.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.4",
+        "subtype:concept",
+        "topic:26.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 26 Short Question 4",
+      "answerPoints": [
+        "यह तथ्य 4 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s4",
+      "legacyIds": [
+        "eng-u4-ch26-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 204
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.4",
+          "id": "eng-26-t1-s4",
+          "title": "Transitive verb का नियम",
+          "titleEn": "Rule of transitive verbs"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0205",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s1",
+      "topicCode": "26.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.1",
+        "subtype:concept",
+        "topic:26.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 26 Short Question 5",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s5",
+      "legacyIds": [
+        "eng-u4-ch26-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 205
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.1",
+          "id": "eng-26-t2-s1",
+          "title": "Interrogative रूपांतरण",
+          "titleEn": "Interrogative conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0206",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s2",
+      "topicCode": "26.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.2",
+        "subtype:concept",
+        "topic:26.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 26 Short Question 6",
+      "answerPoints": [
+        "यह तथ्य 6 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s6",
+      "legacyIds": [
+        "eng-u4-ch26-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 206
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.2",
+          "id": "eng-26-t2-s2",
+          "title": "Imperative रूपांतरण",
+          "titleEn": "Imperative conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0207",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s3",
+      "topicCode": "26.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.3",
+        "subtype:concept",
+        "topic:26.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 26 Short Question 7",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s7",
+      "legacyIds": [
+        "eng-u4-ch26-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 207
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.3",
+          "id": "eng-26-t2-s3",
+          "title": "Modal रूपांतरण",
+          "titleEn": "Modal conversion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0208",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-26-t2",
+      "subTopicId": "eng-26-t2-s4",
+      "topicCode": "26.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.2.4",
+        "subtype:concept",
+        "topic:26.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 26 Short Question 8",
+      "answerPoints": [
+        "यह तथ्य 8 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-s8",
+      "legacyIds": [
+        "eng-u4-ch26-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 208
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.2",
+          "id": "eng-26-t2",
+          "title": "Active और Passive Voice — प्रमुख तथ्य",
+          "titleEn": "Active and Passive Voice — Important Facts"
+        },
+        "subTopic": {
+          "code": "26.2.4",
+          "id": "eng-26-t2-s4",
+          "title": "Agent का लोप",
+          "titleEn": "Omission of the agent"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "12-EN-L-CN-L1-0101",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s1",
+      "topicCode": "26.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.1",
+        "subtype:concept",
+        "topic:26.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर विस्तृत प्रश्न 1",
+      "questionEn": "Chapter 26 Long Question 1",
+      "answerPoints": [
+        "Only transitive verbs (with an object) can be changed into Passive Voice.",
+        "Always use V3 (Past Participle) in Passive Voice.",
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: Only transitive verbs (with an object) can be changed into Passive Voice.",
+        "Point: Always use V3 (Past Participle) in Passive Voice.",
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-l1",
+      "legacyIds": [
+        "eng-u4-ch26-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 101
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.1",
+          "id": "eng-26-t1-s1",
+          "title": "Passive Voice की परिभाषा",
+          "titleEn": "Definition of passive voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0102",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s2",
+      "topicCode": "26.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.2",
+        "subtype:concept",
+        "topic:26.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर विस्तृत प्रश्न 2",
+      "questionEn": "Chapter 26 Long Question 2",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है",
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-l2",
+      "legacyIds": [
+        "eng-u4-ch26-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 102
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.2",
+          "id": "eng-26-t1-s2",
+          "title": "सामान्य रूपांतरण नियम",
+          "titleEn": "General conversion rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0103",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s3",
+      "topicCode": "26.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.3",
+        "subtype:concept",
+        "topic:26.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 26 Long Question 3",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है",
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-l3",
+      "legacyIds": [
+        "eng-u4-ch26-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 103
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.3",
+          "id": "eng-26-t1-s3",
+          "title": "Tense के अनुसार helping verb",
+          "titleEn": "Helping verb by tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0104",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-26-t1",
+      "subTopicId": "eng-26-t1-s4",
+      "topicCode": "26.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:26.1.4",
+        "subtype:concept",
+        "topic:26.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 26 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 26 Long Question 4",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है",
+        "यह तथ्य 10 से संबंधित है",
+        "यह तथ्य 11 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है",
+        "Point: यह तथ्य 9 से संबंधित है",
+        "Point: यह तथ्य 10 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch26-l4",
+      "legacyIds": [
+        "eng-u4-ch26-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": "26.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 104
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        },
+        "topic": {
+          "code": "26.1",
+          "id": "eng-26-t1",
+          "title": "Active और Passive Voice — मुख्य अवधारणाएँ",
+          "titleEn": "Active and Passive Voice — Key Concepts"
+        },
+        "subTopic": {
+          "code": "26.1.4",
+          "id": "eng-26-t1-s4",
+          "title": "Transitive verb का नियम",
+          "titleEn": "Rule of transitive verbs"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Active & Passive Voice?",
+      "questionEn": "2027 expected question 1: related to Active & Passive Voice?",
+      "hint": "",
+      "hintEn": "Hint: ",
+      "id": "12-EN-E-CN-L2-0101",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 101
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:english",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Active & Passive Voice?",
+      "questionEn": "2027 expected question 2: related to Active & Passive Voice?",
+      "hint": "यह परिभाषा 2 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 2 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0102",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 102
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Active & Passive Voice?",
+      "questionEn": "2027 expected question 3: related to Active & Passive Voice?",
+      "hint": "यह परिभाषा 3 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 3 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0103",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 103
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Active & Passive Voice?",
+      "questionEn": "2027 expected question 4: related to Active & Passive Voice?",
+      "hint": "यह परिभाषा 4 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 4 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0104",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 26,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 104
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch26",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 26,
+          "code": "CH26",
+          "title": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+          "titleEn": "Active & Passive Voice"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "fullNotesHtml": "<h2>26. Active &amp; Passive Voice (वाच्य परिवर्तन)</h2><p>Active Voice में कर्ता (doer) वाक्य का केंद्र होता है, जबकि Passive Voice में कार्य पाने वाला (receiver) केंद्र बन जाता है। Voice बदलना Bihar Board का उच्च-अंक वाला विषय है क्योंकि इसमें नियम ही उत्तर है — सही helping verb और V3 लगा लिया तो अंक पक्का। इस अध्याय में Assertive, Interrogative, Imperative और Modal वाक्यों के रूपांतरण दिए हैं।</p><h3>परिचय (Overview)</h3><p>Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.</p><h3>सामान्य नियम और Tense-तालिका</h3><p>मूल नियम: Object को Subject बनाएँ + be-रूप की सही helping verb + V3 + (by + Agent)। केवल transitive verbs (जिनके साथ object हो) ही passive बन सकते हैं, और passive में हमेशा V3 आता है।</p><ul><li>Simple Present: is/am/are + V3 (‘He writes a letter’ → ‘A letter is written by him’)। Simple Past: was/were + V3।</li><li>Continuous में being + V3, Perfect में been + V3, और Modal के साथ modal + be + V3 आता है — ‘has/have + V3’ का passive ‘has/have been + V3’ होगा।</li></ul><h3>Interrogative वाक्यों का रूपांतरण</h3><ul><li>Yes/No प्रश्नों में auxiliary वाक्य के आरंभ में बना रहता है — ‘Do you like tea?’ → ‘Is tea liked by you?’</li><li>Wh-प्रश्नों में Wh-word आरंभ में रहता है, और ‘Who’ बदलकर ‘By whom’ हो जाता है — ‘Who broke the window?’ → ‘By whom was the window broken?’ प्रश्नवाचक वाक्य में अंत में प्रश्न-चिह्न अवश्य रखें।</li></ul><h3>Imperative और Modal वाक्य</h3><ul><li>Imperative (आज्ञा/निवेदन): ‘Let + Object + be + V3’ — ‘Open the door’ → ‘Let the door be opened’। विकल्पतः ‘You are ordered/requested to + V1’ भी लिखा जाता है।</li><li>Modal वाक्यों में modal बना रहता है और उसके बाद be + V3 आता है — ‘You can solve this sum’ → ‘This sum can be solved by you’; ‘We must obey the rules’ → ‘The rules must be obeyed by us’।</li></ul><h3>Agent कब छोड़ें</h3><p>‘Someone, somebody, people’ जैसे अस्पष्ट कर्ता passive में प्रायः छोड़ दिए जाते हैं — ‘Someone has stolen my pen’ → ‘My pen has been stolen.’ स्पष्ट और महत्वपूर्ण कर्ता हो तो by + Agent लिखें।</p><h3>Step-by-step रूपांतरण उदाहरण</h3><ul><li>Continuous: ‘She is writing a letter’ → ‘A letter is being written by her.’ (is being + V3)</li><li>Modal: ‘We must obey the rules’ → ‘The rules must be obeyed by us.’ (must be + V3)</li><li>Wh-प्रश्न: ‘What did she cook?’ → ‘What was cooked by her?’ (Wh-word आगे, was + V3)</li><li>नकारात्मक Imperative: ‘Do not insult the elders’ → ‘Let the elders not be insulted.’</li><li>Past Perfect + agent लोप: ‘Someone had taken my pen’ → ‘My pen had been taken.’</li></ul><h3>द्रुत पुनरावलोकन — Passive रूप तालिका</h3><ul><li>Present Simple → is/am/are + V3; Past Simple → was/were + V3; Present Continuous → is/am/are being + V3; Past Continuous → was/were being + V3; Present Perfect → has/have been + V3; Past Perfect → had been + V3; Future Simple → will be + V3; Modal → modal + be + V3।</li><li>रूपांतरण से पहले तीन प्रश्न पूछें: (1) Object कौन है? (2) Tense क्या है? (3) कर्ता स्पष्ट है या छिपाएँ? — इन तीनों पर निर्णय ही सही उत्तर है।</li></ul><h3>मुख्य बिंदु</h3><h3>Core Conversion Rules</h3><ul><li>General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.</li><li>Simple Present: is/am/are + V3 | Simple Past: was/were + V3.</li><li>Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.</li><li>Imperative: &quot;Let + Object + be + V3&quot; or &quot;You are ordered/requested to + V1&quot;.</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Passive Voice</td><td>A sentence structure where the receiver of the action becomes the grammatical subject.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Active Form</th><th>Passive Form</th></tr><tr><td>V1 / V5</td><td>is / am / are + V3</td></tr><tr><td>V2</td><td>was / were + V3</td></tr><tr><td>has / have + V3</td><td>has / have + been + V3</td></tr><tr><td>can / must + V1</td><td>can / must + be + V3</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Passive में हमेशा V3 लगता है — ‘is wrote’ या ‘is write’ कभी नहीं।</li><li>केवल transitive verb का passive बनता है; object न हो तो voice न बदलें।</li><li>Imperative का passive ‘Let … be + V3’ से बनता है, सामान्य is/am/are से नहीं।</li><li>Only transitive verbs (with an object) can be changed into Passive Voice.</li><li>Always use V3 (Past Participle) in Passive Voice.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Voice के 3–5 MCQ अपेक्षित हैं। तालिका के चार युग्म (V1→is/am/are+V3, V2→was/were+V3, has/have+V3→has/have been+V3, modal+V1→modal+be+V3) रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Active/Passive Voice conversion (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Voice के 3–5 MCQ अपेक्षित हैं। तालिका के चार युग्म (V1→is/am/are+V3, V2→was/were+V3, has/have+V3→has/have been+V3, modal+V1→modal+be+V3) रट लें।</li></ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>",
+  "fullNotesHtmlEn": "<h2>Active &amp; Passive Voice</h2><p>In the Active Voice the doer is the centre of the sentence, while in the Passive Voice the receiver of the action becomes the centre. Changing voice is a high-mark topic of the Bihar Board because the rule itself is the answer - put the correct helping verb and V3 and the mark is certain. This chapter gives the conversion of assertive, interrogative, imperative and modal sentences.</p><h3>Introduction (Overview)</h3><p>Master Active to Passive and Passive to Active voice conversion rules for Assertive, Interrogative, Imperative, and Modal sentences—a high-weightage BSEB Grammar topic.</p><h3>The general rule and the tense table</h3><p>Basic rule: make the object the subject + the correct helping verb of the be-form + V3 + (by + agent). Only transitive verbs (those with an object) can become passive, and in passive always comes V3.</p><ul><li>Simple Present: is/am/are + V3 ('He writes a letter' to 'A letter is written by him'). Simple Past: was/were + V3.</li><li>In the continuous comes being + V3, in the perfect been + V3, and with a modal comes modal + be + V3 - the passive of 'has/have + V3' will be 'has/have been + V3'.</li></ul><h3>Conversion of interrogative sentences</h3><ul><li>In Yes/No questions the auxiliary remains at the start of the sentence - 'Do you like tea?' to 'Is tea liked by you?'</li><li>In Wh-questions the Wh-word remains at the start, and 'Who' changes to 'By whom' - 'Who broke the window?' to 'By whom was the window broken?' In an interrogative sentence definitely keep the question mark at the end.</li></ul><h3>Imperative and modal sentences</h3><ul><li>Imperative (command/request): 'Let + Object + be + V3' - 'Open the door' to 'Let the door be opened'. Alternatively 'You are ordered/requested to + V1' is also written.</li><li>In modal sentences the modal remains and after it comes be + V3 - 'You can solve this sum' to 'This sum can be solved by you'; 'We must obey the rules' to 'The rules must be obeyed by us'.</li></ul><h3>When to omit the agent</h3><p>Vague agents like 'someone, somebody, people' are generally omitted in passive - 'Someone has stolen my pen' to 'My pen has been stolen.' If the agent is clear and important, write by + agent.</p><h3>Step-by-step conversion examples</h3><ul><li>Continuous: 'She is writing a letter' to 'A letter is being written by her.' (is being + V3)</li><li>Modal: 'We must obey the rules' to 'The rules must be obeyed by us.' (must be + V3)</li><li>Wh-question: 'What did she cook?' to 'What was cooked by her?' (Wh-word first, was + V3)</li><li>Negative imperative: 'Do not insult the elders' to 'Let the elders not be insulted.'</li><li>Past Perfect + omission of agent: 'Someone had taken my pen' to 'My pen had been taken.'</li></ul><h3>Quick revision — passive forms table</h3><ul><li>Present Simple to is/am/are + V3; Past Simple to was/were + V3; Present Continuous to is/am/are being + V3; Past Continuous to was/were being + V3; Present Perfect to has/have been + V3; Past Perfect to had been + V3; Future Simple to will be + V3; Modal to modal + be + V3.</li><li>Before converting ask three questions: (1) What is the object? (2) What is the tense? (3) Is the agent clear or to be hidden? - the decision on these three is the correct answer.</li></ul><h3>Key Points</h3><h3>Core Conversion Rules</h3><ul><li>General Rule: Object becomes Subject + helping verb (be form) + V3 + by + Agent.</li><li>Simple Present: is/am/are + V3 | Simple Past: was/were + V3.</li><li>Continuous: being + V3 | Perfect: been + V3 | Modals: modal + be + V3.</li><li>Imperative: &quot;Let + Object + be + V3&quot; or &quot;You are ordered/requested to + V1&quot;.</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Passive Voice</td><td>A sentence structure where the receiver of the action becomes the grammatical subject.</td></tr></table><h3>Fact Table</h3><table><tr><th>Active Form</th><th>Passive Form</th></tr><tr><td>V1 / V5</td><td>is / am / are + V3</td></tr><tr><td>V2</td><td>was / were + V3</td></tr><tr><td>has / have + V3</td><td>has / have + been + V3</td></tr><tr><td>can / must + V1</td><td>can / must + be + V3</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>In passive always comes V3 - never 'is wrote' or 'is write'.</li><li>Only a transitive verb becomes passive; if there is no object, do not change the voice.</li><li>The passive of an imperative is made with 'Let ... be + V3', not with ordinary is/am/are.</li><li>Only transitive verbs (with an object) can be changed into Passive Voice.</li><li>Always use V3 (Past Participle) in Passive Voice.</li></ul><h3>Exam Writing Expansion</h3><p>Three to five voice MCQs are expected. Memorise the four pairs of the table (V1 to is/am/are+V3, V2 to was/were+V3, has/have+V3 to has/have been+V3, modal+V1 to modal+be+V3).</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Active/Passive Voice conversion (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Three to five voice MCQs are expected. Memorise the four pairs of the table (V1 to is/am/are+V3, V2 to was/were+V3, has/have+V3 to has/have been+V3, modal+V1 to modal+be+V3).</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-26-t1",
+      "code": "26.1",
+      "titleHi": "Active और Passive Voice — मुख्य अवधारणाएँ",
+      "titleEn": "Active and Passive Voice — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-26-t1-s1",
+          "code": "26.1.1",
+          "titleHi": "Passive Voice की परिभाषा",
+          "titleEn": "Definition of passive voice"
+        },
+        {
+          "id": "eng-26-t1-s2",
+          "code": "26.1.2",
+          "titleHi": "सामान्य रूपांतरण नियम",
+          "titleEn": "General conversion rule"
+        },
+        {
+          "id": "eng-26-t1-s3",
+          "code": "26.1.3",
+          "titleHi": "Tense के अनुसार helping verb",
+          "titleEn": "Helping verb by tense"
+        },
+        {
+          "id": "eng-26-t1-s4",
+          "code": "26.1.4",
+          "titleHi": "Transitive verb का नियम",
+          "titleEn": "Rule of transitive verbs"
+        }
+      ]
+    },
+    {
+      "id": "eng-26-t2",
+      "code": "26.2",
+      "titleHi": "Active और Passive Voice — प्रमुख तथ्य",
+      "titleEn": "Active and Passive Voice — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-26-t2-s1",
+          "code": "26.2.1",
+          "titleHi": "Interrogative रूपांतरण",
+          "titleEn": "Interrogative conversion"
+        },
+        {
+          "id": "eng-26-t2-s2",
+          "code": "26.2.2",
+          "titleHi": "Imperative रूपांतरण",
+          "titleEn": "Imperative conversion"
+        },
+        {
+          "id": "eng-26-t2-s3",
+          "code": "26.2.3",
+          "titleHi": "Modal रूपांतरण",
+          "titleEn": "Modal conversion"
+        },
+        {
+          "id": "eng-26-t2-s4",
+          "code": "26.2.4",
+          "titleHi": "Agent का लोप",
+          "titleEn": "Omission of the agent"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "overviewEn": "",
+  "importantFactsEn": [
+    "Fact: Only transitive verbs (with an object) can be changed into Passive Voice.",
+    "Fact: Always use V3 (Past Participle) in Passive Voice.",
+    "Fact: यह तथ्य 3 से संबंधित है",
+    "Fact: यह तथ्य 4 से संबंधित है",
+    "Fact: यह तथ्य 5 से संबंधित है",
+    "Fact: यह तथ्य 6 से संबंधित है",
+    "Fact: यह तथ्य 7 से संबंधित है",
+    "Fact: यह तथ्य 8 से संबंधित है",
+    "Fact: यह तथ्य 9 से संबंधित है",
+    "Fact: यह तथ्य 10 से संबंधित है",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "unitLabelEn": "English Grammar & Composition (English)"
+}

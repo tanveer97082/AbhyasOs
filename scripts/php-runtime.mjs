@@ -241,6 +241,12 @@ export function createPhpRuntime(phpRootDir, androidNotesDir) {
         '/app/_meta/tags_index.json',
         Buffer.from(JSON.stringify({ counts: {}, totalTagged: 0 }, null, 2)),
       );
+      for (const metaFile of ['universal_chapters_map.json', 'universal_topic_recall_index.json', 'tags_catalog_v3.json']) {
+        const metaSrc = path.join(resolvedRoot, 'data', '_meta', metaFile);
+        if (fs.existsSync(metaSrc)) {
+          php.writeFile('/app/_meta/' + metaFile, fs.readFileSync(metaSrc));
+        }
+      }
 
       const phpNotesDir = path.join(resolvedRoot, 'data', 'notes_data');
       if (fs.existsSync(phpNotesDir)) {
@@ -312,7 +318,7 @@ export function createPhpRuntime(phpRootDir, androidNotesDir) {
     const html = htmlBuffer.toString('utf8');
     if (!html.includes('</body>')) return htmlBuffer;
     const switcher =
-      '<div style="position:fixed;right:14px;bottom:74px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:8px;">' +
+      '<div style="position:fixed;right:14px;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:8px;">' +
       '<a href="/__preview/view-as-admin?next=/admin" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;' +
       'background:#B45309;color:#FFFFFF;font:700 12px/1 system-ui,-apple-system,sans-serif;' +
       'text-decoration:none;border:1px solid rgba(250,204,21,0.55);' +

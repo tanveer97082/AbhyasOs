@@ -1113,7 +1113,7 @@
         {
           ico: "🔥",
           title: fn.t("Daily Study Streak", "लगातार अध्ययन स्ट्रीक"),
-          sub: `${xp.streakDays} ${fn.t("day continuous streak", "दिन की सक्रिय स्ट्रीक")}`,
+          sub: fn.t(`${xp.streakDays}-day continuous streak`, `${xp.streakDays} दिन की सक्रिय स्ट्रीक`),
           formula: fn.t("10 XP per streak day", "10 XP प्रति दिन"),
           earned: xp.streakXp,
           cap: 150

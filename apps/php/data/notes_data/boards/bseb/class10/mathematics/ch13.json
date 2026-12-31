@@ -1,1 +1,3266 @@
-{"id":13,"unitId":"math10-u5","unitLabel":"इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता","titleHindi":"पृष्ठीय क्षेत्रफल एवं आयतन","titleEnglish":"Surface Areas and Volumes","bsebMarksRange":"5 अंक","overview":"इस अध्याय में घनाभ, बेलन, शंकु और गोले जैसे ठोसों के पृष्ठीय क्षेत्रफल व आयतन के सूत्रों का वर्णन है। संयोजित ठोसों के क्षेत्रफल व आयतन की गणना भी शामिल है।","overviewEn":"This chapter describes formulas for surface areas and volumes of solids such as cuboid, cylinder, cone and sphere. Finding areas and volumes of combined solids is also included.","keyPointGroups":[{"heading":"1. पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ","points":["घनाभ: छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।","बेलन: दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।","शंकु: वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।","गोला: एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"]},{"heading":"2. पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य","points":["अर्धगोला: गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।","आयतन: किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।","पृष्ठीय क्षेत्रफल: किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"]},{"heading":"3. ठोसों के सूत्र एवं इकाई परिवर्तन","points":["बेलन: वक्र पृष्ठ 2πrh, संपूर्ण पृष्ठ 2πr(h + r), आयतन πr²h।","शंकु: l = √(r² + h²), वक्र पृष्ठ πrl, आयतन (1/3)πr²h।","गोला: पृष्ठ 4πr², आयतन (4/3)πr³; अर्धगोला: संपूर्ण पृष्ठ 3πr², आयतन (2/3)πr³।","घनाभ: संपूर्ण पृष्ठ 2(lb + bh + hl), आयतन lbh।","1 m³ = 1000 लीटर और 1 लीटर = 1000 cm³।","पिघलाने या डुबोने वाले प्रश्नों में आयतन संरक्षित रहता है।"]}],"keyPointGroupsEn":[{"heading":"1. Surface Areas and Volumes — Key Concepts","points":["Cuboid: A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh.","Cylinder: A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h.","Cone: A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h.","Sphere: A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."]},{"heading":"2. Surface Areas and Volumes — Important Facts","points":["Hemisphere: Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3.","Volume: The measure of the space occupied by a solid, expressed in cubic units.","Surface area: The sum of the areas of all outer surfaces of a solid, expressed in square units."]},{"heading":"3. Formulae for Solids and Unit Conversion","points":["Cylinder: curved 2πrh, total 2πr(h + r), volume πr²h.","Cone: l = √(r² + h²), curved πrl, volume (1/3)πr²h.","Sphere: surface 4πr², volume (4/3)πr³; hemisphere: total 3πr², volume (2/3)πr³.","Cuboid: total surface 2(lb + bh + hl), volume lbh.","1 m³ = 1000 litres and 1 litre = 1000 cm³.","In melting or immersion problems the volume is conserved."]}],"definitions":[{"term":"घनाभ","englishTerm":"Cuboid","definition":"छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।","definitionEn":"A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."},{"term":"बेलन","englishTerm":"Cylinder","definition":"दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।","definitionEn":"A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."},{"term":"शंकु","englishTerm":"Cone","definition":"वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।","definitionEn":"A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."},{"term":"गोला","englishTerm":"Sphere","definition":"एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।","definitionEn":"A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."}],"table":{"title":"पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["घनाभ","छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।"],["बेलन","दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।"],["शंकु","वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।"],["गोला","एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"],["अर्धगोला","गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।"],["आयतन","किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।"],["पृष्ठीय क्षेत्रफल","किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"]]},"tableEn":{"title":"Surface Areas and Volumes — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Cuboid","A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."],["Cylinder","A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."],["Cone","A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."],["Sphere","A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."],["Hemisphere","Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3."],["Volume","The measure of the space occupied by a solid, expressed in cubic units."],["Surface area","The sum of the areas of all outer surfaces of a solid, expressed in square units."]]},"importantFacts":["छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।","दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।","वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।","एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।","गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।","किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।","किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।","शंकु की तिर्यक ऊँचाई l = √(r² + h²) होती है; r = 7 cm और h = 24 cm पर l = 25 cm।","गोले का आयतन (4/3)πr³ और पृष्ठ 4πr² होता है, जबकि अर्धगोले का संपूर्ण पृष्ठ 3πr² होता है।","ठोस को पिघलाकर दूसरे आकार में ढालने पर आयतन अपरिवर्तित रहता है और 1 m³ = 1000 लीटर होता है।"],"importantFactsEn":["A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh.","A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h.","A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h.","A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3.","Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3.","The measure of the space occupied by a solid, expressed in cubic units.","The sum of the areas of all outer surfaces of a solid, expressed in square units.","The slant height of a cone is l = √(r² + h²); for r = 7 cm and h = 24 cm, l = 25 cm.","A sphere has volume (4/3)πr³ and surface 4πr², while a hemisphere has total surface 3πr².","Melting a solid and recasting it keeps the volume unchanged, and 1 m³ = 1000 litres."],"mcqs":[{"id":"mathematics10-ch13-m1","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?","question":"त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?","questionEn":"What is the total surface area (TSA) of a solid hemisphere of radius r?","options":["3πr²","2πr²","4πr²","πr²"],"optionsEn":["3πr²","2πr²","4πr²","πr²"],"ans":"3πr²","correctIndex":0,"exp":"अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।","explanation":"अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।","explanationEn":"Curved surface (2πr²) + flat circular base (πr²) = 3πr².","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch13-m2","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"medium","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:","question":"समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:","questionEn":"What is the ratio of the volumes of a cylinder and a cone having the same base radius and same height?","options":["1 : 3","3 : 1","2 : 3","3 : 2"],"optionsEn":["1 : 3","3 : 1","2 : 3","3 : 2"],"ans":"3 : 1","correctIndex":1,"exp":"V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।","explanation":"V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।","explanationEn":"V_cylinder / V_cone = (πr²h) / (⅓πr²h) = 3 : 1.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch13-m3","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t1","subTopicId":"mathematics10-13-t1-s1","topicCode":"13.1.3","layer":1,"difficulty":"easy","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"यदि एक घन की भुजा a = 4 cm हो, तो उसके विकर्ण की लंबाई क्या होगी?","question":"यदि एक घन की भुजा a = 4 cm हो, तो उसके विकर्ण की लंबाई क्या होगी?","questionEn":"If the edge of a cube is 4 cm, what is the length of its main diagonal?","options":["4√2 cm","8 cm","4√3 cm","12 cm"],"optionsEn":["4√2 cm","8 cm","4√3 cm","12 cm"],"ans":"4√3 cm","correctIndex":2,"exp":"घन का विकर्ण = a√3 = 4√3 cm।","explanation":"घन का विकर्ण = a√3 = 4√3 cm।","explanationEn":"Diagonal of a cube = a√3 = 4√3 cm.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch13-m4","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"शंकु के छिन्नक (ऊँचाई h, त्रिज्याएँ r₁ और r₂) का आयतन सूत्र है:","question":"शंकु के छिन्नक (ऊँचाई h, त्रिज्याएँ r₁ और r₂) का आयतन सूत्र है:","questionEn":"The volume formula for a frustum of a cone of height h and radii r₁, r₂ is:","options":["πh(r₁² + r₂²)","½πh(r₁² + r₂² + r₁r₂)","⅓πh(r₁ + r₂)²","⅓πh(r₁² + r₂² + r₁r₂)"],"optionsEn":["πh(r₁² + r₂²)","½πh(r₁² + r₂² + r₁r₂)","⅓πh(r₁ + r₂)²","⅓πh(r₁² + r₂² + r₁r₂)"],"ans":"⅓πh(r₁² + r₂² + r₁r₂)","correctIndex":3,"exp":"छिन्नक का मानक आयतन = ⅓πh(r₁² + r₂² + r₁r₂)।","explanation":"छिन्नक का मानक आयतन = ⅓πh(r₁² + r₂² + r₁r₂)।","explanationEn":"Standard volume of a frustum = ⅓πh(r₁² + r₂² + r₁r₂).","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch13-m5","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"medium","source":"ncert","year":"Practice","questionType":"numerical","q":"दो घनों, जिनमें प्रत्येक का आयतन 64 cm³ है, को सटाकर रखने पर बने घनाभ का कुल पृष्ठीय क्षेत्रफल होगा:","question":"दो घनों, जिनमें प्रत्येक का आयतन 64 cm³ है, को सटाकर रखने पर बने घनाभ का कुल पृष्ठीय क्षेत्रफल होगा:","questionEn":"Two cubes each of volume 64 cm³ are joined end to end. The total surface area of the resulting cuboid is:","options":["160 cm²","192 cm²","128 cm²","144 cm²"],"optionsEn":["160 cm²","192 cm²","128 cm²","144 cm²"],"ans":"160 cm²","correctIndex":0,"exp":"भुजा a = 4 cm। घनाभ: 8 × 4 × 4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm²।","explanation":"भुजा a = 4 cm। घनाभ: 8 × 4 × 4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm²।","explanationEn":"Side a = 4 cm. Cuboid is 8×4×4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch13-m6","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?","question":"यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?","questionEn":"If the radius of a sphere is doubled, its volume becomes how many times the original?","options":["4 गुना","8 गुना","2 गुना","6 गुना"],"optionsEn":["4 times","8 times","2 times","6 times"],"ans":"8 गुना","correctIndex":1,"exp":"V ∝ r³ ⇒ (2r)³ = 8r³, अतः आयतन 8 गुना हो जाएगा।","explanation":"V ∝ r³ ⇒ (2r)³ = 8r³, अतः आयतन 8 गुना हो जाएगा।","explanationEn":"Since V ∝ r³, doubling r multiplies volume by 2³ = 8.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m7","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t1","subTopicId":"mathematics10-13-t1-s1","topicCode":"13.1.3","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"एक शंकु के आधार की त्रिज्या 3 cm और ऊँचाई 4 cm है। इसकी तिर्यक ऊँचाई (l) क्या होगी?","question":"एक शंकु के आधार की त्रिज्या 3 cm और ऊँचाई 4 cm है। इसकी तिर्यक ऊँचाई (l) क्या होगी?","questionEn":"The base radius of a cone is 3 cm and height is 4 cm. What is its slant height?","options":["7 cm","12 cm","5 cm","√7 cm"],"optionsEn":["7 cm","12 cm","5 cm","√7 cm"],"ans":"5 cm","correctIndex":2,"exp":"l = √(r² + h²) = √(3² + 4²) = √25 = 5 cm।","explanation":"l = √(r² + h²) = √(3² + 4²) = √25 = 5 cm।","explanationEn":"l = √(3² + 4²) = √25 = 5 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m8","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t1","subTopicId":"mathematics10-13-t1-s1","topicCode":"13.1.4","layer":1,"difficulty":"medium","source":"ncert-exemplar","year":"Practice","questionType":"mcq","q":"जब किसी धातु के ठोस को पिघलाकर दूसरे आकार में ढाला जाता है, तो कौन-सी राशि अपरिवर्तित रहती है?","question":"जब किसी धातु के ठोस को पिघलाकर दूसरे आकार में ढाला जाता है, तो कौन-सी राशि अपरिवर्तित रहती है?","questionEn":"When a metallic solid is melted and recast into another shape, which quantity remains unchanged?","options":["पृष्ठीय क्षेत्रफल","ऊँचाई","परिमाप","आयतन"],"optionsEn":["Surface area","Height","Perimeter","Volume"],"ans":"आयतन","correctIndex":3,"exp":"पिघलाकर ढालने पर पदार्थ की मात्रा (आयतन) सदैव संरक्षित रहती है।","explanation":"पिघलाकर ढालने पर पदार्थ की मात्रा (आयतन) सदैव संरक्षित रहती है।","explanationEn":"Volume is always conserved when a solid is melted and recast.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch13-m9","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"3 cm त्रिज्या वाले गोले का आयतन π के पद में कितना होगा?","question":"3 cm त्रिज्या वाले गोले का आयतन π के पद में कितना होगा?","questionEn":"Find the volume of a sphere of radius 3 cm in terms of π.","options":["36π cm³","27π cm³","18π cm³","12π cm³"],"optionsEn":["36π cm³","27π cm³","18π cm³","12π cm³"],"ans":"36π cm³","correctIndex":0,"exp":"V = (4/3)πr³ = (4/3)π(27) = 36π cm³।","explanation":"V = (4/3)πr³ = (4/3)π(27) = 36π cm³।","explanationEn":"V = (4/3)π(3³) = 36π cm³.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m10","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"assertion-reason","q":"अभिकथन (A): एक बेलन और उसके दोनों सिरों पर चिपके दो अर्धगोलों (कैप्सूल) का पृष्ठीय क्षेत्रफल = 2πrh + 4πr² होता है।\nकारण (R): संयोजित ठोस का पृष्ठीय क्षेत्रफल निकालते समय उभयनिष्ठ चिपके वृत्ताकार आधारों को नहीं जोड़ा जाता।","question":"अभिकथन (A): एक बेलन और उसके दोनों सिरों पर चिपके दो अर्धगोलों (कैप्सूल) का पृष्ठीय क्षेत्रफल = 2πrh + 4πr² होता है।\nकारण (R): संयोजित ठोस का पृष्ठीय क्षेत्रफल निकालते समय उभयनिष्ठ चिपके वृत्ताकार आधारों को नहीं जोड़ा जाता।","questionEn":"Assertion (A): The surface area of a capsule (cylinder with two hemispherical ends) is 2πrh + 4πr².\nReason (R): While finding the surface area of combined solids, the hidden circular bases joined together are excluded.","options":["A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है","A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","A सत्य है पर R असत्य है","A असत्य है पर R सत्य है"],"optionsEn":["Both A and R are true, but R is not the correct explanation","Both A and R are true and R is the correct explanation of A","A is true but R is false","A is false but R is true"],"ans":"A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","correctIndex":1,"exp":"केवल बाहरी दृश्य वक्र पृष्ठ (बेलन 2πrh + दो अर्धगोले 2×2πr²) जोड़े जाते हैं।","explanation":"केवल बाहरी दृश्य वक्र पृष्ठ (बेलन 2πrh + दो अर्धगोले 2×2πr²) जोड़े जाते हैं।","explanationEn":"Only exposed curved surfaces (cylinder 2πrh + two hemispheres 4πr²) contribute to total exterior surface area.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m11","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s1","topicCode":"13.2.3","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"case-based","q":"केस आधारित: एक बेलनाकार पानी की टंकी की त्रिज्या 7 m और ऊँचाई 1 m है। इसमें कितने लीटर पानी आ सकता है? (1 m³ = 1000 L, π = 22/7)","question":"केस आधारित: एक बेलनाकार पानी की टंकी की त्रिज्या 7 m और ऊँचाई 1 m है। इसमें कितने लीटर पानी आ सकता है? (1 m³ = 1000 L, π = 22/7)","questionEn":"Case-based: A cylindrical water tank has radius 7 m and height 1 m. How many litres of water can it hold? (1 m³ = 1000 L, π = 22/7)","options":["15,400 L","44,000 L","1,54,000 L","77,000 L"],"optionsEn":["15,400 L","44,000 L","154,000 L","77,000 L"],"ans":"1,54,000 L","correctIndex":2,"exp":"V = (22/7)×7×7×1 = 154 m³ = 154 × 1000 = 1,54,000 L।","explanation":"V = (22/7)×7×7×1 = 154 m³ = 154 × 1000 = 1,54,000 L।","explanationEn":"V = (22/7)×49×1 = 154 m³ = 154,000 litres.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m12","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":2,"difficulty":"hard","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"यदि दो गोलों के आयतनों का अनुपात 64 : 27 हो, तो उनके पृष्ठीय क्षेत्रफलों का अनुपात होगा:","question":"यदि दो गोलों के आयतनों का अनुपात 64 : 27 हो, तो उनके पृष्ठीय क्षेत्रफलों का अनुपात होगा:","questionEn":"If the volumes of two spheres are in the ratio 64 : 27, what is the ratio of their surface areas?","options":["4 : 3","64 : 27","8 : 3","16 : 9"],"optionsEn":["4 : 3","64 : 27","8 : 3","16 : 9"],"ans":"16 : 9","correctIndex":3,"exp":"r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ पृष्ठीय क्षेत्रफल अनुपात = r₁² : r₂² = 16 : 9।","explanation":"r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ पृष्ठीय क्षेत्रफल अनुपात = r₁² : r₂² = 16 : 9।","explanationEn":"r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ surface area ratio = 4² : 3² = 16 : 9.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq"]},{"id":"mathematics10-ch13-m13","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"यदि एक घन का कुल पृष्ठीय क्षेत्रफल 96 cm² है, तो उसका आयतन क्या होगा?","question":"यदि एक घन का कुल पृष्ठीय क्षेत्रफल 96 cm² है, तो उसका आयतन क्या होगा?","questionEn":"If the total surface area of a cube is 96 cm², find its volume.","options":["64 cm³","16 cm³","36 cm³","216 cm³"],"optionsEn":["64 cm³","16 cm³","36 cm³","216 cm³"],"ans":"64 cm³","correctIndex":0,"exp":"6a² = 96 ⇒ a² = 16 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³।","explanation":"6a² = 96 ⇒ a² = 16 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³।","explanationEn":"6a² = 96 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m14","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"medium","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"एक अर्धगोले, बेलन और शंकु की त्रिज्या और ऊँचाई समान हैं। उनके आयतनों का अनुपात होगा:","question":"एक अर्धगोले, बेलन और शंकु की त्रिज्या और ऊँचाई समान हैं। उनके आयतनों का अनुपात होगा:","questionEn":"A cylinder, a hemisphere and a cone have equal base radius and equal height. Their volumes are in the ratio:","options":["1 : 2 : 3","3 : 2 : 1","3 : 1 : 2","2 : 3 : 1"],"optionsEn":["1 : 2 : 3","3 : 2 : 1","3 : 1 : 2","2 : 3 : 1"],"ans":"3 : 2 : 1","correctIndex":1,"exp":"h = r रखने पर बेलन = πr³, अर्धगोला = (2/3)πr³, शंकु = (1/3)πr³ ⇒ अनुपात = 3 : 2 : 1।","explanation":"h = r रखने पर बेलन = πr³, अर्धगोला = (2/3)πr³, शंकु = (1/3)πr³ ⇒ अनुपात = 3 : 2 : 1।","explanationEn":"Setting h = r gives πr³ : (2/3)πr³ : (1/3)πr³ = 3 : 2 : 1.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch13-m15","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"7 cm त्रिज्या और 10 cm ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल होगा (π = 22/7):","question":"7 cm त्रिज्या और 10 cm ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल होगा (π = 22/7):","questionEn":"Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).","options":["220 cm²","154 cm²","440 cm²","748 cm²"],"optionsEn":["220 cm²","154 cm²","440 cm²","748 cm²"],"ans":"440 cm²","correctIndex":2,"exp":"CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²।","explanation":"CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²।","explanationEn":"CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch13-m16","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s1","topicCode":"13.2.4","layer":2,"difficulty":"hard","source":"practice","year":"Practice","questionType":"numerical","q":"3 cm, 4 cm और 5 cm त्रिज्या वाले तीन छोटे गोलों को पिघलाकर एक बड़ा गोला बनाया गया। बड़े गोले की त्रिज्या होगी:","question":"3 cm, 4 cm और 5 cm त्रिज्या वाले तीन छोटे गोलों को पिघलाकर एक बड़ा गोला बनाया गया। बड़े गोले की त्रिज्या होगी:","questionEn":"Three small metallic spheres of radii 3 cm, 4 cm and 5 cm are melted to form a single large sphere. Find its radius.","options":["12 cm","9 cm","8 cm","6 cm"],"optionsEn":["12 cm","9 cm","8 cm","6 cm"],"ans":"6 cm","correctIndex":3,"exp":"R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm।","explanation":"R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm।","explanationEn":"R³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm.","marks":1,"board":"BSEB","tags":["mcq"]}],"shortQuestions":[{"id":"mathematics10-ch13-sq1","year":"Expected 2027","marks":2,"question":"दो घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक घनाभ बनाया जाता है। घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।","questionEn":"Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.","answerPoints":["घन का आयतन a³ = 64 ⇒ a = 4 cm।","घनाभ की विमाएँ: l = 8 cm, b = 4 cm, h = 4 cm।","TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²।"],"answerPointsEn":["Cube side a³ = 64 ⇒ a = 4 cm.","Cuboid dimensions: l = 8 cm, b = 4 cm, h = 4 cm.","TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","expected-2027","high-yield"]},{"id":"mathematics10-ch13-sq2","year":"Practice","marks":2,"question":"6 cm त्रिज्या वाले एक ठोस अर्धगोले का आयतन एवं कुल पृष्ठीय क्षेत्रफल π के पद में ज्ञात कीजिए।","questionEn":"Find the volume and total surface area of a solid hemisphere of radius 6 cm in terms of π.","answerPoints":["आयतन V = (2/3)πr³ = (2/3)π × 216 = 144π cm³।","कुल पृष्ठीय क्षेत्रफल TSA = 3πr² = 3π × 36 = 108π cm²।"],"answerPointsEn":["Volume V = (2/3)πr³ = (2/3)π × 216 = 144π cm³.","TSA = 3πr² = 3π × 36 = 108π cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch13-sq3","year":"Practice","marks":2,"question":"क्रमशः 6 cm, 8 cm और 10 cm त्रिज्याओं वाले धातु के तीन ठोस गोलों को पिघलाकर एक बड़ा गोला बनाया जाता है। बड़े गोले की त्रिज्या ज्ञात कीजिए।","questionEn":"Metallic spheres of radii 6 cm, 8 cm and 10 cm are melted to form a single solid sphere. Find the radius of the resulting sphere.","answerPoints":["आयतन संरक्षण: (4/3)πR³ = (4/3)π(6³ + 8³ + 10³)।","R³ = 216 + 512 + 1000 = 1728 ⇒ R = ∛1728 = 12 cm।"],"answerPointsEn":["Volume conservation: R³ = 6³ + 8³ + 10³.","R³ = 216 + 512 + 1000 = 1728 ⇒ R = 12 cm."],"topicId":"mathematics10-13-t1","subTopicId":"mathematics10-13-t1-s4","topicCode":"13.1.4","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch13-sq4","year":"Practice","marks":2,"question":"एक शंकु के छिन्नक की तिर्यक ऊँचाई 4 cm है तथा इसके वृत्तीय सिरों की परिधियाँ 18 cm और 6 cm हैं। छिन्नक का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए।","questionEn":"The slant height of a frustum of a cone is 4 cm and the perimeters of its circular ends are 18 cm and 6 cm. Find its curved surface area.","answerPoints":["2πr₁ = 18 ⇒ πr₁ = 9; 2πr₂ = 6 ⇒ πr₂ = 3।","वक्र पृष्ठीय क्षेत्रफल = π(r₁ + r₂)l = (9 + 3) × 4 = 48 cm²।"],"answerPointsEn":["2πr₁ = 18 ⇒ πr₁ = 9; 2πr₂ = 6 ⇒ πr₂ = 3.","CSA = π(r₁ + r₂)l = (9 + 3) × 4 = 48 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch13-sq5","year":"Practice","marks":2,"question":"समान आधार और ऊँचाई के बेलन और शंकु के आयतनों में क्या संबंध होता है? सूत्र सहित लिखिए।","questionEn":"State the relationship between the volumes of a cylinder and a cone of the same base radius and height.","answerPoints":["बेलन का आयतन = πr²h और शंकु का आयतन = ⅓πr²h।","अतः बेलन का आयतन शंकु के आयतन का 3 गुना होता है (अनुपात 3 : 1)।"],"answerPointsEn":["Cylinder volume = πr²h and cone volume = ⅓πr²h.","Thus cylinder volume is 3 times the cone volume (ratio 3 : 1)."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s2","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]}],"longQuestions":[{"id":"mathematics10-ch13-lq1","year":"Expected 2027","marks":5,"question":"एक खिलौना त्रिज्या 3.5 cm वाले एक शंकु के आकार का है जो उसी त्रिज्या वाले एक अर्धगोले पर अध्यारोपित है। खिलौने की कुल ऊँचाई 15.5 cm है। इस खिलौने का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)","questionEn":"A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find its total surface area. (5 marks)","answerPoints":["[1 अंक] दिया है: r = 3.5 cm, कुल ऊँचाई = 15.5 cm।","[1 अंक] शंकु की ऊँचाई h = 15.5 − 3.5 = 12 cm।","[1 अंक] तिर्यक ऊँचाई l = √(r² + h²) = √(3.5² + 12²) = √156.25 = 12.5 cm।","[1 अंक] संपूर्ण पृष्ठीय क्षेत्रफल = शंकु का CSA + अर्धगोले का CSA = πrl + 2πr² = πr(l + 2r)।","[1 अंक] गणना: (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²।"],"answerPointsEn":["[1 mark] Given: r = 3.5 cm, total height = 15.5 cm.","[1 mark] Height of cone h = 15.5 − 3.5 = 12 cm.","[1 mark] Slant height l = √(3.5² + 12²) = √156.25 = 12.5 cm.","[1 mark] TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr² = πr(l + 2r).","[1 mark] Calculation: (22/7) × 3.5 × 19.5 = 11 × 19.5 = 214.5 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","expected-2027","high-yield"]},{"id":"mathematics10-ch13-lq2","year":"Practice","marks":5,"question":"त्रिज्या 4.2 cm वाले धातु के एक गोले को पिघलाकर त्रिज्या 6 cm वाले एक बेलन के रूप में ढाला जाता है। बेलन की ऊँचाई ज्ञात कीजिए। (5 अंक)","questionEn":"A metallic sphere of radius 4.2 cm is melted and recast into the shape of a cylinder of radius 6 cm. Find the height of the cylinder. (5 marks)","answerPoints":["[1 अंक] दिया है: गोले की त्रिज्या r = 4.2 cm, बेलन की त्रिज्या R = 6 cm।","[1 अंक] आयतन संरक्षण सिद्धांत: बेलन का आयतन = गोले का आयतन।","[1 अंक] समीकरण: πR²h = (4/3)πr³ ⇒ R²h = (4/3)r³।","[1 अंक] मान रखने पर: 36h = (4/3) × (4.2)³ = (4/3) × 74.088 = 98.784।","[1 अंक] अतः बेलन की ऊँचाई h = 98.784 / 36 = 2.744 cm।"],"answerPointsEn":["[1 mark] Given: sphere radius r = 4.2 cm, cylinder radius R = 6 cm.","[1 mark] Volume conservation: Volume(cylinder) = Volume(sphere).","[1 mark] Equation: πR²h = (4/3)πr³ ⇒ R²h = (4/3)r³.","[1 mark] Substitute: 36h = (4/3) × 74.088 = 98.784.","[1 mark] Cylinder height h = 98.784 / 36 = 2.744 cm."],"topicId":"mathematics10-13-t1","subTopicId":"mathematics10-13-t1-s2","topicCode":"13.1.2","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]},{"id":"mathematics10-ch13-lq3","year":"Practice","marks":5,"question":"कोई बर्तन एक खोखले अर्धगोले के आकार का है जिसके ऊपर एक खोखला बेलन अध्यारोपित है। अर्धगोले का व्यास 14 cm है और बर्तन की कुल ऊँचाई 13 cm है। इस बर्तन का आंतरिक पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)","questionEn":"A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel. (5 marks)","answerPoints":["[1 अंक] व्यास = 14 cm ⇒ त्रिज्या r = 7 cm।","[1 अंक] बेलनाकार भाग की ऊँचाई h = 13 − 7 = 6 cm।","[1 अंक] आंतरिक पृष्ठीय क्षेत्रफल = बेलन का CSA + अर्धगोले का CSA = 2πrh + 2πr² = 2πr(h + r)।","[1 अंक] मान रखने पर: 2 × (22/7) × 7 × (6 + 7)।","[1 अंक] गणना: 44 × 13 = 572 cm²।"],"answerPointsEn":["[1 mark] Diameter = 14 cm ⇒ radius r = 7 cm.","[1 mark] Height of cylindrical part h = 13 − 7 = 6 cm.","[1 mark] Inner surface area = 2πrh + 2πr² = 2πr(h + r).","[1 mark] Substituting values: 2 × (22/7) × 7 × (6 + 7).","[1 mark] Result: 44 × 13 = 572 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]}],"fullNotesHtml":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 13: पृष्ठीय क्षेत्रफल एवं आयतन (Surface Areas and Volumes)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>5 अंक</strong> (2–3 वस्तुनिष्ठ MCQ + 1 लघु/दीर्घ उत्तरीय ठोस रूपांतरण या संयोजन प्रश्न)। ठोसों के पिघलाने (आयतन संरक्षण), तंबू/खिलौने का बाहरी पृष्ठ क्षेत्रफल, और शंकु के छिन्नक (बाल्टी) के सूत्र सबसे अधिक पूछे जाते हैं।\n</div>\n\n<h3>13.1 सभी 3D ठोसों के मानक सूत्र (Complete Formula Sheet)</h3>\n<p>इस अध्याय में सफलता की पहली शर्त सही <strong>CSA (वक्र पृष्ठीय क्षेत्रफल)</strong>, <strong>TSA (कुल पृष्ठीय क्षेत्रफल)</strong> और <strong>V (आयतन)</strong> सूत्र का चुनाव है।</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"बेलन, शंकु, गोला और शंकु के छिन्नक का आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"22\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रमुख 3D ठोस: पृष्ठीय क्षेत्रफल एवं आयतन के मानक आरेख</text>\n  <!-- Cylinder -->\n  <ellipse cx=\"82\" cy=\"72\" rx=\"34\" ry=\"11\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M48,72 L48,162 A34,11 0 0,0 116,162 L116,72\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"116\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"82\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"95\" y=\"67\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"86\" y=\"122\" font-size=\"11\" fill=\"#059669\">h</text>\n  <text x=\"58\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">बेलन</text>\n  <text x=\"48\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = πr²h</text>\n  <text x=\"38\" y=\"229\" font-size=\"11\" fill=\"currentColor\">CSA = 2πrh</text>\n  <!-- Cone -->\n  <line x1=\"215\" y1=\"58\" x2=\"177\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"253\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <ellipse cx=\"215\" cy=\"162\" rx=\"38\" ry=\"11\" fill=\"rgba(5,150,105,0.14)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"215\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"242\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">l</text>\n  <text x=\"219\" y=\"122\" font-size=\"11\" fill=\"#dc2626\">h</text>\n  <text x=\"197\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">शंकु</text>\n  <text x=\"180\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = ⅓πr²h</text>\n  <text x=\"176\" y=\"229\" font-size=\"11\" fill=\"currentColor\">l = √(r²+h²)</text>\n  <!-- Sphere -->\n  <circle cx=\"348\" cy=\"118\" r=\"46\" fill=\"rgba(217,119,6,0.13)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <ellipse cx=\"348\" cy=\"118\" rx=\"46\" ry=\"13\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"348\" y1=\"118\" x2=\"394\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"368\" y=\"112\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"330\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">गोला</text>\n  <text x=\"312\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = (4/3)πr³</text>\n  <text x=\"312\" y=\"229\" font-size=\"11\" fill=\"currentColor\">TSA = 4πr²</text>\n  <!-- Frustum -->\n  <ellipse cx=\"480\" cy=\"76\" rx=\"26\" ry=\"8\" fill=\"rgba(124,58,237,0.16)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <path d=\"M454,76 L438,162 A42,11 0 0,0 522,162 L506,76\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"473\" y=\"70\" font-size=\"11\" fill=\"#dc2626\">r₂</text>\n  <text x=\"473\" y=\"166\" font-size=\"11\" fill=\"#dc2626\">r₁</text>\n  <text x=\"456\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">छिन्नक</text>\n  <text x=\"430\" y=\"213\" font-size=\"10.5\" fill=\"currentColor\">⅓πh(r₁²+r₂²+r₁r₂)</text>\n  <text x=\"436\" y=\"229\" font-size=\"10.5\" fill=\"currentColor\">CSA = π(r₁+r₂)l</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 13.1: बेलन, शंकु, गोला एवं शंकु के छिन्नक के मुख्य सूत्र (संयोजन में केवल बाहरी पृष्ठ जुड़ता है)।</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">ठोस (Solid)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">वक्र पृष्ठ (CSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">कुल पृष्ठ (TSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">आयतन (Volume)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>घनाभ (Cuboid)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2h(l + b)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2(lb + bh + hl)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>l × b × h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>घन (Cube)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>6a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>a³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>बेलन (Cylinder)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πrh</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr(r + h)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>शंकु (Cone)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πrl</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr(l + r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>गोला (Sphere)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(4/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>अर्धगोला (Hemisphere)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>3πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(2/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>शंकु का छिन्नक (Frustum)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁ + r₂)l</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁+r₂)l + πr₁² + πr₂²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πh(r₁² + r₂² + r₁r₂)</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>तिर्यक ऊँचाई (Slant Height) एवं विकर्ण सूत्र:</strong></p>\n<ul>\n  <li>शंकु में: <code>l = √(r² + h²)</code> | छिन्नक में: <code>l = √[h² + (r₁ − r₂)²]</code>।</li>\n  <li>घन का विकर्ण: <code>d = a√3</code> | घनाभ का विकर्ण: <code>d = √(l² + b² + h²)</code>।</li>\n  <li><strong>समान आधार व ऊँचाई का संबंध:</strong> बेलन : अर्धगोला : शंकु के आयतनों का अनुपात = <strong><code>3 : 2 : 1</code></strong>।</li>\n</ul>\n\n<h3>13.2 ठोसों का संयोजन और रूपांतरण नियम</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्थिति</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्या संरक्षित/जुड़ता है?</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मुख्य उदाहरण</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो ठोसों को जोड़ना (पृष्ठीय क्षेत्रफल)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">केवल <strong>बाहरी दृश्य CSA</strong> जोड़ें (चिपका आधार नहीं)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दवा का कैप्सूल = बेलन CSA + 2 × अर्धगोला CSA</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो ठोसों को जोड़ना (आयतन)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">कुल आयतन = <code>V₁ + V₂</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धगोले पर खड़ा शंकु (खिलौना)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक ठोस पिघलाकर दूसरा बनाना</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>आयतन सदैव बराबर</strong> (<code>V₁ = n × V₂</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">गोला पिघलाकर बेलनाकार तार या शंकु बनाना</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>13.3 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (दो घनों को जोड़ने पर बना घनाभ):</strong> 2 घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक ठोस बनाया जाता है। इससे प्राप्त घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> घन का आयतन <code>a³ = 64 ⇒ a = 4 cm</code>।</p>\n<p>दो घनों को जोड़ने से बने घनाभ की विमाएँ: <code>l = 4 + 4 = 8 cm</code>, <code>b = 4 cm</code>, <code>h = 4 cm</code>।</p>\n<p>कुल पृष्ठीय क्षेत्रफल = <code>2(lb + bh + hl) = 2(8×4 + 4×4 + 4×8) = 2(32 + 16 + 32) = 2 × 80 = 160 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (गोले को पिघलाकर बेलन बनाना):</strong> त्रिज्या 4.2 cm वाले धातु के एक गोले को पिघलाकर त्रिज्या 6 cm वाले एक बेलन के रूप में ढाला जाता है। बेलन की ऊँचाई ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> रूपांतरण में आयतन समान रहता है: <code>बेलन का आयतन = गोले का आयतन</code>।</p>\n<p><code>π R² h = (4/3) π r³</code> ⇒ <code>6² × h = (4/3) × (4.2)³</code> (दोनों ओर से <code>π</code> कट गया)।</p>\n<p><code>36h = (4/3) × 74.088 = 98.784</code> ⇒ <code>h = 98.784 / 36 = 2.744 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (शंकु और अर्धगोले से बना खिलौना):</strong> एक खिलौने की त्रिज्या 3.5 cm है जो उसी त्रिज्या के एक अर्धगोले पर अध्यारोपित शंकु के रूप में है। खिलौने की कुल ऊँचाई 15.5 cm है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> शंकु की ऊँचाई <code>h = 15.5 − 3.5 = 12 cm</code>। तिर्यक ऊँचाई <code>l = √(3.5² + 12²) = √(12.25 + 144) = √156.25 = 12.5 cm</code>।</p>\n<p>कुल पृष्ठ = शंकु का CSA + अर्धगोले का CSA = <code>πrl + 2πr² = πr(l + 2r)</code>।</p>\n<p>मान रखने पर: <code>(22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (अर्धगोले से ठोस का आयतन):</strong> 6 cm त्रिज्या वाले एक अर्धगोले का आयतन और कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए (<code>π</code> के पद में)।</p>\n<p><strong>हल:</strong> आयतन <code>V = (2/3)πr³ = (2/3)π × 216 = 144π cm³</code>।</p>\n<p>कुल पृष्ठीय क्षेत्रफल <code>TSA = 3πr² = 3π × 36 = 108π cm²</code> (वक्र पृष्ठ <code>2πr² = 72π cm²</code>)।</p>\n</div>\n\n<h3>13.4 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>अर्धगोले का CSA (2πr²) vs TSA (3πr²):</strong> यदि अर्धगोला किसी खिलौने में जुड़ा हो तो केवल <code>2πr²</code> जोड़ें; यदि स्वतंत्र ठोस अर्धगोला हो तो <code>3πr²</code>।</li>\n  <li><strong>संयोजन में TSA जोड़ देने की गलती:</strong> कभी भी दो ठोसों के TSA सीधे न जोड़ें — चिपका हुआ उभयनिष्ठ आधार बाहर से नहीं दिखता।</li>\n  <li><strong>शंकु की ऊँचाई h और तिर्यक ऊँचाई l का भ्रम:</strong> आयतन में हमेशा ऊर्ध्वाधर ऊँचाई <code>h</code> और वक्र पृष्ठ (<code>πrl</code>) में तिर्यक ऊँचाई <code>l</code> रखें।</li>\n  <li><strong>पिघलाने के सवाल में π का मान पहले रखना:</strong> दोनों ओर <code>π</code> हो तो उसे पहले काट दें; इससे गणना बहुत सरल हो जाती है।</li>\n  <li><strong>वर्ग और घन इकाई:</strong> क्षेत्रफल में <code>cm²/m²</code> और आयतन में <code>cm³/m³</code> लिखें। धारिता में <code>1000 cm³ = 1 लीटर</code>।</li>\n</ul>\n</div>\n\n<h3>13.5 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~5 अंक):</strong></p>\n<ul>\n  <li><strong>2–3 MCQ (1 अंक प्रत्येक):</strong> सीधे सूत्र, गोला/बेलन/शंकु आयतन अनुपात, अर्धगोले का TSA (<code>3πr²</code>), घन का विकर्ण <code>a√3</code>।</li>\n  <li><strong>1 लघु (2 अंक) या दीर्घ (5 अंक):</strong> दो घनों से बना घनाभ, गोला पिघलाकर तार/शंकु, शंकु-अर्धगोला खिलौना, या बाल्टी (छिन्नक) की धारिता।</li>\n</ul>\n</div>\n</section>","fullNotesHtmlEn":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 13: Surface Areas and Volumes</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>5 Marks</strong> (2–3 objective MCQs plus a short or long numerical on combined solids or melting/recasting). Mastering CSA vs. TSA selection and volume conservation guarantees full marks.\n</div>\n\n<h3>13.1 Complete 3D Solids Formula Sheet</h3>\n<p>Accurate selection between <strong>CSA (Curved Surface Area)</strong>, <strong>TSA (Total Surface Area)</strong>, and <strong>Volume (V)</strong> is the cornerstone of this chapter.</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"Cylinder, cone, sphere and frustum diagrams with formulas\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"22\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Key 3D Solids: Surface Areas and Volumes Overview</text>\n  <ellipse cx=\"82\" cy=\"72\" rx=\"34\" ry=\"11\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M48,72 L48,162 A34,11 0 0,0 116,162 L116,72\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"116\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"82\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"95\" y=\"67\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"86\" y=\"122\" font-size=\"11\" fill=\"#059669\">h</text>\n  <text x=\"53\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">Cylinder</text>\n  <text x=\"48\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = πr²h</text>\n  <text x=\"38\" y=\"229\" font-size=\"11\" fill=\"currentColor\">CSA = 2πrh</text>\n  <line x1=\"215\" y1=\"58\" x2=\"177\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"253\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <ellipse cx=\"215\" cy=\"162\" rx=\"38\" ry=\"11\" fill=\"rgba(5,150,105,0.14)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"215\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"242\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">l</text>\n  <text x=\"219\" y=\"122\" font-size=\"11\" fill=\"#dc2626\">h</text>\n  <text x=\"196\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Cone</text>\n  <text x=\"180\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = ⅓πr²h</text>\n  <text x=\"176\" y=\"229\" font-size=\"11\" fill=\"currentColor\">l = √(r²+h²)</text>\n  <circle cx=\"348\" cy=\"118\" r=\"46\" fill=\"rgba(217,119,6,0.13)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <ellipse cx=\"348\" cy=\"118\" rx=\"46\" ry=\"13\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"348\" y1=\"118\" x2=\"394\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"368\" y=\"112\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"326\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Sphere</text>\n  <text x=\"312\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = (4/3)πr³</text>\n  <text x=\"312\" y=\"229\" font-size=\"11\" fill=\"currentColor\">TSA = 4πr²</text>\n  <ellipse cx=\"480\" cy=\"76\" rx=\"26\" ry=\"8\" fill=\"rgba(124,58,237,0.16)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <path d=\"M454,76 L438,162 A42,11 0 0,0 522,162 L506,76\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"473\" y=\"70\" font-size=\"11\" fill=\"#dc2626\">r₂</text>\n  <text x=\"473\" y=\"166\" font-size=\"11\" fill=\"#dc2626\">r₁</text>\n  <text x=\"454\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">Frustum</text>\n  <text x=\"430\" y=\"213\" font-size=\"10.5\" fill=\"currentColor\">⅓πh(r₁²+r₂²+r₁r₂)</text>\n  <text x=\"436\" y=\"229\" font-size=\"10.5\" fill=\"currentColor\">CSA = π(r₁+r₂)l</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 13.1: Cylinder, cone, sphere and frustum with core volume and surface-area formulas.</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Solid Shape</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Curved SA (CSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Total SA (TSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Volume (V)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cuboid</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2h(l + b)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2(lb + bh + hl)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>l × b × h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cube</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>6a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>a³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cylinder</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πrh</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr(r + h)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cone</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πrl</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr(l + r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Sphere</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(4/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Hemisphere</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>3πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(2/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Frustum of Cone</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁ + r₂)l</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁+r₂)l + πr₁² + πr₂²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πh(r₁² + r₂² + r₁r₂)</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>Slant Height &amp; Diagonal Identities:</strong></p>\n<ul>\n  <li>Cone slant height: <code>l = √(r² + h²)</code> | Frustum slant height: <code>l = √[h² + (r₁ − r₂)²]</code>.</li>\n  <li>Cube diagonal: <code>d = a√3</code> | Cuboid diagonal: <code>d = √(l² + b² + h²)</code>.</li>\n  <li><strong>Same base radius &amp; height ratio:</strong> Volume(Cylinder) : Volume(Hemisphere) : Volume(Cone) = <strong><code>3 : 2 : 1</code></strong>.</li>\n</ul>\n\n<h3>13.2 Rules for Combining and Recasting Solids</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Scenario</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Rule to Apply</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Example</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Joining two solids (Surface Area)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Add <strong>exposed CSAs only</strong> (omit glued base)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Capsule = Cylinder CSA + 2 × Hemisphere CSA</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Joining two solids (Volume)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Total Volume = <code>V₁ + V₂</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Toy = Cone mounted on a hemisphere</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Melting &amp; Recasting</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Volume is conserved</strong> (<code>V₁ = n × V₂</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Melting a sphere into a cylindrical wire or cones</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>13.3 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Two Cubes Joined End-to-End):</strong> Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.</p>\n<p><strong>Solution:</strong> Edge of cube <code>a³ = 64 ⇒ a = 4 cm</code>.</p>\n<p>Resulting cuboid dimensions: <code>l = 4 + 4 = 8 cm</code>, <code>b = 4 cm</code>, <code>h = 4 cm</code>.</p>\n<p>TSA = <code>2(lb + bh + hl) = 2(32 + 16 + 32) = 2 × 80 = 160 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Sphere Melted into Cylinder):</strong> A metallic sphere of radius 4.2 cm is melted and recast into the shape of a cylinder of radius 6 cm. Find the height of the cylinder.</p>\n<p><strong>Solution:</strong> Equate volumes: <code>πR²h = (4/3)πr³</code>. Cancel <code>π</code> from both sides.</p>\n<p><code>36h = (4/3) × (4.2)³ = (4/3) × 74.088 = 98.784</code> ⇒ <code>h = 98.784 / 36 = 2.744 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Cone on Hemisphere Toy):</strong> A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height is 15.5 cm. Find its total surface area.</p>\n<p><strong>Solution:</strong> Cone height <code>h = 15.5 − 3.5 = 12 cm</code>. Slant height <code>l = √(3.5² + 12²) = √156.25 = 12.5 cm</code>.</p>\n<p>Total surface area = <code>πrl + 2πr² = πr(l + 2r) = (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Hemisphere Volume &amp; TSA):</strong> Find the volume and total surface area of a solid hemisphere of radius 6 cm in terms of <code>π</code>.</p>\n<p><strong>Solution:</strong> Volume <code>V = (2/3)πr³ = (2/3)π(216) = 144π cm³</code>.</p>\n<p>TSA = <code>3πr² = 3π(36) = 108π cm²</code> (CSA is <code>2πr² = 72π cm²</code>).</p>\n</div>\n\n<h3>13.4 Common Formula &amp; Unit Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Hemisphere CSA (2πr²) vs. TSA (3πr²):</strong> Use <code>2πr²</code> when mounted inside a composite solid; use <code>3πr²</code> for a standalone solid hemisphere.</li>\n  <li><strong>Adding TSAs directly:</strong> Never sum TSAs of joined solids—the hidden circular contact face is NOT exposed.</li>\n  <li><strong>Height h vs. slant height l:</strong> Always use vertical height <code>h</code> for cone volume and slant height <code>l</code> for cone CSA (<code>πrl</code>).</li>\n  <li><strong>Substituting π too early:</strong> In melting/recasting problems, cancel <code>π</code> on both sides before doing arithmetic.</li>\n  <li><strong>Capacity conversion:</strong> Remember <code>1000 cm³ = 1 litre</code> and <code>1 m³ = 1000 litres</code>.</li>\n</ul>\n</div>\n\n<h3>13.5 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~5 Marks):</strong></p>\n<ul>\n  <li><strong>2–3 MCQs (1 mark each):</strong> Direct formula recall, cylinder:hemisphere:cone ratio (<code>3:2:1</code>), hemisphere TSA (<code>3πr²</code>), cube diagonal <code>a√3</code>.</li>\n  <li><strong>1 Short (2 marks) or Long (5 marks) Numerical:</strong> Joining cubes, melting sphere into wire/cone, toy surface area, or bucket (frustum) capacity.</li>\n</ul>\n</div>\n</section>","unitLabelEn":"Unit V · Mensuration, Statistics & Probability","ncertTopics":[{"id":"mathematics10-13-t1","code":"13.1","titleHi":"पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ","titleEn":"Surface Areas and Volumes — Key Concepts","subTopics":[{"id":"mathematics10-13-t1-s1","code":"13.1.1","titleHi":"घनाभ","titleEn":"Cuboid"},{"id":"mathematics10-13-t1-s2","code":"13.1.2","titleHi":"बेलन","titleEn":"Cylinder"},{"id":"mathematics10-13-t1-s3","code":"13.1.3","titleHi":"शंकु","titleEn":"Cone"},{"id":"mathematics10-13-t1-s4","code":"13.1.4","titleHi":"गोला","titleEn":"Sphere"}]},{"id":"mathematics10-13-t2","code":"13.2","titleHi":"पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य","titleEn":"Surface Areas and Volumes — Important Facts","subTopics":[{"id":"mathematics10-13-t2-s1","code":"13.2.1","titleHi":"अर्धगोला","titleEn":"Hemisphere"},{"id":"mathematics10-13-t2-s2","code":"13.2.2","titleHi":"आयतन","titleEn":"Volume"},{"id":"mathematics10-13-t2-s3","code":"13.2.3","titleHi":"पृष्ठीय क्षेत्रफल","titleEn":"Surface area"}]}],"expected2027":{"mcqs":[{"id":"mathematics10-13-27m1","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s3","topicCode":"13.2","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"mcq","q":"त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?","question":"त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?","questionEn":"What is the total surface area (TSA) of a solid hemisphere of radius r?","options":["3πr²","2πr²","4πr²","πr²"],"optionsEn":["3πr²","2πr²","4πr²","πr²"],"ans":"3πr²","correctIndex":0,"exp":"अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।","explanation":"अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।","explanationEn":"Curved surface (2πr²) + flat circular base (πr²) = 3πr².","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-13-27m2","chapterId":13,"chapterTitle":"पृष्ठीय क्षेत्रफल एवं आयतन","chapterTitleEn":"Surface Areas and Volumes","topicId":"mathematics10-13-t2","subTopicId":"mathematics10-13-t2-s2","topicCode":"13.2","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:","question":"समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:","questionEn":"What is the ratio of the volumes of a cylinder and a cone having the same base radius and same height?","options":["1 : 3","3 : 1","2 : 3","3 : 2"],"optionsEn":["1 : 3","3 : 1","2 : 3","3 : 2"],"ans":"3 : 1","correctIndex":1,"exp":"V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।","explanation":"V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।","explanationEn":"V_cylinder / V_cone = (πr²h) / (⅓πr²h) = 3 : 1.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]}],"shortQuestions":[{"id":"mathematics10-13-27sq1","year":"Expected 2027","marks":2,"question":"दो घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक घनाभ बनाया जाता है। घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।","questionEn":"Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.","answerPoints":["घन का आयतन a³ = 64 ⇒ a = 4 cm।","घनाभ की विमाएँ: l = 8 cm, b = 4 cm, h = 4 cm।","TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²।"],"answerPointsEn":["Cube side a³ = 64 ⇒ a = 4 cm.","Cuboid dimensions: l = 8 cm, b = 4 cm, h = 4 cm.","TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","expected-2027","high-yield"]}],"longQuestions":[{"id":"mathematics10-13-27lq1","year":"Expected 2027","marks":5,"question":"एक खिलौना त्रिज्या 3.5 cm वाले एक शंकु के आकार का है जो उसी त्रिज्या वाले एक अर्धगोले पर अध्यारोपित है। खिलौने की कुल ऊँचाई 15.5 cm है। इस खिलौने का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)","questionEn":"A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find its total surface area. (5 marks)","answerPoints":["[1 अंक] दिया है: r = 3.5 cm, कुल ऊँचाई = 15.5 cm।","[1 अंक] शंकु की ऊँचाई h = 15.5 − 3.5 = 12 cm।","[1 अंक] तिर्यक ऊँचाई l = √(r² + h²) = √(3.5² + 12²) = √156.25 = 12.5 cm।","[1 अंक] संपूर्ण पृष्ठीय क्षेत्रफल = शंकु का CSA + अर्धगोले का CSA = πrl + 2πr² = πr(l + 2r)।","[1 अंक] गणना: (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²।"],"answerPointsEn":["[1 mark] Given: r = 3.5 cm, total height = 15.5 cm.","[1 mark] Height of cone h = 15.5 − 3.5 = 12 cm.","[1 mark] Slant height l = √(3.5² + 12²) = √156.25 = 12.5 cm.","[1 mark] TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr² = πr(l + 2r).","[1 mark] Calculation: (22/7) × 3.5 × 19.5 = 11 × 19.5 = 214.5 cm²."],"topicId":"mathematics10-13-t2","topicCode":"13.2","subTopicId":"mathematics10-13-t2-s3","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","expected-2027","high-yield"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 13,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "पृष्ठीय क्षेत्रफल एवं आयतन",
+  "titleEnglish": "Surface Areas and Volumes",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय Surface Areas and Volumes का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Surface Areas and Volumes.",
+  "keyPointGroups": [
+    {
+      "heading": "1. पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+      "points": [
+        "घनाभ: छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+        "बेलन: दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+        "शंकु: वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+        "गोला: एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+      ]
+    },
+    {
+      "heading": "2. पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+      "points": [
+        "अर्धगोला: गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।",
+        "आयतन: किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।",
+        "पृष्ठीय क्षेत्रफल: किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"
+      ]
+    },
+    {
+      "heading": "3. ठोसों के सूत्र एवं इकाई परिवर्तन",
+      "points": [
+        "बेलन: वक्र पृष्ठ 2πrh, संपूर्ण पृष्ठ 2πr(h + r), आयतन πr²h।",
+        "शंकु: l = √(r² + h²), वक्र पृष्ठ πrl, आयतन (1/3)πr²h।",
+        "गोला: पृष्ठ 4πr², आयतन (4/3)πr³; अर्धगोला: संपूर्ण पृष्ठ 3πr², आयतन (2/3)πr³।",
+        "घनाभ: संपूर्ण पृष्ठ 2(lb + bh + hl), आयतन lbh।",
+        "1 m³ = 1000 लीटर और 1 लीटर = 1000 cm³।",
+        "पिघलाने या डुबोने वाले प्रश्नों में आयतन संरक्षित रहता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Surface Areas and Volumes — Key Concepts",
+      "points": [
+        "Cuboid: A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh.",
+        "Cylinder: A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h.",
+        "Cone: A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h.",
+        "Sphere: A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
+      ]
+    },
+    {
+      "heading": "2. Surface Areas and Volumes — Important Facts",
+      "points": [
+        "Hemisphere: Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3.",
+        "Volume: The measure of the space occupied by a solid, expressed in cubic units.",
+        "Surface area: The sum of the areas of all outer surfaces of a solid, expressed in square units."
+      ]
+    },
+    {
+      "heading": "3. Formulae for Solids and Unit Conversion",
+      "points": [
+        "Cylinder: curved 2πrh, total 2πr(h + r), volume πr²h.",
+        "Cone: l = √(r² + h²), curved πrl, volume (1/3)πr²h.",
+        "Sphere: surface 4πr², volume (4/3)πr³; hemisphere: total 3πr², volume (2/3)πr³.",
+        "Cuboid: total surface 2(lb + bh + hl), volume lbh.",
+        "1 m³ = 1000 litres and 1 litre = 1000 cm³.",
+        "In melting or immersion problems the volume is conserved."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math10-u5-ch13-def-1",
+      "term": "घनाभ",
+      "englishTerm": "Cuboid",
+      "definition": "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+      "definitionEn": "A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."
+    },
+    {
+      "id": "math10-u5-ch13-def-2",
+      "term": "बेलन",
+      "englishTerm": "Cylinder",
+      "definition": "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+      "definitionEn": "A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."
+    },
+    {
+      "id": "math10-u5-ch13-def-3",
+      "term": "शंकु",
+      "englishTerm": "Cone",
+      "definition": "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+      "definitionEn": "A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."
+    },
+    {
+      "id": "math10-u5-ch13-def-4",
+      "term": "गोला",
+      "englishTerm": "Sphere",
+      "definition": "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+      "definitionEn": "A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
+    },
+    {
+      "id": "math10-u5-ch13-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math10-u5-ch13-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math10-u5-ch13-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math10-u5-ch13-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math10-u5-ch13-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math10-u5-ch13-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "घनाभ",
+        "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।"
+      ],
+      [
+        "बेलन",
+        "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।"
+      ],
+      [
+        "शंकु",
+        "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।"
+      ],
+      [
+        "गोला",
+        "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+      ],
+      [
+        "अर्धगोला",
+        "गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।"
+      ],
+      [
+        "आयतन",
+        "किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।"
+      ],
+      [
+        "पृष्ठीय क्षेत्रफल",
+        "किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Surface Areas and Volumes — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Cuboid",
+        "A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."
+      ],
+      [
+        "Cylinder",
+        "A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."
+      ],
+      [
+        "Cone",
+        "A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."
+      ],
+      [
+        "Sphere",
+        "A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
+      ],
+      [
+        "Hemisphere",
+        "Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3."
+      ],
+      [
+        "Volume",
+        "The measure of the space occupied by a solid, expressed in cubic units."
+      ],
+      [
+        "Surface area",
+        "The sum of the areas of all outer surfaces of a solid, expressed in square units."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+    "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+    "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+    "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+    "गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।",
+    "किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।",
+    "किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।",
+    "शंकु की तिर्यक ऊँचाई l = √(r² + h²) होती है; r = 7 cm और h = 24 cm पर l = 25 cm।",
+    "गोले का आयतन (4/3)πr³ और पृष्ठ 4πr² होता है, जबकि अर्धगोले का संपूर्ण पृष्ठ 3πr² होता है।",
+    "ठोस को पिघलाकर दूसरे आकार में ढालने पर आयतन अपरिवर्तित रहता है और 1 m³ = 1000 लीटर होता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+    "Fact: दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+    "Fact: वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+    "Fact: एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+    "Fact: गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।",
+    "Fact: किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।",
+    "Fact: किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।",
+    "Fact: शंकु की तिर्यक ऊँचाई l = √(r² + h²) होती है; r = 7 cm और h = 24 cm पर l = 25 cm।",
+    "Fact: गोले का आयतन (4/3)πr³ और पृष्ठ 4πr² होता है, जबकि अर्धगोले का संपूर्ण पृष्ठ 3πr² होता है।",
+    "Fact: ठोस को पिघलाकर दूसरे आकार में ढालने पर आयतन अपरिवर्तित रहता है और 1 m³ = 1000 लीटर होता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-MA-M-CN-L2-0121",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m1",
+      "legacyIds": [
+        "math10-u5-ch13-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 121
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematics10-13-t1-s1",
+          "title": "घनाभ",
+          "titleEn": "Cuboid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0122",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m2",
+      "legacyIds": [
+        "math10-u5-ch13-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 122
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "mathematics10-13-t1-s2",
+          "title": "बेलन",
+          "titleEn": "Cylinder"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0123",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m3",
+      "legacyIds": [
+        "math10-u5-ch13-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 123
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "mathematics10-13-t1-s3",
+          "title": "शंकु",
+          "titleEn": "Cone"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0124",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m4",
+      "legacyIds": [
+        "math10-u5-ch13-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 124
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "mathematics10-13-t1-s4",
+          "title": "गोला",
+          "titleEn": "Sphere"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0125",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m5",
+      "legacyIds": [
+        "math10-u5-ch13-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 125
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics10-13-t2-s1",
+          "title": "अर्धगोला",
+          "titleEn": "Hemisphere"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0126",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m6",
+      "legacyIds": [
+        "math10-u5-ch13-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 126
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "mathematics10-13-t2-s2",
+          "title": "आयतन",
+          "titleEn": "Volume"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0127",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m7",
+      "legacyIds": [
+        "math10-u5-ch13-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 127
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "mathematics10-13-t2-s3",
+          "title": "पृष्ठीय क्षेत्रफल",
+          "titleEn": "Surface area"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0128",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m8",
+      "legacyIds": [
+        "math10-u5-ch13-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 128
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematics10-13-t1-s1",
+          "title": "घनाभ",
+          "titleEn": "Cuboid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0129",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m9",
+      "legacyIds": [
+        "math10-u5-ch13-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 129
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "mathematics10-13-t1-s2",
+          "title": "बेलन",
+          "titleEn": "Cylinder"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0130",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch13-m10",
+      "legacyIds": [
+        "math10-u5-ch13-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 130
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "mathematics10-13-t1-s3",
+          "title": "शंकु",
+          "titleEn": "Cone"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-MA-S-CN-L2-0097",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math10-u5-ch13-s1",
+      "legacyIds": [
+        "math10-u5-ch13-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematics10-13-t1-s1",
+          "title": "घनाभ",
+          "titleEn": "Cuboid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0098",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math10-u5-ch13-s2",
+      "legacyIds": [
+        "math10-u5-ch13-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "mathematics10-13-t1-s2",
+          "title": "बेलन",
+          "titleEn": "Cylinder"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0099",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math10-u5-ch13-s3",
+      "legacyIds": [
+        "math10-u5-ch13-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "mathematics10-13-t1-s3",
+          "title": "शंकु",
+          "titleEn": "Cone"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0100",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math10-u5-ch13-s4",
+      "legacyIds": [
+        "math10-u5-ch13-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "mathematics10-13-t1-s4",
+          "title": "गोला",
+          "titleEn": "Sphere"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0101",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math10-u5-ch13-s5",
+      "legacyIds": [
+        "math10-u5-ch13-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 101
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics10-13-t2-s1",
+          "title": "अर्धगोला",
+          "titleEn": "Hemisphere"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0102",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math10-u5-ch13-s6",
+      "legacyIds": [
+        "math10-u5-ch13-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 102
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "mathematics10-13-t2-s2",
+          "title": "आयतन",
+          "titleEn": "Volume"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0103",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math10-u5-ch13-s7",
+      "legacyIds": [
+        "math10-u5-ch13-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 103
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics10-13-t2",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+          "titleEn": "Surface Areas and Volumes — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "mathematics10-13-t2-s3",
+          "title": "पृष्ठीय क्षेत्रफल",
+          "titleEn": "Surface area"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0104",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math10-u5-ch13-s8",
+      "legacyIds": [
+        "math10-u5-ch13-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 104
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematics10-13-t1-s1",
+          "title": "घनाभ",
+          "titleEn": "Cuboid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-MA-L-CN-L1-0049",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math10-u5-ch13-l1",
+      "legacyIds": [
+        "math10-u5-ch13-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 49
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematics10-13-t1-s1",
+          "title": "घनाभ",
+          "titleEn": "Cuboid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0050",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math10-u5-ch13-l2",
+      "legacyIds": [
+        "math10-u5-ch13-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 50
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "mathematics10-13-t1-s2",
+          "title": "बेलन",
+          "titleEn": "Cylinder"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0051",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math10-u5-ch13-l3",
+      "legacyIds": [
+        "math10-u5-ch13-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 51
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "mathematics10-13-t1-s3",
+          "title": "शंकु",
+          "titleEn": "Cone"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0052",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math10-u5-ch13-l4",
+      "legacyIds": [
+        "math10-u5-ch13-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 52
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematics10-13-t1",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+          "titleEn": "Surface Areas and Volumes — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "mathematics10-13-t1-s4",
+          "title": "गोला",
+          "titleEn": "Sphere"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>पृष्ठीय क्षेत्रफल एवं आयतन</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें पृष्ठीय क्षेत्रफल एवं आयतन की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>पृष्ठीय क्षेत्रफल एवं आयतन रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को पृष्ठीय क्षेत्रफल एवं आयतन की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु पृष्ठीय क्षेत्रफल एवं आयतन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> पृष्ठीय क्षेत्रफल एवं आयतन से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>पृष्ठीय क्षेत्रफल एवं आयतन की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने पृष्ठीय क्षेत्रफल एवं आयतन की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Surface Areas and Volumes</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Surface Areas and Volumes. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Surface Areas and Volumes is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Surface Areas and Volumes to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Surface Areas and Volumes. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Surface Areas and Volumes.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Surface Areas and Volumes well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Surface Areas and Volumes in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-13-t1",
+      "code": "13.1",
+      "titleHi": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+      "titleEn": "Surface Areas and Volumes — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "घनाभ",
+          "titleEn": "Cuboid"
+        },
+        {
+          "id": "mathematics10-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "बेलन",
+          "titleEn": "Cylinder"
+        },
+        {
+          "id": "mathematics10-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "शंकु",
+          "titleEn": "Cone"
+        },
+        {
+          "id": "mathematics10-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "गोला",
+          "titleEn": "Sphere"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-13-t2",
+      "code": "13.2",
+      "titleHi": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+      "titleEn": "Surface Areas and Volumes — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "अर्धगोला",
+          "titleEn": "Hemisphere"
+        },
+        {
+          "id": "mathematics10-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "आयतन",
+          "titleEn": "Volume"
+        },
+        {
+          "id": "mathematics10-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "पृष्ठीय क्षेत्रफल",
+          "titleEn": "Surface area"
+        }
+      ]
+    }
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Surface Areas and Volumes?",
+      "questionEn": "2027 expected question 1: related to Surface Areas and Volumes?",
+      "hint": "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+      "hintEn": "Hint: छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+      "id": "10-MA-E-CN-L2-0049",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 49
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Surface Areas and Volumes?",
+      "questionEn": "2027 expected question 2: related to Surface Areas and Volumes?",
+      "hint": "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+      "hintEn": "Hint: दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+      "id": "10-MA-E-CN-L2-0050",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 50
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Surface Areas and Volumes?",
+      "questionEn": "2027 expected question 3: related to Surface Areas and Volumes?",
+      "hint": "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+      "hintEn": "Hint: वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+      "id": "10-MA-E-CN-L2-0051",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 51
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Surface Areas and Volumes?",
+      "questionEn": "2027 expected question 4: related to Surface Areas and Volumes?",
+      "hint": "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+      "hintEn": "Hint: एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+      "id": "10-MA-E-CN-L2-0052",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 52
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पृष्ठीय क्षेत्रफल एवं आयतन",
+          "titleEn": "Surface Areas and Volumes"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

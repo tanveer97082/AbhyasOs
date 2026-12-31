@@ -272,6 +272,246 @@ final class NotesController
     }
 
     /**
+     * GET /api/notes/topic-recall
+     * Returns unified Topic / SubTopic / SuperSubTopic recall tree and
+     * all-level (L1-L4 + PYQ) deduped Universal Questions across BSEB, CBSE, NEET, JEE.
+     */
+    public function topicRecall(): never
+    {
+        $idxPath = $this->notes->resolveDataFilePath('_meta/universal_topic_recall_index.json');
+        $mapPath = $this->notes->resolveDataFilePath('_meta/universal_chapters_map.json');
+        if ($idxPath === null || $mapPath === null) {
+            Http::error('Universal topic recall index not found.', 404);
+        }
+
+        $uChId = trim((string) ($_GET['universalChapterId'] ?? ''));
+        $classParam = (int) preg_replace('/\D+/', '', (string) ($_GET['class'] ?? ''));
+        $subjectParam = strtolower(trim((string) ($_GET['subject'] ?? '')));
+        $chapterParam = (int) ($_GET['chapter'] ?? 0);
+        $boardParam = strtoupper(trim((string) ($_GET['board'] ?? 'BSEB')));
+        if (!in_array($boardParam, ['BSEB', 'CBSE', 'NEET', 'JEE'], true)) {
+            $boardParam = 'BSEB';
+        }
+        $topicCode = trim((string) ($_GET['topicCode'] ?? ''));
+        $levelFilter = strtoupper(trim((string) ($_GET['level'] ?? 'ALL')));
+        $pyqOnly = in_array(strtolower(trim((string) ($_GET['pyq'] ?? ''))), ['1', 'true', 'yes'], true);
+        $limit = max(1, min(100, (int) ($_GET['limit'] ?? 40)));
+
+        $idxData = json_decode((string) @file_get_contents($idxPath), true);
+        $mapData = json_decode((string) @file_get_contents($mapPath), true);
+        if (!is_array($idxData) || !is_array($mapData)) {
+            Http::error('Universal topic recall data is invalid.', 500);
+        }
+
+        // Locate requested chapter entry (strict board chapter number first, BSEB fallback only if no strict match)
+        $target = null;
+        $fallbackTarget = null;
+        foreach ($idxData['chapters'] ?? [] as $c) {
+            if (!is_array($c)) {
+                continue;
+            }
+            if ($uChId !== '' && (string) ($c['universalChapterId'] ?? '') === $uChId) {
+                $target = $c;
+                break;
+            }
+            if ($uChId === '' && $classParam > 0 && $subjectParam !== '' && $chapterParam > 0) {
+                if ((int) ($c['class'] ?? 0) !== $classParam || strtolower((string) ($c['subject'] ?? '')) !== $subjectParam) {
+                    continue;
+                }
+                $strictNum = $c['boardChapterNumbers'][$boardParam] ?? null;
+                if ($strictNum !== null && (int) $strictNum === $chapterParam) {
+                    $target = $c;
+                    break;
+                }
+                $bsebNum = (int) ($c['boardChapterNumbers']['BSEB'] ?? 0);
+                if ($fallbackTarget === null && $strictNum === null && $bsebNum === $chapterParam) {
+                    $fallbackTarget = $c;
+                }
+            }
+        }
+        if ($target === null) {
+            $target = $fallbackTarget;
+        }
+
+        if ($target === null) {
+            // If no chapter requested, return compact chapter list for Class/Subject picker
+            $list = [];
+            foreach ($idxData['chapters'] ?? [] as $c) {
+                if ($classParam > 0 && (int) ($c['class'] ?? 0) !== $classParam) {
+                    continue;
+                }
+                if ($subjectParam !== '' && strtolower((string) ($c['subject'] ?? '')) !== $subjectParam) {
+                    continue;
+                }
+                $list[] = [
+                    'universalChapterId' => $c['universalChapterId'],
+                    'class' => $c['class'],
+                    'subject' => $c['subject'],
+                    'title' => $c['title'],
+                    'titleEn' => $c['titleEn'],
+                    'exams' => $c['exams'],
+                    'rationalizationStatus' => $c['rationalizationStatus'],
+                    'boardChapterNumbers' => $c['boardChapterNumbers'],
+                    'stats' => [
+                        'total' => $c['stats']['total'] ?? 0,
+                        'L1' => $c['stats']['L1'] ?? 0,
+                        'L2' => $c['stats']['L2'] ?? 0,
+                        'L3' => $c['stats']['L3'] ?? 0,
+                        'L4' => $c['stats']['L4'] ?? 0,
+                        'pyq' => $c['stats']['pyq'] ?? 0,
+                    ],
+                ];
+            }
+            Http::json([
+                'ok' => true,
+                'board' => $boardParam,
+                'count' => count($list),
+                'totals' => $idxData['totals'] ?? [],
+                'chapters' => $list,
+            ]);
+        }
+
+        $resolvedId = (string) $target['universalChapterId'];
+        // Build compact topic tree (omit heavy qids arrays from summary response)
+        $cleanStats = static fn (array $s): array => [
+            'total' => $s['total'] ?? 0,
+            'L1' => $s['L1'] ?? 0,
+            'L2' => $s['L2'] ?? 0,
+            'L3' => $s['L3'] ?? 0,
+            'L4' => $s['L4'] ?? 0,
+            'pyq' => $s['pyq'] ?? 0,
+            'mcq' => $s['mcq'] ?? 0,
+            'short' => $s['short'] ?? 0,
+            'long' => $s['long'] ?? 0,
+        ];
+
+        $wantedQids = [];
+        $compactTopics = [];
+        foreach ($target['topics'] ?? [] as $t) {
+            if ($topicCode !== '' && (string) $t['code'] === $topicCode) {
+                $wantedQids = is_array($t['stats']['qids'] ?? null) ? $t['stats']['qids'] : [];
+            }
+            $subs = [];
+            foreach ($t['subTopics'] ?? [] as $st) {
+                if ($topicCode !== '' && (string) $st['code'] === $topicCode) {
+                    $wantedQids = is_array($st['stats']['qids'] ?? null) ? $st['stats']['qids'] : [];
+                }
+                $supers = [];
+                foreach ($st['superSubTopics'] ?? [] as $ss) {
+                    if ($topicCode !== '' && (string) $ss['code'] === $topicCode) {
+                        $wantedQids = is_array($ss['stats']['qids'] ?? null) ? $ss['stats']['qids'] : [];
+                    }
+                    $supers[] = [
+                        'code' => $ss['code'],
+                        'title' => $ss['title'],
+                        'titleEn' => $ss['titleEn'],
+                        'stats' => $cleanStats($ss['stats'] ?? []),
+                    ];
+                }
+                $subs[] = [
+                    'code' => $st['code'],
+                    'title' => $st['title'],
+                    'titleEn' => $st['titleEn'],
+                    'stats' => $cleanStats($st['stats'] ?? []),
+                    'superSubTopics' => $supers,
+                ];
+            }
+            $compactTopics[] = [
+                'code' => $t['code'],
+                'title' => $t['title'],
+                'titleEn' => $t['titleEn'],
+                'stats' => $cleanStats($t['stats'] ?? []),
+                'subTopics' => $subs,
+            ];
+        }
+
+        $questions = [];
+        if ($topicCode !== '' && $wantedQids !== []) {
+            $wantedSet = array_flip($wantedQids);
+            $mapEntry = null;
+            foreach ($mapData['chapters'] ?? [] as $me) {
+                if ((string) ($me['universalChapterId'] ?? '') === $resolvedId) {
+                    $mapEntry = $me;
+                    break;
+                }
+            }
+            $seenQ = [];
+            if (is_array($mapEntry['sources'] ?? null)) {
+                // Load selected board first so its wording/framing takes priority
+                $order = array_values(array_unique([$boardParam, 'BSEB', 'CBSE', 'NEET', 'JEE']));
+                foreach ($order as $srcKey) {
+                    $relFile = $mapEntry['sources'][$srcKey]['file'] ?? null;
+                    if (!is_string($relFile) || $relFile === '') {
+                        continue;
+                    }
+                    $fp = $this->notes->resolveDataFilePath($relFile);
+                    if ($fp === null) {
+                        continue;
+                    }
+                    $doc = json_decode((string) @file_get_contents($fp), true);
+                    if (!is_array($doc)) {
+                        continue;
+                    }
+                    foreach (['mcqs', 'shortQuestions', 'longQuestions', 'expected2027'] as $lk) {
+                        foreach ($doc[$lk] ?? [] as $qObj) {
+                            if (!is_array($qObj) || empty($qObj['id'])) {
+                                continue;
+                            }
+                            $qid = (string) $qObj['id'];
+                            if (!isset($wantedSet[$qid]) || isset($seenQ[$qid])) {
+                                continue;
+                            }
+                            $lv = strtoupper((string) ($qObj['idMeta']['level'] ?? 'L2'));
+                            if ($levelFilter !== '' && $levelFilter !== 'ALL' && $lv !== $levelFilter) {
+                                continue;
+                            }
+                            $isPyq = !empty($qObj['pyq']['isPyq']);
+                            if ($pyqOnly && !$isPyq) {
+                                continue;
+                            }
+                            $seenQ[$qid] = true;
+                            $qObj['boardPyqYears'] = $qObj['pyq']['byExam'][$boardParam] ?? [];
+                            $qObj['primarySource'] = $srcKey;
+                            $questions[] = $qObj;
+                        }
+                    }
+                }
+            }
+            // Sort L1 -> L2 -> L3 -> L4, then PYQ first within each level
+            $lvRank = ['L1' => 1, 'L2' => 2, 'L3' => 3, 'L4' => 4];
+            usort($questions, static function (array $a, array $b) use ($lvRank): int {
+                $la = $lvRank[strtoupper((string) ($a['idMeta']['level'] ?? 'L2'))] ?? 2;
+                $lb = $lvRank[strtoupper((string) ($b['idMeta']['level'] ?? 'L2'))] ?? 2;
+                if ($la !== $lb) {
+                    return $la <=> $lb;
+                }
+                return (!empty($b['pyq']['isPyq']) ? 1 : 0) <=> (!empty($a['pyq']['isPyq']) ? 1 : 0);
+            });
+            $questions = array_slice($questions, 0, $limit);
+        }
+
+        Http::json([
+            'ok' => true,
+            'board' => $boardParam,
+            'universalChapterId' => $resolvedId,
+            'class' => $target['class'],
+            'subject' => $target['subject'],
+            'title' => $target['title'],
+            'titleEn' => $target['titleEn'],
+            'exams' => $target['exams'],
+            'rationalizationStatus' => $target['rationalizationStatus'],
+            'boardChapterNumbers' => $target['boardChapterNumbers'],
+            'stats' => $cleanStats($target['stats'] ?? []),
+            'topicCode' => $topicCode,
+            'level' => $levelFilter,
+            'pyqOnly' => $pyqOnly,
+            'topics' => $compactTopics,
+            'questionCount' => count($questions),
+            'questions' => $questions,
+        ]);
+    }
+
+    /**
      * @param array<string, mixed> $chapters
      * @return array<string, mixed>
      */

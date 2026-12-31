@@ -558,13 +558,13 @@ final class ExamsController
 
         $exam = strtolower(trim((string) ($_GET['exam'] ?? 'under10')));
         $relIndex = match ($exam) {
-            '', 'under10' => 'pyq_data/under10/index.json',
+            '', 'under10', 'foundation' => 'pyq_data/under10/foundation/index.json',
             'jnvst' => 'pyq_data/under10/jnvst/index.json',
             'olympiad_ntse' => 'pyq_data/competitive/olympiad_ntse/index.json',
             default => null,
         };
         if ($relIndex === null) {
-            Http::error('Invalid exam parameter. Expected under10, jnvst, or olympiad_ntse.', 400);
+            Http::error('Invalid exam parameter. Expected under10, foundation, jnvst, or olympiad_ntse.', 400);
         }
         if ($exam === '') {
             $exam = 'under10';
@@ -626,13 +626,13 @@ final class ExamsController
 
         $exam = strtolower(trim((string) ($_GET['exam'] ?? 'under10')));
         $baseDir = match ($exam) {
-            '', 'under10' => 'pyq_data/under10',
+            '', 'under10', 'foundation' => 'pyq_data/under10/foundation',
             'jnvst' => 'pyq_data/under10/jnvst',
             'olympiad_ntse' => 'pyq_data/competitive/olympiad_ntse',
             default => null,
         };
         if ($baseDir === null) {
-            Http::error('Invalid exam parameter. Expected under10, jnvst, or olympiad_ntse.', 400);
+            Http::error('Invalid exam parameter. Expected under10, foundation, jnvst, or olympiad_ntse.', 400);
         }
         if ($exam === '') {
             $exam = 'under10';

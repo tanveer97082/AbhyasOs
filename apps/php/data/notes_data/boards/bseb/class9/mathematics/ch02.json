@@ -1,1 +1,3384 @@
-{"id":2,"unitId":"math9-u2","unitLabel":"इकाई II · बीजगणित एवं निर्देशांक ज्यामिति","titleHindi":"बहुपद","titleEnglish":"Polynomials","bsebMarksRange":"5 अंक","overview":"इस अध्याय में बहुपद, उसकी घात और गुणांक की अवधारणाओं का परिचय दिया गया है। एक चर वाले बहुपदों के प्रकार और उनका मान ज्ञात करना भी शामिल है।","overviewEn":"This chapter introduces concepts of a polynomial, its degree and coefficient. Types of polynomials in one variable and finding their values are also included.","keyPointGroups":[{"heading":"1. बहुपद — मुख्य अवधारणाएँ","points":["बहुपद: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","चर: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","गुणांक: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","घात: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"]},{"heading":"2. बहुपद — प्रमुख तथ्य","points":["रैखिक बहुपद: घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","द्विघात बहुपद: घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","त्रिघात बहुपद: घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"]},{"heading":"3. प्रमेय, सर्वसमिकाएँ एवं शून्यक","points":["शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेष p(a) होता है।","गुणनखंड प्रमेय: p(a) = 0 हो तो (x − a), p(x) का गुणनखंड है।","घात से प्रकार: 1 रैखिक, 2 द्विघात, 3 त्रिघात।","n घात के बहुपद के अधिकतम n शून्यक होते हैं।","x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)।","1/x या √x वाले व्यंजक बहुपद नहीं हैं।"]}],"keyPointGroupsEn":[{"heading":"1. Polynomials — Key Concepts","points":["Polynomial: A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","Variable: A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","Coefficient: The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","Degree: The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."]},{"heading":"2. Polynomials — Important Facts","points":["Linear polynomial: A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","Quadratic polynomial: A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","Cubic polynomial: A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."]},{"heading":"3. Theorems, Identities and Zeros","points":["Remainder theorem: dividing p(x) by (x − a) leaves remainder p(a).","Factor theorem: if p(a) = 0 then (x − a) is a factor of p(x).","Type by degree: 1 linear, 2 quadratic, 3 cubic.","A polynomial of degree n has at most n zeros.","x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx).","Expressions with 1/x or √x are not polynomials."]}],"definitions":[{"term":"बहुपद","englishTerm":"Polynomial","definition":"चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","definitionEn":"A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2."},{"term":"चर","englishTerm":"Variable","definition":"वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","definitionEn":"A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."},{"term":"गुणांक","englishTerm":"Coefficient","definition":"किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","definitionEn":"The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2."},{"term":"घात","englishTerm":"Degree","definition":"एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","definitionEn":"The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."}],"table":{"title":"बहुपद — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["बहुपद","चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।"],["चर","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।"],["गुणांक","किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।"],["घात","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"],["रैखिक बहुपद","घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।"],["द्विघात बहुपद","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।"],["त्रिघात बहुपद","घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"]]},"tableEn":{"title":"Polynomials — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Polynomial","A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2."],["Variable","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."],["Coefficient","The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2."],["Degree","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."],["Linear polynomial","A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line."],["Quadratic polynomial","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola."],["Cubic polynomial","A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."]]},"importantFacts":["चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।","गुणनखंड प्रमेय: p(a) = 0 हो तो (x − a), p(x) का गुणनखंड है।","बहुपद में चर की घात ऋणात्मक नहीं होती, इसलिए 1/x वाला व्यंजक बहुपद नहीं है।"],"importantFactsEn":["A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","Remainder theorem: dividing p(x) by (x − a) leaves the remainder p(a).","Factor theorem: if p(a) = 0 then (x − a) is a factor of p(x).","The exponent in a polynomial is never negative, so an expression with 1/x is not a polynomial."],"mcqs":[{"id":"mathematics9-ch2-m1","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बहुपद\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Polynomial\"?","options":["वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"],"optionsEn":["A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."],"correctIndex":2,"explanation":"चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","explanationEn":"A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m2","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।\"","questionEn":"Which term matches this definition? — \"A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.\"","options":["चर","गुणांक","घात","बहुपद"],"optionsEn":["Variable","Coefficient","Degree","Polynomial"],"correctIndex":3,"explanation":"\"बहुपद\" — चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","explanationEn":"\"Polynomial\" — A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m3","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s2","topicCode":"2.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"चर\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Variable\"?","options":["किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।"],"optionsEn":["The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."],"correctIndex":3,"explanation":"वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","explanationEn":"A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m4","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s2","topicCode":"2.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।\"","questionEn":"Which term matches this definition? — \"A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.\"","options":["चर","गुणांक","घात","रैखिक बहुपद"],"optionsEn":["Variable","Coefficient","Degree","Linear polynomial"],"correctIndex":0,"explanation":"\"चर\" — वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","explanationEn":"\"Variable\" — A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m5","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s3","topicCode":"2.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"गुणांक\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Coefficient\"?","options":["किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।"],"optionsEn":["The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola."],"correctIndex":0,"explanation":"किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","explanationEn":"The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m6","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s3","topicCode":"2.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।\"","questionEn":"Which term matches this definition? — \"The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.\"","options":["घात","गुणांक","रैखिक बहुपद","द्विघात बहुपद"],"optionsEn":["Degree","Coefficient","Linear polynomial","Quadratic polynomial"],"correctIndex":1,"explanation":"\"गुणांक\" — किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","explanationEn":"\"Coefficient\" — The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m7","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s4","topicCode":"2.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"घात\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Degree\"?","options":["घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"],"optionsEn":["A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."],"correctIndex":1,"explanation":"एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","explanationEn":"The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m8","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s4","topicCode":"2.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।\"","questionEn":"Which term matches this definition? — \"The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.\"","options":["रैखिक बहुपद","द्विघात बहुपद","घात","त्रिघात बहुपद"],"optionsEn":["Linear polynomial","Quadratic polynomial","Degree","Cubic polynomial"],"correctIndex":2,"explanation":"\"घात\" — एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","explanationEn":"\"Degree\" — The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m9","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s1","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"रैखिक बहुपद\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Linear polynomial\"?","options":["घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।"],"optionsEn":["A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2."],"correctIndex":2,"explanation":"घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","explanationEn":"A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m10","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s1","topicCode":"2.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।\"","questionEn":"Which term matches this definition? — \"A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.\"","options":["द्विघात बहुपद","त्रिघात बहुपद","बहुपद","रैखिक बहुपद"],"optionsEn":["Quadratic polynomial","Cubic polynomial","Polynomial","Linear polynomial"],"correctIndex":3,"explanation":"\"रैखिक बहुपद\" — घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","explanationEn":"\"Linear polynomial\" — A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m11","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s2","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"द्विघात बहुपद\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Quadratic polynomial\"?","options":["घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।"],"optionsEn":["A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola."],"correctIndex":3,"explanation":"घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","explanationEn":"A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m12","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s2","topicCode":"2.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।\"","questionEn":"Which term matches this definition? — \"A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.\"","options":["द्विघात बहुपद","त्रिघात बहुपद","बहुपद","चर"],"optionsEn":["Quadratic polynomial","Cubic polynomial","Polynomial","Variable"],"correctIndex":0,"explanation":"\"द्विघात बहुपद\" — घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","explanationEn":"\"Quadratic polynomial\" — A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m13","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s3","topicCode":"2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"त्रिघात बहुपद\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Cubic polynomial\"?","options":["घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।"],"optionsEn":["A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2."],"correctIndex":0,"explanation":"घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","explanationEn":"A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m14","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t2","subTopicId":"mathematics9-2-t2-s3","topicCode":"2.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।\"","questionEn":"Which term matches this definition? — \"A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.\"","options":["बहुपद","त्रिघात बहुपद","चर","गुणांक"],"optionsEn":["Polynomial","Cubic polynomial","Variable","Coefficient"],"correctIndex":1,"explanation":"\"त्रिघात बहुपद\" — घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।","explanationEn":"\"Cubic polynomial\" — A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch2-m15","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"p(x) = x^2 + 2x + 3 हो तो p(2) का मान क्या है?","questionEn":"If p(x) = x^2 + 2x + 3, what is the value of p(2)?","options":["7","11","9","12"],"optionsEn":["7","11","9","12"],"correctIndex":1,"explanation":"p(2) = 2^2 + 2 × 2 + 3 = 4 + 4 + 3 = 11।","explanationEn":"p(2) = 2^2 + 2 × 2 + 3 = 4 + 4 + 3 = 11.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"mathematics9-ch2-m16","chapterId":2,"chapterTitle":"अध्याय 2","chapterTitleEn":"Chapter 2","topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"3x^4 − 2x^2 + 5 की घात कितनी है?","questionEn":"What is the degree of 3x^4 − 2x^2 + 5?","options":["2","4","3","5"],"optionsEn":["2","4","3","5"],"correctIndex":1,"explanation":"सबसे बड़ी घात x^4 की है, इसलिए घात 4 है।","explanationEn":"The highest power is that of x^4, so the degree is 4.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"mathematics9-ch2-s1","year":"NCERT Exemplar","marks":2,"question":"\"बहुपद\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Polynomial\"? Explain briefly.","answerPoints":["चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।"],"answerPointsEn":["A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."],"topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch2-s2","year":"NCERT Exemplar","marks":2,"question":"\"गुणांक\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Coefficient\"? Explain briefly.","answerPoints":["किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"],"answerPointsEn":["The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."],"topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s3","topicCode":"2.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch2-s3","year":"NCERT Exemplar","marks":2,"question":"\"रैखिक बहुपद\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Linear polynomial\"? Explain briefly.","answerPoints":["घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।"],"answerPointsEn":["A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola."],"topicId":"mathematics9-2-t2","topicCode":"2.2","subTopicId":"mathematics9-2-t2-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"mathematics9-ch2-l1","year":"NCERT Exemplar","marks":5,"question":"\"बहुपद\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Polynomials\" in detail.","answerPoints":["बहुपद: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","चर: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","गुणांक: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।","घात: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।","रैखिक बहुपद: घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।","द्विघात बहुपद: घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।","त्रिघात बहुपद: घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"],"answerPointsEn":["Polynomial: A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","Variable: A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","Coefficient: The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.","Degree: The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.","Linear polynomial: A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.","Quadratic polynomial: A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.","Cubic polynomial: A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."],"topicId":"mathematics9-2-t1","topicCode":"2.1","subTopicId":"mathematics9-2-t1-s1","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch2-l2","year":"NCERT Exemplar","marks":5,"question":"\"बहुपद\" और \"चर\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Polynomial\" and \"Variable\" with examples.","answerPoints":["चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।","वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।","उदाहरण: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।"],"answerPointsEn":["A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.","A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.","Example: A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."],"topicId":"mathematics9-2-t1","subTopicId":"mathematics9-2-t1-s1","topicCode":"2.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>बहुपद</h2><p>इस अध्याय में बहुपद, उसकी घात और गुणांक की अवधारणाओं का परिचय दिया गया है। एक चर वाले बहुपदों के प्रकार और उनका मान ज्ञात करना भी शामिल है।</p><h3>1. बहुपद — मुख्य अवधारणाएँ</h3><ul><li>बहुपद: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।</li><li>चर: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।</li><li>गुणांक: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।</li><li>घात: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।</li></ul><h3>2. बहुपद — प्रमुख तथ्य</h3><ul><li>रैखिक बहुपद: घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।</li><li>द्विघात बहुपद: घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।</li><li>त्रिघात बहुपद: घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।</li></ul><h3>3. सूत्र, प्रमेय एवं मुख्य अवधारणाएँ</h3><h4>बहुपद की परिभाषा</h4><ul><li>p(x) = aₙxⁿ + … + a₁x + a₀, aₙ ≠ 0; यहाँ घात = n, aₙ = अग्र गुणांक, a₀ = अचर पद।</li><li>चर की घात सदैव अऋणात्मक पूर्णांक होती है; 1/x या √x वाला व्यंजक बहुपद नहीं है।</li><li>शून्यक: वह x जिसके लिए p(x) = 0; n घात के बहुपद के अधिकतम n शून्यक होते हैं।</li></ul><h4>प्रमेय</h4><ul><li><strong>शेषफल प्रमेय:</strong> p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।</li><li><strong>गुणनखंड प्रमेय:</strong> (x − a) गुणनखंड है ⇔ p(a) = 0।</li></ul><h4>महत्वपूर्ण सर्वसमिकाएँ</h4><ul><li>(x + y)² = x² + 2xy + y²; (x − y)² = x² − 2xy + y²</li><li>x² − y² = (x + y)(x − y); (x + a)(x + b) = x² + (a + b)x + ab</li><li>(x + y)³ = x³ + y³ + 3xy(x + y)</li><li>x³ + y³ = (x + y)(x² − xy + y²); x³ − y³ = (x − y)(x² + xy + y²)</li><li>x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: शेषफल प्रमेय</h4><p><strong>प्रश्न:</strong> p(x) = x³ − 3x² + 2x − 1 को (x − 2) से भाग देने पर शेषफल ज्ञात कीजिए।</p><p><strong>हल:</strong> 1) भाजक x − 2 का शून्य x = 2 है। 2) शेषफल प्रमेय से शेष = p(2)। 3) p(2) = 2³ − 3×2² + 2×2 − 1 = 8 − 12 + 4 − 1 = −1। 4) अतः शेषफल −1 है।</p><h4>उदाहरण 2: गुणनखंड प्रमेय से गुणनखंडन</h4><p><strong>प्रश्न:</strong> x³ − 6x² + 11x − 6 के गुणनखंड कीजिए।</p><p><strong>हल:</strong> 1) x = 1 रखें: 1 − 6 + 11 − 6 = 0, अतः (x − 1) गुणनखंड है। 2) भाग देने पर भागफल x² − 5x + 6। 3) x² − 5x + 6 = (x − 2)(x − 3), क्योंकि 2 + 3 = 5 और 2 × 3 = 6। 4) अतः परिणाम (x − 1)(x − 2)(x − 3)। जाँच: x = 2 ⇒ 8 − 24 + 22 − 6 = 0।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>घात से बहुपद का प्रकार तय करें: 1 रैखिक, 2 द्विघात, 3 त्रिघात।</li><li>बहुपद में चर की घात ऋणात्मक या भिन्नात्मक न हो - ऐसे व्यंजक बहुपद नहीं हैं।</li><li>शून्यक = मूल = आलेख के x-अक्ष पर मिलने वाले बिंदु।</li><li>भाग की जाँच शेषफल प्रमेय से शीघ्र होती है।</li><li>p(a) = 0 मिलने पर (x − a) से भाग देकर आगे के गुणनखंड निकालें।</li></ul>","fullNotesHtmlEn":"<h2>Polynomials</h2><p>This chapter introduces concepts of a polynomial, its degree and coefficient. Types of polynomials in one variable and finding their values are also included.</p><h3>1. Polynomials — Key Concepts</h3><ul><li>Polynomial: A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.</li><li>Variable: A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.</li><li>Coefficient: The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.</li><li>Degree: The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial.</li></ul><h3>2. Polynomials — Important Facts</h3><ul><li>Linear polynomial: A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.</li><li>Quadratic polynomial: A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.</li><li>Cubic polynomial: A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three.</li></ul><h3>3. Formulae, Theorems and Key Concepts</h3><h4>Definition of a polynomial</h4><ul><li>p(x) = aₙxⁿ + … + a₁x + a₀, aₙ ≠ 0; here degree = n, aₙ = leading coefficient, a₀ = constant term.</li><li>The exponent of the variable is always a non-negative integer; expressions with 1/x or √x are not polynomials.</li><li>Zero: an x for which p(x) = 0; a polynomial of degree n has at most n zeros.</li></ul><h4>Theorems</h4><ul><li><strong>Remainder theorem:</strong> on dividing p(x) by (x − a) the remainder is p(a).</li><li><strong>Factor theorem:</strong> (x − a) is a factor ⇔ p(a) = 0.</li></ul><h4>Important identities</h4><ul><li>(x + y)² = x² + 2xy + y²; (x − y)² = x² − 2xy + y²</li><li>x² − y² = (x + y)(x − y); (x + a)(x + b) = x² + (a + b)x + ab</li><li>(x + y)³ = x³ + y³ + 3xy(x + y)</li><li>x³ + y³ = (x + y)(x² − xy + y²); x³ − y³ = (x − y)(x² + xy + y²)</li><li>x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Remainder theorem</h4><p><strong>Question:</strong> Find the remainder when p(x) = x³ − 3x² + 2x − 1 is divided by (x − 2).</p><p><strong>Solution:</strong> 1) The zero of the divisor x − 2 is x = 2. 2) By the remainder theorem, remainder = p(2). 3) p(2) = 2³ − 3×2² + 2×2 − 1 = 8 − 12 + 4 − 1 = −1. 4) Hence the remainder is −1.</p><h4>Example 2: Factorising using the factor theorem</h4><p><strong>Question:</strong> Factorise x³ − 6x² + 11x − 6.</p><p><strong>Solution:</strong> 1) Put x = 1: 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. 2) Dividing gives the quotient x² − 5x + 6. 3) x² − 5x + 6 = (x − 2)(x − 3) since 2 + 3 = 5 and 2 × 3 = 6. 4) Hence the result is (x − 1)(x − 2)(x − 3). Check: x = 2 ⇒ 8 − 24 + 22 − 6 = 0.</p><h3>5. Exam Pointers</h3><ul><li>Decide the type by degree: 1 linear, 2 quadratic, 3 cubic.</li><li>The exponent of the variable must not be negative or fractional - such expressions are not polynomials.</li><li>Zero = root = the point where the graph meets the x-axis.</li><li>The remainder theorem gives a quick check of a division.</li><li>Once p(a) = 0 is found, divide by (x − a) to get the remaining factors.</li></ul>","unitLabelEn":"Unit II · Algebra & Coordinate Geometry","ncertTopics":[{"id":"mathematics9-2-t1","code":"2.1","titleHi":"बहुपद — मुख्य अवधारणाएँ","titleEn":"Polynomials — Key Concepts","subTopics":[{"id":"mathematics9-2-t1-s1","code":"2.1.1","titleHi":"बहुपद","titleEn":"Polynomial"},{"id":"mathematics9-2-t1-s2","code":"2.1.2","titleHi":"चर","titleEn":"Variable"},{"id":"mathematics9-2-t1-s3","code":"2.1.3","titleHi":"गुणांक","titleEn":"Coefficient"},{"id":"mathematics9-2-t1-s4","code":"2.1.4","titleHi":"घात","titleEn":"Degree"}]},{"id":"mathematics9-2-t2","code":"2.2","titleHi":"बहुपद — प्रमुख तथ्य","titleEn":"Polynomials — Important Facts","subTopics":[{"id":"mathematics9-2-t2-s1","code":"2.2.1","titleHi":"रैखिक बहुपद","titleEn":"Linear polynomial"},{"id":"mathematics9-2-t2-s2","code":"2.2.2","titleHi":"द्विघात बहुपद","titleEn":"Quadratic polynomial"},{"id":"mathematics9-2-t2-s3","code":"2.2.3","titleHi":"त्रिघात बहुपद","titleEn":"Cubic polynomial"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 2,
+  "unitId": "math9-u2",
+  "unitLabel": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+  "titleHindi": "बहुपद",
+  "titleEnglish": "Polynomials",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय Polynomials का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Polynomials.",
+  "keyPointGroups": [
+    {
+      "heading": "1. बहुपद — मुख्य अवधारणाएँ",
+      "points": [
+        "बहुपद: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+        "चर: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+        "गुणांक: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+        "घात: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"
+      ]
+    },
+    {
+      "heading": "2. बहुपद — प्रमुख तथ्य",
+      "points": [
+        "रैखिक बहुपद: घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।",
+        "द्विघात बहुपद: घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।",
+        "त्रिघात बहुपद: घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"
+      ]
+    },
+    {
+      "heading": "3. प्रमेय, सर्वसमिकाएँ एवं शून्यक",
+      "points": [
+        "शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेष p(a) होता है।",
+        "गुणनखंड प्रमेय: p(a) = 0 हो तो (x − a), p(x) का गुणनखंड है।",
+        "घात से प्रकार: 1 रैखिक, 2 द्विघात, 3 त्रिघात।",
+        "n घात के बहुपद के अधिकतम n शून्यक होते हैं।",
+        "x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)।",
+        "1/x या √x वाले व्यंजक बहुपद नहीं हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Polynomials — Key Concepts",
+      "points": [
+        "Polynomial: A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2.",
+        "Variable: A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial.",
+        "Coefficient: The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2.",
+        "Degree: The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."
+      ]
+    },
+    {
+      "heading": "2. Polynomials — Important Facts",
+      "points": [
+        "Linear polynomial: A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line.",
+        "Quadratic polynomial: A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola.",
+        "Cubic polynomial: A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."
+      ]
+    },
+    {
+      "heading": "3. Theorems, Identities and Zeros",
+      "points": [
+        "Remainder theorem: dividing p(x) by (x − a) leaves remainder p(a).",
+        "Factor theorem: if p(a) = 0 then (x − a) is a factor of p(x).",
+        "Type by degree: 1 linear, 2 quadratic, 3 cubic.",
+        "A polynomial of degree n has at most n zeros.",
+        "x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx).",
+        "Expressions with 1/x or √x are not polynomials."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math9-u2-ch02-def-1",
+      "term": "बहुपद",
+      "englishTerm": "Polynomial",
+      "definition": "चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+      "definitionEn": "A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2."
+    },
+    {
+      "id": "math9-u2-ch02-def-2",
+      "term": "चर",
+      "englishTerm": "Variable",
+      "definition": "वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+      "definitionEn": "A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."
+    },
+    {
+      "id": "math9-u2-ch02-def-3",
+      "term": "गुणांक",
+      "englishTerm": "Coefficient",
+      "definition": "किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+      "definitionEn": "The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2."
+    },
+    {
+      "id": "math9-u2-ch02-def-4",
+      "term": "घात",
+      "englishTerm": "Degree",
+      "definition": "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।",
+      "definitionEn": "The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."
+    },
+    {
+      "id": "math9-u2-ch02-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math9-u2-ch02-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math9-u2-ch02-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math9-u2-ch02-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math9-u2-ch02-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math9-u2-ch02-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "बहुपद — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "बहुपद",
+        "चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।"
+      ],
+      [
+        "चर",
+        "वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।"
+      ],
+      [
+        "गुणांक",
+        "किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।"
+      ],
+      [
+        "घात",
+        "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।"
+      ],
+      [
+        "रैखिक बहुपद",
+        "घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।"
+      ],
+      [
+        "द्विघात बहुपद",
+        "घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।"
+      ],
+      [
+        "त्रिघात बहुपद",
+        "घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Polynomials — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Polynomial",
+        "A finite sum of terms in a variable in which the power of the variable in each term is an integer, such as x^2 + 3x + 2."
+      ],
+      [
+        "Variable",
+        "A symbol such as x or y whose value can change and which represents an unknown quantity in an equation or polynomial."
+      ],
+      [
+        "Coefficient",
+        "The fixed multiplier standing before the variable in a term, such as 3 in 3x and 5 in 5x^2."
+      ],
+      [
+        "Degree",
+        "The highest power of the variable in a polynomial in one variable, which determines the type of the polynomial."
+      ],
+      [
+        "Linear polynomial",
+        "A polynomial of degree 1 of the form ax + b where a ≠ 0, whose graph is a straight line."
+      ],
+      [
+        "Quadratic polynomial",
+        "A polynomial of degree 2 of the form ax^2 + bx + c where a ≠ 0, whose graph is a parabola."
+      ],
+      [
+        "Cubic polynomial",
+        "A polynomial of degree 3 of the form ax^3 + bx^2 + cx + d where a ≠ 0, in which the highest power of the variable is three."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+    "वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+    "किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+    "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।",
+    "घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।",
+    "घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।",
+    "घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।",
+    "शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।",
+    "गुणनखंड प्रमेय: p(a) = 0 हो तो (x − a), p(x) का गुणनखंड है।",
+    "बहुपद में चर की घात ऋणात्मक नहीं होती, इसलिए 1/x वाला व्यंजक बहुपद नहीं है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+    "Fact: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+    "Fact: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+    "Fact: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।",
+    "Fact: घात 1 वाला बहुपद ax + b जहाँ a ≠ 0 है, जिसका आलेख एक सरल रेखा होता है।",
+    "Fact: घात 2 वाला बहुपद ax^2 + bx + c जहाँ a ≠ 0 है, जिसका आलेख परवलय होता है।",
+    "Fact: घात 3 वाला बहुपद ax^3 + bx^2 + cx + d जहाँ a ≠ 0 है, जिसमें चर की अधिकतम घात तीन है।",
+    "Fact: शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।",
+    "Fact: गुणनखंड प्रमेय: p(a) = 0 हो तो (x − a), p(x) का गुणनखंड है।",
+    "Fact: बहुपद में चर की घात ऋणात्मक नहीं होती, इसलिए 1/x वाला व्यंजक बहुपद नहीं है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "09-MA-M-CN-L2-0011",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m1",
+      "legacyIds": [
+        "math9-u2-ch02-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 11
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematics9-2-t1-s1",
+          "title": "बहुपद",
+          "titleEn": "Polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0012",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m2",
+      "legacyIds": [
+        "math9-u2-ch02-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 12
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "mathematics9-2-t1-s2",
+          "title": "चर",
+          "titleEn": "Variable"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0013",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m3",
+      "legacyIds": [
+        "math9-u2-ch02-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "mathematics9-2-t1-s3",
+          "title": "गुणांक",
+          "titleEn": "Coefficient"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0014",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m4",
+      "legacyIds": [
+        "math9-u2-ch02-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "mathematics9-2-t1-s4",
+          "title": "घात",
+          "titleEn": "Degree"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0015",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s1",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.1",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m5",
+      "legacyIds": [
+        "math9-u2-ch02-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.1",
+          "id": "mathematics9-2-t2-s1",
+          "title": "रैखिक बहुपद",
+          "titleEn": "Linear polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0016",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s2",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.2",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m6",
+      "legacyIds": [
+        "math9-u2-ch02-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.2",
+          "id": "mathematics9-2-t2-s2",
+          "title": "द्विघात बहुपद",
+          "titleEn": "Quadratic polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0017",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s3",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.3",
+        "subtype:concept",
+        "topic:2.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m7",
+      "legacyIds": [
+        "math9-u2-ch02-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 17
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.3",
+          "id": "mathematics9-2-t2-s3",
+          "title": "त्रिघात बहुपद",
+          "titleEn": "Cubic polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0018",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m8",
+      "legacyIds": [
+        "math9-u2-ch02-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 18
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematics9-2-t1-s1",
+          "title": "बहुपद",
+          "titleEn": "Polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0019",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m9",
+      "legacyIds": [
+        "math9-u2-ch02-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 19
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "mathematics9-2-t1-s2",
+          "title": "चर",
+          "titleEn": "Variable"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0020",
+      "chapterId": 2,
+      "chapterTitle": "बहुपद",
+      "chapterTitleEn": "Polynomials",
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch02-m10",
+      "legacyIds": [
+        "math9-u2-ch02-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 20
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "mathematics9-2-t1-s3",
+          "title": "गुणांक",
+          "titleEn": "Coefficient"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "09-MA-S-CN-L2-0009",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math9-u2-ch02-s1",
+      "legacyIds": [
+        "math9-u2-ch02-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematics9-2-t1-s1",
+          "title": "बहुपद",
+          "titleEn": "Polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0010",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math9-u2-ch02-s2",
+      "legacyIds": [
+        "math9-u2-ch02-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "mathematics9-2-t1-s2",
+          "title": "चर",
+          "titleEn": "Variable"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0011",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math9-u2-ch02-s3",
+      "legacyIds": [
+        "math9-u2-ch02-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 11
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "mathematics9-2-t1-s3",
+          "title": "गुणांक",
+          "titleEn": "Coefficient"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0012",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math9-u2-ch02-s4",
+      "legacyIds": [
+        "math9-u2-ch02-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 12
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "mathematics9-2-t1-s4",
+          "title": "घात",
+          "titleEn": "Degree"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0013",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s1",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.1",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math9-u2-ch02-s5",
+      "legacyIds": [
+        "math9-u2-ch02-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.1",
+          "id": "mathematics9-2-t2-s1",
+          "title": "रैखिक बहुपद",
+          "titleEn": "Linear polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0014",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s2",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.2",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math9-u2-ch02-s6",
+      "legacyIds": [
+        "math9-u2-ch02-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.2",
+          "id": "mathematics9-2-t2-s2",
+          "title": "द्विघात बहुपद",
+          "titleEn": "Quadratic polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0015",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t2",
+      "subTopicId": "mathematics9-2-t2-s3",
+      "topicCode": "2.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.2.3",
+        "subtype:concept",
+        "topic:2.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math9-u2-ch02-s7",
+      "legacyIds": [
+        "math9-u2-ch02-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.2",
+          "id": "mathematics9-2-t2",
+          "title": "बहुपद — प्रमुख तथ्य",
+          "titleEn": "Polynomials — Important Facts"
+        },
+        "subTopic": {
+          "code": "2.2.3",
+          "id": "mathematics9-2-t2-s3",
+          "title": "त्रिघात बहुपद",
+          "titleEn": "Cubic polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0016",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math9-u2-ch02-s8",
+      "legacyIds": [
+        "math9-u2-ch02-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematics9-2-t1-s1",
+          "title": "बहुपद",
+          "titleEn": "Polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "09-MA-L-CN-L1-0005",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s1",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math9-u2-ch02-l1",
+      "legacyIds": [
+        "math9-u2-ch02-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematics9-2-t1-s1",
+          "title": "बहुपद",
+          "titleEn": "Polynomial"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0006",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s2",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math9-u2-ch02-l2",
+      "legacyIds": [
+        "math9-u2-ch02-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "mathematics9-2-t1-s2",
+          "title": "चर",
+          "titleEn": "Variable"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0007",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s3",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math9-u2-ch02-l3",
+      "legacyIds": [
+        "math9-u2-ch02-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "mathematics9-2-t1-s3",
+          "title": "गुणांक",
+          "titleEn": "Coefficient"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0008",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-2-t1",
+      "subTopicId": "mathematics9-2-t1-s4",
+      "topicCode": "2.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.4",
+        "subtype:concept",
+        "topic:2.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math9-u2-ch02-l4",
+      "legacyIds": [
+        "math9-u2-ch02-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "2.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematics9-2-t1",
+          "title": "बहुपद — मुख्य अवधारणाएँ",
+          "titleEn": "Polynomials — Key Concepts"
+        },
+        "subTopic": {
+          "code": "2.1.4",
+          "id": "mathematics9-2-t1-s4",
+          "title": "घात",
+          "titleEn": "Degree"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>बहुपद</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें बहुपद की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>बहुपद रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को बहुपद की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु बहुपद की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> बहुपद से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>बहुपद की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने बहुपद की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Polynomials</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Polynomials. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Polynomials is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Polynomials to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Polynomials. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Polynomials.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Polynomials well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Polynomials in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit II · Algebra & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics9-2-t1",
+      "code": "2.1",
+      "titleHi": "बहुपद — मुख्य अवधारणाएँ",
+      "titleEn": "Polynomials — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics9-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "बहुपद",
+          "titleEn": "Polynomial"
+        },
+        {
+          "id": "mathematics9-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "चर",
+          "titleEn": "Variable"
+        },
+        {
+          "id": "mathematics9-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "गुणांक",
+          "titleEn": "Coefficient"
+        },
+        {
+          "id": "mathematics9-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "घात",
+          "titleEn": "Degree"
+        }
+      ]
+    },
+    {
+      "id": "mathematics9-2-t2",
+      "code": "2.2",
+      "titleHi": "बहुपद — प्रमुख तथ्य",
+      "titleEn": "Polynomials — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics9-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "रैखिक बहुपद",
+          "titleEn": "Linear polynomial"
+        },
+        {
+          "id": "mathematics9-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "द्विघात बहुपद",
+          "titleEn": "Quadratic polynomial"
+        },
+        {
+          "id": "mathematics9-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "त्रिघात बहुपद",
+          "titleEn": "Cubic polynomial"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "mathematics अध्याय 1 रिवीजन शीट",
+    "titleEn": "mathematics Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — mathematics का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of mathematics",
+      "Revision point 2 — Important fact of mathematics",
+      "Revision point 3 — Important fact of mathematics",
+      "Revision point 4 — Important fact of mathematics",
+      "Revision point 5 — Important fact of mathematics",
+      "Revision point 6 — Important fact of mathematics",
+      "Revision point 7 — Important fact of mathematics",
+      "Revision point 8 — Important fact of mathematics",
+      "Revision point 9 — Important fact of mathematics",
+      "Revision point 10 — Important fact of mathematics",
+      "Revision point 11 — Important fact of mathematics",
+      "Revision point 12 — Important fact of mathematics",
+      "Revision point 13 — Important fact of mathematics",
+      "Revision point 14 — Important fact of mathematics",
+      "Revision point 15 — Important fact of mathematics",
+      "Revision point 16 — Important fact of mathematics",
+      "Revision point 17 — Important fact of mathematics",
+      "Revision point 18 — Important fact of mathematics",
+      "Revision point 19 — Important fact of mathematics",
+      "Revision point 20 — Important fact of mathematics"
+    ],
+    "formulas": [
+      "सूत्र 1 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — mathematics का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of mathematics",
+      "Formula 2 — Important formula of mathematics",
+      "Formula 3 — Important formula of mathematics",
+      "Formula 4 — Important formula of mathematics",
+      "Formula 5 — Important formula of mathematics",
+      "Formula 6 — Important formula of mathematics",
+      "Formula 7 — Important formula of mathematics",
+      "Formula 8 — Important formula of mathematics",
+      "Formula 9 — Important formula of mathematics",
+      "Formula 10 — Important formula of mathematics",
+      "Formula 11 — Important formula of mathematics",
+      "Formula 12 — Important formula of mathematics",
+      "Formula 13 — Important formula of mathematics",
+      "Formula 14 — Important formula of mathematics",
+      "Formula 15 — Important formula of mathematics",
+      "Formula 16 — Important formula of mathematics",
+      "Formula 17 — Important formula of mathematics",
+      "Formula 18 — Important formula of mathematics",
+      "Formula 19 — Important formula of mathematics",
+      "Formula 20 — Important formula of mathematics"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Polynomials?",
+      "questionEn": "2027 expected question 1: related to Polynomials?",
+      "hint": "चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+      "hintEn": "Hint: चर के पदों का परिमित योग जिसमें प्रत्येक पद में चर की घात पूर्णांक होती है, जैसे x^2 + 3x + 2।",
+      "id": "09-MA-E-CN-L2-0005",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Polynomials?",
+      "questionEn": "2027 expected question 2: related to Polynomials?",
+      "hint": "वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+      "hintEn": "Hint: वह प्रतीक जैसे x या y जिसका मान बदल सकता है और जो समीकरण या बहुपद में अज्ञात राशि को दर्शाता है।",
+      "id": "09-MA-E-CN-L2-0006",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Polynomials?",
+      "questionEn": "2027 expected question 3: related to Polynomials?",
+      "hint": "किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+      "hintEn": "Hint: किसी पद में चर से पहले स्थित नियत गुणक, जैसे 3x में 3 और 5x^2 में 5।",
+      "id": "09-MA-E-CN-L2-0007",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Polynomials?",
+      "questionEn": "2027 expected question 4: related to Polynomials?",
+      "hint": "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।",
+      "hintEn": "Hint: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार को निर्धारित करती है।",
+      "id": "09-MA-E-CN-L2-0008",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch02",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "बहुपद",
+          "titleEn": "Polynomials"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

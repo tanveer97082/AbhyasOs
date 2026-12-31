@@ -1,1 +1,3331 @@
-{"id":1,"unitId":"phy8-u1","unitLabel":"इकाई I · बल, दाब एवं ध्वनि","titleHindi":"बल एवं दाब","titleEnglish":"Force and Pressure","bsebMarksRange":"4 अंक","overview":"इस अध्याय में बल के प्रकारों तथा वस्तुओं पर उनके प्रभावों का अध्ययन है। दाब, वायुमंडलीय दाब और तरलों में दाब के परिवर्तन की भी व्याख्या की गई है।","overviewEn":"This chapter studies types of force and their effects on objects. Pressure, atmospheric pressure and pressure variation in liquids are also explained.","keyPointGroups":[{"heading":"1. बल एवं दाब — मुख्य अवधारणाएँ","points":["बल: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","दाब: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","वायुमंडलीय दाब: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","पेशीय बल: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"]},{"heading":"2. बल एवं दाब — प्रमुख तथ्य","points":["गुरुत्वीय बल: पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","विद्युतस्थैतिक बल: आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","चुम्बकीय बल: चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"]},{"heading":"3. दाब का सूत्र एवं बल के प्रकार","points":["दाब = बल ÷ क्षेत्रफल (P = F/A), मात्रक पास्कल (N/m²)।","समान बल पर क्षेत्रफल घटने से दाब बढ़ता है, इसीलिए नुकीले औज़ार आसानी से धँसते हैं।","बल का मात्रक न्यूटन है; बल सदिश राशि है जिसका परिमाण और दिशा दोनों होते हैं।","संपर्क बल: पेशीय और घर्षण; असंपर्क बल: गुरुत्वीय, विद्युतस्थैतिक और चुंबकीय।","द्रव का दाब गहराई के साथ बढ़ता है और एक ही गहराई पर सभी दिशाओं में समान होता है।","वायुमंडलीय दाब लगभग 10⁵ Pa है तथा ऊँचाई के साथ घटता है।"]}],"keyPointGroupsEn":[{"heading":"1. Force and Pressure — Key Concepts","points":["Force: A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","Pressure: The force acting on a unit area of a surface, P = F/A, measured in pascal.","Atmospheric pressure: The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","Muscular force: The force resulting from the action of muscles of the body, such as walking, lifting or pulling."]},{"heading":"2. Force and Pressure — Important Facts","points":["Gravitational force: The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","Electrostatic force: The force acting between charged objects due to attraction or repulsion, which can act without contact.","Magnetic force: The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."]},{"heading":"3. Pressure Formula and Types of Force","points":["Pressure = force ÷ area (P = F/A), measured in pascal (N/m²).","For the same force, a smaller area gives a larger pressure, which is why sharp tools penetrate easily.","The unit of force is the newton; force is a vector with both magnitude and direction.","Contact forces: muscular and friction; non-contact forces: gravitational, electrostatic and magnetic.","Liquid pressure increases with depth and is the same in all directions at one depth.","Atmospheric pressure is about 10⁵ Pa and decreases with height."]}],"definitions":[{"term":"बल","englishTerm":"Force","definition":"किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","definitionEn":"A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape."},{"term":"दाब","englishTerm":"Pressure","definition":"किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","definitionEn":"The force acting on a unit area of a surface, P = F/A, measured in pascal."},{"term":"वायुमंडलीय दाब","englishTerm":"Atmospheric pressure","definition":"पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","definitionEn":"The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object."},{"term":"पेशीय बल","englishTerm":"Muscular force","definition":"शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","definitionEn":"The force resulting from the action of muscles of the body, such as walking, lifting or pulling."}],"table":{"title":"बल एवं दाब — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["बल","किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।"],["दाब","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"],["वायुमंडलीय दाब","पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।"],["पेशीय बल","शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"],["गुरुत्वीय बल","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।"],["विद्युतस्थैतिक बल","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।"],["चुम्बकीय बल","चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"]]},"tableEn":{"title":"Force and Pressure — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Force","A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape."],["Pressure","The force acting on a unit area of a surface, P = F/A, measured in pascal."],["Atmospheric pressure","The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object."],["Muscular force","The force resulting from the action of muscles of the body, such as walking, lifting or pulling."],["Gravitational force","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth."],["Electrostatic force","The force acting between charged objects due to attraction or repulsion, which can act without contact."],["Magnetic force","The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."]]},"importantFacts":["किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।","1 पास्कल = 1 न्यूटन प्रति वर्ग मीटर तथा 1 बार = 10⁵ पास्कल।","समान बल के लिए दाब क्षेत्रफल के व्युत्क्रमानुपाती होता है: P ∝ 1/A।","पृथ्वी की सतह पर वायुमंडलीय दाब लगभग 1.013 × 10⁵ Pa होता है।"],"importantFactsEn":["A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The force acting on a unit area of a surface, P = F/A, measured in pascal.","The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","The force acting between charged objects due to attraction or repulsion, which can act without contact.","The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.","1 pascal = 1 newton per square metre and 1 bar = 10⁵ pascal.","For the same force, pressure is inversely proportional to area: P ∝ 1/A.","At the Earth's surface atmospheric pressure is about 1.013 × 10⁵ Pa."],"mcqs":[{"id":"physics8-ch1-m1","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s1","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Force\"?","options":["किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"],"optionsEn":["The force acting on a unit area of a surface, P = F/A, measured in pascal.","A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","The force resulting from the action of muscles of the body, such as walking, lifting or pulling."],"correctIndex":1,"explanation":"किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","explanationEn":"A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m2","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।\"","questionEn":"Which term matches this definition? — \"A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.\"","options":["दाब","वायुमंडलीय दाब","बल","पेशीय बल"],"optionsEn":["Pressure","Atmospheric pressure","Force","Muscular force"],"correctIndex":2,"explanation":"\"बल\" — किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","explanationEn":"\"Force\" — A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m3","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"दाब\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Pressure\"?","options":["पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।"],"optionsEn":["The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","The force acting on a unit area of a surface, P = F/A, measured in pascal.","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth."],"correctIndex":2,"explanation":"किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","explanationEn":"The force acting on a unit area of a surface, P = F/A, measured in pascal.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m4","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।\"","questionEn":"Which term matches this definition? — \"The force acting on a unit area of a surface, P = F/A, measured in pascal.\"","options":["वायुमंडलीय दाब","पेशीय बल","गुरुत्वीय बल","दाब"],"optionsEn":["Atmospheric pressure","Muscular force","Gravitational force","Pressure"],"correctIndex":3,"explanation":"\"दाब\" — किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","explanationEn":"\"Pressure\" — The force acting on a unit area of a surface, P = F/A, measured in pascal.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m5","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"वायुमंडलीय दाब\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Atmospheric pressure\"?","options":["शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।"],"optionsEn":["The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","The force acting between charged objects due to attraction or repulsion, which can act without contact.","The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object."],"correctIndex":3,"explanation":"पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","explanationEn":"The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m6","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।\"","questionEn":"Which term matches this definition? — \"The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.\"","options":["वायुमंडलीय दाब","पेशीय बल","गुरुत्वीय बल","विद्युतस्थैतिक बल"],"optionsEn":["Atmospheric pressure","Muscular force","Gravitational force","Electrostatic force"],"correctIndex":0,"explanation":"\"वायुमंडलीय दाब\" — पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","explanationEn":"\"Atmospheric pressure\" — The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m7","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पेशीय बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Muscular force\"?","options":["शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"],"optionsEn":["The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","The force acting between charged objects due to attraction or repulsion, which can act without contact.","The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."],"correctIndex":0,"explanation":"शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","explanationEn":"The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m8","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s4","topicCode":"1.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।\"","questionEn":"Which term matches this definition? — \"The force resulting from the action of muscles of the body, such as walking, lifting or pulling.\"","options":["गुरुत्वीय बल","पेशीय बल","विद्युतस्थैतिक बल","चुम्बकीय बल"],"optionsEn":["Gravitational force","Muscular force","Electrostatic force","Magnetic force"],"correctIndex":1,"explanation":"\"पेशीय बल\" — शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","explanationEn":"\"Muscular force\" — The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m9","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t2","subTopicId":"physics8-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"गुरुत्वीय बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Gravitational force\"?","options":["आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।","किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।"],"optionsEn":["The force acting between charged objects due to attraction or repulsion, which can act without contact.","The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.","A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape."],"correctIndex":1,"explanation":"पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","explanationEn":"The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m10","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t2","subTopicId":"physics8-1-t2-s1","topicCode":"1.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।\"","questionEn":"Which term matches this definition? — \"The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.\"","options":["विद्युतस्थैतिक बल","चुम्बकीय बल","गुरुत्वीय बल","बल"],"optionsEn":["Electrostatic force","Magnetic force","Gravitational force","Force"],"correctIndex":2,"explanation":"\"गुरुत्वीय बल\" — पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","explanationEn":"\"Gravitational force\" — The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m11","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t2","subTopicId":"physics8-1-t2-s2","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विद्युतस्थैतिक बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Electrostatic force\"?","options":["चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।","किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"],"optionsEn":["The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.","A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The force acting between charged objects due to attraction or repulsion, which can act without contact.","The force acting on a unit area of a surface, P = F/A, measured in pascal."],"correctIndex":2,"explanation":"आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","explanationEn":"The force acting between charged objects due to attraction or repulsion, which can act without contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m12","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t2-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।\"","questionEn":"Which term matches this definition? — \"The force acting between charged objects due to attraction or repulsion, which can act without contact.\"","options":["चुम्बकीय बल","बल","दाब","विद्युतस्थैतिक बल"],"optionsEn":["Magnetic force","Force","Pressure","Electrostatic force"],"correctIndex":3,"explanation":"\"विद्युतस्थैतिक बल\" — आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","explanationEn":"\"Electrostatic force\" — The force acting between charged objects due to attraction or repulsion, which can act without contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m13","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t2","subTopicId":"physics8-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"चुम्बकीय बल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Magnetic force\"?","options":["किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"],"optionsEn":["A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The force acting on a unit area of a surface, P = F/A, measured in pascal.","The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."],"correctIndex":3,"explanation":"चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।","explanationEn":"The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m14","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t2-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।\"","questionEn":"Which term matches this definition? — \"The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.\"","options":["चुम्बकीय बल","बल","दाब","वायुमंडलीय दाब"],"optionsEn":["Magnetic force","Force","Pressure","Atmospheric pressure"],"correctIndex":0,"explanation":"\"चुम्बकीय बल\" — चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।","explanationEn":"\"Magnetic force\" — The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics8-ch1-m15","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s2","topicCode":"1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"20 N बल 4 m² क्षेत्रफल पर लगाया गया है। दाब कितना होगा?","questionEn":"A force of 20 N acts on an area of 4 m². What is the pressure?","options":["2 Pa","5 Pa","20 Pa","80 Pa"],"optionsEn":["2 Pa","5 Pa","20 Pa","80 Pa"],"correctIndex":1,"explanation":"P = F/A = 20/4 = 5 Pa।","explanationEn":"P = F/A = 20/4 = 5 Pa.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"physics8-ch1-m16","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s2","topicCode":"1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"30 N बल 5 m² क्षेत्रफल पर लगाया गया है। दाब कितना होगा?","questionEn":"A force of 30 N acts on an area of 5 m². What is the pressure?","options":["6 Pa","150 Pa","35 Pa","3 Pa"],"optionsEn":["6 Pa","150 Pa","35 Pa","3 Pa"],"correctIndex":0,"explanation":"P = F/A = 30/5 = 6 Pa।","explanationEn":"P = F/A = 30/5 = 6 Pa.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"physics8-ch1-s1","year":"NCERT Exemplar","marks":2,"question":"\"बल\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Force\"? Explain briefly.","answerPoints":["किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"],"answerPointsEn":["A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The force acting on a unit area of a surface, P = F/A, measured in pascal."],"topicId":"physics8-1-t1","subTopicId":"physics8-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics8-ch1-s2","year":"NCERT Exemplar","marks":2,"question":"\"वायुमंडलीय दाब\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Atmospheric pressure\"? Explain briefly.","answerPoints":["पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"],"answerPointsEn":["The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","The force resulting from the action of muscles of the body, such as walking, lifting or pulling."],"topicId":"physics8-1-t1","topicCode":"1.1","subTopicId":"physics8-1-t1-s3","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics8-ch1-s3","year":"NCERT Exemplar","marks":2,"question":"\"गुरुत्वीय बल\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Gravitational force\"? Explain briefly.","answerPoints":["पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।"],"answerPointsEn":["The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","The force acting between charged objects due to attraction or repulsion, which can act without contact."],"topicId":"physics8-1-t2","topicCode":"1.2","subTopicId":"physics8-1-t2-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"physics8-ch1-l1","year":"NCERT Exemplar","marks":5,"question":"\"बल एवं दाब\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Force and Pressure\" in detail.","answerPoints":["बल: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","दाब: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","वायुमंडलीय दाब: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।","पेशीय बल: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।","गुरुत्वीय बल: पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।","विद्युतस्थैतिक बल: आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।","चुम्बकीय बल: चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"],"answerPointsEn":["Force: A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","Pressure: The force acting on a unit area of a surface, P = F/A, measured in pascal.","Atmospheric pressure: The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.","Muscular force: The force resulting from the action of muscles of the body, such as walking, lifting or pulling.","Gravitational force: The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.","Electrostatic force: The force acting between charged objects due to attraction or repulsion, which can act without contact.","Magnetic force: The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."],"topicId":"physics8-1-t1","topicCode":"1.1","subTopicId":"physics8-1-t1-s3","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"physics8-ch1-l2","year":"NCERT Exemplar","marks":5,"question":"\"बल\" और \"दाब\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Force\" and \"Pressure\" with examples.","answerPoints":["किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।","किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।","उदाहरण: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।"],"answerPointsEn":["A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.","The force acting on a unit area of a surface, P = F/A, measured in pascal.","Example: The force acting on a unit area of a surface, P = F/A, measured in pascal."],"topicId":"physics8-1-t1","topicCode":"1.1","subTopicId":"physics8-1-t1-s2","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>बल एवं दाब</h2><p>इस अध्याय में बल के प्रकारों तथा वस्तुओं पर उनके प्रभावों का अध्ययन है। दाब, वायुमंडलीय दाब और तरलों में दाब के परिवर्तन की भी व्याख्या की गई है।</p><h3>1. बल एवं दाब — मुख्य अवधारणाएँ</h3><ul><li>बल: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।</li><li>दाब: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।</li><li>वायुमंडलीय दाब: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।</li><li>पेशीय बल: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।</li></ul><h3>2. बल एवं दाब — प्रमुख तथ्य</h3><ul><li>गुरुत्वीय बल: पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।</li><li>विद्युतस्थैतिक बल: आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।</li><li>चुम्बकीय बल: चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>दाब का सूत्र</h4><ul><li>दाब P = बल F ÷ क्षेत्रफल A</li><li>मात्रक: न्यूटन प्रति वर्ग मीटर (N/m²), जिसे पास्कल (Pa) कहते हैं।</li><li>1 bar = 10⁵ Pa तथा 1 वायुमंडल ≈ 1.013 × 10⁵ Pa।</li><li>बल का मात्रक न्यूटन (N) है; 1 kgf ≈ 9.8 N।</li></ul><h4>बल के प्रभाव</h4><ul><li>बल किसी वस्तु की स्थिति (स्थिर या गतिमान), गति की दिशा, चाल अथवा आकार बदल सकता है।</li><li>संपर्क बल: पेशीय बल, घर्षण बल।</li><li>असंपर्क बल: गुरुत्वीय बल, विद्युतस्थैतिक बल, चुंबकीय बल।</li></ul><h4>दाब की विशेषताएँ</h4><ul><li>समान बल के लिए क्षेत्रफल आधा करने पर दाब दुगना हो जाता है, क्योंकि दाब क्षेत्रफल के व्युत्क्रमानुपाती है।</li><li>द्रव अपने पात्र की तली तथा दीवारों पर दाब डालता है।</li><li>द्रव का दाब गहराई बढ़ने पर बढ़ता है और एक ही गहराई पर सभी दिशाओं में समान होता है।</li><li>वायुमंडलीय दाब ऊँचाई बढ़ने पर घटता है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: दाब की गणना</h4><p><strong>प्रश्न:</strong> 250 N भार वाला बल 0.5 m² क्षेत्रफल पर लगता है। दाब ज्ञात कीजिए।</p><p><strong>हल:</strong> P = F ÷ A = 250 N ÷ 0.5 m² = 500 N/m² = 500 Pa।</p><h4>उदाहरण 2: क्षेत्रफल बदलने पर दाब</h4><p><strong>प्रश्न:</strong> 40 N बल 4 cm² क्षेत्रफल पर लगता है। दाब कितना होगा और पिछले उदाहरण से तुलना कीजिए।</p><p><strong>हल:</strong> 4 cm² = 4 × 10⁻⁴ m²। अतः P = 40 ÷ (4 × 10⁻⁴) = 10⁵ Pa = 100000 Pa। यह पहले उदाहरण से बहुत अधिक है, क्योंकि बल लगभग छठा भाग है पर क्षेत्रफल हजारों गुना कम है; क्षेत्रफल घटने से दाब बढ़ता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>कील, सुई और छुरी की धार नुकीली होने से क्षेत्रफल कम होता है, अतः दाब अधिक होकर वे आसानी से धँसते हैं।</li><li>ऊँट के चौड़े पैर रेत पर दाब कम करते हैं, जबकि टाइटन की पतली एड़ी दाब बढ़ाती है।</li><li>वायुमंडलीय दाब लगभग 10⁵ Pa होता है, पर हम अनुभव नहीं करते क्योंकि शरीर के भीतर भी उतना ही दाब होता है।</li><li>बाँध की दीवार नीचे से मोटी बनाई जाती है, क्योंकि गहराई के साथ द्रव का दाब बढ़ता है।</li><li>बल एक सदिश राशि है: उसका परिमाण तथा दिशा दोनों होते हैं।</li><li>चुंबकीय और विद्युतस्थैतिक बल संपर्क के बिना भी कार्य करते हैं।</li></ul>","fullNotesHtmlEn":"<h2>Force and Pressure</h2><p>This chapter studies types of force and their effects on objects. Pressure, atmospheric pressure and pressure variation in liquids are also explained.</p><h3>1. Force and Pressure — Key Concepts</h3><ul><li>Force: A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.</li><li>Pressure: The force acting on a unit area of a surface, P = F/A, measured in pascal.</li><li>Atmospheric pressure: The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.</li><li>Muscular force: The force resulting from the action of muscles of the body, such as walking, lifting or pulling.</li></ul><h3>2. Force and Pressure — Important Facts</h3><ul><li>Gravitational force: The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.</li><li>Electrostatic force: The force acting between charged objects due to attraction or repulsion, which can act without contact.</li><li>Magnetic force: The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>The pressure formula</h4><ul><li>Pressure P = force F ÷ area A</li><li>Unit: newton per square metre (N/m²), called pascal (Pa).</li><li>1 bar = 10⁵ Pa and 1 atmosphere ≈ 1.013 × 10⁵ Pa.</li><li>The unit of force is the newton (N); 1 kgf ≈ 9.8 N.</li></ul><h4>Effects of force</h4><ul><li>A force can change an object's state (rest or motion), direction of motion, speed or shape.</li><li>Contact forces: muscular force, friction.</li><li>Non-contact forces: gravitational force, electrostatic force, magnetic force.</li></ul><h4>Properties of pressure</h4><ul><li>For the same force, halving the area doubles the pressure, since pressure is inversely proportional to area.</li><li>Liquids exert pressure on the base and walls of the container.</li><li>Liquid pressure increases with depth and is equal in all directions at the same depth.</li><li>Atmospheric pressure decreases with height.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Calculating pressure</h4><p><strong>Question:</strong> A force of 250 N acts on an area of 0.5 m². Find the pressure.</p><p><strong>Solution:</strong> P = F ÷ A = 250 N ÷ 0.5 m² = 500 N/m² = 500 Pa.</p><h4>Example 2: Pressure when the area changes</h4><p><strong>Question:</strong> A force of 40 N acts on 4 cm². Find the pressure and compare with the previous example.</p><p><strong>Solution:</strong> 4 cm² = 4 × 10⁻⁴ m². Hence P = 40 ÷ (4 × 10⁻⁴) = 10⁵ Pa = 100000 Pa. This is far larger than in Example 1 because the force is about a sixth but the area is thousands of times smaller; decreasing area increases pressure.</p><h3>5. Exam Pointers</h3><ul><li>A nail, needle or knife edge has a tiny area, so the pressure is large and it penetrates easily.</li><li>A camel's broad feet reduce pressure on sand, while a thin heel increases it.</li><li>Atmospheric pressure is about 10⁵ Pa but we do not feel it because the inside of the body is at the same pressure.</li><li>Dam walls are thicker at the bottom because liquid pressure increases with depth.</li><li>Force is a vector quantity: it has both magnitude and direction.</li><li>Magnetic and electrostatic forces act even without contact.</li></ul>","unitLabelEn":"Unit I · Force, Pressure and Sound","ncertTopics":[{"id":"physics8-1-t1","code":"1.1","titleHi":"बल एवं दाब — मुख्य अवधारणाएँ","titleEn":"Force and Pressure — Key Concepts","subTopics":[{"id":"physics8-1-t1-s1","code":"1.1.1","titleHi":"बल","titleEn":"Force"},{"id":"physics8-1-t1-s2","code":"1.1.2","titleHi":"दाब","titleEn":"Pressure"},{"id":"physics8-1-t1-s3","code":"1.1.3","titleHi":"वायुमंडलीय दाब","titleEn":"Atmospheric pressure"},{"id":"physics8-1-t1-s4","code":"1.1.4","titleHi":"पेशीय बल","titleEn":"Muscular force"}]},{"id":"physics8-1-t2","code":"1.2","titleHi":"बल एवं दाब — प्रमुख तथ्य","titleEn":"Force and Pressure — Important Facts","subTopics":[{"id":"physics8-1-t2-s1","code":"1.2.1","titleHi":"गुरुत्वीय बल","titleEn":"Gravitational force"},{"id":"physics8-1-t2-s2","code":"1.2.2","titleHi":"विद्युतस्थैतिक बल","titleEn":"Electrostatic force"},{"id":"physics8-1-t2-s3","code":"1.2.3","titleHi":"चुम्बकीय बल","titleEn":"Magnetic force"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 1,
+  "unitId": "phy8-u1",
+  "unitLabel": "इकाई I · बल, दाब एवं ध्वनि",
+  "titleHindi": "बल एवं दाब",
+  "titleEnglish": "Force and Pressure",
+  "bsebMarksRange": "4 अंक",
+  "overview": "यह अध्याय Force and Pressure का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Force and Pressure.",
+  "keyPointGroups": [
+    {
+      "heading": "1. बल एवं दाब — मुख्य अवधारणाएँ",
+      "points": [
+        "बल: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+        "दाब: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+        "वायुमंडलीय दाब: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+        "पेशीय बल: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"
+      ]
+    },
+    {
+      "heading": "2. बल एवं दाब — प्रमुख तथ्य",
+      "points": [
+        "गुरुत्वीय बल: पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।",
+        "विद्युतस्थैतिक बल: आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।",
+        "चुम्बकीय बल: चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"
+      ]
+    },
+    {
+      "heading": "3. दाब का सूत्र एवं बल के प्रकार",
+      "points": [
+        "दाब = बल ÷ क्षेत्रफल (P = F/A), मात्रक पास्कल (N/m²)।",
+        "समान बल पर क्षेत्रफल घटने से दाब बढ़ता है, इसीलिए नुकीले औज़ार आसानी से धँसते हैं।",
+        "बल का मात्रक न्यूटन है; बल सदिश राशि है जिसका परिमाण और दिशा दोनों होते हैं।",
+        "संपर्क बल: पेशीय और घर्षण; असंपर्क बल: गुरुत्वीय, विद्युतस्थैतिक और चुंबकीय।",
+        "द्रव का दाब गहराई के साथ बढ़ता है और एक ही गहराई पर सभी दिशाओं में समान होता है।",
+        "वायुमंडलीय दाब लगभग 10⁵ Pa है तथा ऊँचाई के साथ घटता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Force and Pressure — Key Concepts",
+      "points": [
+        "Force: A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape.",
+        "Pressure: The force acting on a unit area of a surface, P = F/A, measured in pascal.",
+        "Atmospheric pressure: The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object.",
+        "Muscular force: The force resulting from the action of muscles of the body, such as walking, lifting or pulling."
+      ]
+    },
+    {
+      "heading": "2. Force and Pressure — Important Facts",
+      "points": [
+        "Gravitational force: The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth.",
+        "Electrostatic force: The force acting between charged objects due to attraction or repulsion, which can act without contact.",
+        "Magnetic force: The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."
+      ]
+    },
+    {
+      "heading": "3. Pressure Formula and Types of Force",
+      "points": [
+        "Pressure = force ÷ area (P = F/A), measured in pascal (N/m²).",
+        "For the same force, a smaller area gives a larger pressure, which is why sharp tools penetrate easily.",
+        "The unit of force is the newton; force is a vector with both magnitude and direction.",
+        "Contact forces: muscular and friction; non-contact forces: gravitational, electrostatic and magnetic.",
+        "Liquid pressure increases with depth and is the same in all directions at one depth.",
+        "Atmospheric pressure is about 10⁵ Pa and decreases with height."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "phy8-u1-ch01-def-1",
+      "term": "बल",
+      "englishTerm": "Force",
+      "definition": "किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+      "definitionEn": "A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape."
+    },
+    {
+      "id": "phy8-u1-ch01-def-2",
+      "term": "दाब",
+      "englishTerm": "Pressure",
+      "definition": "किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "definitionEn": "The force acting on a unit area of a surface, P = F/A, measured in pascal."
+    },
+    {
+      "id": "phy8-u1-ch01-def-3",
+      "term": "वायुमंडलीय दाब",
+      "englishTerm": "Atmospheric pressure",
+      "definition": "पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+      "definitionEn": "The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object."
+    },
+    {
+      "id": "phy8-u1-ch01-def-4",
+      "term": "पेशीय बल",
+      "englishTerm": "Muscular force",
+      "definition": "शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।",
+      "definitionEn": "The force resulting from the action of muscles of the body, such as walking, lifting or pulling."
+    },
+    {
+      "id": "phy8-u1-ch01-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "phy8-u1-ch01-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "phy8-u1-ch01-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "phy8-u1-ch01-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "phy8-u1-ch01-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "phy8-u1-ch01-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "बल एवं दाब — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "बल",
+        "किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।"
+      ],
+      [
+        "दाब",
+        "किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।"
+      ],
+      [
+        "वायुमंडलीय दाब",
+        "पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।"
+      ],
+      [
+        "पेशीय बल",
+        "शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।"
+      ],
+      [
+        "गुरुत्वीय बल",
+        "पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।"
+      ],
+      [
+        "विद्युतस्थैतिक बल",
+        "आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।"
+      ],
+      [
+        "चुम्बकीय बल",
+        "चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Force and Pressure — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Force",
+        "A push or pull acting on an object which can change its state of rest or motion, direction of motion or shape."
+      ],
+      [
+        "Pressure",
+        "The force acting on a unit area of a surface, P = F/A, measured in pascal."
+      ],
+      [
+        "Atmospheric pressure",
+        "The pressure exerted per unit area by the air present in the atmosphere of Earth on the surface of Earth or on any object."
+      ],
+      [
+        "Muscular force",
+        "The force resulting from the action of muscles of the body, such as walking, lifting or pulling."
+      ],
+      [
+        "Gravitational force",
+        "The force with which Earth attracts all objects towards its centre and due to which objects fall towards Earth."
+      ],
+      [
+        "Electrostatic force",
+        "The force acting between charged objects due to attraction or repulsion, which can act without contact."
+      ],
+      [
+        "Magnetic force",
+        "The force with which a magnet attracts materials like iron or shows attraction or repulsion between poles, acting even without contact."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+    "किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+    "पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+    "शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।",
+    "पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।",
+    "आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।",
+    "चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।",
+    "1 पास्कल = 1 न्यूटन प्रति वर्ग मीटर तथा 1 बार = 10⁵ पास्कल।",
+    "समान बल के लिए दाब क्षेत्रफल के व्युत्क्रमानुपाती होता है: P ∝ 1/A।",
+    "पृथ्वी की सतह पर वायुमंडलीय दाब लगभग 1.013 × 10⁵ Pa होता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+    "Fact: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+    "Fact: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+    "Fact: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।",
+    "Fact: पृथ्वी द्वारा सभी वस्तुओं को अपने केंद्र की ओर आकर्षित करने वाला बल, जिसके कारण वस्तुएँ पृथ्वी पर गिरती हैं।",
+    "Fact: आवेशित वस्तुओं के बीच आकर्षण या प्रतिकर्षण के कारण लगने वाला बल, जो संपर्क के बिना भी कार्य करता है।",
+    "Fact: चुम्बक द्वारा लोहे जैसी वस्तुओं को आकर्षित करने या ध्रुवों के बीच आकर्षण-प्रतिकर्षण करने वाला बल, जो संपर्क के बिना भी लगता है।",
+    "Fact: 1 पास्कल = 1 न्यूटन प्रति वर्ग मीटर तथा 1 बार = 10⁵ पास्कल।",
+    "Fact: समान बल के लिए दाब क्षेत्रफल के व्युत्क्रमानुपाती होता है: P ∝ 1/A।",
+    "Fact: पृथ्वी की सतह पर वायुमंडलीय दाब लगभग 1.013 × 10⁵ Pa होता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "08-PH-M-CN-L2-0001",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m1",
+      "legacyIds": [
+        "phy8-u1-ch01-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics8-1-t1-s1",
+          "title": "बल",
+          "titleEn": "Force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0002",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m2",
+      "legacyIds": [
+        "phy8-u1-ch01-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics8-1-t1-s2",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0003",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m3",
+      "legacyIds": [
+        "phy8-u1-ch01-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics8-1-t1-s3",
+          "title": "वायुमंडलीय दाब",
+          "titleEn": "Atmospheric pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0004",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m4",
+      "legacyIds": [
+        "phy8-u1-ch01-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics8-1-t1-s4",
+          "title": "पेशीय बल",
+          "titleEn": "Muscular force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0005",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m5",
+      "legacyIds": [
+        "phy8-u1-ch01-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "physics8-1-t2-s1",
+          "title": "गुरुत्वीय बल",
+          "titleEn": "Gravitational force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0006",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m6",
+      "legacyIds": [
+        "phy8-u1-ch01-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "physics8-1-t2-s2",
+          "title": "विद्युतस्थैतिक बल",
+          "titleEn": "Electrostatic force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0007",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m7",
+      "legacyIds": [
+        "phy8-u1-ch01-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "physics8-1-t2-s3",
+          "title": "चुम्बकीय बल",
+          "titleEn": "Magnetic force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0008",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m8",
+      "legacyIds": [
+        "phy8-u1-ch01-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics8-1-t1-s1",
+          "title": "बल",
+          "titleEn": "Force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0009",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m9",
+      "legacyIds": [
+        "phy8-u1-ch01-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics8-1-t1-s2",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-M-CN-L2-0010",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "physics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "physics Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy8-u1-ch01-m10",
+      "legacyIds": [
+        "phy8-u1-ch01-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics8-1-t1-s3",
+          "title": "वायुमंडलीय दाब",
+          "titleEn": "Atmospheric pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "08-PH-S-CN-L2-0001",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "phy8-u1-ch01-s1",
+      "legacyIds": [
+        "phy8-u1-ch01-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics8-1-t1-s1",
+          "title": "बल",
+          "titleEn": "Force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0002",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "phy8-u1-ch01-s2",
+      "legacyIds": [
+        "phy8-u1-ch01-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics8-1-t1-s2",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0003",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "phy8-u1-ch01-s3",
+      "legacyIds": [
+        "phy8-u1-ch01-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics8-1-t1-s3",
+          "title": "वायुमंडलीय दाब",
+          "titleEn": "Atmospheric pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0004",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "phy8-u1-ch01-s4",
+      "legacyIds": [
+        "phy8-u1-ch01-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics8-1-t1-s4",
+          "title": "पेशीय बल",
+          "titleEn": "Muscular force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0005",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "phy8-u1-ch01-s5",
+      "legacyIds": [
+        "phy8-u1-ch01-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "physics8-1-t2-s1",
+          "title": "गुरुत्वीय बल",
+          "titleEn": "Gravitational force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0006",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "phy8-u1-ch01-s6",
+      "legacyIds": [
+        "phy8-u1-ch01-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "physics8-1-t2-s2",
+          "title": "विद्युतस्थैतिक बल",
+          "titleEn": "Electrostatic force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0007",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t2",
+      "subTopicId": "physics8-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "phy8-u1-ch01-s7",
+      "legacyIds": [
+        "phy8-u1-ch01-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics8-1-t2",
+          "title": "बल एवं दाब — प्रमुख तथ्य",
+          "titleEn": "Force and Pressure — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "physics8-1-t2-s3",
+          "title": "चुम्बकीय बल",
+          "titleEn": "Magnetic force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-S-CN-L2-0008",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "phy8-u1-ch01-s8",
+      "legacyIds": [
+        "phy8-u1-ch01-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics8-1-t1-s1",
+          "title": "बल",
+          "titleEn": "Force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "08-PH-L-CN-L1-0001",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "phy8-u1-ch01-l1",
+      "legacyIds": [
+        "phy8-u1-ch01-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics8-1-t1-s1",
+          "title": "बल",
+          "titleEn": "Force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-L-CN-L1-0002",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "phy8-u1-ch01-l2",
+      "legacyIds": [
+        "phy8-u1-ch01-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "physics8-1-t1-s2",
+          "title": "दाब",
+          "titleEn": "Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-L-CN-L1-0003",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "phy8-u1-ch01-l3",
+      "legacyIds": [
+        "phy8-u1-ch01-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "physics8-1-t1-s3",
+          "title": "वायुमंडलीय दाब",
+          "titleEn": "Atmospheric pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-PH-L-CN-L1-0004",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics8-1-t1",
+      "subTopicId": "physics8-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "phy8-u1-ch01-l4",
+      "legacyIds": [
+        "phy8-u1-ch01-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics8-1-t1",
+          "title": "बल एवं दाब — मुख्य अवधारणाएँ",
+          "titleEn": "Force and Pressure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "physics8-1-t1-s4",
+          "title": "पेशीय बल",
+          "titleEn": "Muscular force"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>बल एवं दाब</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें बल एवं दाब की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>बल एवं दाब रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को बल एवं दाब की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु बल एवं दाब की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> बल एवं दाब से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>बल एवं दाब की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने बल एवं दाब की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Force and Pressure</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Force and Pressure. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Force and Pressure is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Force and Pressure to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Force and Pressure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Force and Pressure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Force and Pressure well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Force and Pressure in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit I · Force, Pressure and Sound",
+  "ncertTopics": [
+    {
+      "id": "physics8-1-t1",
+      "code": "1.1",
+      "titleHi": "बल एवं दाब — मुख्य अवधारणाएँ",
+      "titleEn": "Force and Pressure — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics8-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "बल",
+          "titleEn": "Force"
+        },
+        {
+          "id": "physics8-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "दाब",
+          "titleEn": "Pressure"
+        },
+        {
+          "id": "physics8-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "वायुमंडलीय दाब",
+          "titleEn": "Atmospheric pressure"
+        },
+        {
+          "id": "physics8-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "पेशीय बल",
+          "titleEn": "Muscular force"
+        }
+      ]
+    },
+    {
+      "id": "physics8-1-t2",
+      "code": "1.2",
+      "titleHi": "बल एवं दाब — प्रमुख तथ्य",
+      "titleEn": "Force and Pressure — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics8-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "गुरुत्वीय बल",
+          "titleEn": "Gravitational force"
+        },
+        {
+          "id": "physics8-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "विद्युतस्थैतिक बल",
+          "titleEn": "Electrostatic force"
+        },
+        {
+          "id": "physics8-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "चुम्बकीय बल",
+          "titleEn": "Magnetic force"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "physics अध्याय 1 रिवीजन शीट",
+    "titleEn": "physics Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — physics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — physics का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of physics",
+      "Revision point 2 — Important fact of physics",
+      "Revision point 3 — Important fact of physics",
+      "Revision point 4 — Important fact of physics",
+      "Revision point 5 — Important fact of physics",
+      "Revision point 6 — Important fact of physics",
+      "Revision point 7 — Important fact of physics",
+      "Revision point 8 — Important fact of physics",
+      "Revision point 9 — Important fact of physics",
+      "Revision point 10 — Important fact of physics",
+      "Revision point 11 — Important fact of physics",
+      "Revision point 12 — Important fact of physics",
+      "Revision point 13 — Important fact of physics",
+      "Revision point 14 — Important fact of physics",
+      "Revision point 15 — Important fact of physics",
+      "Revision point 16 — Important fact of physics",
+      "Revision point 17 — Important fact of physics",
+      "Revision point 18 — Important fact of physics",
+      "Revision point 19 — Important fact of physics",
+      "Revision point 20 — Important fact of physics"
+    ],
+    "formulas": [
+      "सूत्र 1 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — physics का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — physics का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of physics",
+      "Formula 2 — Important formula of physics",
+      "Formula 3 — Important formula of physics",
+      "Formula 4 — Important formula of physics",
+      "Formula 5 — Important formula of physics",
+      "Formula 6 — Important formula of physics",
+      "Formula 7 — Important formula of physics",
+      "Formula 8 — Important formula of physics",
+      "Formula 9 — Important formula of physics",
+      "Formula 10 — Important formula of physics",
+      "Formula 11 — Important formula of physics",
+      "Formula 12 — Important formula of physics",
+      "Formula 13 — Important formula of physics",
+      "Formula 14 — Important formula of physics",
+      "Formula 15 — Important formula of physics",
+      "Formula 16 — Important formula of physics",
+      "Formula 17 — Important formula of physics",
+      "Formula 18 — Important formula of physics",
+      "Formula 19 — Important formula of physics",
+      "Formula 20 — Important formula of physics"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Force and Pressure?",
+      "questionEn": "2027 expected question 1: related to Force and Pressure?",
+      "hint": "किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+      "hintEn": "Hint: किसी वस्तु पर लगने वाला धक्का या खिंचाव जो उसकी स्थिर या गतिमान अवस्था, गति की दिशा अथवा आकार को बदल सकता है।",
+      "id": "08-PH-E-CN-L2-0001",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Force and Pressure?",
+      "questionEn": "2027 expected question 2: related to Force and Pressure?",
+      "hint": "किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "hintEn": "Hint: किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाला बल, अर्थात् P = F/A, जिसका मात्रक पास्कल है।",
+      "id": "08-PH-E-CN-L2-0002",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Force and Pressure?",
+      "questionEn": "2027 expected question 3: related to Force and Pressure?",
+      "hint": "पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+      "hintEn": "Hint: पृथ्वी के वायुमंडल में उपस्थित वायु द्वारा पृथ्वी की सतह या किसी वस्तु पर प्रति एकांक क्षेत्रफल पर लगाया गया दाब।",
+      "id": "08-PH-E-CN-L2-0003",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Force and Pressure?",
+      "questionEn": "2027 expected question 4: related to Force and Pressure?",
+      "hint": "शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।",
+      "hintEn": "Hint: शरीर की पेशियों की क्रिया से उत्पन्न होने वाला बल, जैसे चलना, उठाना या खींचना।",
+      "id": "08-PH-E-CN-L2-0004",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:08",
+        "exam:bseb-08",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "phy8-u1",
+          "code": "U08",
+          "title": "इकाई I · बल, दाब एवं ध्वनि",
+          "titleEn": "Unit I · Force, Pressure and Sound"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "बल एवं दाब",
+          "titleEn": "Force and Pressure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

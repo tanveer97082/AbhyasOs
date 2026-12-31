@@ -13,7 +13,7 @@
   ],
   "mcqs": [
     {
-      "id": "comp-phy-m-2025-q1",
+      "id": "11-PH-M-CN-L2-6030",
       "chapterId": 1,
       "topicId": "physics-1-t1",
       "topicCode": "T1",
@@ -46,15 +46,97 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:en",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
       ],
-      "classId": "class11"
+      "classId": "class11",
+      "legacyId": "comp-phy-m-2025-q1",
+      "legacyIds": [
+        "comp-phy-m-2025-q1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "T1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6030
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
     },
     {
-      "id": "comp-phy-m-2025-q2",
+      "id": "11-PH-M-CN-L3-6031",
       "chapterId": 1,
       "topicId": "physics-1-t2",
       "topicCode": "T2",
@@ -87,15 +169,98 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
         "jee-adv",
+        "level:l3",
+        "marks:1",
         "mcq",
+        "medium:en",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:jee-advanced",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq"
       ],
-      "classId": "class11"
+      "classId": "class11",
+      "legacyId": "comp-phy-m-2025-q2",
+      "legacyIds": [
+        "comp-phy-m-2025-q2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "T2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 6031
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics-1-t2",
+          "title": "कूलॉम का नियम एवं बहुल आवेशों के बीच बल",
+          "titleEn": "Coulomb's Law & Forces between Multiple Charges"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
     },
     {
-      "id": "comp-phy-1-2025-q1",
+      "id": "11-PH-M-CN-L2-6082",
       "chapterId": 1,
       "topicId": "physics-1-t1",
       "topicCode": "T1",
@@ -128,15 +293,97 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q1",
+      "legacyIds": [
+        "comp-phy-1-2025-q1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "T1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6082
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q2",
+      "id": "11-PH-M-CN-L2-6083",
       "chapterId": 2,
       "topicId": "physics-1-t2",
       "topicCode": "T2",
@@ -169,15 +416,104 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q2",
+      "legacyIds": [
+        "comp-phy-1-2025-q2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 2,
+          "topicCode": "T2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6083
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "physics-1-t2",
+          "title": "कूलॉम का नियम एवं बहुल आवेशों के बीच बल",
+          "titleEn": "Coulomb's Law & Forces between Multiple Charges"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "physics-1-t2-s1",
+          "title": "कूलॉम का नियम (अदिश व सदिश रूप) एवं विद्युतशीलता",
+          "titleEn": "Coulomb's Law (1.5): Scalar & Vector Form, ε₀ & Permittivity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q3",
+      "id": "11-PH-M-CN-L2-6084",
       "chapterId": 3,
       "topicId": "physics-1-t3",
       "topicCode": "T3",
@@ -210,15 +546,104 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.3.1",
+        "subtype:concept",
+        "topic:1.3",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q3",
+      "legacyIds": [
+        "comp-phy-1-2025-q3"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 3,
+          "topicCode": "T3"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6084
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.3",
+          "id": "physics-1-t3",
+          "title": "विद्युत क्षेत्र, विद्युत क्षेत्र रेखाएँ एवं विद्युत द्विध्रुव",
+          "titleEn": "Electric Field, Field Lines & Electric Dipole"
+        },
+        "subTopic": {
+          "code": "1.3.1",
+          "id": "physics-1-t3-s1",
+          "title": "विद्युत क्षेत्र एवं विद्युत क्षेत्र रेखाएँ",
+          "titleEn": "Electric Field (1.7) & Electric Field Lines (1.8)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q4",
+      "id": "11-PH-M-CN-L2-6085",
       "chapterId": 4,
       "topicId": "physics-1-t4",
       "topicCode": "T4",
@@ -251,15 +676,104 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.4.1",
+        "subtype:concept",
+        "topic:1.4",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q4",
+      "legacyIds": [
+        "comp-phy-1-2025-q4"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 4,
+          "topicCode": "T4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6085
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.4",
+          "id": "physics-1-t4",
+          "title": "विद्युत फ्लक्स, सतत आवेश वितरण एवं गॉस का नियम",
+          "titleEn": "Electric Flux, Continuous Charge Distribution & Gauss's Law"
+        },
+        "subTopic": {
+          "code": "1.4.1",
+          "id": "physics-1-t4-s1",
+          "title": "विद्युत फ्लक्स, सतत आवेश वितरण एवं गॉस का नियम (Φ = q/ε₀)",
+          "titleEn": "Electric Flux (1.9), Continuous Charge Distribution (1.12) & Gauss's Law (1.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q5",
+      "id": "11-PH-M-CN-L2-6086",
       "chapterId": 5,
       "topicId": "physics-1-t5",
       "topicCode": "T5",
@@ -292,15 +806,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q5",
+      "legacyIds": [
+        "comp-phy-1-2025-q5"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "T5"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6086
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q6",
+      "id": "11-PH-M-CN-L2-6087",
       "chapterId": 6,
       "topicId": "physics-1-t6",
       "topicCode": "T6",
@@ -333,15 +922,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q6",
+      "legacyIds": [
+        "comp-phy-1-2025-q6"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 6,
+          "topicCode": "T6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6087
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q7",
+      "id": "11-PH-M-CN-L2-6088",
       "chapterId": 7,
       "topicId": "physics-1-t7",
       "topicCode": "T7",
@@ -374,15 +1038,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q7",
+      "legacyIds": [
+        "comp-phy-1-2025-q7"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 7,
+          "topicCode": "T7"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6088
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q8",
+      "id": "11-PH-M-CN-L2-6089",
       "chapterId": 8,
       "topicId": "physics-1-t8",
       "topicCode": "T8",
@@ -415,15 +1154,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q8",
+      "legacyIds": [
+        "comp-phy-1-2025-q8"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "T8"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6089
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q9",
+      "id": "11-PH-M-CN-L2-6090",
       "chapterId": 9,
       "topicId": "physics-1-t9",
       "topicCode": "T9",
@@ -456,15 +1270,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q9",
+      "legacyIds": [
+        "comp-phy-1-2025-q9"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "T9"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6090
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-q10",
+      "id": "11-PH-M-CN-L2-6091",
       "chapterId": 10,
       "topicId": "physics-1-t10",
       "topicCode": "T10",
@@ -497,17 +1386,92 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-q10",
+      "legacyIds": [
+        "comp-phy-1-2025-q10"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 10,
+          "topicCode": "T10"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6091
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "Mechanics PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
     {
-      "id": "comp-phy-m-2025-sq1",
+      "id": "11-PH-S-CN-L3-0154",
       "marks": 2,
       "year": 2025,
       "question": "State the work-energy theorem.",
@@ -531,13 +1495,101 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:en",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11"
+      "classId": "class11",
+      "legacyId": "comp-phy-m-2025-sq1",
+      "legacyIds": [
+        "comp-phy-m-2025-sq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 154
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
     },
     {
-      "id": "comp-phy-1-2025-sq1",
+      "id": "11-PH-S-CN-L3-0130",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics यांत्रिकी short question 1",
@@ -561,13 +1613,101 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-sq1",
+      "legacyIds": [
+        "comp-phy-1-2025-sq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 130
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-sq2",
+      "id": "11-PH-S-CN-L3-0131",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics यांत्रिकी short question 2",
@@ -591,13 +1731,101 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-sq2",
+      "legacyIds": [
+        "comp-phy-1-2025-sq2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 131
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-sq3",
+      "id": "11-PH-S-CN-L3-0132",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics यांत्रिकी short question 3",
@@ -621,15 +1849,103 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-sq3",
+      "legacyIds": [
+        "comp-phy-1-2025-sq3"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 132
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "longQuestions": [
     {
-      "id": "comp-phy-m-2025-lq1",
+      "id": "11-PH-L-DV-L3-0057",
       "marks": 5,
       "year": 2025,
       "question": "Derive the expression for the time of flight of a projectile.",
@@ -655,14 +1971,101 @@
       "board": "ALL",
       "tags": [
         "5-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
         "derivation",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l3",
+        "marks:5",
+        "medium:en",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:derivation",
+        "skill:hots",
+        "skill:reasoning",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:derivation",
+        "topic:1.1",
+        "type:long"
       ],
-      "classId": "class11"
+      "classId": "class11",
+      "legacyId": "comp-phy-m-2025-lq1",
+      "legacyIds": [
+        "comp-phy-m-2025-lq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "DV",
+        "level": "L3",
+        "seq": 57
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
     },
     {
-      "id": "comp-phy-1-2025-lq1",
+      "id": "11-PH-L-CN-L3-0058",
       "marks": 5,
       "year": 2025,
       "question": "Class 11 Physics यांत्रिकी long question 1",
@@ -686,13 +2089,101 @@
       "board": "ALL",
       "tags": [
         "5-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-lq1",
+      "legacyIds": [
+        "comp-phy-1-2025-lq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 58
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-1-2025-lq2",
+      "id": "11-PH-L-CN-L3-0059",
       "marks": 5,
       "year": 2025,
       "question": "Class 11 Physics यांत्रिकी long question 2",
@@ -716,10 +2207,98 @@
       "board": "ALL",
       "tags": [
         "5-marks",
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-1-2025-lq2",
+      "legacyIds": [
+        "comp-phy-1-2025-lq2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 59
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Mechanics PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "meta": {

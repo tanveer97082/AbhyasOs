@@ -133,6 +133,7 @@
         android:textColor="@color/pure_white"
         android:textSize="9.5sp"
         android:textStyle="bold"
+        android:visibility="gone"
         app:backgroundTint="#28FFFFFF"
         app:cornerRadius="21dp"
         app:strokeColor="#66FFFFFF"

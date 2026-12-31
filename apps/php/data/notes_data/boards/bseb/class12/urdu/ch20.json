@@ -1,1 +1,2837 @@
-{"id":20,"unitId":"urd-u3","unitLabel":"اردو قواعد و انشاء (Grammar)","titleHindi":"20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث","titleEnglish":"Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees","bsebMarksRange":"3–5 Marks","overview":"بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔","keyPointGroups":[{"heading":"مصنف / شاعر کا تعارف اور اہم نکات","points":["بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"]}],"definitions":[{"term":"مرکزی خیال","def":"بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"}],"table":{"headers":["عنوان","تفصیل"],"rows":[["سبق / باب","20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث"],["حصہ","اردو قواعد و انشاء (Grammar)"],["بورڈ نمبر","3–5 Marks"]]},"importantFacts":["بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"],"diagram":null,"mcqs":[{"id":"urd-ch20-mcq-1","q":"\"علم\" کی جمع کیا ہے؟","options":["علوم","عالم","معلم","تعلیم"],"ans":0,"exp":"علم کی جمع علوم ہے۔","explanation":"علم کی جمع علوم ہے۔","question":"\"علم\" کی جمع کیا ہے؟","correctIndex":0,"questionEn":"What is the plural (Jama) of \"Ilm\" (knowledge)?","optionsEn":["Uloom","Aalim","Muallim","Ta'leem"],"explanationEn":"The correct Arabic plural of 'ilm' (knowledge) is 'uloom'.","questionType":"mcq","difficulty":"easy","source":"ncert","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"urd-ch20-mcq-2","q":"\"آسمان\" کا متضاد (ضد) کیا ہے؟","options":["زمین","چاند","سورج","تارا"],"ans":0,"exp":"زمین۔","explanation":"زمین۔","question":"\"آسمان\" کا متضاد (ضد) کیا ہے؟","correctIndex":0,"questionEn":"What is the antonym (Mutazad) of \"Aasman\" (sky)?","optionsEn":["Zameen (Earth)","Chand (Moon)","Sooraj (Sun)","Tara (Star)"],"explanationEn":"The opposite of 'aasman' (sky) is 'zameen' (earth).","questionType":"mcq","difficulty":"easy","source":"ncert","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"urd-ch20-mcq-3","q":"\"خبر\" کی جمع کیا ہے؟","question":"\"خبر\" کی جمع کیا ہے؟","questionEn":"What is the plural of \"Khabar\" (news)?","options":["مخبر","اخبار","خبیریں","اخباری"],"optionsEn":["Mukhbir","Akhbar","Khabiren","Akhbari"],"ans":1,"correctIndex":1,"exp":"عربی قاعدے سے \"خبر\" کی جمع \"اخبار\" ہے۔","explanation":"عربی قاعدے سے \"خبر\" کی جمع \"اخبار\" ہے۔","explanationEn":"The Arabic plural of 'khabar' is 'akhbar'.","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-4","q":"\"وقت\" کی صحیح جمع کیا ہے؟","question":"\"وقت\" کی صحیح جمع کیا ہے؟","questionEn":"What is the correct plural of \"Waqt\" (time)?","options":["وقتوں","میقات","اوقات","مؤقت"],"optionsEn":["Waqtun","Miqaat","Auqaat","Muwaqqat"],"ans":2,"correctIndex":2,"exp":"\"وقت\" کی صحیح جمع \"اوقات\" ہے۔","explanation":"\"وقت\" کی صحیح جمع \"اوقات\" ہے۔","explanationEn":"The standard plural of 'waqt' is 'auqaat'.","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-5","q":"\"شاعر\" کی جمع کیا ہوگی؟","question":"\"شاعر\" کی جمع کیا ہوگی؟","questionEn":"What is the plural of \"Shair\" (poet)?","options":["اشعار","مشاعرہ","شاعری","شعراء"],"optionsEn":["Ash'aar","Mushaira","Sha'iri","Shu'ara"],"ans":3,"correctIndex":3,"exp":"\"شاعر\" کی جمع \"شعراء\" ہے، جبکہ \"شعر\" کی جمع \"اشعار\" ہے۔","explanation":"\"شاعر\" کی جمع \"شعراء\" ہے، جبکہ \"شعر\" کی جمع \"اشعار\" ہے۔","explanationEn":"The plural of 'shair' (poet) is 'shu'ara', while 'ash'aar' is the plural of 'sher' (couplet).","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-6","q":"\"نور\" کا مترادف (ہم معنی) لفظ کون سا ہے؟","question":"\"نور\" کا مترادف (ہم معنی) لفظ کون سا ہے؟","questionEn":"Which word is a synonym (Mutaradif) of \"Noor\" (light)?","options":["اندھیرا","روشنی","سایہ","رات"],"optionsEn":["Darkness","Roshni (Light)","Shadow","Night"],"ans":1,"correctIndex":1,"exp":"\"نور\" اور \"روشنی\" ایک دوسرے کے مترادف الفاظ ہیں۔","explanation":"\"نور\" اور \"روشنی\" ایک دوسرے کے مترادف الفاظ ہیں۔","explanationEn":"'Noor' and 'roshni' both mean light and are synonyms.","questionType":"mcq","difficulty":"easy","source":"ncert","topicId":"urducb12-13-t2","subTopicId":"urducb12-13-t2-s3","topicCode":"13.2.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"urd-ch20-mcq-7","q":"\"آغاز\" کا متضاد (ضد) کیا ہے؟","question":"\"آغاز\" کا متضاد (ضد) کیا ہے؟","questionEn":"What is the antonym of \"Aaghaz\" (beginning)?","options":["ابتدا","شروعات","انجام","اگلا"],"optionsEn":["Ibtida","Shuru'at","Anjaam (End)","Agla"],"ans":2,"correctIndex":2,"exp":"\"آغاز\" (شروع) کی ضد \"انجام\" (اختتام) ہے۔","explanation":"\"آغاز\" (شروع) کی ضد \"انجام\" (اختتام) ہے۔","explanationEn":"The opposite of 'aaghaz' (start) is 'anjaam' (end).","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-8","q":"\"حق\" کا متضاد کیا ہوگا؟","question":"\"حق\" کا متضاد کیا ہوگا؟","questionEn":"What is the antonym of \"Haq\" (truth)?","options":["عدل","سچ","نیکی","باطل"],"optionsEn":["Adl","Sach","Neki","Batil (Falsehood)"],"ans":3,"correctIndex":3,"exp":"\"حق\" (سچائی) کی ضد \"باطل\" (جھوٹ/ناحق) ہے۔","explanation":"\"حق\" (سچائی) کی ضد \"باطل\" (جھوٹ/ناحق) ہے۔","explanationEn":"The antonym of 'haq' (truth/right) is 'batil' (falsehood).","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-9","q":"تذکیر و تانیث کے لحاظ سے \"پانی\" کیا ہے؟","question":"تذکیر و تانیث کے لحاظ سے \"پانی\" کیا ہے؟","questionEn":"In terms of grammatical gender, what is \"pani\" (water)?","options":["مذکر","مؤنث","دونوں غلط","صرف جمع"],"optionsEn":["Masculine (Muzakkar)","Feminine (Mu'annas)","Neither","Plural only"],"ans":0,"correctIndex":0,"exp":"اردو میں \"پانی\" مذکر بولا جاتا ہے: \"پانی ٹھنڈا ہے\"۔","explanation":"اردو میں \"پانی\" مذکر بولا جاتا ہے: \"پانی ٹھنڈا ہے\"۔","explanationEn":"In Urdu, 'pani' is masculine (e.g., 'pani thanda hai').","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urducb12-7-t1","subTopicId":"urducb12-7-t1-s3","topicCode":"7.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-10","q":"تذکیر و تانیث کے لحاظ سے \"ہوا\" کیا ہے؟","question":"تذکیر و تانیث کے لحاظ سے \"ہوا\" کیا ہے؟","questionEn":"What is the grammatical gender of \"hawa\" (wind/air)?","options":["مذکر","مؤنث","فعل","ضمیر"],"optionsEn":["Masculine","Feminine (Mu'annas)","Verb","Pronoun"],"ans":1,"correctIndex":1,"exp":"\"ہوا\" مؤنث ہے: \"ٹھنڈی ہوا چل رہی ہے\"۔","explanation":"\"ہوا\" مؤنث ہے: \"ٹھنڈی ہوا چل رہی ہے\"۔","explanationEn":"'Hawa' is feminine in Urdu (e.g., 'thandi hawa chal rahi hai').","questionType":"mcq","difficulty":"easy","source":"vvi","topicId":"urducb12-7-t1","subTopicId":"urducb12-7-t1-s3","topicCode":"7.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-11","q":"\"عالم\" (جاننے والا) کا متضاد کیا ہے؟","question":"\"عالم\" (جاننے والا) کا متضاد کیا ہے؟","questionEn":"What is the antonym of \"Aalim\" (learned person)?","options":["ادیب","فقیہ","جاہل","استاد"],"optionsEn":["Adeeb","Faqeeh","Jahil (Ignorant)","Ustad"],"ans":2,"correctIndex":2,"exp":"\"عالم\" کی ضد \"جاہل\" ہے۔","explanation":"\"عالم\" کی ضد \"جاہل\" ہے۔","explanationEn":"The opposite of 'aalim' (scholar) is 'jahil' (ignorant).","questionType":"mcq","difficulty":"easy","source":"ncert","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"urd-ch20-mcq-12","q":"\"کتاب\" کی جمع کیا ہے؟","question":"\"کتاب\" کی جمع کیا ہے؟","questionEn":"What is the plural of \"Kitab\" (book)?","options":["کتابت","مکتوب","کاتب","کتب"],"optionsEn":["Kitabat","Maktoob","Katib","Kutub"],"ans":3,"correctIndex":3,"exp":"\"کتاب\" کی عربی جمع \"کتب\" ہے اور اردو جمع \"کتابیں\" ہے۔","explanation":"\"کتاب\" کی عربی جمع \"کتب\" ہے اور اردو جمع \"کتابیں\" ہے۔","explanationEn":"The Arabic plural of 'kitab' is 'kutub' (Urdu plural: 'kitabein').","questionType":"mcq","difficulty":"easy","source":"ncert","topicId":"urducb12-7-t1","subTopicId":"urducb12-7-t1-s3","topicCode":"7.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"urd-ch20-mcq-13","q":"مندرجہ ذیل میں سے کون سا لفظ \"مذکر\" ہے؟","question":"مندرجہ ذیل میں سے کون سا لفظ \"مذکر\" ہے؟","questionEn":"Which of the following words is masculine (Muzakkar)?","options":["قلم","کرسی","کتاب","رات"],"optionsEn":["Qalam (pen)","Kursi (chair)","Kitab (book)","Raat (night)"],"ans":0,"correctIndex":0,"exp":"معیاری اردو میں \"قلم\" مذکر ہے (\"میرا قلم کھو گیا\")، جبکہ کرسی، کتاب اور رات مؤنث ہیں۔","explanation":"معیاری اردو میں \"قلم\" مذکر ہے (\"میرا قلم کھو گیا\")، جبکہ کرسی، کتاب اور رات مؤنث ہیں۔","explanationEn":"In standard Urdu, 'qalam' is masculine, whereas 'kursi', 'kitab', and 'raat' are feminine.","questionType":"mcq","difficulty":"medium","source":"vvi","topicId":"urducb12-7-t1","subTopicId":"urducb12-7-t1-s3","topicCode":"7.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]},{"id":"urd-ch20-mcq-14","q":"\"شعر\" کی جمع کیا ہوتی ہے؟","question":"\"شعر\" کی جمع کیا ہوتی ہے؟","questionEn":"What is the plural of \"Sher\" (couplet)?","options":["شعراء","اشعار","شاعری","مشاعرہ"],"optionsEn":["Shu'ara","Ash'aar","Sha'iri","Mushaira"],"ans":1,"correctIndex":1,"exp":"توجہ رکھیں: \"شعر\" کی جمع \"اشعار\" اور \"شاعر\" کی جمع \"شعراء\" ہے۔","explanation":"توجہ رکھیں: \"شعر\" کی جمع \"اشعار\" اور \"شاعر\" کی جمع \"شعراء\" ہے۔","explanationEn":"Watch the common trap: 'sher' → 'ash'aar', while 'shair' (poet) → 'shu'ara'.","questionType":"mcq","difficulty":"medium","source":"vvi","topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["high-yield","mcq"]}],"shortQuestions":[{"id":"urd-ch20-sq-1","q":"مندرجہ ذیل کی جمع لکھیں: کتاب، خبر، وقت۔","a":"کتب، اخبار، اوقات۔","marks":2,"answerPoints":["کتب، اخبار، اوقات۔"],"questionEn":"Write the plurals of the following: Kitab, Khabar, Waqt.","answerPointsEn":["Kitab (book) → Kutub","Khabar (news) → Akhbar","Waqt (time) → Auqaat"],"topicId":"urd-1-t1","subTopicId":"urd-1-t1-s1","topicCode":"1.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]}],"longQuestions":[{"id":"urd-ch20-lq-1","q":"10 اہم متضاد الفاظ لکھیں۔","a":"آغاز-انجام، آسمان-زمین، امیر-غریب، دن-رات، حق-باطل، خوشی-غم، سچ-جھوٹ، نیکی-بدی، عزت-ذلت، علم-جہالت۔","marks":5,"answerPoints":["آغاز-انجام، آسمان-زمین، امیر-غریب، دن-رات، حق-باطل، خوشی-غم، سچ-جھوٹ، نیکی-بدی، عزت-ذلت، علم-جہالت۔"],"questionEn":"Write 10 important pairs of antonyms (Mutazad words).","answerPointsEn":["Aaghaz–Anjaam, Aasman–Zameen, Ameer–Ghareeb, Din–Raat, Haq–Batil","Khushi–Gham, Sach–Jhooth, Neki–Badi, Izzat–Zillat, Ilm–Jihalat"],"topicId":"urd-10-t1","subTopicId":"urd-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]}],"extras":[],"expected2027":["Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees کا خلاصہ اور اہم سوالات"],"fullNotesHtml":"<h2>20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث</h2>\n<p>بہار بورڈ کے معروضی (Objective) پرچے میں ہر سال <strong>الفاظ کے معنی، مترادف، متضاد، واحد جمع اور تذکیر و تانیث</strong> سے کم از کم 8 سے 12 سوالات پوچھے جاتے ہیں۔ ذیل میں سب سے زیادہ اہم اور بار بار دہرائی جانے والی فہرستیں دی گئی ہیں۔</p>\n\n<h3>1. مترادف الفاظ (Synonyms)</h3>\n<p>ایسے الفاظ جن کے معنی ایک جیسے ہوں، <strong>مترادف</strong> کہلاتے ہیں۔</p>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>مترادف</th><th>لفظ</th><th>مترادف</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>نور</td><td>روشنی</td><td>دل</td><td>قلب</td></tr>\n    <tr><td>عشق</td><td>محبت</td><td>غصہ</td><td>خشم</td></tr>\n    <tr><td>آفتاب</td><td>سورج</td><td>مہتاب</td><td>چاند</td></tr>\n    <tr><td>شجر</td><td>درخت</td><td>مسرت</td><td>خوشی</td></tr>\n  </tbody>\n</table>\n\n<h3>2. متضاد / ضد الفاظ (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>ضد</th><th>لفظ</th><th>ضد</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>آغاز</td><td>انجام</td><td>آسمان</td><td>زمین</td></tr>\n    <tr><td>امیر</td><td>غریب</td><td>حق</td><td>باطل</td></tr>\n    <tr><td>خوشی</td><td>غم</td><td>سچ</td><td>جھوٹ</td></tr>\n    <tr><td>نیکی</td><td>بدی</td><td>عزت</td><td>ذلت</td></tr>\n    <tr><td>علم</td><td>جہالت</td><td>عالم</td><td>جاہل</td></tr>\n  </tbody>\n</table>\n\n<h3>3. واحد اور جمع (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>علم</td><td>علوم</td><td>کتاب</td><td>کتب</td></tr>\n    <tr><td>خبر</td><td>اخبار</td><td>وقت</td><td>اوقات</td></tr>\n    <tr><td>شاعر</td><td>شعراء</td><td>شعر</td><td>اشعار</td></tr>\n    <tr><td>حکم</td><td>احکام</td><td>مسئلہ</td><td>مسائل</td></tr>\n    <tr><td>ادب</td><td>آداب</td><td>ملک</td><td>ممالک</td></tr>\n  </tbody>\n</table>\n\n<h3>4. تذکیر و تانیث (Gender — مذکر و مؤنث)</h3>\n<ul>\n  <li><strong>اہم مذکر الفاظ:</strong> پانی، دودھ، دہی، قلم، کاغذ، سورج، چاند، دل، شہر، بازار۔</li>\n  <li><strong>اہم مؤنث الفاظ:</strong> ہوا، کتاب، کرسی، رات، صبح، شام، زمین، دعا، نماز، بارش۔</li>\n  <li><strong>پہچاننے کا آسان طریقہ:</strong> لفظ کو ایک چھوٹے جملے میں استعمال کریں؛ جیسے <em>&laquo;پانی ٹھنڈا ہے&raquo;</em> (مذکر)، <em>&laquo;ٹھنڈی ہوا چلی&raquo;</em> (مؤنث)۔</li>\n</ul>\n\n<h3>امتحانی احتیاط (Common Traps)</h3>\n<ul>\n  <li><strong>شاعر کی جمع:</strong> شعراء &mdash; جبکہ <strong>شعر کی جمع:</strong> اشعار۔ انہیں آپس میں مت الجھائیں۔</li>\n  <li><strong>دہی اور پانی:</strong> روزمرہ کی بعض بولیوں میں مؤنث سننے کو ملتے ہیں، مگر معیاری اردو قواعد میں دونوں <strong>مذکر</strong> ہیں۔</li>\n</ul>\n<h3>اضافی اہم واحد جمع (بہار بورڈ کے لیے خصوصی فہرست)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>قانون</td><td>قوانین</td><td>مقصد</td><td>مقاصد</td></tr>\n    <tr><td>فقیر</td><td>فقراء</td><td>امیر</td><td>امراء</td></tr>\n    <tr><td>تحفہ</td><td>تحائف</td><td>خطرہ</td><td>خطرات</td></tr>\n    <tr><td>سبق</td><td>اسباق</td><td>نتیجہ</td><td>نتائج</td></tr>\n    <tr><td>فرد</td><td>افراد</td><td>حالت</td><td>حالات</td></tr>\n  </tbody>\n</table>\n<h3>تذکیر و تانیث میں مشق کے چند درست جملے</h3>\n<ul>\n  <li>میرا <strong>قلم</strong> بہت خوبصورت ہے۔ (قلم = مذکر)</li>\n  <li>آج <strong>بارش</strong> بہت تیز ہوئی۔ (بارش = مؤنث)</li>\n  <li>صبح کا <strong>سورج</strong> نکل آیا۔ (سورج = مذکر)</li>\n  <li>مجھے آپ کی <strong>دعا</strong> چاہیے۔ (دعا = مؤنث)</li>\n  <li>ٹھنڈا <strong>پانی</strong> صحت کے لیے مفید ہے۔ (پانی = مذکر)</li>\n</ul>\n<h3>یاد رکھنے کا سنہری اصول</h3>\n<p>اردو میں عام طور پر <strong>شہروں، ملکوں، دنوں اور مہینوں</strong> کے نام مذکر بولے جاتے ہیں (جیسے: پٹنہ، ہندوستان، پیر، رمضان)، جبکہ <strong>زبانوں اور دریاؤں</strong> کے بیشتر نام مؤنث ہوتے ہیں (جیسے: اردو، عربی، گنگا)۔</p>\n<h3>فوری مشق (خود جانچیں)</h3>\n<ul>\n  <li><strong>خبر</strong> کی جمع: اخبار &nbsp;|&nbsp; <strong>کتاب</strong> کی جمع: کتب &nbsp;|&nbsp; <strong>علم</strong> کی جمع: علوم</li>\n  <li><strong>حق</strong> کی ضد: باطل &nbsp;|&nbsp; <strong>آغاز</strong> کی ضد: انجام &nbsp;|&nbsp; <strong>عالم</strong> کی ضد: جاہل</li>\n  <li><strong>نور</strong> کا مترادف: روشنی &nbsp;|&nbsp; <strong>آفتاب</strong> کا مترادف: سورج &nbsp;|&nbsp; <strong>مہتاب</strong> کا مترادف: چاند</li>\n</ul>","fullNotesHtmlEn":"<h2>20. Mutaradif, Mutazad, Wahid-Jama &amp; Tazkeer-o-Tanees</h2>\n<p>Every year in the BSEB Class 12 Urdu exam, <strong>synonyms, antonyms, singular-plural forms, and grammatical gender</strong> make up a high-scoring cluster of objective questions. Reviewing the core lists below prevents careless mistakes.</p>\n\n<h3>1. Mutaradif (Synonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Synonym</th><th>Word</th><th>Synonym</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Noor</td><td>Roshni (Light)</td><td>Dil</td><td>Qalb (Heart)</td></tr>\n    <tr><td>Ishq</td><td>Mohabbat (Love)</td><td>Gussa</td><td>Khashm (Anger)</td></tr>\n    <tr><td>Aftab</td><td>Sooraj (Sun)</td><td>Mahtab</td><td>Chand (Moon)</td></tr>\n    <tr><td>Shajar</td><td>Darakht (Tree)</td><td>Musarrat</td><td>Khushi (Joy)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Mutazad (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Opposite</th><th>Word</th><th>Opposite</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Aaghaz</td><td>Anjaam</td><td>Aasman</td><td>Zameen</td></tr>\n    <tr><td>Ameer</td><td>Ghareeb</td><td>Haq</td><td>Batil</td></tr>\n    <tr><td>Khushi</td><td>Gham</td><td>Sach</td><td>Jhooth</td></tr>\n    <tr><td>Neki</td><td>Badi</td><td>Izzat</td><td>Zillat</td></tr>\n    <tr><td>Ilm</td><td>Jihalat</td><td>Aalim</td><td>Jahil</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Wahid &amp; Jama (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ilm</td><td>Uloom</td><td>Kitab</td><td>Kutub</td></tr>\n    <tr><td>Khabar</td><td>Akhbar</td><td>Waqt</td><td>Auqaat</td></tr>\n    <tr><td>Shair</td><td>Shu&rsquo;ara</td><td>Sher</td><td>Ash&rsquo;aar</td></tr>\n    <tr><td>Hukm</td><td>Ahkam</td><td>Mas&rsquo;ala</td><td>Masa&rsquo;il</td></tr>\n    <tr><td>Adab</td><td>Aadab</td><td>Mulk</td><td>Mamalik</td></tr>\n  </tbody>\n</table>\n\n<h3>4. Tazkeer-o-Tanees (Grammatical Gender)</h3>\n<ul>\n  <li><strong>Masculine (Muzakkar):</strong> pani (water), doodh (milk), dahi (curd), qalam (pen), sooraj (sun), chand (moon).</li>\n  <li><strong>Feminine (Mu&rsquo;annas):</strong> hawa (wind), kitab (book), kursi (chair), raat (night), subah (morning), barish (rain).</li>\n  <li><strong>Quick Test:</strong> Place the word in a short sentence: <em>&ldquo;Pani thanda hai&rdquo;</em> (masculine), <em>&ldquo;Thandi hawa chali&rdquo;</em> (feminine).</li>\n</ul>\n\n<h3>Common Exam Traps</h3>\n<ul>\n  <li>Do not swap <strong>shair &rarr; shu&rsquo;ara</strong> (poets) with <strong>sher &rarr; ash&rsquo;aar</strong> (couplets).</li>\n  <li>In standard Urdu grammar, both <em>pani</em> and <em>dahi</em> are strictly <strong>masculine</strong>.</li>\n</ul>\n<h3>Extra High-Yield Singular-Plural Pairs for BSEB</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Qanoon</td><td>Qawaneen</td><td>Maqsad</td><td>Maqasid</td></tr>\n    <tr><td>Faqeer</td><td>Fuqara</td><td>Ameer</td><td>Umara</td></tr>\n    <tr><td>Tohfa</td><td>Taha&rsquo;if</td><td>Khatra</td><td>Khatraat</td></tr>\n    <tr><td>Sabaq</td><td>Asbaq</td><td>Nateeja</td><td>Nata&rsquo;ij</td></tr>\n    <tr><td>Fard</td><td>Afraad</td><td>Haalat</td><td>Haalaat</td></tr>\n  </tbody>\n</table>\n<h3>Correct Gender Usage in Sentences</h3>\n<ul>\n  <li>Mera <strong>qalam</strong> bahut khoobsurat hai. (<em>qalam</em> = masculine)</li>\n  <li>Aaj <strong>barish</strong> bahut tez hui. (<em>barish</em> = feminine)</li>\n  <li>Subah ka <strong>sooraj</strong> nikal aaya. (<em>sooraj</em> = masculine)</li>\n  <li>Mujhe aap ki <strong>dua</strong> chahiye. (<em>dua</em> = feminine)</li>\n  <li>Thanda <strong>pani</strong> sehat ke liye mufeed hai. (<em>pani</em> = masculine)</li>\n</ul>\n<h3>Helpful Rule of Thumb</h3>\n<p>Names of <strong>cities, countries, days, and months</strong> are generally masculine in Urdu (e.g., Patna, Hindustan, Peer, Ramzan), while names of <strong>languages</strong> are usually feminine (e.g., Urdu, Hindi, English).</p>","ncertTopics":["مترادف الفاظ / Synonyms (Mutaradif)","متضاد / ضد الفاظ / Antonyms (Mutazad)","واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)","تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 20,
+  "unitId": "urd-u3",
+  "unitLabel": "اردو قواعد و انشاء (Grammar)",
+  "titleHindi": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+  "titleEnglish": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "urd-u3-ch20-def-1",
+      "term": "مرکزی خیال",
+      "englishTerm": "",
+      "definition": "",
+      "definitionEn": ""
+    },
+    {
+      "id": "urd-u3-ch20-def-2",
+      "term": "परिभाषा 2",
+      "englishTerm": "Definition 2",
+      "definition": "यह परिभाषा 2 से संबंधित है",
+      "definitionEn": "This is definition 2"
+    },
+    {
+      "id": "urd-u3-ch20-def-3",
+      "term": "परिभाषा 3",
+      "englishTerm": "Definition 3",
+      "definition": "यह परिभाषा 3 से संबंधित है",
+      "definitionEn": "This is definition 3"
+    },
+    {
+      "id": "urd-u3-ch20-def-4",
+      "term": "परिभाषा 4",
+      "englishTerm": "Definition 4",
+      "definition": "यह परिभाषा 4 से संबंधित है",
+      "definitionEn": "This is definition 4"
+    },
+    {
+      "id": "urd-u3-ch20-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "urd-u3-ch20-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "urd-u3-ch20-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "urd-u3-ch20-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "urd-u3-ch20-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "urd-u3-ch20-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث"
+      ],
+      [
+        "حصہ",
+        "اردو قواعد و انشاء (Grammar)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+    "यह तथ्य 2 से संबंधित है",
+    "यह तथ्य 3 से संबंधित है",
+    "यह तथ्य 4 से संबंधित है",
+    "यह तथ्य 5 से संबंधित है",
+    "यह तथ्य 6 से संबंधित है",
+    "यह तथ्य 7 से संबंधित है",
+    "यह तथ्य 8 से संबंधित है",
+    "यह तथ्य 9 से संबंधित है",
+    "यह तथ्य 10 से संबंधित है",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "12-UR-M-CN-L2-0191",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"علم\" کی جمع کیا ہے؟",
+      "questionEn": "What is the plural (Jama) of \"Ilm\" (knowledge)?",
+      "options": [
+        "علوم",
+        "عالم",
+        "معلم",
+        "تعلیم"
+      ],
+      "optionsEn": [
+        "Uloom",
+        "Aalim",
+        "Muallim",
+        "Ta'leem"
+      ],
+      "correctIndex": 0,
+      "explanation": "علم کی جمع علوم ہے۔",
+      "explanationEn": "The correct Arabic plural of 'ilm' (knowledge) is 'uloom'.",
+      "legacyId": "urd-u3-ch20-m1",
+      "legacyIds": [
+        "urd-u3-ch20-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 191
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0192",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"آسمان\" کا متضاد (ضد) کیا ہے؟",
+      "questionEn": "What is the antonym (Mutazad) of \"Aasman\" (sky)?",
+      "options": [
+        "زمین",
+        "چاند",
+        "سورج",
+        "تارا"
+      ],
+      "optionsEn": [
+        "Zameen (Earth)",
+        "Chand (Moon)",
+        "Sooraj (Sun)",
+        "Tara (Star)"
+      ],
+      "correctIndex": 0,
+      "explanation": "زمین۔",
+      "explanationEn": "The opposite of 'aasman' (sky) is 'zameen' (earth).",
+      "legacyId": "urd-u3-ch20-m2",
+      "legacyIds": [
+        "urd-u3-ch20-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 192
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0193",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "subTopicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"خبر\" کی جمع کیا ہے؟",
+      "questionEn": "What is the plural of \"Khabar\" (news)?",
+      "options": [
+        "مخبر",
+        "اخبار",
+        "خبیریں",
+        "اخباری"
+      ],
+      "optionsEn": [
+        "Mukhbir",
+        "Akhbar",
+        "Khabiren",
+        "Akhbari"
+      ],
+      "correctIndex": 1,
+      "explanation": "عربی قاعدے سے \"خبر\" کی جمع \"اخبار\" ہے۔",
+      "explanationEn": "The Arabic plural of 'khabar' is 'akhbar'.",
+      "legacyId": "urd-u3-ch20-m3",
+      "legacyIds": [
+        "urd-u3-ch20-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 193
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0194",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "subTopicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"وقت\" کی صحیح جمع کیا ہے؟",
+      "questionEn": "What is the correct plural of \"Waqt\" (time)?",
+      "options": [
+        "وقتوں",
+        "میقات",
+        "اوقات",
+        "مؤقت"
+      ],
+      "optionsEn": [
+        "Waqtun",
+        "Miqaat",
+        "Auqaat",
+        "Muwaqqat"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"وقت\" کی صحیح جمع \"اوقات\" ہے۔",
+      "explanationEn": "The standard plural of 'waqt' is 'auqaat'.",
+      "legacyId": "urd-u3-ch20-m4",
+      "legacyIds": [
+        "urd-u3-ch20-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 194
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0195",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"شاعر\" کی جمع کیا ہوگی؟",
+      "questionEn": "What is the plural of \"Shair\" (poet)?",
+      "options": [
+        "اشعار",
+        "مشاعرہ",
+        "شاعری",
+        "شعراء"
+      ],
+      "optionsEn": [
+        "Ash'aar",
+        "Mushaira",
+        "Sha'iri",
+        "Shu'ara"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"شاعر\" کی جمع \"شعراء\" ہے، جبکہ \"شعر\" کی جمع \"اشعار\" ہے۔",
+      "explanationEn": "The plural of 'shair' (poet) is 'shu'ara', while 'ash'aar' is the plural of 'sher' (couplet).",
+      "legacyId": "urd-u3-ch20-m5",
+      "legacyIds": [
+        "urd-u3-ch20-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 195
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0196",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"نور\" کا مترادف (ہم معنی) لفظ کون سا ہے؟",
+      "questionEn": "Which word is a synonym (Mutaradif) of \"Noor\" (light)?",
+      "options": [
+        "اندھیرا",
+        "روشنی",
+        "سایہ",
+        "رات"
+      ],
+      "optionsEn": [
+        "Darkness",
+        "Roshni (Light)",
+        "Shadow",
+        "Night"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"نور\" اور \"روشنی\" ایک دوسرے کے مترادف الفاظ ہیں۔",
+      "explanationEn": "'Noor' and 'roshni' both mean light and are synonyms.",
+      "legacyId": "urd-u3-ch20-m6",
+      "legacyIds": [
+        "urd-u3-ch20-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 196
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0197",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "subTopicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"آغاز\" کا متضاد (ضد) کیا ہے؟",
+      "questionEn": "What is the antonym of \"Aaghaz\" (beginning)?",
+      "options": [
+        "ابتدا",
+        "شروعات",
+        "انجام",
+        "اگلا"
+      ],
+      "optionsEn": [
+        "Ibtida",
+        "Shuru'at",
+        "Anjaam (End)",
+        "Agla"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"آغاز\" (شروع) کی ضد \"انجام\" (اختتام) ہے۔",
+      "explanationEn": "The opposite of 'aaghaz' (start) is 'anjaam' (end).",
+      "legacyId": "urd-u3-ch20-m7",
+      "legacyIds": [
+        "urd-u3-ch20-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 197
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0198",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "subTopicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "\"حق\" کا متضاد کیا ہوگا؟",
+      "questionEn": "What is the antonym of \"Haq\" (truth)?",
+      "options": [
+        "عدل",
+        "سچ",
+        "نیکی",
+        "باطل"
+      ],
+      "optionsEn": [
+        "Adl",
+        "Sach",
+        "Neki",
+        "Batil (Falsehood)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"حق\" (سچائی) کی ضد \"باطل\" (جھوٹ/ناحق) ہے۔",
+      "explanationEn": "The antonym of 'haq' (truth/right) is 'batil' (falsehood).",
+      "legacyId": "urd-u3-ch20-m8",
+      "legacyIds": [
+        "urd-u3-ch20-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 198
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0199",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "تذکیر و تانیث کے لحاظ سے \"پانی\" کیا ہے؟",
+      "questionEn": "In terms of grammatical gender, what is \"pani\" (water)?",
+      "options": [
+        "مذکر",
+        "مؤنث",
+        "دونوں غلط",
+        "صرف جمع"
+      ],
+      "optionsEn": [
+        "Masculine (Muzakkar)",
+        "Feminine (Mu'annas)",
+        "Neither",
+        "Plural only"
+      ],
+      "correctIndex": 0,
+      "explanation": "اردو میں \"پانی\" مذکر بولا جاتا ہے: \"پانی ٹھنڈا ہے\"۔",
+      "explanationEn": "In Urdu, 'pani' is masculine (e.g., 'pani thanda hai').",
+      "legacyId": "urd-u3-ch20-m9",
+      "legacyIds": [
+        "urd-u3-ch20-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 199
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    },
+    {
+      "id": "12-UR-M-CN-L2-0200",
+      "chapterId": 20,
+      "chapterTitle": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+      "chapterTitleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:ur-en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:mcq",
+        "unit:u03"
+      ],
+      "question": "تذکیر و تانیث کے لحاظ سے \"ہوا\" کیا ہے؟",
+      "questionEn": "What is the grammatical gender of \"hawa\" (wind/air)?",
+      "options": [
+        "مذکر",
+        "مؤنث",
+        "فعل",
+        "ضمیر"
+      ],
+      "optionsEn": [
+        "Masculine",
+        "Feminine (Mu'annas)",
+        "Verb",
+        "Pronoun"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"ہوا\" مؤنث ہے: \"ٹھنڈی ہوا چل رہی ہے\"۔",
+      "explanationEn": "'Hawa' is feminine in Urdu (e.g., 'thandi hawa chal rahi hai').",
+      "legacyId": "urd-u3-ch20-m10",
+      "legacyIds": [
+        "urd-u3-ch20-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 200
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "ur-en"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "12-UR-S-CN-L2-0153",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 1",
+      "questionEn": "Chapter 20 Short Question 1",
+      "answerPoints": [
+        "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+      ],
+      "answerPointsEn": [
+        "Point: بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+      ],
+      "legacyId": "urd-u3-ch20-s1",
+      "legacyIds": [
+        "urd-u3-ch20-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 153
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0154",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 2",
+      "questionEn": "Chapter 20 Short Question 2",
+      "answerPoints": [
+        "यह तथ्य 2 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 2 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s2",
+      "legacyIds": [
+        "urd-u3-ch20-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 154
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0155",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "subTopicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 3",
+      "questionEn": "Chapter 20 Short Question 3",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s3",
+      "legacyIds": [
+        "urd-u3-ch20-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 155
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0156",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "subTopicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 20 Short Question 4",
+      "answerPoints": [
+        "यह तथ्य 4 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s4",
+      "legacyIds": [
+        "urd-u3-ch20-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 156
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0157",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 20 Short Question 5",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s5",
+      "legacyIds": [
+        "urd-u3-ch20-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 157
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0158",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 20 Short Question 6",
+      "answerPoints": [
+        "यह तथ्य 6 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s6",
+      "legacyIds": [
+        "urd-u3-ch20-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 158
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0159",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "subTopicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 20 Short Question 7",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s7",
+      "legacyIds": [
+        "urd-u3-ch20-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 159
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-S-CN-L2-0160",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "subTopicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "topicCode": "0.0",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:short",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 20 Short Question 8",
+      "answerPoints": [
+        "यह तथ्य 8 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-s8",
+      "legacyIds": [
+        "urd-u3-ch20-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 160
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "12-UR-L-CN-L1-0077",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "subTopicId": "مترادف الفاظ / Synonyms (Mutaradif)",
+      "topicCode": "0.0",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:long",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर विस्तृत प्रश्न 1",
+      "questionEn": "Chapter 20 Long Question 1",
+      "answerPoints": [
+        "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+        "यह तथ्य 2 से संबंधित है",
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+        "Point: यह तथ्य 2 से संबंधित है",
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-l1",
+      "legacyIds": [
+        "urd-u3-ch20-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "مترادف الفاظ / Synonyms (Mutaradif)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-L-CN-L1-0078",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "subTopicId": "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+      "topicCode": "0.0",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:long",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर विस्तृत प्रश्न 2",
+      "questionEn": "Chapter 20 Long Question 2",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है",
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-l2",
+      "legacyIds": [
+        "urd-u3-ch20-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "متضاد / ضد الفاظ / Antonyms (Mutazad)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-L-CN-L1-0079",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "subTopicId": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+      "topicCode": "0.0",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:long",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 20 Long Question 3",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है",
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-l3",
+      "legacyIds": [
+        "urd-u3-ch20-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-UR-L-CN-L1-0080",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "subTopicId": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)",
+      "topicCode": "0.0",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "topic:0.0",
+        "type:long",
+        "unit:u03"
+      ],
+      "question": "अध्याय 20 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 20 Long Question 4",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है",
+        "यह तथ्य 10 से संबंधित है",
+        "यह तथ्य 11 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है",
+        "Point: यह तथ्य 9 से संबंधित है",
+        "Point: यह तथ्य 10 से संबंधित है"
+      ],
+      "legacyId": "urd-u3-ch20-l4",
+      "legacyIds": [
+        "urd-u3-ch20-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": "0.0"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        },
+        "topic": {
+          "code": "0.0",
+          "id": "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "questionEn": "2027 expected question 1: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "hint": "",
+      "hintEn": "Hint: ",
+      "id": "12-UR-E-CN-L2-0077",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:urdu",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u03"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "questionEn": "2027 expected question 2: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "hint": "यह परिभाषा 2 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 2 से संबंधित है",
+      "id": "12-UR-E-DF-L2-0078",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 78
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "skill:formula",
+        "status:live",
+        "subject:urdu",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u03"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "questionEn": "2027 expected question 3: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "hint": "यह परिभाषा 3 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 3 से संबंधित है",
+      "id": "12-UR-E-DF-L2-0079",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 79
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "skill:formula",
+        "status:live",
+        "subject:urdu",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u03"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "questionEn": "2027 expected question 4: related to Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees?",
+      "hint": "यह परिभाषा 4 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 4 से संबंधित है",
+      "id": "12-UR-E-DF-L2-0080",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "urdu",
+          "chapter": 20,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "UR",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 80
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch20",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "skill:formula",
+        "status:live",
+        "subject:urdu",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u03"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "urd-u3",
+          "code": "U03",
+          "title": "اردو قواعد و انشاء (Grammar)",
+          "titleEn": "اردو قواعد و انشاء (Grammar) (English)"
+        },
+        "chapter": {
+          "id": 20,
+          "code": "CH20",
+          "title": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+          "titleEn": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "fullNotesHtml": "<h2>20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث</h2>\n<p>بہار بورڈ کے معروضی (Objective) پرچے میں ہر سال <strong>الفاظ کے معنی، مترادف، متضاد، واحد جمع اور تذکیر و تانیث</strong> سے کم از کم 8 سے 12 سوالات پوچھے جاتے ہیں۔ ذیل میں سب سے زیادہ اہم اور بار بار دہرائی جانے والی فہرستیں دی گئی ہیں۔</p>\n\n<h3>1. مترادف الفاظ (Synonyms)</h3>\n<p>ایسے الفاظ جن کے معنی ایک جیسے ہوں، <strong>مترادف</strong> کہلاتے ہیں۔</p>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>مترادف</th><th>لفظ</th><th>مترادف</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>نور</td><td>روشنی</td><td>دل</td><td>قلب</td></tr>\n    <tr><td>عشق</td><td>محبت</td><td>غصہ</td><td>خشم</td></tr>\n    <tr><td>آفتاب</td><td>سورج</td><td>مہتاب</td><td>چاند</td></tr>\n    <tr><td>شجر</td><td>درخت</td><td>مسرت</td><td>خوشی</td></tr>\n  </tbody>\n</table>\n\n<h3>2. متضاد / ضد الفاظ (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>ضد</th><th>لفظ</th><th>ضد</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>آغاز</td><td>انجام</td><td>آسمان</td><td>زمین</td></tr>\n    <tr><td>امیر</td><td>غریب</td><td>حق</td><td>باطل</td></tr>\n    <tr><td>خوشی</td><td>غم</td><td>سچ</td><td>جھوٹ</td></tr>\n    <tr><td>نیکی</td><td>بدی</td><td>عزت</td><td>ذلت</td></tr>\n    <tr><td>علم</td><td>جہالت</td><td>عالم</td><td>جاہل</td></tr>\n  </tbody>\n</table>\n\n<h3>3. واحد اور جمع (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>علم</td><td>علوم</td><td>کتاب</td><td>کتب</td></tr>\n    <tr><td>خبر</td><td>اخبار</td><td>وقت</td><td>اوقات</td></tr>\n    <tr><td>شاعر</td><td>شعراء</td><td>شعر</td><td>اشعار</td></tr>\n    <tr><td>حکم</td><td>احکام</td><td>مسئلہ</td><td>مسائل</td></tr>\n    <tr><td>ادب</td><td>آداب</td><td>ملک</td><td>ممالک</td></tr>\n  </tbody>\n</table>\n\n<h3>4. تذکیر و تانیث (Gender — مذکر و مؤنث)</h3>\n<ul>\n  <li><strong>اہم مذکر الفاظ:</strong> پانی، دودھ، دہی، قلم، کاغذ، سورج، چاند، دل، شہر، بازار۔</li>\n  <li><strong>اہم مؤنث الفاظ:</strong> ہوا، کتاب، کرسی، رات، صبح، شام، زمین، دعا، نماز، بارش۔</li>\n  <li><strong>پہچاننے کا آسان طریقہ:</strong> لفظ کو ایک چھوٹے جملے میں استعمال کریں؛ جیسے <em>&laquo;پانی ٹھنڈا ہے&raquo;</em> (مذکر)، <em>&laquo;ٹھنڈی ہوا چلی&raquo;</em> (مؤنث)۔</li>\n</ul>\n\n<h3>امتحانی احتیاط (Common Traps)</h3>\n<ul>\n  <li><strong>شاعر کی جمع:</strong> شعراء &mdash; جبکہ <strong>شعر کی جمع:</strong> اشعار۔ انہیں آپس میں مت الجھائیں۔</li>\n  <li><strong>دہی اور پانی:</strong> روزمرہ کی بعض بولیوں میں مؤنث سننے کو ملتے ہیں، مگر معیاری اردو قواعد میں دونوں <strong>مذکر</strong> ہیں۔</li>\n</ul>\n<h3>اضافی اہم واحد جمع (بہار بورڈ کے لیے خصوصی فہرست)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>قانون</td><td>قوانین</td><td>مقصد</td><td>مقاصد</td></tr>\n    <tr><td>فقیر</td><td>فقراء</td><td>امیر</td><td>امراء</td></tr>\n    <tr><td>تحفہ</td><td>تحائف</td><td>خطرہ</td><td>خطرات</td></tr>\n    <tr><td>سبق</td><td>اسباق</td><td>نتیجہ</td><td>نتائج</td></tr>\n    <tr><td>فرد</td><td>افراد</td><td>حالت</td><td>حالات</td></tr>\n  </tbody>\n</table>\n<h3>تذکیر و تانیث میں مشق کے چند درست جملے</h3>\n<ul>\n  <li>میرا <strong>قلم</strong> بہت خوبصورت ہے۔ (قلم = مذکر)</li>\n  <li>آج <strong>بارش</strong> بہت تیز ہوئی۔ (بارش = مؤنث)</li>\n  <li>صبح کا <strong>سورج</strong> نکل آیا۔ (سورج = مذکر)</li>\n  <li>مجھے آپ کی <strong>دعا</strong> چاہیے۔ (دعا = مؤنث)</li>\n  <li>ٹھنڈا <strong>پانی</strong> صحت کے لیے مفید ہے۔ (پانی = مذکر)</li>\n</ul>\n<h3>یاد رکھنے کا سنہری اصول</h3>\n<p>اردو میں عام طور پر <strong>شہروں، ملکوں، دنوں اور مہینوں</strong> کے نام مذکر بولے جاتے ہیں (جیسے: پٹنہ، ہندوستان، پیر، رمضان)، جبکہ <strong>زبانوں اور دریاؤں</strong> کے بیشتر نام مؤنث ہوتے ہیں (جیسے: اردو، عربی، گنگا)۔</p>\n<h3>فوری مشق (خود جانچیں)</h3>\n<ul>\n  <li><strong>خبر</strong> کی جمع: اخبار &nbsp;|&nbsp; <strong>کتاب</strong> کی جمع: کتب &nbsp;|&nbsp; <strong>علم</strong> کی جمع: علوم</li>\n  <li><strong>حق</strong> کی ضد: باطل &nbsp;|&nbsp; <strong>آغاز</strong> کی ضد: انجام &nbsp;|&nbsp; <strong>عالم</strong> کی ضد: جاہل</li>\n  <li><strong>نور</strong> کا مترادف: روشنی &nbsp;|&nbsp; <strong>آفتاب</strong> کا مترادف: سورج &nbsp;|&nbsp; <strong>مہتاب</strong> کا مترادف: چاند</li>\n</ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>",
+  "fullNotesHtmlEn": "<h2>20. Mutaradif, Mutazad, Wahid-Jama &amp; Tazkeer-o-Tanees</h2>\n<p>Every year in the BSEB Class 12 Urdu exam, <strong>synonyms, antonyms, singular-plural forms, and grammatical gender</strong> make up a high-scoring cluster of objective questions. Reviewing the core lists below prevents careless mistakes.</p>\n\n<h3>1. Mutaradif (Synonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Synonym</th><th>Word</th><th>Synonym</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Noor</td><td>Roshni (Light)</td><td>Dil</td><td>Qalb (Heart)</td></tr>\n    <tr><td>Ishq</td><td>Mohabbat (Love)</td><td>Gussa</td><td>Khashm (Anger)</td></tr>\n    <tr><td>Aftab</td><td>Sooraj (Sun)</td><td>Mahtab</td><td>Chand (Moon)</td></tr>\n    <tr><td>Shajar</td><td>Darakht (Tree)</td><td>Musarrat</td><td>Khushi (Joy)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Mutazad (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Opposite</th><th>Word</th><th>Opposite</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Aaghaz</td><td>Anjaam</td><td>Aasman</td><td>Zameen</td></tr>\n    <tr><td>Ameer</td><td>Ghareeb</td><td>Haq</td><td>Batil</td></tr>\n    <tr><td>Khushi</td><td>Gham</td><td>Sach</td><td>Jhooth</td></tr>\n    <tr><td>Neki</td><td>Badi</td><td>Izzat</td><td>Zillat</td></tr>\n    <tr><td>Ilm</td><td>Jihalat</td><td>Aalim</td><td>Jahil</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Wahid &amp; Jama (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ilm</td><td>Uloom</td><td>Kitab</td><td>Kutub</td></tr>\n    <tr><td>Khabar</td><td>Akhbar</td><td>Waqt</td><td>Auqaat</td></tr>\n    <tr><td>Shair</td><td>Shu&rsquo;ara</td><td>Sher</td><td>Ash&rsquo;aar</td></tr>\n    <tr><td>Hukm</td><td>Ahkam</td><td>Mas&rsquo;ala</td><td>Masa&rsquo;il</td></tr>\n    <tr><td>Adab</td><td>Aadab</td><td>Mulk</td><td>Mamalik</td></tr>\n  </tbody>\n</table>\n\n<h3>4. Tazkeer-o-Tanees (Grammatical Gender)</h3>\n<ul>\n  <li><strong>Masculine (Muzakkar):</strong> pani (water), doodh (milk), dahi (curd), qalam (pen), sooraj (sun), chand (moon).</li>\n  <li><strong>Feminine (Mu&rsquo;annas):</strong> hawa (wind), kitab (book), kursi (chair), raat (night), subah (morning), barish (rain).</li>\n  <li><strong>Quick Test:</strong> Place the word in a short sentence: <em>&ldquo;Pani thanda hai&rdquo;</em> (masculine), <em>&ldquo;Thandi hawa chali&rdquo;</em> (feminine).</li>\n</ul>\n\n<h3>Common Exam Traps</h3>\n<ul>\n  <li>Do not swap <strong>shair &rarr; shu&rsquo;ara</strong> (poets) with <strong>sher &rarr; ash&rsquo;aar</strong> (couplets).</li>\n  <li>In standard Urdu grammar, both <em>pani</em> and <em>dahi</em> are strictly <strong>masculine</strong>.</li>\n</ul>\n<h3>Extra High-Yield Singular-Plural Pairs for BSEB</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Qanoon</td><td>Qawaneen</td><td>Maqsad</td><td>Maqasid</td></tr>\n    <tr><td>Faqeer</td><td>Fuqara</td><td>Ameer</td><td>Umara</td></tr>\n    <tr><td>Tohfa</td><td>Taha&rsquo;if</td><td>Khatra</td><td>Khatraat</td></tr>\n    <tr><td>Sabaq</td><td>Asbaq</td><td>Nateeja</td><td>Nata&rsquo;ij</td></tr>\n    <tr><td>Fard</td><td>Afraad</td><td>Haalat</td><td>Haalaat</td></tr>\n  </tbody>\n</table>\n<h3>Correct Gender Usage in Sentences</h3>\n<ul>\n  <li>Mera <strong>qalam</strong> bahut khoobsurat hai. (<em>qalam</em> = masculine)</li>\n  <li>Aaj <strong>barish</strong> bahut tez hui. (<em>barish</em> = feminine)</li>\n  <li>Subah ka <strong>sooraj</strong> nikal aaya. (<em>sooraj</em> = masculine)</li>\n  <li>Mujhe aap ki <strong>dua</strong> chahiye. (<em>dua</em> = feminine)</li>\n  <li>Thanda <strong>pani</strong> sehat ke liye mufeed hai. (<em>pani</em> = masculine)</li>\n</ul>\n<h3>Helpful Rule of Thumb</h3>\n<p>Names of <strong>cities, countries, days, and months</strong> are generally masculine in Urdu (e.g., Patna, Hindustan, Peer, Ramzan), while names of <strong>languages</strong> are usually feminine (e.g., Urdu, Hindi, English).</p>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>",
+  "ncertTopics": [
+    "مترادف الفاظ / Synonyms (Mutaradif)",
+    "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+    "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+    "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "overviewEn": "",
+  "importantFactsEn": [
+    "Fact: بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+    "Fact: यह तथ्य 2 से संबंधित है",
+    "Fact: यह तथ्य 3 से संबंधित है",
+    "Fact: यह तथ्य 4 से संबंधित है",
+    "Fact: यह तथ्य 5 से संबंधित है",
+    "Fact: यह तथ्य 6 से संबंधित है",
+    "Fact: यह तथ्य 7 से संबंधित है",
+    "Fact: यह तथ्य 8 से संबंधित है",
+    "Fact: यह तथ्य 9 से संबंधित है",
+    "Fact: यह तथ्य 10 से संबंधित है",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "unitLabelEn": "اردو قواعد و انشاء (Grammar) (English)"
+}

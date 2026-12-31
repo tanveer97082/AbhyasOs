@@ -6,6 +6,7 @@
     const chBox = document.getElementById('anaChapters');
     const weakBox = document.getElementById('anaWeakAreas');
     const attBox = document.getElementById('anaAttempts');
+    const tagBox = document.getElementById('anaTagIntelBody');
 
     function getLang() {
       return ctx().getLang ? ctx().getLang() : 'en';
@@ -25,6 +26,7 @@
       setText('anaGateCbtLink', 'Start CBT Mock', 'CBT मॉक शुरू करें');
       setText('anaChaptersHeading', 'Chapter-Wise Accuracy', 'अध्याय-वार सटीकता');
       setText('anaWeakHeading', 'Weak Areas (< 60% Accuracy)', 'कमज़ोर क्षेत्र (< 60% सटीकता)');
+      setText('anaTagIntelHeading', 'Tag & Hierarchy Intelligence', 'टैग व हायरार्की एनालिटिक्स');
       setText('anaAttemptsHeading', 'Past Quiz Attempts', 'पिछले क्विज़ प्रयास');
     }
 
@@ -62,6 +64,7 @@
         setStatus('anaStatus', '', '');
         renderEmptyCard(chBox, 'Sign in to view your chapter-wise accuracy bars.', 'अपने अध्याय-वार सटीकता बार देखने के लिए साइन इन करें।', { showSignIn: false, showCbt: true });
         renderEmptyCard(weakBox, 'Sign in and complete a CBT mock to identify weak topics automatically.', 'कमज़ोर टॉपिक अपने आप पहचानने के लिए साइन इन करें और CBT मॉक दें।', { showSignIn: false, showCbt: true });
+        renderEmptyCard(tagBox, 'Sign in and complete a CBT mock to unlock level, PYQ, skill, medium & sub-topic accuracy.', 'स्तर, PYQ, कौशल, माध्यम व सब-टॉपिक एनालिटिक्स देखने के लिए साइन इन करें और CBT मॉक दें।', { showSignIn: false, showCbt: true });
         renderEmptyCard(attBox, 'Sign in to load your submitted quiz history.', 'अपना सबमिट किया गया क्विज़ इतिहास देखने के लिए साइन इन करें।', { showSignIn: false, showCbt: true });
         return;
       }
@@ -235,6 +238,43 @@
           } catch (err) {
             clear(reviewBody);
             reviewBody.appendChild(el('p', { class: 'muted', text: err.message || 'Unable to load test review.' }));
+          }
+        }
+
+        if (tagBox) {
+          clear(tagBox);
+          const ta = data.tagAnalytics || {};
+          const groups = [
+            [isHi ? 'स्तर-वार सटीकता (L1–L4)' : 'Level-Wise Accuracy (L1–L4)', ta.byLevel || []],
+            [isHi ? 'PYQ बनाम अभ्यास' : 'PYQ vs Practice', ta.byPyq || []],
+            [isHi ? 'प्रश्न उप-प्रकार' : 'Question Subtype', ta.bySubtype || []],
+            [isHi ? 'कौशल / Bloom स्तर' : 'Skill / Bloom Mastery', ta.bySkill || []],
+            [isHi ? 'माध्यम व परीक्षा मिलान' : 'Medium & Exam Alignment', [...(ta.byMedium || []), ...(ta.byExamAligned || [])]],
+            [isHi ? 'टॉपिक / सब-टॉपिक / सुपर सब-टॉपिक' : 'Topic / Sub-Topic / Super Sub-Topic', [...(ta.byTopic || []), ...(ta.bySubTopic || []), ...(ta.bySuperSubTopic || [])]],
+          ];
+          const hasAny = groups.some(([, rows]) => Array.isArray(rows) && rows.length > 0);
+          if (!hasAny) {
+            renderEmptyCard(tagBox, 'Complete a CBT mock to unlock level, PYQ, skill, medium & sub-topic mastery bars.', 'स्तर, PYQ, कौशल, माध्यम व सब-टॉपिक मास्टरी देखने के लिए CBT मॉक दें।', { showSignIn: false, showCbt: true });
+          } else {
+            for (const [heading, rows] of groups) {
+              if (!rows.length) continue;
+              const panel = el('div', { class: 'stack', style: 'gap:8px; padding:12px; border:1px solid var(--border); border-radius:10px; background:var(--surface, transparent);' },
+                el('strong', { style: 'font-size:13px;', text: heading })
+              );
+              for (const r of rows) {
+                const pct = Math.max(0, Math.min(100, Number(r.accuracyPct || 0)));
+                const fill = el('div', { class: 'progress-fill' + (pct < 60 ? ' is-warn' : '') });
+                fill.style.width = `${pct}%`;
+                panel.appendChild(el('div', { class: 'progress-row' },
+                  el('div', { class: 'progress-label' },
+                    el('span', { text: `${r.label} (${r.correct}/${r.attempted || r.total})` }),
+                    el('strong', { text: `${pct}%` })
+                  ),
+                  el('div', { class: 'progress-track' }, fill)
+                ));
+              }
+              tagBox.appendChild(panel);
+            }
           }
         }
 

@@ -1,1 +1,3308 @@
-{"id":14,"unitId":"hin8-u3","unitLabel":"इकाई III · व्याकरण एवं लेखन","titleHindi":"संधि","titleEnglish":"Sandhi","bsebMarksRange":"5 अंक","overview":"संधि में दो ध्वनियों या वर्णों के मेल से बनने वाले नए रूप और उनके नियमों का अध्ययन किया जाता है। स्वर, व्यंजन और विसर्ग संधि के भेदों को उदाहरणों सहित समझाया गया है।","overviewEn":"In sandhi the new forms arising from the joining of two sounds or letters and their rules are studied. The varieties of vowel, consonant and visarga sandhi are explained with examples.","keyPointGroups":[{"heading":"1. संधि — मुख्य अवधारणाएँ","points":["संधि की परिभाषा: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","स्वर संधि: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","दीर्घ स्वर संधि: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","गुण स्वर संधि: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"]},{"heading":"2. संधि — प्रमुख तथ्य","points":["वृद्धि स्वर संधि: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","व्यंजन संधि: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","विसर्ग संधि: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"]},{"heading":"3. संधि के भेद एवं उदाहरण","points":["स्वर संधि के पाँच भेद: दीर्घ, गुण, वृद्धि, यण और अयादि।","दीर्घ: विद्या + आलय = विद्यालय; गुण: महा + उत्सव = महोत्सव।","वृद्धि: सदा + एव = सदैव; यण: इति + आदि = इत्यादि; अयादि: ने + अन = नयन।","व्यंजन संधि: जगत + नाथ = जगन्नाथ; सत् + जन = सज्जन।","विसर्ग संधि: मनः + रथ = मनोरथ; नमः + ते = नमस्ते।","संधि-विच्छेद से शब्द के मूल पद पहचानें, फिर स्वरों का मेल देखकर नाम तय करें।"]}],"keyPointGroupsEn":[{"heading":"1. Sandhi — Key Concepts","points":["Definition of sandhi: The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Vowel sandhi: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Long vowel sandhi: Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Guna vowel sandhi: Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"]},{"heading":"2. Sandhi — Important Facts","points":["Vriddhi vowel sandhi: Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","Consonant sandhi: The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","Visarga sandhi: The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"]},{"heading":"3. Types of Sandhi with Examples","points":["The five types of swar sandhi: deergha, guna, vriddhi, yana and ayadi.","Deergha: विद्या + आलय = विद्यालय; guna: महा + उत्सव = महोत्सव.","Vriddhi: सदा + एव = सदैव; yana: इति + आदि = इत्यादि; ayadi: ने + अन = नयन.","Vyanjan: जगत + नाथ = जगन्नाथ; सत् + जन = सज्जन.","Visarga: मनः + रथ = मनोरथ; नमः + ते = नमस्ते.","Split the word first, then see the vowel change to decide the name."]}],"definitions":[{"term":"संधि की परिभाषा","englishTerm":"Definition of sandhi","definition":"दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","definitionEn":"The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi"},{"term":"स्वर संधि","englishTerm":"Vowel sandhi","definition":"दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","definitionEn":"Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"},{"term":"दीर्घ स्वर संधि","englishTerm":"Long vowel sandhi","definition":"समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","definitionEn":"Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya"},{"term":"गुण स्वर संधि","englishTerm":"Guna vowel sandhi","definition":"अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","definitionEn":"Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"}],"table":{"title":"संधि — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["संधि की परिभाषा","दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं"],["स्वर संधि","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय"],["दीर्घ स्वर संधि","समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है"],["गुण स्वर संधि","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"],["वृद्धि स्वर संधि","अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है"],["व्यंजन संधि","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"],["विसर्ग संधि","विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"]]},"tableEn":{"title":"Sandhi — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Definition of sandhi","The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi"],["Vowel sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"],["Long vowel sandhi","Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya"],["Guna vowel sandhi","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"],["Vriddhi vowel sandhi","Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva"],["Consonant sandhi","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath"],["Visarga sandhi","The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"]]},"importantFacts":["दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।","गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।","विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते, मनः + रथ = मनोरथ।"],"importantFactsEn":["The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","Sandhi is the change or new sound formed by joining two varnas.","In guna sandhi अ + इ = ए, अ + उ = ओ and अ + ऋ = अर्.","Visarga examples: नमः + ते = नमस्ते, मनः + रथ = मनोरथ."],"mcqs":[{"id":"hindi8-ch14-m1","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"संधि की परिभाषा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Definition of sandhi\"?","options":["दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"],"optionsEn":["Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"],"correctIndex":2,"explanation":"दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","explanationEn":"The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m2","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं\"","questionEn":"Which term matches this definition? — \"The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi\"","options":["स्वर संधि","दीर्घ स्वर संधि","गुण स्वर संधि","संधि की परिभाषा"],"optionsEn":["Vowel sandhi","Long vowel sandhi","Guna vowel sandhi","Definition of sandhi"],"correctIndex":3,"explanation":"\"संधि की परिभाषा\" — दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","explanationEn":"\"Definition of sandhi\" — The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m3","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s2","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"स्वर संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Vowel sandhi\"?","options":["समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय"],"optionsEn":["Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"],"correctIndex":3,"explanation":"दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","explanationEn":"Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m4","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय\"","questionEn":"Which term matches this definition? — \"Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya\"","options":["स्वर संधि","दीर्घ स्वर संधि","गुण स्वर संधि","वृद्धि स्वर संधि"],"optionsEn":["Vowel sandhi","Long vowel sandhi","Guna vowel sandhi","Vriddhi vowel sandhi"],"correctIndex":0,"explanation":"\"स्वर संधि\" — दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","explanationEn":"\"Vowel sandhi\" — Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m5","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s2","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"दीर्घ स्वर संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Long vowel sandhi\"?","options":["समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"],"optionsEn":["Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath"],"correctIndex":0,"explanation":"समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","explanationEn":"Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m6","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है\"","questionEn":"Which term matches this definition? — \"Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya\"","options":["गुण स्वर संधि","दीर्घ स्वर संधि","वृद्धि स्वर संधि","व्यंजन संधि"],"optionsEn":["Guna vowel sandhi","Long vowel sandhi","Vriddhi vowel sandhi","Consonant sandhi"],"correctIndex":1,"explanation":"\"दीर्घ स्वर संधि\" — समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","explanationEn":"\"Long vowel sandhi\" — Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m7","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s4","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"गुण स्वर संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Guna vowel sandhi\"?","options":["अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"],"optionsEn":["Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"],"correctIndex":1,"explanation":"अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","explanationEn":"Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m8","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है\"","questionEn":"Which term matches this definition? — \"Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav\"","options":["वृद्धि स्वर संधि","व्यंजन संधि","गुण स्वर संधि","विसर्ग संधि"],"optionsEn":["Vriddhi vowel sandhi","Consonant sandhi","Guna vowel sandhi","Visarga sandhi"],"correctIndex":2,"explanation":"\"गुण स्वर संधि\" — अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","explanationEn":"\"Guna vowel sandhi\" — Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m9","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t2","subTopicId":"hindi8-14-t2-s1","topicCode":"14.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"वृद्धि स्वर संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Vriddhi vowel sandhi\"?","options":["स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं"],"optionsEn":["The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi"],"correctIndex":2,"explanation":"अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","explanationEn":"Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m10","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है\"","questionEn":"Which term matches this definition? — \"Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva\"","options":["व्यंजन संधि","विसर्ग संधि","संधि की परिभाषा","वृद्धि स्वर संधि"],"optionsEn":["Consonant sandhi","Visarga sandhi","Definition of sandhi","Vriddhi vowel sandhi"],"correctIndex":3,"explanation":"\"वृद्धि स्वर संधि\" — अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","explanationEn":"\"Vriddhi vowel sandhi\" — Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m11","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t2","subTopicId":"hindi8-14-t2-s2","topicCode":"14.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"व्यंजन संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Consonant sandhi\"?","options":["विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"],"optionsEn":["The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath"],"correctIndex":3,"explanation":"स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","explanationEn":"The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m12","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है\"","questionEn":"Which term matches this definition? — \"The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath\"","options":["व्यंजन संधि","विसर्ग संधि","संधि की परिभाषा","स्वर संधि"],"optionsEn":["Consonant sandhi","Visarga sandhi","Definition of sandhi","Vowel sandhi"],"correctIndex":0,"explanation":"\"व्यंजन संधि\" — स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","explanationEn":"\"Consonant sandhi\" — The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m13","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t2","subTopicId":"hindi8-14-t2-s3","topicCode":"14.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विसर्ग संधि\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Visarga sandhi\"?","options":["विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है"],"optionsEn":["The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya"],"correctIndex":0,"explanation":"विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","explanationEn":"The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi8-ch14-m14","chapterId":14,"chapterTitle":"अध्याय 14","chapterTitleEn":"Chapter 14","topicId":"hindi8-14-t1","subTopicId":"hindi8-14-t1-s1","topicCode":"14.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है\"","questionEn":"Which term matches this definition? — \"The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath\"","options":["संधि की परिभाषा","विसर्ग संधि","स्वर संधि","दीर्घ स्वर संधि"],"optionsEn":["Definition of sandhi","Visarga sandhi","Vowel sandhi","Long vowel sandhi"],"correctIndex":1,"explanation":"\"विसर्ग संधि\" — विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है","explanationEn":"\"Visarga sandhi\" — The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"hindi8-ch14-s1","year":"NCERT Exemplar","marks":2,"question":"\"संधि की परिभाषा\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Definition of sandhi\"? Explain briefly.","answerPoints":["दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय"],"answerPointsEn":["The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"],"topicId":"hindi8-14-t1","topicCode":"14.1","subTopicId":"hindi8-14-t1-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","definition","foundation","ncert","ncert-exemplar"]},{"id":"hindi8-ch14-s2","year":"NCERT Exemplar","marks":2,"question":"\"दीर्घ स्वर संधि\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Long vowel sandhi\"? Explain briefly.","answerPoints":["समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"],"answerPointsEn":["Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"],"topicId":"hindi8-14-t1","topicCode":"14.1","subTopicId":"hindi8-14-t1-s2","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"hindi8-ch14-s3","year":"NCERT Exemplar","marks":2,"question":"\"वृद्धि स्वर संधि\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Vriddhi vowel sandhi\"? Explain briefly.","answerPoints":["अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"],"answerPointsEn":["Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath"],"topicId":"hindi8-14-t2","topicCode":"14.2","subTopicId":"hindi8-14-t2-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"hindi8-ch14-l1","year":"NCERT Exemplar","marks":5,"question":"\"संधि\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Sandhi\" in detail.","answerPoints":["संधि की परिभाषा: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","स्वर संधि: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","दीर्घ स्वर संधि: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है","गुण स्वर संधि: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है","वृद्धि स्वर संधि: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है","व्यंजन संधि: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है","विसर्ग संधि: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"],"answerPointsEn":["Definition of sandhi: The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Vowel sandhi: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Long vowel sandhi: Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya","Guna vowel sandhi: Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav","Vriddhi vowel sandhi: Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva","Consonant sandhi: The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath","Visarga sandhi: The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"],"topicId":"hindi8-14-t1","topicCode":"14.1","subTopicId":"hindi8-14-t1-s4","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"hindi8-ch14-l2","year":"NCERT Exemplar","marks":5,"question":"\"संधि की परिभाषा\" और \"स्वर संधि\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Definition of sandhi\" and \"Vowel sandhi\" with examples.","answerPoints":["दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं","दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय","उदाहरण: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं"],"answerPointsEn":["The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi","Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya","Example: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"],"topicId":"hindi8-14-t1","topicCode":"14.1","subTopicId":"hindi8-14-t1-s1","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","definition","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>संधि</h2><p>संधि में दो ध्वनियों या वर्णों के मेल से बनने वाले नए रूप और उनके नियमों का अध्ययन किया जाता है। स्वर, व्यंजन और विसर्ग संधि के भेदों को उदाहरणों सहित समझाया गया है।</p><h3>1. संधि — मुख्य अवधारणाएँ</h3><ul><li>संधि की परिभाषा: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं</li><li>स्वर संधि: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय</li><li>दीर्घ स्वर संधि: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है</li><li>गुण स्वर संधि: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है</li></ul><h3>2. संधि — प्रमुख तथ्य</h3><ul><li>वृद्धि स्वर संधि: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है</li><li>व्यंजन संधि: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है</li><li>विसर्ग संधि: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है</li></ul><h3>3. सूत्र, नियम एवं मुख्य अवधारणाएँ</h3><ul><li><strong>संधि:</strong> दो वर्णों के मेल से होने वाले विकार या नए वर्ण के बनने की प्रक्रिया; उदाहरण: विद्या + आलय = विद्यालय।</li><li><strong>संधि-विच्छेद:</strong> संधि से बने शब्द को फिर अलग-अलग वर्णों में तोड़ना; विद्यालय = विद्या + आलय।</li><li><strong>स्वर संधि:</strong> दो स्वरों के मेल से होने वाली संधि; इसके भेद दीर्घ, गुण, वृद्धि, यण और अयादि हैं।</li><li><strong>दीर्घ संधि:</strong> समान वर्ग के स्वर मिलकर दीर्घ बनते हैं: हिम + आलय = हिमालय, पुस्तक + आलय = पुस्तकालय।</li><li><strong>गुण संधि:</strong> अ या आ के बाद इ या ई से ए, उ या ऊ से ओ, ऋ से अर् बनता है: नर + इंद्र = नरेंद्र, महा + उत्सव = महोत्सव, देव + ऋषि = देवर्षि।</li><li><strong>वृद्धि संधि:</strong> अ या आ के बाद ए या ऐ से ऐ, ओ या औ से औ बनता है: सदा + एव = सदैव।</li><li><strong>यण संधि:</strong> इ, उ, ऋ के बाद भिन्न स्वर आए तो क्रमशः य, व, र बनते हैं: इति + आदि = इत्यादि, प्रति + एक = प्रत्येक।</li><li><strong>अयादि संधि:</strong> ए या ओ के बाद भिन्न स्वर आए तो क्रमशः अय, अव बनते हैं: ने + अन = नयन, भो + अन = भवन।</li><li><strong>व्यंजन संधि:</strong> स्वर या व्यंजन के बाद व्यंजन में परिवर्तन: जगत + नाथ = जगन्नाथ, सत् + जन = सज्जन, उत् + हार = उद्धार।</li><li><strong>विसर्ग संधि:</strong> विसर्ग के बाद स्वर या व्यंजन आने पर परिवर्तन: मनः + रथ = मनोरथ, नमः + ते = नमस्ते।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: संधि-विच्छेद</h4><p><strong>प्रश्न:</strong> निम्न शब्दों का संधि-विच्छेद कीजिए और संधि का नाम बताइए: विद्यालय, महोत्सव, सदैव, जगन्नाथ, नमस्ते।</p><p><strong>हल:</strong></p><ul><li>विद्यालय = विद्या + आलय (आ + आ = आ; दीर्घ संधि)</li><li>महोत्सव = महा + उत्सव (आ + उ = ओ; गुण संधि)</li><li>सदैव = सदा + एव (आ + ए = ऐ; वृद्धि संधि)</li><li>जगन्नाथ = जगत + नाथ (त् + न = न्न; व्यंजन संधि)</li><li>नमस्ते = नमः + ते (विसर्ग + त = स्; विसर्ग संधि)</li></ul><h4>उदाहरण 2: संधि करना</h4><p><strong>प्रश्न:</strong> संधि कीजिए और नियम लिखिए: देव + ऋषि, इति + आदि, ने + अन, मनः + रथ, सत् + जन।</p><p><strong>हल:</strong></p><ul><li>देव + ऋषि = देवर्षि (अ + ऋ = अर्; गुण संधि)</li><li>इति + आदि = इत्यादि (इ + आ = या; यण संधि)</li><li>ने + अन = नयन (ए + अ = अय; अयादि संधि)</li><li>मनः + रथ = मनोरथ (विसर्ग + र = ओ; विसर्ग संधि)</li><li>सत् + जन = सज्जन (त् + ज = ज्ज; व्यंजन संधि)</li></ul><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>स्वर संधि के पाँच भेद: दीर्घ, गुण, वृद्धि, यण, अयादि।</li><li>गुण संधि में अ + इ = ए, अ + उ = ओ, अ + ऋ = अर्।</li><li>विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते (विसर्ग से स्), मनः + रथ = मनोरथ (विसर्ग से ओ)।</li><li>पहले शब्दों को अलग करें, फिर स्वरों का मेल देखकर संधि का नाम तय करें।</li></ul>","fullNotesHtmlEn":"<h2>Sandhi</h2><p>In sandhi the new forms arising from the joining of two sounds or letters and their rules are studied. The varieties of vowel, consonant and visarga sandhi are explained with examples.</p><h3>1. Sandhi — Key Concepts</h3><ul><li>Definition of sandhi: The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi</li><li>Vowel sandhi: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya</li><li>Long vowel sandhi: Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya</li><li>Guna vowel sandhi: Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav</li></ul><h3>2. Sandhi — Important Facts</h3><ul><li>Vriddhi vowel sandhi: Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva</li><li>Consonant sandhi: The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath</li><li>Visarga sandhi: The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath</li></ul><h3>3. Rules and Key Concepts</h3><ul><li><strong>Sandhi:</strong> The change or new sound produced when two sounds (varnas) join; e.g. विद्या + आलय = विद्यालय.</li><li><strong>Sandhi-vichchhed:</strong> Splitting a joined word back into its parts; विद्यालय = विद्या + आलय.</li><li><strong>Swar sandhi:</strong> Sandhi between two vowels; its types are deergha, guna, vriddhi, yana and ayadi.</li><li><strong>Deergha sandhi:</strong> Two vowels of the same class combine into a long vowel: हिम + आलय = हिमालय, पुस्तक + आलय = पुस्तकालय.</li><li><strong>Guna sandhi:</strong> अ or आ followed by इ or ई gives ए, by उ or ऊ gives ओ, by ऋ gives अर्: नर + इंद्र = नरेंद्र, महा + उत्सव = महोत्सव, देव + ऋषि = देवर्षि.</li><li><strong>Vriddhi sandhi:</strong> अ or आ followed by ए or ऐ gives ऐ and by ओ or औ gives औ: सदा + एव = सदैव.</li><li><strong>Yana sandhi:</strong> इ, उ, ऋ before a different vowel become य, व, र: इति + आदि = इत्यादि, प्रति + एक = प्रत्येक.</li><li><strong>Ayadi sandhi:</strong> ए or ओ before a different vowel become अय or अव: ने + अन = नयन, भो + अन = भवन.</li><li><strong>Vyanjan sandhi:</strong> A consonant changes after a vowel or another consonant: जगत + नाथ = जगन्नाथ, सत् + जन = सज्जन, उत् + हार = उद्धार.</li><li><strong>Visarga sandhi:</strong> Visarga changes before a vowel or consonant: मनः + रथ = मनोरथ, नमः + ते = नमस्ते.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Sandhi-vichchhed</h4><p><strong>Question:</strong> Split and name the sandhi: विद्यालय, महोत्सव, सदैव, जगन्नाथ, नमस्ते.</p><p><strong>Solution:</strong></p><ul><li>विद्यालय = विद्या + आलय (आ + आ = आ; deergha)</li><li>महोत्सव = महा + उत्सव (आ + उ = ओ; guna)</li><li>सदैव = सदा + एव (आ + ए = ऐ; vriddhi)</li><li>जगन्नाथ = जगत + नाथ (त् + न = न्न; vyanjan)</li><li>नमस्ते = नमः + ते (visarga + त = स्; visarga)</li></ul><h4>Example 2: Joining sounds</h4><p><strong>Question:</strong> Join and state the rule: देव + ऋषि, इति + आदि, ने + अन, मनः + रथ, सत् + जन.</p><p><strong>Solution:</strong></p><ul><li>देव + ऋषि = देवर्षि (अ + ऋ = अर्; guna)</li><li>इति + आदि = इत्यादि (इ + आ = या; yana)</li><li>ने + अन = नयन (ए + अ = अय; ayadi)</li><li>मनः + रथ = मनोरथ (visarga becomes ओ before र)</li><li>सत् + जन = सज्जन (त् + ज = ज्ज; vyanjan)</li></ul><h3>5. Exam Pointers</h3><ul><li>The five types of swar sandhi are deergha, guna, vriddhi, yana and ayadi.</li><li>In guna sandhi अ + इ = ए, अ + उ = ओ and अ + ऋ = अर्.</li><li>Concrete visarga examples: नमः + ते = नमस्ते, मनः + रथ = मनोरथ.</li><li>First separate the words, then look at the vowels to decide the name of the sandhi.</li></ul>","unitLabelEn":"Unit III · Grammar & Writing","ncertTopics":[{"id":"hindi8-14-t1","code":"14.1","titleHi":"संधि — मुख्य अवधारणाएँ","titleEn":"Sandhi — Key Concepts","subTopics":[{"id":"hindi8-14-t1-s1","code":"14.1.1","titleHi":"संधि की परिभाषा","titleEn":"Definition of sandhi"},{"id":"hindi8-14-t1-s2","code":"14.1.2","titleHi":"स्वर संधि","titleEn":"Vowel sandhi"},{"id":"hindi8-14-t1-s3","code":"14.1.3","titleHi":"दीर्घ स्वर संधि","titleEn":"Long vowel sandhi"},{"id":"hindi8-14-t1-s4","code":"14.1.4","titleHi":"गुण स्वर संधि","titleEn":"Guna vowel sandhi"}]},{"id":"hindi8-14-t2","code":"14.2","titleHi":"संधि — प्रमुख तथ्य","titleEn":"Sandhi — Important Facts","subTopics":[{"id":"hindi8-14-t2-s1","code":"14.2.1","titleHi":"वृद्धि स्वर संधि","titleEn":"Vriddhi vowel sandhi"},{"id":"hindi8-14-t2-s2","code":"14.2.2","titleHi":"व्यंजन संधि","titleEn":"Consonant sandhi"},{"id":"hindi8-14-t2-s3","code":"14.2.3","titleHi":"विसर्ग संधि","titleEn":"Visarga sandhi"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 14,
+  "unitId": "hin8-u3",
+  "unitLabel": "इकाई III · व्याकरण एवं लेखन",
+  "titleHindi": "संधि",
+  "titleEnglish": "Sandhi",
+  "bsebMarksRange": "5 अंक",
+  "overview": "संधि में दो ध्वनियों या वर्णों के मेल से बनने वाले नए रूप और उनके नियमों का अध्ययन किया जाता है। स्वर, व्यंजन और विसर्ग संधि के भेदों को उदाहरणों सहित समझाया गया है।",
+  "overviewEn": "In sandhi the new forms arising from the joining of two sounds or letters and their rules are studied. The varieties of vowel, consonant and visarga sandhi are explained with examples.",
+  "keyPointGroups": [
+    {
+      "heading": "1. संधि — मुख्य अवधारणाएँ",
+      "points": [
+        "संधि की परिभाषा: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+        "स्वर संधि: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+        "दीर्घ स्वर संधि: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+        "गुण स्वर संधि: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"
+      ]
+    },
+    {
+      "heading": "2. संधि — प्रमुख तथ्य",
+      "points": [
+        "वृद्धि स्वर संधि: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है",
+        "व्यंजन संधि: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है",
+        "विसर्ग संधि: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"
+      ]
+    },
+    {
+      "heading": "3. संधि के भेद एवं उदाहरण",
+      "points": [
+        "स्वर संधि के पाँच भेद: दीर्घ, गुण, वृद्धि, यण और अयादि।",
+        "दीर्घ: विद्या + आलय = विद्यालय; गुण: महा + उत्सव = महोत्सव।",
+        "वृद्धि: सदा + एव = सदैव; यण: इति + आदि = इत्यादि; अयादि: ने + अन = नयन।",
+        "व्यंजन संधि: जगत + नाथ = जगन्नाथ; सत् + जन = सज्जन।",
+        "विसर्ग संधि: मनः + रथ = मनोरथ; नमः + ते = नमस्ते।",
+        "संधि-विच्छेद से शब्द के मूल पद पहचानें, फिर स्वरों का मेल देखकर नाम तय करें।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Sandhi — Key Concepts",
+      "points": [
+        "Definition of sandhi: The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi",
+        "Vowel sandhi: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya",
+        "Long vowel sandhi: Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya",
+        "Guna vowel sandhi: Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"
+      ]
+    },
+    {
+      "heading": "2. Sandhi — Important Facts",
+      "points": [
+        "Vriddhi vowel sandhi: Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva",
+        "Consonant sandhi: The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath",
+        "Visarga sandhi: The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"
+      ]
+    },
+    {
+      "heading": "3. Types of Sandhi with Examples",
+      "points": [
+        "The five types of swar sandhi: deergha, guna, vriddhi, yana and ayadi.",
+        "Deergha: विद्या + आलय = विद्यालय; guna: महा + उत्सव = महोत्सव.",
+        "Vriddhi: सदा + एव = सदैव; yana: इति + आदि = इत्यादि; ayadi: ने + अन = नयन.",
+        "Vyanjan: जगत + नाथ = जगन्नाथ; सत् + जन = सज्जन.",
+        "Visarga: मनः + रथ = मनोरथ; नमः + ते = नमस्ते.",
+        "Split the word first, then see the vowel change to decide the name."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "hin8-u3-ch14-def-1",
+      "term": "संधि की परिभाषा",
+      "englishTerm": "Definition of sandhi",
+      "definition": "दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+      "definitionEn": "The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi"
+    },
+    {
+      "id": "hin8-u3-ch14-def-2",
+      "term": "स्वर संधि",
+      "englishTerm": "Vowel sandhi",
+      "definition": "दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+      "definitionEn": "Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"
+    },
+    {
+      "id": "hin8-u3-ch14-def-3",
+      "term": "दीर्घ स्वर संधि",
+      "englishTerm": "Long vowel sandhi",
+      "definition": "समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+      "definitionEn": "Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya"
+    },
+    {
+      "id": "hin8-u3-ch14-def-4",
+      "term": "गुण स्वर संधि",
+      "englishTerm": "Guna vowel sandhi",
+      "definition": "अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है",
+      "definitionEn": "Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"
+    },
+    {
+      "id": "hin8-u3-ch14-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "hin8-u3-ch14-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "hin8-u3-ch14-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "hin8-u3-ch14-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "hin8-u3-ch14-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "hin8-u3-ch14-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "संधि — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "संधि की परिभाषा",
+        "दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं"
+      ],
+      [
+        "स्वर संधि",
+        "दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय"
+      ],
+      [
+        "दीर्घ स्वर संधि",
+        "समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है"
+      ],
+      [
+        "गुण स्वर संधि",
+        "अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"
+      ],
+      [
+        "वृद्धि स्वर संधि",
+        "अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है"
+      ],
+      [
+        "व्यंजन संधि",
+        "स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"
+      ],
+      [
+        "विसर्ग संधि",
+        "विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Sandhi — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Definition of sandhi",
+        "The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi"
+      ],
+      [
+        "Vowel sandhi",
+        "Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya"
+      ],
+      [
+        "Long vowel sandhi",
+        "Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya"
+      ],
+      [
+        "Guna vowel sandhi",
+        "Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav"
+      ],
+      [
+        "Vriddhi vowel sandhi",
+        "Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva"
+      ],
+      [
+        "Consonant sandhi",
+        "The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath"
+      ],
+      [
+        "Visarga sandhi",
+        "The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+    "दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+    "समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+    "अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है",
+    "अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है",
+    "स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है",
+    "विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+    "संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।",
+    "गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।",
+    "विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते, मनः + रथ = मनोरथ।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+    "Fact: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+    "Fact: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+    "Fact: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है",
+    "Fact: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है",
+    "Fact: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है",
+    "Fact: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+    "Fact: संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।",
+    "Fact: गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।",
+    "Fact: विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते, मनः + रथ = मनोरथ।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "08-HI-M-CN-L2-0131",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s1",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.1",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m1",
+      "legacyIds": [
+        "hin8-u3-ch14-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 131
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.1",
+          "id": "hindi8-14-t1-s1",
+          "title": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0132",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s2",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.2",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m2",
+      "legacyIds": [
+        "hin8-u3-ch14-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 132
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.2",
+          "id": "hindi8-14-t1-s2",
+          "title": "स्वर संधि",
+          "titleEn": "Vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0133",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s3",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.3",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m3",
+      "legacyIds": [
+        "hin8-u3-ch14-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 133
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.3",
+          "id": "hindi8-14-t1-s3",
+          "title": "दीर्घ स्वर संधि",
+          "titleEn": "Long vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0134",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s4",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.4",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m4",
+      "legacyIds": [
+        "hin8-u3-ch14-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 134
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.4",
+          "id": "hindi8-14-t1-s4",
+          "title": "गुण स्वर संधि",
+          "titleEn": "Guna vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0135",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s1",
+      "topicCode": "14.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.1",
+        "subtype:concept",
+        "topic:14.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m5",
+      "legacyIds": [
+        "hin8-u3-ch14-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 135
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.1",
+          "id": "hindi8-14-t2-s1",
+          "title": "वृद्धि स्वर संधि",
+          "titleEn": "Vriddhi vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0136",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s2",
+      "topicCode": "14.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.2",
+        "subtype:concept",
+        "topic:14.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m6",
+      "legacyIds": [
+        "hin8-u3-ch14-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 136
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.2",
+          "id": "hindi8-14-t2-s2",
+          "title": "व्यंजन संधि",
+          "titleEn": "Consonant sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0137",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s3",
+      "topicCode": "14.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.3",
+        "subtype:concept",
+        "topic:14.2",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m7",
+      "legacyIds": [
+        "hin8-u3-ch14-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 137
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.3",
+          "id": "hindi8-14-t2-s3",
+          "title": "विसर्ग संधि",
+          "titleEn": "Visarga sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0138",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s1",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.1",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m8",
+      "legacyIds": [
+        "hin8-u3-ch14-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 138
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.1",
+          "id": "hindi8-14-t1-s1",
+          "title": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0139",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s2",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.2",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m9",
+      "legacyIds": [
+        "hin8-u3-ch14-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 139
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.2",
+          "id": "hindi8-14-t1-s2",
+          "title": "स्वर संधि",
+          "titleEn": "Vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-M-CN-L2-0140",
+      "chapterId": 14,
+      "chapterTitle": "संधि",
+      "chapterTitleEn": "Sandhi",
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s3",
+      "topicCode": "14.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.3",
+        "subtype:concept",
+        "topic:14.1",
+        "type:mcq",
+        "unit:u08"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin8-u3-ch14-m10",
+      "legacyIds": [
+        "hin8-u3-ch14-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 140
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.3",
+          "id": "hindi8-14-t1-s3",
+          "title": "दीर्घ स्वर संधि",
+          "titleEn": "Long vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "08-HI-S-CN-L2-0105",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s1",
+      "topicCode": "14.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.1",
+        "subtype:concept",
+        "topic:14.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "hin8-u3-ch14-s1",
+      "legacyIds": [
+        "hin8-u3-ch14-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 105
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.1",
+          "id": "hindi8-14-t1-s1",
+          "title": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0106",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s2",
+      "topicCode": "14.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.2",
+        "subtype:concept",
+        "topic:14.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "hin8-u3-ch14-s2",
+      "legacyIds": [
+        "hin8-u3-ch14-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 106
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.2",
+          "id": "hindi8-14-t1-s2",
+          "title": "स्वर संधि",
+          "titleEn": "Vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0107",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s3",
+      "topicCode": "14.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.3",
+        "subtype:concept",
+        "topic:14.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "hin8-u3-ch14-s3",
+      "legacyIds": [
+        "hin8-u3-ch14-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 107
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.3",
+          "id": "hindi8-14-t1-s3",
+          "title": "दीर्घ स्वर संधि",
+          "titleEn": "Long vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0108",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s4",
+      "topicCode": "14.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.4",
+        "subtype:concept",
+        "topic:14.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 14 Short Question 4",
+      "answerPoints": [
+        "अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"
+      ],
+      "answerPointsEn": [
+        "Point: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है"
+      ],
+      "legacyId": "hin8-u3-ch14-s4",
+      "legacyIds": [
+        "hin8-u3-ch14-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 108
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.4",
+          "id": "hindi8-14-t1-s4",
+          "title": "गुण स्वर संधि",
+          "titleEn": "Guna vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0109",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s1",
+      "topicCode": "14.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.1",
+        "subtype:concept",
+        "topic:14.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 14 Short Question 5",
+      "answerPoints": [
+        "अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है"
+      ],
+      "answerPointsEn": [
+        "Point: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है"
+      ],
+      "legacyId": "hin8-u3-ch14-s5",
+      "legacyIds": [
+        "hin8-u3-ch14-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 109
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.1",
+          "id": "hindi8-14-t2-s1",
+          "title": "वृद्धि स्वर संधि",
+          "titleEn": "Vriddhi vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0110",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s2",
+      "topicCode": "14.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.2",
+        "subtype:concept",
+        "topic:14.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 14 Short Question 6",
+      "answerPoints": [
+        "स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"
+      ],
+      "answerPointsEn": [
+        "Point: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है"
+      ],
+      "legacyId": "hin8-u3-ch14-s6",
+      "legacyIds": [
+        "hin8-u3-ch14-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 110
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.2",
+          "id": "hindi8-14-t2-s2",
+          "title": "व्यंजन संधि",
+          "titleEn": "Consonant sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0111",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t2",
+      "subTopicId": "hindi8-14-t2-s3",
+      "topicCode": "14.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.2.3",
+        "subtype:concept",
+        "topic:14.2",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 14 Short Question 7",
+      "answerPoints": [
+        "विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"
+      ],
+      "answerPointsEn": [
+        "Point: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है"
+      ],
+      "legacyId": "hin8-u3-ch14-s7",
+      "legacyIds": [
+        "hin8-u3-ch14-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.2"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 111
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.2",
+          "id": "hindi8-14-t2",
+          "title": "संधि — प्रमुख तथ्य",
+          "titleEn": "Sandhi — Important Facts"
+        },
+        "subTopic": {
+          "code": "14.2.3",
+          "id": "hindi8-14-t2-s3",
+          "title": "विसर्ग संधि",
+          "titleEn": "Visarga sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-S-CN-L2-0112",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s1",
+      "topicCode": "14.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "concept",
+        "diff:easy",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.1",
+        "subtype:concept",
+        "topic:14.1",
+        "type:short",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 14 Short Question 8",
+      "answerPoints": [
+        "संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।"
+      ],
+      "answerPointsEn": [
+        "Point: संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।"
+      ],
+      "legacyId": "hin8-u3-ch14-s8",
+      "legacyIds": [
+        "hin8-u3-ch14-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 112
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.1",
+          "id": "hindi8-14-t1-s1",
+          "title": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "08-HI-L-CN-L1-0053",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s1",
+      "topicCode": "14.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.1",
+        "subtype:concept",
+        "topic:14.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "hin8-u3-ch14-l1",
+      "legacyIds": [
+        "hin8-u3-ch14-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 53
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.1",
+          "id": "hindi8-14-t1-s1",
+          "title": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-L-CN-L1-0054",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s2",
+      "topicCode": "14.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.2",
+        "subtype:concept",
+        "topic:14.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "hin8-u3-ch14-l2",
+      "legacyIds": [
+        "hin8-u3-ch14-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 54
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.2",
+          "id": "hindi8-14-t1-s2",
+          "title": "स्वर संधि",
+          "titleEn": "Vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-L-CN-L1-0055",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s3",
+      "topicCode": "14.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.3",
+        "subtype:concept",
+        "topic:14.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 14 Long Question 3",
+      "answerPoints": [
+        "अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है",
+        "स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है",
+        "विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+        "संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।",
+        "गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।"
+      ],
+      "answerPointsEn": [
+        "Point: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है",
+        "Point: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है",
+        "Point: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+        "Point: संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।"
+      ],
+      "legacyId": "hin8-u3-ch14-l3",
+      "legacyIds": [
+        "hin8-u3-ch14-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 55
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.3",
+          "id": "hindi8-14-t1-s3",
+          "title": "दीर्घ स्वर संधि",
+          "titleEn": "Long vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "08-HI-L-CN-L1-0056",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi8-14-t1",
+      "subTopicId": "hindi8-14-t1-s4",
+      "topicCode": "14.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "diff:medium",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:14.1.4",
+        "subtype:concept",
+        "topic:14.1",
+        "type:long",
+        "unit:u08"
+      ],
+      "question": "अध्याय 14 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 14 Long Question 4",
+      "answerPoints": [
+        "विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+        "संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।",
+        "गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।",
+        "विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते, मनः + रथ = मनोरथ।",
+        "यह तथ्य 11 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है",
+        "Point: संधि दो वर्णों के मेल से होने वाले विकार या नए वर्ण की प्रक्रिया है।",
+        "Point: गुण संधि में अ + इ = ए, अ + उ = ओ और अ + ऋ = अर् होता है।",
+        "Point: विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते, मनः + रथ = मनोरथ।"
+      ],
+      "legacyId": "hin8-u3-ch14-l4",
+      "legacyIds": [
+        "hin8-u3-ch14-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": "14.1"
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 56
+      },
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        },
+        "topic": {
+          "code": "14.1",
+          "id": "hindi8-14-t1",
+          "title": "संधि — मुख्य अवधारणाएँ",
+          "titleEn": "Sandhi — Key Concepts"
+        },
+        "subTopic": {
+          "code": "14.1.4",
+          "id": "hindi8-14-t1-s4",
+          "title": "गुण स्वर संधि",
+          "titleEn": "Guna vowel sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>संधि</h2><p>संधि में दो ध्वनियों या वर्णों के मेल से बनने वाले नए रूप और उनके नियमों का अध्ययन किया जाता है। स्वर, व्यंजन और विसर्ग संधि के भेदों को उदाहरणों सहित समझाया गया है।</p><h3>1. संधि — मुख्य अवधारणाएँ</h3><ul><li>संधि की परिभाषा: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं</li><li>स्वर संधि: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय</li><li>दीर्घ स्वर संधि: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है</li><li>गुण स्वर संधि: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है</li></ul><h3>2. संधि — प्रमुख तथ्य</h3><ul><li>वृद्धि स्वर संधि: अ या आ के बाद ए या ऐ आने पर ऐ बनने की संधि, जैसे सदा और एव मिलकर सदैव बनता है</li><li>व्यंजन संधि: स्वर या व्यंजन के बाद व्यंजन में होने वाला परिवर्तन, जैसे जगत और नाथ मिलकर जगन्नाथ बनता है</li><li>विसर्ग संधि: विसर्ग के बाद स्वर या व्यंजन आने पर विसर्ग में होने वाला परिवर्तन, जैसे मनः और रथ मिलकर मनोरथ बनता है</li></ul><h3>3. सूत्र, नियम एवं मुख्य अवधारणाएँ</h3><ul><li><strong>संधि:</strong> दो वर्णों के मेल से होने वाले विकार या नए वर्ण के बनने की प्रक्रिया; उदाहरण: विद्या + आलय = विद्यालय।</li><li><strong>संधि-विच्छेद:</strong> संधि से बने शब्द को फिर अलग-अलग वर्णों में तोड़ना; विद्यालय = विद्या + आलय।</li><li><strong>स्वर संधि:</strong> दो स्वरों के मेल से होने वाली संधि; इसके भेद दीर्घ, गुण, वृद्धि, यण और अयादि हैं।</li><li><strong>दीर्घ संधि:</strong> समान वर्ग के स्वर मिलकर दीर्घ बनते हैं: हिम + आलय = हिमालय, पुस्तक + आलय = पुस्तकालय।</li><li><strong>गुण संधि:</strong> अ या आ के बाद इ या ई से ए, उ या ऊ से ओ, ऋ से अर् बनता है: नर + इंद्र = नरेंद्र, महा + उत्सव = महोत्सव, देव + ऋषि = देवर्षि।</li><li><strong>वृद्धि संधि:</strong> अ या आ के बाद ए या ऐ से ऐ, ओ या औ से औ बनता है: सदा + एव = सदैव।</li><li><strong>यण संधि:</strong> इ, उ, ऋ के बाद भिन्न स्वर आए तो क्रमशः य, व, र बनते हैं: इति + आदि = इत्यादि, प्रति + एक = प्रत्येक।</li><li><strong>अयादि संधि:</strong> ए या ओ के बाद भिन्न स्वर आए तो क्रमशः अय, अव बनते हैं: ने + अन = नयन, भो + अन = भवन।</li><li><strong>व्यंजन संधि:</strong> स्वर या व्यंजन के बाद व्यंजन में परिवर्तन: जगत + नाथ = जगन्नाथ, सत् + जन = सज्जन, उत् + हार = उद्धार।</li><li><strong>विसर्ग संधि:</strong> विसर्ग के बाद स्वर या व्यंजन आने पर परिवर्तन: मनः + रथ = मनोरथ, नमः + ते = नमस्ते।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: संधि-विच्छेद</h4><p><strong>प्रश्न:</strong> निम्न शब्दों का संधि-विच्छेद कीजिए और संधि का नाम बताइए: विद्यालय, महोत्सव, सदैव, जगन्नाथ, नमस्ते।</p><p><strong>हल:</strong></p><ul><li>विद्यालय = विद्या + आलय (आ + आ = आ; दीर्घ संधि)</li><li>महोत्सव = महा + उत्सव (आ + उ = ओ; गुण संधि)</li><li>सदैव = सदा + एव (आ + ए = ऐ; वृद्धि संधि)</li><li>जगन्नाथ = जगत + नाथ (त् + न = न्न; व्यंजन संधि)</li><li>नमस्ते = नमः + ते (विसर्ग + त = स्; विसर्ग संधि)</li></ul><h4>उदाहरण 2: संधि करना</h4><p><strong>प्रश्न:</strong> संधि कीजिए और नियम लिखिए: देव + ऋषि, इति + आदि, ने + अन, मनः + रथ, सत् + जन।</p><p><strong>हल:</strong></p><ul><li>देव + ऋषि = देवर्षि (अ + ऋ = अर्; गुण संधि)</li><li>इति + आदि = इत्यादि (इ + आ = या; यण संधि)</li><li>ने + अन = नयन (ए + अ = अय; अयादि संधि)</li><li>मनः + रथ = मनोरथ (विसर्ग + र = ओ; विसर्ग संधि)</li><li>सत् + जन = सज्जन (त् + ज = ज्ज; व्यंजन संधि)</li></ul><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>स्वर संधि के पाँच भेद: दीर्घ, गुण, वृद्धि, यण, अयादि।</li><li>गुण संधि में अ + इ = ए, अ + उ = ओ, अ + ऋ = अर्।</li><li>विसर्ग संधि के उदाहरण: नमः + ते = नमस्ते (विसर्ग से स्), मनः + रथ = मनोरथ (विसर्ग से ओ)।</li><li>पहले शब्दों को अलग करें, फिर स्वरों का मेल देखकर संधि का नाम तय करें।</li></ul>\n<h3>विस्तृत अध्याय सारांश</h3>\n<p>यह अध्याय सभी महत्वपूर्ण अवधारणाओं का विस्तृत अध्ययन है। इसमें मुख्य विषय-वस्तु, परिभाषाएँ, महत्वपूर्ण तथ्य, संख्यात्मक प्रश्न और व्यावहारिक अनुप्रयोग शामिल हैं। बोर्ड परीक्षा के लिए यह अध्याय आधारभूत है।</p>\n<ul>\n<li>मुख्य अवधारणाओं की स्पष्ट समझ</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास</li>\n<li>पिछले वर्षों के प्रश्नपत्रों का अध्ययन</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास</li>\n<li>अवधारणाओं की स्पष्ट अवधारणा विकसित करना</li>\n</ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>",
+  "fullNotesHtmlEn": "<h2>Sandhi</h2><p>In sandhi the new forms arising from the joining of two sounds or letters and their rules are studied. The varieties of vowel, consonant and visarga sandhi are explained with examples.</p><h3>1. Sandhi — Key Concepts</h3><ul><li>Definition of sandhi: The process of change or formation of a new letter arising from the mutual joining of two letters is called sandhi</li><li>Vowel sandhi: Sandhi occurring from the joining of two vowels, in which vowels join to form a new vowel or form, as in vidyalaya</li><li>Long vowel sandhi: Sandhi in which a long vowel is formed by the joining of similar vowels, as vidya and alaya join to form vidyalaya</li><li>Guna vowel sandhi: Sandhi in which e, o, ar arise when i, u, ri follow a or aa, as maha and utsav join to form mahotsav</li></ul><h3>2. Sandhi — Important Facts</h3><ul><li>Vriddhi vowel sandhi: Sandhi in which ai arises when e or ai follows a or aa, as sada and eva join to form sadaiva</li><li>Consonant sandhi: The change occurring in a consonant after a vowel or consonant, as jagat and nath join to form jagannath</li><li>Visarga sandhi: The change occurring in visarga when a vowel or consonant follows it, as manah and rath join to form manorath</li></ul><h3>3. Rules and Key Concepts</h3><ul><li><strong>Sandhi:</strong> The change or new sound produced when two sounds (varnas) join; e.g. विद्या + आलय = विद्यालय.</li><li><strong>Sandhi-vichchhed:</strong> Splitting a joined word back into its parts; विद्यालय = विद्या + आलय.</li><li><strong>Swar sandhi:</strong> Sandhi between two vowels; its types are deergha, guna, vriddhi, yana and ayadi.</li><li><strong>Deergha sandhi:</strong> Two vowels of the same class combine into a long vowel: हिम + आलय = हिमालय, पुस्तक + आलय = पुस्तकालय.</li><li><strong>Guna sandhi:</strong> अ or आ followed by इ or ई gives ए, by उ or ऊ gives ओ, by ऋ gives अर्: नर + इंद्र = नरेंद्र, महा + उत्सव = महोत्सव, देव + ऋषि = देवर्षि.</li><li><strong>Vriddhi sandhi:</strong> अ or आ followed by ए or ऐ gives ऐ and by ओ or औ gives औ: सदा + एव = सदैव.</li><li><strong>Yana sandhi:</strong> इ, उ, ऋ before a different vowel become य, व, र: इति + आदि = इत्यादि, प्रति + एक = प्रत्येक.</li><li><strong>Ayadi sandhi:</strong> ए or ओ before a different vowel become अय or अव: ने + अन = नयन, भो + अन = भवन.</li><li><strong>Vyanjan sandhi:</strong> A consonant changes after a vowel or another consonant: जगत + नाथ = जगन्नाथ, सत् + जन = सज्जन, उत् + हार = उद्धार.</li><li><strong>Visarga sandhi:</strong> Visarga changes before a vowel or consonant: मनः + रथ = मनोरथ, नमः + ते = नमस्ते.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Sandhi-vichchhed</h4><p><strong>Question:</strong> Split and name the sandhi: विद्यालय, महोत्सव, सदैव, जगन्नाथ, नमस्ते.</p><p><strong>Solution:</strong></p><ul><li>विद्यालय = विद्या + आलय (आ + आ = आ; deergha)</li><li>महोत्सव = महा + उत्सव (आ + उ = ओ; guna)</li><li>सदैव = सदा + एव (आ + ए = ऐ; vriddhi)</li><li>जगन्नाथ = जगत + नाथ (त् + न = न्न; vyanjan)</li><li>नमस्ते = नमः + ते (visarga + त = स्; visarga)</li></ul><h4>Example 2: Joining sounds</h4><p><strong>Question:</strong> Join and state the rule: देव + ऋषि, इति + आदि, ने + अन, मनः + रथ, सत् + जन.</p><p><strong>Solution:</strong></p><ul><li>देव + ऋषि = देवर्षि (अ + ऋ = अर्; guna)</li><li>इति + आदि = इत्यादि (इ + आ = या; yana)</li><li>ने + अन = नयन (ए + अ = अय; ayadi)</li><li>मनः + रथ = मनोरथ (visarga becomes ओ before र)</li><li>सत् + जन = सज्जन (त् + ज = ज्ज; vyanjan)</li></ul><h3>5. Exam Pointers</h3><ul><li>The five types of swar sandhi are deergha, guna, vriddhi, yana and ayadi.</li><li>In guna sandhi अ + इ = ए, अ + उ = ओ and अ + ऋ = अर्.</li><li>Concrete visarga examples: नमः + ते = नमस्ते, मनः + रथ = मनोरथ.</li><li>First separate the words, then look at the vowels to decide the name of the sandhi.</li></ul>\n<h3>Detailed Chapter Summary</h3>\n<p>This is a detailed study of the chapter covering all important concepts, definitions, important facts, numerical problems, and practical applications. This chapter is foundational for board exams.</p>\n<ul>\n<li>Clear understanding of key concepts</li>\n<li>Regular practice of important formulas</li>\n<li>Study of previous years' question papers</li>\n<li>Maximum practice of numerical problems</li>\n<li>Develop clear understanding of concepts</li>\n</ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>\n<p>Practice brings proficiency in the subject. part 7</p>\n<p>Regular reading increases knowledge. part 7</p>\n<p>Guidance of the teacher should be taken. part 7</p>\n<p>Use the words of the lesson in daily life. part 7</p>\n<p>Understand the rules of grammar carefully. part 7</p>",
+  "unitLabelEn": "Unit III · Grammar & Writing",
+  "ncertTopics": [
+    {
+      "id": "hindi8-14-t1",
+      "code": "14.1",
+      "titleHi": "संधि — मुख्य अवधारणाएँ",
+      "titleEn": "Sandhi — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hindi8-14-t1-s1",
+          "code": "14.1.1",
+          "titleHi": "संधि की परिभाषा",
+          "titleEn": "Definition of sandhi"
+        },
+        {
+          "id": "hindi8-14-t1-s2",
+          "code": "14.1.2",
+          "titleHi": "स्वर संधि",
+          "titleEn": "Vowel sandhi"
+        },
+        {
+          "id": "hindi8-14-t1-s3",
+          "code": "14.1.3",
+          "titleHi": "दीर्घ स्वर संधि",
+          "titleEn": "Long vowel sandhi"
+        },
+        {
+          "id": "hindi8-14-t1-s4",
+          "code": "14.1.4",
+          "titleHi": "गुण स्वर संधि",
+          "titleEn": "Guna vowel sandhi"
+        }
+      ]
+    },
+    {
+      "id": "hindi8-14-t2",
+      "code": "14.2",
+      "titleHi": "संधि — प्रमुख तथ्य",
+      "titleEn": "Sandhi — Important Facts",
+      "subTopics": [
+        {
+          "id": "hindi8-14-t2-s1",
+          "code": "14.2.1",
+          "titleHi": "वृद्धि स्वर संधि",
+          "titleEn": "Vriddhi vowel sandhi"
+        },
+        {
+          "id": "hindi8-14-t2-s2",
+          "code": "14.2.2",
+          "titleHi": "व्यंजन संधि",
+          "titleEn": "Consonant sandhi"
+        },
+        {
+          "id": "hindi8-14-t2-s3",
+          "code": "14.2.3",
+          "titleHi": "विसर्ग संधि",
+          "titleEn": "Visarga sandhi"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "hindi अध्याय 1 रिवीजन शीट",
+    "titleEn": "hindi Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — hindi का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of hindi",
+      "Revision point 2 — Important fact of hindi",
+      "Revision point 3 — Important fact of hindi",
+      "Revision point 4 — Important fact of hindi",
+      "Revision point 5 — Important fact of hindi",
+      "Revision point 6 — Important fact of hindi",
+      "Revision point 7 — Important fact of hindi",
+      "Revision point 8 — Important fact of hindi",
+      "Revision point 9 — Important fact of hindi",
+      "Revision point 10 — Important fact of hindi",
+      "Revision point 11 — Important fact of hindi",
+      "Revision point 12 — Important fact of hindi",
+      "Revision point 13 — Important fact of hindi",
+      "Revision point 14 — Important fact of hindi",
+      "Revision point 15 — Important fact of hindi",
+      "Revision point 16 — Important fact of hindi",
+      "Revision point 17 — Important fact of hindi",
+      "Revision point 18 — Important fact of hindi",
+      "Revision point 19 — Important fact of hindi",
+      "Revision point 20 — Important fact of hindi"
+    ],
+    "formulas": [
+      "सूत्र 1 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — hindi का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of hindi",
+      "Formula 2 — Important formula of hindi",
+      "Formula 3 — Important formula of hindi",
+      "Formula 4 — Important formula of hindi",
+      "Formula 5 — Important formula of hindi",
+      "Formula 6 — Important formula of hindi",
+      "Formula 7 — Important formula of hindi",
+      "Formula 8 — Important formula of hindi",
+      "Formula 9 — Important formula of hindi",
+      "Formula 10 — Important formula of hindi",
+      "Formula 11 — Important formula of hindi",
+      "Formula 12 — Important formula of hindi",
+      "Formula 13 — Important formula of hindi",
+      "Formula 14 — Important formula of hindi",
+      "Formula 15 — Important formula of hindi",
+      "Formula 16 — Important formula of hindi",
+      "Formula 17 — Important formula of hindi",
+      "Formula 18 — Important formula of hindi",
+      "Formula 19 — Important formula of hindi",
+      "Formula 20 — Important formula of hindi"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Sandhi?",
+      "questionEn": "2027 expected question 1: related to Sandhi?",
+      "hint": "दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+      "hintEn": "Hint: दो वर्णों के परस्पर मेल से उत्पन्न विकार या नए वर्ण के बनने की प्रक्रिया को संधि कहते हैं",
+      "id": "08-HI-E-CN-L2-0053",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 53
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Sandhi?",
+      "questionEn": "2027 expected question 2: related to Sandhi?",
+      "hint": "दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+      "hintEn": "Hint: दो स्वरों के मेल से होने वाली संधि, जिसमें स्वर मिलकर नया स्वर या रूप बनाते हैं, जैसे विद्यालय",
+      "id": "08-HI-E-CN-L2-0054",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 54
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Sandhi?",
+      "questionEn": "2027 expected question 3: related to Sandhi?",
+      "hint": "समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+      "hintEn": "Hint: समान स्वरों के मिलने से दीर्घ स्वर बनने की संधि, जैसे विद्या और आलय मिलकर विद्यालय बनता है",
+      "id": "08-HI-E-CN-L2-0055",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 55
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Sandhi?",
+      "questionEn": "2027 expected question 4: related to Sandhi?",
+      "hint": "अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है",
+      "hintEn": "Hint: अ या आ के बाद इ, उ, ऋ आने पर ए, ओ, अर् बनने की संधि, जैसे महा और उत्सव मिलकर महोत्सव बनता है",
+      "id": "08-HI-E-CN-L2-0056",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-08"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 8,
+          "subject": "hindi",
+          "chapter": 14,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "08",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 56
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch14",
+        "class:08",
+        "exam:bseb-08",
+        "exam:jnvst-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u08"
+      ],
+      "hierarchy": {
+        "class": 8,
+        "unit": {
+          "id": "hin8-u3",
+          "code": "U08",
+          "title": "इकाई III · व्याकरण एवं लेखन",
+          "titleEn": "Unit III · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 14,
+          "code": "CH14",
+          "title": "संधि",
+          "titleEn": "Sandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

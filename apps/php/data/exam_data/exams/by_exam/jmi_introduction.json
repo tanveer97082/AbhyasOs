@@ -1,0 +1,57 @@
+{
+  "packId": "jmi_introduction",
+  "title": "JMI — Jamia Millia Islamia Entrance Exam",
+  "titleHi": "जामिया मिलिया इस्लामिया — प्रवेश परीक्षा",
+  "description": "Class 6 entrance — Math, Science, English, Hindi, GK.",
+  "descriptionHi": "कक्षा 6 प्रवेश — गणित, विज्ञान, अंग्रेजी, हिंदी, सामान्य ज्ञान।",
+  "examId": "jmi",
+  "targetClasses": [
+    6
+  ],
+  "tier": "competitive",
+  "examDate": "2027-05-20",
+  "totalMarks": 100,
+  "durationMinutes": 120,
+  "subjects": [
+    "math",
+    "science",
+    "english",
+    "hindi",
+    "gk"
+  ],
+  "totalNotes": 40,
+  "totalPyqSets": 5,
+  "totalTestSets": 5,
+  "totalRevisionSheets": 5,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "120 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation before advancing"
+  ],
+  "tags": [
+    "competitive",
+    "mcq",
+    "concept",
+    "pyq",
+    "definition"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

@@ -16,16 +16,18 @@
         <button type="button" class="topbar-icon-btn" id="btnOpenDrawer" aria-label="Open Navigation Drawer">☰</button>
         <span class="notice-badge" id="tvNoticeBadge" hidden>0</span>
       </div>
+      <button type="button" class="global-back-fab topbar-back-btn" id="btnGlobalBackFab" aria-label="Back" hidden>← Back</button>
       <div class="topbar-title" id="tvTopBarTitle">Good Morning, Student</div>
       <div class="topbar-actions">
-        <button type="button" class="top-action-btn pill-target" id="btnTopBarTarget" aria-label="Daily Target" title="Daily Target">
-          <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" fill="#EF4444"/>
-            <circle cx="12" cy="12" r="6.5" fill="#FFFFFF"/>
-            <circle cx="12" cy="12" r="3.4" fill="#EF4444"/>
-            <circle cx="12" cy="12" r="1.2" fill="#FEF2F2"/>
-          </svg>
-          <span id="tvTopBarTargetVal">0/3</span>
+        <button type="button" class="top-action-btn admin-top-icon" id="btnAdminTopSync" aria-label="Sync Admin Data" title="Sync Admin Data">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        </button>
+        <button type="button" class="top-action-btn admin-top-icon admin-alert-btn" id="btnAdminTopAlerts" aria-label="Notices, Bugs and System Alerts" title="Notices &amp; Bugs">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="admin-alert-dot" id="tvAdminAlertBadge" hidden>0</span>
+        </button>
+        <button type="button" class="top-action-btn admin-top-icon admin-signout-btn" id="btnAdminTopSignOut" aria-label="Sign Out" title="Sign Out">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
         </button>
         <button type="button" class="top-action-btn pill-streak" id="btnTopBarStreak" aria-label="Study Streak" title="Study Streak">
           <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
@@ -34,13 +36,7 @@
           </svg>
           <span id="tvTopBarStreakVal">0d</span>
         </button>
-        <button type="button" class="top-action-btn pill-xp" id="btnTopBarXp" aria-label="Total XP" title="Total XP">
-          <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
-            <polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3" fill="#FACC15" stroke="#F59E0B" stroke-width="1" stroke-linejoin="round"/>
-          </svg>
-          <span id="tvTopBarXpVal">0 XP</span>
-        </button>
-        <button type="button" class="top-action-btn pill-lb" id="btnTopBarLeaderboard" aria-label="Leaderboard" title="Leaderboard">
+        <button type="button" class="top-action-btn pill-lb" id="btnTopBarLeaderboard" aria-label="View Leaderboard" title="View Leaderboard">
           <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6 4h12v5a6 6 0 0 1-12 0V4z" fill="#FACC15" stroke="#F59E0B" stroke-width="1"/>
             <path d="M6 6H3.8a1.8 1.8 0 0 0-1.8 1.8C2 10.1 3.7 11.7 6 11.7" fill="none" stroke="#FDE047" stroke-width="1.8" stroke-linecap="round"/>
@@ -48,6 +44,12 @@
             <rect x="10.2" y="14.5" width="3.6" height="4" rx="0.6" fill="#F59E0B"/>
             <rect x="7" y="18.5" width="10" height="2.6" rx="1.2" fill="#FACC15" stroke="#F59E0B" stroke-width="0.9"/>
           </svg>
+        </button>
+      <button type="button" class="top-action-btn pill-xp" id="btnTopBarXp" aria-label="Total XP" title="Total XP">
+          <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3" fill="#FACC15" stroke="#F59E0B" stroke-width="1" stroke-linejoin="round"/>
+          </svg>
+          <span id="tvTopBarXpVal">0 XP</span>
         </button>
       </div>
     </header>
@@ -76,8 +78,7 @@
             <div class="filter-bar">
               <input type="search" class="search-input" id="inputNotesSearch" placeholder="Search subjects (Physics, Biology, Urdu, Class 10...)" aria-label="Search subjects" />
               <div class="seg-row" id="notesClassFilter" role="tablist" aria-label="Filter by class">
-                <button type="button" class="seg-btn active" data-cls="all">All</button>
-                <button type="button" class="seg-btn" data-cls="12">12</button>
+                <button type="button" class="seg-btn active" data-cls="12">12</button>
                 <button type="button" class="seg-btn" data-cls="11">11</button>
                 <button type="button" class="seg-btn" data-cls="10">10</button>
                 <button type="button" class="seg-btn" data-cls="9">9</button>
@@ -120,6 +121,7 @@
             <button type="button" class="btn btn-sm" id="btnReaderSearchToggle">Search</button>
             <button type="button" class="btn btn-sm" id="btnReaderSpeak">Read Aloud</button>
             <button type="button" class="btn btn-sm btn-accent" id="btnReaderAiAsk">Ask AI</button>
+            <button type="button" class="btn btn-sm btn-primary" id="btnReaderFastRecall">⚡ Fast Recall</button>
             <a class="btn btn-sm" id="linkReaderPhp" href="/notes" style="text-decoration:none;">PHP View</a>
           </div>
           <div id="readerSearchBar" class="sub-bar" hidden>
@@ -238,7 +240,7 @@
           <button type="button" class="back-btn drawer-close-btn" id="btnCloseDrawer" aria-label="Close menu">✕</button>
         </div>
         <div class="drawer-head-actions" id="drawerHeadActions">
-          <button type="button" class="btn btn-sm btn-primary" style="flex:1;" id="btnDrawerAuth">Sign In</button>
+          <button type="button" class="btn btn-sm btn-primary" style="width:100%;" id="btnDrawerAuth">Sign In</button>
         </div>
         <div class="drawer-mode-switch" id="drawerModeSwitch" role="tablist" aria-label="Switch navigation" hidden>
           <button type="button" class="drawer-mode-btn active" id="btnDrawerModeStudent" data-drawer-mode="student" role="tab" aria-selected="true">Student</button>
@@ -325,56 +327,50 @@
           </section>
         </nav>
 
-        <!-- SEPARATE ADMIN NAVIGATION (flat tagged sections, shown only in Admin mode) -->
+        <!-- SEPARATE ADMIN NAVIGATION (clean: only extra tools & features NOT in the 3 bottom tabs) -->
         <nav id="drawerAdminNav" aria-label="Admin navigation" hidden>
           <section class="drawer-sec">
             <div class="drawer-sec-tag drawer-sec-tag-admin">
               <span class="drawer-tag-icon drawer-tag-icon-admin" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
               </span>
-              <span class="drawer-tag-label">Admin &amp; Control</span>
+              <span class="drawer-tag-label">Command &amp; Quick Tools</span>
             </div>
             <div class="drawer-sec-list">
-              <button type="button" class="drawer-item" id="btnDrawerAppAdmin"><span class="drawer-item-label">App Admin Section</span><span class="chevron">›</span></button>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23dashboard"><span class="drawer-item-label">Dashboard &amp; KPI Charts</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23search"><span class="drawer-item-label">Global Search</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23reports"><span class="drawer-item-label">Reports &amp; Moderation</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23users"><span class="drawer-item-label">Users &amp; Roles (RBAC)</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23feeds"><span class="drawer-item-label">Notices &amp; Broadcasts</span><span class="chevron">›</span></a>
+              <button type="button" class="drawer-item" id="btnDrawerAppAdmin"><span class="drawer-item-label">Admin Command Home</span><span class="chevron">›</span></button>
+              <button type="button" class="drawer-item" id="btnDrawerAdmSync"><span class="drawer-item-label">Sync Admin Data</span><span class="chevron">↻</span></button>
+              <button type="button" class="drawer-item" id="btnDrawerAdmAlerts"><span class="drawer-item-label">Alerts &amp; System Notices</span><span class="chevron">›</span></button>
+              <button type="button" class="drawer-item" id="btnDrawerAdmBoardNotices"><span class="drawer-item-label">Official Board Notices</span><span class="chevron">›</span></button>
+              <button type="button" class="drawer-item" id="btnDrawerAdmExport"><span class="drawer-item-label">Export Local Snapshot (JSON)</span><span class="chevron">⤓</span></button>
             </div>
           </section>
 
           <section class="drawer-sec">
             <div class="drawer-sec-tag drawer-sec-tag-admin">
               <span class="drawer-tag-icon drawer-tag-icon-admin" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               </span>
-              <span class="drawer-tag-label">CMS &amp; Questions</span>
+              <span class="drawer-tag-label">Web Admin Suite</span>
             </div>
             <div class="drawer-sec-list">
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23chapters"><span class="drawer-item-label">Chapter Editor</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23mcqs"><span class="drawer-item-label">MCQ Bank Editor</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23mcq-qa-report"><span class="drawer-item-label">MCQ QA &amp; Bilingual Check</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23media"><span class="drawer-item-label">Media &amp; E-Books Manager</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23import-provenance"><span class="drawer-item-label">Import &amp; Provenance</span><span class="chevron">›</span></a>
+              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin"><span class="drawer-item-label">Full Web Admin (/admin)</span><span class="chevron">↗</span></a>
+              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%3Ftab%3Dsearch"><span class="drawer-item-label">Global Search</span><span class="chevron">↗</span></a>
+              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%3Ftab%3Dreports"><span class="drawer-item-label">Reports &amp; Moderation</span><span class="chevron">↗</span></a>
+              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%3Ftab%3Debooks"><span class="drawer-item-label">Media &amp; E-Books Manager</span><span class="chevron">↗</span></a>
+              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%3Ftab%3Dimport"><span class="drawer-item-label">Import &amp; Provenance</span><span class="chevron">↗</span></a>
+              <a class="drawer-item" href="/dashboard"><span class="drawer-item-label">Live Website Preview</span><span class="chevron">↗</span></a>
             </div>
           </section>
 
           <section class="drawer-sec">
             <div class="drawer-sec-tag drawer-sec-tag-admin">
               <span class="drawer-tag-icon drawer-tag-icon-admin" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
               </span>
-              <span class="drawer-tag-label">System &amp; Security</span>
+              <span class="drawer-tag-label">Switch Experience</span>
             </div>
             <div class="drawer-sec-list">
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23teams"><span class="drawer-item-label">Manage Teams &amp; Batches</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23access-reviews"><span class="drawer-item-label">Access Reviews</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23ai"><span class="drawer-item-label">AI Console</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23appearance"><span class="drawer-item-label">Appearance &amp; Builder</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23tools"><span class="drawer-item-label">Backup &amp; Audit Logs</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23security"><span class="drawer-item-label">Security &amp; MFA</span><span class="chevron">›</span></a>
-              <a class="drawer-item" href="/__preview/view-as-admin?next=/admin%23settings"><span class="drawer-item-label">Site Settings &amp; Flags</span><span class="chevron">›</span></a>
+              <button type="button" class="drawer-item" id="btnDrawerAdmStudentMode"><span class="drawer-item-label">Preview Student App View</span><span class="chevron">›</span></button>
             </div>
           </section>
         </nav>
@@ -545,11 +541,21 @@
     </div>
   </div>
 
-  <button type="button" class="admin-test-fab" id="adminTestFab" aria-label="View as Admin (Testing)">View as Admin</button>
   <button type="button" class="ai-tutor-fab" id="aiTutorFab" aria-label="Open AI Tutor & Study Coach">AI Tutor</button>
+  <nav class="global-quick-fabs" id="globalQuickFabs" aria-label="Quick navigation">
+    <a class="quick-fab quick-fab-admin" id="fabQuickAdmin" href="/__preview/view-as-admin?next=/admin" aria-label="Open Admin Panel" title="Open Admin Panel">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span>Admin</span>
+    </a>
+    <a class="quick-fab quick-fab-web" id="fabQuickWebsite" href="/dashboard" aria-label="Go to Website" title="Go to Website">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <span>Website</span>
+    </a>
+  </nav>
   <input type="file" id="restoreFileInput" accept=".json,application/json" hidden />
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="./app-shell.js"></script>
+<script src="/assets/js/topic-recall.js" defer></script>
 </body>
 </html>

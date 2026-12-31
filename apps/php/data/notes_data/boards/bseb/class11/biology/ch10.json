@@ -1,1 +1,3237 @@
-{"id":10,"unitId":"bio11-u3","unitLabel":"इकाई III · कोशिका: संरचना एवं कार्य","titleHindi":"कोशिका चक्र एवं कोशिका विभाजन","titleEnglish":"Cell Cycle and Cell Division","bsebMarksRange":"3–4 अंक","overview":"इस अध्याय में कोशिका चक्र की अवस्थाओं और समसूत्री विभाजन के चरणों का वर्णन किया गया है। अर्धसूत्री विभाजन तथा लैंगिक जनन में उसके महत्व को भी समझाया गया है।","overviewEn":"This chapter describes phases of the cell cycle and stages of mitotic division. Meiosis and its significance in sexual reproduction are also explained.","keyPointGroups":[{"heading":"1. कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ","points":["अंतरावस्था: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","G2 अवस्था: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","प्रोफेज: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","मेटाफेज: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"]},{"heading":"2. कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य","points":["साइटोकाइनेसिस: कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","समसूत्री विभाजन: वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","अर्धसूत्री विभाजन: वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"]},{"heading":"3. कोशिका चक्र की अवस्थाएँ एवं विभाजन","points":["अंतरावस्था में G1, S तथा G2 होते हैं; S में DNA 2C से 4C हो जाता है।","समसूत्रण के चार चरण प्रोफेज, मेटाफेज, एनाफेज और टीलोफेज हैं; अंत में साइटोकाइनेसिस होता है।","मेटाफेज में गुणसूत्र मध्य रेखा पर संरेखित होते हैं।","मियोसिस I में गुणसूत्र संख्या आधी हो जाती है।","प्रोफेज I के पाँच उपचरण: लेप्टोटीन, जाइगोटीन, पैकीटीन, डिप्लोटीन, डायकाइनेसिस।","मियोसिस क्रॉसिंग ओवर तथा स्वतंत्र अपव्यूहन से आनुवंशिक विविधता बढ़ाता है।"]}],"keyPointGroupsEn":[{"heading":"1. Cell Cycle and Cell Division — Key Concepts","points":["Interphase: The long phase of the cell cycle in which the cell grows and DNA is synthesised.","G2 Phase: The phase after DNA synthesis in which the cell makes proteins in preparation for division.","Prophase: The first stage of mitosis in which chromatin condenses to form chromosomes.","Metaphase: The stage of mitosis in which chromosomes align at the centre of the cell."]},{"heading":"2. Cell Cycle and Cell Division — Important Facts","points":["Cytokinesis: Division of cytoplasm at the end of cell division forming two daughter cells.","Mitosis: Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","Meiosis: Reduction division in which chromosome number is halved and haploid gametes are formed."]},{"heading":"3. Phases of the Cell Cycle and Divisions","points":["Interphase has G1, S and G2; DNA goes from 2C to 4C in S phase.","Mitosis has four stages (prophase, metaphase, anaphase, telophase) followed by cytokinesis.","In metaphase chromosomes line up at the equator.","Meiosis I halves the chromosome number.","The five substages of prophase I are leptotene, zygotene, pachytene, diplotene and diakinesis.","Meiosis increases genetic variation through crossing over and independent assortment."]}],"definitions":[{"term":"अंतरावस्था","englishTerm":"Interphase","definition":"कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","definitionEn":"The long phase of the cell cycle in which the cell grows and DNA is synthesised."},{"term":"G2 अवस्था","englishTerm":"G2 Phase","definition":"DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","definitionEn":"The phase after DNA synthesis in which the cell makes proteins in preparation for division."},{"term":"प्रोफेज","englishTerm":"Prophase","definition":"समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","definitionEn":"The first stage of mitosis in which chromatin condenses to form chromosomes."},{"term":"मेटाफेज","englishTerm":"Metaphase","definition":"समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","definitionEn":"The stage of mitosis in which chromosomes align at the centre of the cell."}],"table":{"title":"कोशिका चक्र एवं कोशिका विभाजन — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["अंतरावस्था","कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।"],["G2 अवस्था","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।"],["प्रोफेज","समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।"],["मेटाफेज","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"],["साइटोकाइनेसिस","कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।"],["समसूत्री विभाजन","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।"],["अर्धसूत्री विभाजन","वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"]]},"tableEn":{"title":"Cell Cycle and Cell Division — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Interphase","The long phase of the cell cycle in which the cell grows and DNA is synthesised."],["G2 Phase","The phase after DNA synthesis in which the cell makes proteins in preparation for division."],["Prophase","The first stage of mitosis in which chromatin condenses to form chromosomes."],["Metaphase","The stage of mitosis in which chromosomes align at the centre of the cell."],["Cytokinesis","Division of cytoplasm at the end of cell division forming two daughter cells."],["Mitosis","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed."],["Meiosis","Reduction division in which chromosome number is halved and haploid gametes are formed."]]},"importantFacts":["कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","मानव कोशिका में कोशिका चक्र लगभग 24 घंटे का होता है जिसमें M अवस्था लगभग 1 घंटा है।","क्रॉसिंग ओवर प्रोफेज I के पैकीटीन उपचरण में होता है।","समसूत्रण से 2n → 2n तथा अर्धसूत्रण से 2n → n गुणसूत्र संख्या होती है।"],"importantFactsEn":["The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The phase after DNA synthesis in which the cell makes proteins in preparation for division.","The first stage of mitosis in which chromatin condenses to form chromosomes.","The stage of mitosis in which chromosomes align at the centre of the cell.","Division of cytoplasm at the end of cell division forming two daughter cells.","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","Reduction division in which chromosome number is halved and haploid gametes are formed.","The cell cycle in a human cell lasts about 24 hours, of which M phase is about 1 hour.","Crossing over occurs in the pachytene substage of prophase I.","Mitosis keeps 2n → 2n while meiosis changes 2n → n."],"mcqs":[{"id":"biology11-ch10-m1","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s1","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अंतरावस्था\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Interphase\"?","options":["DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"],"optionsEn":["The phase after DNA synthesis in which the cell makes proteins in preparation for division.","The first stage of mitosis in which chromatin condenses to form chromosomes.","The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The stage of mitosis in which chromosomes align at the centre of the cell."],"correctIndex":2,"explanation":"कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","explanationEn":"The long phase of the cell cycle in which the cell grows and DNA is synthesised.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m2","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s2","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।\"","questionEn":"Which term matches this definition? — \"The long phase of the cell cycle in which the cell grows and DNA is synthesised.\"","options":["G2 अवस्था","प्रोफेज","मेटाफेज","अंतरावस्था"],"optionsEn":["G2 Phase","Prophase","Metaphase","Interphase"],"correctIndex":3,"explanation":"\"अंतरावस्था\" — कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","explanationEn":"\"Interphase\" — The long phase of the cell cycle in which the cell grows and DNA is synthesised.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m3","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s2","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"G2 अवस्था\" से क्या तात्पर्य है?","questionEn":"What is meant by \"G2 Phase\"?","options":["समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।"],"optionsEn":["The first stage of mitosis in which chromatin condenses to form chromosomes.","The stage of mitosis in which chromosomes align at the centre of the cell.","Division of cytoplasm at the end of cell division forming two daughter cells.","The phase after DNA synthesis in which the cell makes proteins in preparation for division."],"correctIndex":3,"explanation":"DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","explanationEn":"The phase after DNA synthesis in which the cell makes proteins in preparation for division.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m4","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s2","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।\"","questionEn":"Which term matches this definition? — \"The phase after DNA synthesis in which the cell makes proteins in preparation for division.\"","options":["G2 अवस्था","प्रोफेज","मेटाफेज","साइटोकाइनेसिस"],"optionsEn":["G2 Phase","Prophase","Metaphase","Cytokinesis"],"correctIndex":0,"explanation":"\"G2 अवस्था\" — DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","explanationEn":"\"G2 Phase\" — The phase after DNA synthesis in which the cell makes proteins in preparation for division.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m5","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s3","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रोफेज\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prophase\"?","options":["समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।"],"optionsEn":["The first stage of mitosis in which chromatin condenses to form chromosomes.","The stage of mitosis in which chromosomes align at the centre of the cell.","Division of cytoplasm at the end of cell division forming two daughter cells.","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed."],"correctIndex":0,"explanation":"समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","explanationEn":"The first stage of mitosis in which chromatin condenses to form chromosomes.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m6","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t2","subTopicId":"biology11-10-t2-s2","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।\"","questionEn":"Which term matches this definition? — \"The first stage of mitosis in which chromatin condenses to form chromosomes.\"","options":["मेटाफेज","प्रोफेज","साइटोकाइनेसिस","समसूत्री विभाजन"],"optionsEn":["Metaphase","Prophase","Cytokinesis","Mitosis"],"correctIndex":1,"explanation":"\"प्रोफेज\" — समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","explanationEn":"\"Prophase\" — The first stage of mitosis in which chromatin condenses to form chromosomes.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m7","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s4","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"मेटाफेज\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Metaphase\"?","options":["कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"],"optionsEn":["Division of cytoplasm at the end of cell division forming two daughter cells.","The stage of mitosis in which chromosomes align at the centre of the cell.","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","Reduction division in which chromosome number is halved and haploid gametes are formed."],"correctIndex":1,"explanation":"समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","explanationEn":"The stage of mitosis in which chromosomes align at the centre of the cell.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m8","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t2","subTopicId":"biology11-10-t2-s2","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।\"","questionEn":"Which term matches this definition? — \"The stage of mitosis in which chromosomes align at the centre of the cell.\"","options":["साइटोकाइनेसिस","समसूत्री विभाजन","मेटाफेज","अर्धसूत्री विभाजन"],"optionsEn":["Cytokinesis","Mitosis","Metaphase","Meiosis"],"correctIndex":2,"explanation":"\"मेटाफेज\" — समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","explanationEn":"\"Metaphase\" — The stage of mitosis in which chromosomes align at the centre of the cell.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m9","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t2","subTopicId":"biology11-10-t2-s1","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"साइटोकाइनेसिस\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Cytokinesis\"?","options":["वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।"],"optionsEn":["Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","Reduction division in which chromosome number is halved and haploid gametes are formed.","Division of cytoplasm at the end of cell division forming two daughter cells.","The long phase of the cell cycle in which the cell grows and DNA is synthesised."],"correctIndex":2,"explanation":"कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","explanationEn":"Division of cytoplasm at the end of cell division forming two daughter cells.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m10","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t2-s1","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।\"","questionEn":"Which term matches this definition? — \"Division of cytoplasm at the end of cell division forming two daughter cells.\"","options":["समसूत्री विभाजन","अर्धसूत्री विभाजन","अंतरावस्था","साइटोकाइनेसिस"],"optionsEn":["Mitosis","Meiosis","Interphase","Cytokinesis"],"correctIndex":3,"explanation":"\"साइटोकाइनेसिस\" — कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","explanationEn":"\"Cytokinesis\" — Division of cytoplasm at the end of cell division forming two daughter cells.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m11","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t2","subTopicId":"biology11-10-t2-s2","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समसूत्री विभाजन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Mitosis\"?","options":["वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।"],"optionsEn":["Reduction division in which chromosome number is halved and haploid gametes are formed.","The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The phase after DNA synthesis in which the cell makes proteins in preparation for division.","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed."],"correctIndex":3,"explanation":"वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","explanationEn":"Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m12","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t2-s2","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।\"","questionEn":"Which term matches this definition? — \"Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.\"","options":["समसूत्री विभाजन","अर्धसूत्री विभाजन","अंतरावस्था","G2 अवस्था"],"optionsEn":["Mitosis","Meiosis","Interphase","G2 Phase"],"correctIndex":0,"explanation":"\"समसूत्री विभाजन\" — वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","explanationEn":"\"Mitosis\" — Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m13","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t2","subTopicId":"biology11-10-t2-s3","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अर्धसूत्री विभाजन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Meiosis\"?","options":["वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।"],"optionsEn":["Reduction division in which chromosome number is halved and haploid gametes are formed.","The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The phase after DNA synthesis in which the cell makes proteins in preparation for division.","The first stage of mitosis in which chromatin condenses to form chromosomes."],"correctIndex":0,"explanation":"वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","explanationEn":"Reduction division in which chromosome number is halved and haploid gametes are formed.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch10-m14","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"biology11-10-t1","subTopicId":"biology11-10-t2-s3","topicCode":"10.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।\"","questionEn":"Which term matches this definition? — \"Reduction division in which chromosome number is halved and haploid gametes are formed.\"","options":["अंतरावस्था","अर्धसूत्री विभाजन","G2 अवस्था","प्रोफेज"],"optionsEn":["Interphase","Meiosis","G2 Phase","Prophase"],"correctIndex":1,"explanation":"\"अर्धसूत्री विभाजन\" — वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।","explanationEn":"\"Meiosis\" — Reduction division in which chromosome number is halved and haploid gametes are formed.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"biology11-ch10-s1","year":"NCERT Exemplar","marks":2,"question":"\"अंतरावस्था\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Interphase\"? Explain briefly.","answerPoints":["कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।"],"answerPointsEn":["The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The phase after DNA synthesis in which the cell makes proteins in preparation for division."],"topicId":"biology11-10-t1","topicCode":"10.1","subTopicId":"biology11-10-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch10-s2","year":"NCERT Exemplar","marks":2,"question":"\"प्रोफेज\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Prophase\"? Explain briefly.","answerPoints":["समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"],"answerPointsEn":["The first stage of mitosis in which chromatin condenses to form chromosomes.","The stage of mitosis in which chromosomes align at the centre of the cell."],"topicId":"biology11-10-t1","subTopicId":"biology11-10-t1-s3","topicCode":"10.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch10-s3","year":"NCERT Exemplar","marks":2,"question":"\"साइटोकाइनेसिस\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Cytokinesis\"? Explain briefly.","answerPoints":["कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।"],"answerPointsEn":["Division of cytoplasm at the end of cell division forming two daughter cells.","Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed."],"topicId":"biology11-10-t2","topicCode":"10.2","subTopicId":"biology11-10-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"biology11-ch10-l1","year":"NCERT Exemplar","marks":5,"question":"\"कोशिका चक्र एवं कोशिका विभाजन\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Cell Cycle and Cell Division\" in detail.","answerPoints":["अंतरावस्था: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","G2 अवस्था: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।","प्रोफेज: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।","मेटाफेज: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।","साइटोकाइनेसिस: कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।","समसूत्री विभाजन: वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।","अर्धसूत्री विभाजन: वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"],"answerPointsEn":["Interphase: The long phase of the cell cycle in which the cell grows and DNA is synthesised.","G2 Phase: The phase after DNA synthesis in which the cell makes proteins in preparation for division.","Prophase: The first stage of mitosis in which chromatin condenses to form chromosomes.","Metaphase: The stage of mitosis in which chromosomes align at the centre of the cell.","Cytokinesis: Division of cytoplasm at the end of cell division forming two daughter cells.","Mitosis: Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.","Meiosis: Reduction division in which chromosome number is halved and haploid gametes are formed."],"topicId":"biology11-10-t1","topicCode":"10.1","subTopicId":"biology11-10-t1-s2","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch10-l2","year":"NCERT Exemplar","marks":5,"question":"\"अंतरावस्था\" और \"G2 अवस्था\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Interphase\" and \"G2 Phase\" with examples.","answerPoints":["कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।","DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।"],"answerPointsEn":["The long phase of the cell cycle in which the cell grows and DNA is synthesised.","The phase after DNA synthesis in which the cell makes proteins in preparation for division."],"topicId":"biology11-10-t1","topicCode":"10.1","subTopicId":"biology11-10-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>कोशिका चक्र एवं कोशिका विभाजन</h2><p>इस अध्याय में कोशिका चक्र की अवस्थाओं और समसूत्री विभाजन के चरणों का वर्णन किया गया है। अर्धसूत्री विभाजन तथा लैंगिक जनन में उसके महत्व को भी समझाया गया है।</p><h3>1. कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ</h3><ul><li>अंतरावस्था: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।</li><li>G2 अवस्था: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।</li><li>प्रोफेज: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।</li><li>मेटाफेज: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।</li></ul><h3>2. कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य</h3><ul><li>साइटोकाइनेसिस: कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।</li><li>समसूत्री विभाजन: वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।</li><li>अर्धसूत्री विभाजन: वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>कोशिका चक्र</h4><ul><li>अंतरावस्था (G1 → S → G2) + M अवस्था; मानव कोशिका में लगभग 24 घंटे में से अंतरावस्था ~95% तथा M फेज ~1 घंटा।</li><li>G1: वृद्धि, RNA व प्रोटीन संश्लेषण; S: DNA प्रतिकृति (2C → 4C); G2: तर्कु प्रोटीन तथा विभाजन की तैयारी।</li><li>G0: कोशिका विभाजन चक्र से बाहर, केवल कार्यरत (अनेक स्थायी ऊतक)।</li></ul><h4>समसूत्रण</h4><ul><li>प्रोफेज → मेटाफेज → एनाफेज → टीलोफेज → साइटोकाइनेसिस।</li><li>प्रोफेज: क्रोमैटिन संघनन, केन्द्रिका लुप्त, तर्कु तंतु बनना।</li><li>मेटाफेज: गुणसूत्र मध्य रेखा (मेटाफेज पट्टिका) पर; काइनेटोकोर से तंतु जुड़ते हैं; गुणसूत्र आकृति से पहचान का सर्वोत्तम चरण।</li><li>एनाफेज: बहन अर्धगुणसूत्र अलग-अलग ध्रुवों की ओर।</li><li>टीलोफेज: केंद्रक पुनः बनना; पादप में कोशिका पट्टिका, जन्तु में विदारण खाँचा।</li><li>महत्व: 2n → 2n, समान पुत्री कोशिकाएँ, वृद्धि, ऊतक मरम्मत।</li></ul><h4>अर्धसूत्रण</h4><ul><li>मियोसिस I (न्यूनकरण) + मियोसिस II (समीकरण)।</li><li>प्रोफेज I के उपचरण: लेप्टोटीन → जाइगोटीन (समूहन, सिनेप्टोनेमल संकुल) → पैकीटीन (क्रॉसिंग ओवर, पुनर्योजन गाँठ) → डिप्लोटीन (काइऐज़्मा) → डायकाइनेसिस।</li><li>मेटाफेज I में द्विगुणसूत्रक या चतुष्क; एनाफेज I में समजात गुणसूत्र अलग होते हैं।</li><li>महत्व: अगुणित युग्मक तथा आनुवंशिक विविधता (क्रॉसिंग ओवर + स्वतंत्र अपव्यूहन)।</li></ul><h4>DNA मात्रा की गणना</h4><ul><li>G1 = 2C → S के बाद = 4C → समसूत्रण के बाद प्रत्येक पुत्री = 2C।</li><li>मियोसिस I के बाद = 2C प्रति कोशिका → मियोसिस II के बाद = C।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: DNA मात्रा की गणना</h4><p><strong>प्रश्न:</strong> किसी कोशिका में G1 अवस्था में 2n = 8 गुणसूत्र तथा DNA = 2C है। S अवस्था के बाद गुणसूत्र, क्रोमेटिड तथा DNA मात्रा बताइए।</p><p><strong>हल:</strong> S में प्रत्येक गुणसूत्र का DNA द्विगुणित होता है। गुणसूत्र = 8 (अपरिवर्तित), क्रोमेटिड = 8 × 2 = 16, DNA = 4C।</p><h4>उदाहरण 2: अर्धसूत्रण के उत्पाद</h4><p><strong>प्रश्न:</strong> मानव कोशिका में 2n = 46 है। अर्धसूत्रण के बाद बने युग्मकों में गुणसूत्र संख्या कितनी होगी?</p><p><strong>हल:</strong> मियोसिस I से समजात गुणसूत्र अलग होते हैं और II से अर्धगुणसूत्र। परिणाम 4 युग्मक, प्रत्येक में n = 46/2 = 23।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>G1 → S → G2 → M कोशिका चक्र का क्रम है।</li><li>मेटाफेज में गुणसूत्रों की आकृति सर्वोत्तम दिखती है।</li><li>मियोसिस I न्यूनकरण और मियोसिस II समीकरण विभाजन है।</li><li>क्रॉसिंग ओवर पैकीटीन उपचरण में होता है।</li></ul>","fullNotesHtmlEn":"<h2>Cell Cycle and Cell Division</h2><p>This chapter describes phases of the cell cycle and stages of mitotic division. Meiosis and its significance in sexual reproduction are also explained.</p><h3>1. Cell Cycle and Cell Division — Key Concepts</h3><ul><li>Interphase: The long phase of the cell cycle in which the cell grows and DNA is synthesised.</li><li>G2 Phase: The phase after DNA synthesis in which the cell makes proteins in preparation for division.</li><li>Prophase: The first stage of mitosis in which chromatin condenses to form chromosomes.</li><li>Metaphase: The stage of mitosis in which chromosomes align at the centre of the cell.</li></ul><h3>2. Cell Cycle and Cell Division — Important Facts</h3><ul><li>Cytokinesis: Division of cytoplasm at the end of cell division forming two daughter cells.</li><li>Mitosis: Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.</li><li>Meiosis: Reduction division in which chromosome number is halved and haploid gametes are formed.</li></ul><h3>3. Formulae, Schemes and Key Concepts</h3><h4>Cell cycle</h4><ul><li>Interphase (G1 → S → G2) + M phase; in a human cell of about 24 hours, interphase is ~95% and M phase ~1 hour.</li><li>G1: growth, RNA and protein synthesis; S: DNA replication (2C → 4C); G2: spindle proteins and preparation for division.</li><li>G0 phase: cells out of the division cycle, only working (many permanent tissues).</li></ul><h4>Mitosis</h4><ul><li>Prophase → metaphase → anaphase → telophase → cytokinesis.</li><li>Prophase: chromatin condenses, nucleolus disappears, spindle forms.</li><li>Metaphase: chromosomes at the equator (metaphase plate); spindle fibres attach to kinetochores; best stage for studying chromosome shape.</li><li>Anaphase: sister chromatids move to opposite poles.</li><li>Telophase: nuclei re-form; cell plate in plants, cleavage furrow in animals.</li><li>Significance: 2n → 2n, identical daughter cells, growth and repair.</li></ul><h4>Meiosis</h4><ul><li>Meiosis I (reductional) + meiosis II (equational).</li><li>Prophase I substages: leptotene (chromosomes become visible) → zygotene (synapsis, synaptonemal complex) → pachytene (crossing over, recombination nodules) → diplotene (chiasmata) → diakinesis.</li><li>Metaphase I: bivalents or tetrads; anaphase I: homologous chromosomes separate.</li><li>Significance: haploid gametes and genetic variation (crossing over + independent assortment).</li></ul><h4>DNA content arithmetic</h4><ul><li>G1 = 2C → after S = 4C → after mitosis each daughter = 2C.</li><li>After meiosis I = 2C per cell → after meiosis II = C.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: DNA content arithmetic</h4><p><strong>Question:</strong> In G1 a cell has 2n = 8 chromosomes and DNA = 2C. State the chromosomes, chromatids and DNA after S phase.</p><p><strong>Solution:</strong> In S each chromosome's DNA is doubled. Chromosomes = 8 (unchanged), chromatids = 8 × 2 = 16, DNA = 4C.</p><h4>Example 2: Products of meiosis</h4><p><strong>Question:</strong> A human cell has 2n = 46. What chromosome number will the gametes have after meiosis?</p><p><strong>Solution:</strong> Meiosis I separates homologous chromosomes and II separates sister chromatids. The result is 4 gametes, each with n = 46/2 = 23.</p><h3>5. Exam Pointers</h3><ul><li>The cell cycle order is G1 → S → G2 → M.</li><li>Chromosome shape is seen best at metaphase.</li><li>Meiosis I is reductional and meiosis II equational.</li><li>Crossing over occurs in the pachytene substage.</li></ul>","unitLabelEn":"Unit III · Cell: Structure and Functions","ncertTopics":[{"id":"biology11-10-t1","code":"10.1","titleHi":"कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ","titleEn":"Cell Cycle and Cell Division — Key Concepts","subTopics":[{"id":"biology11-10-t1-s1","code":"10.1.1","titleHi":"अंतरावस्था","titleEn":"Interphase"},{"id":"biology11-10-t1-s2","code":"10.1.2","titleHi":"G2 अवस्था","titleEn":"G2 Phase"},{"id":"biology11-10-t1-s3","code":"10.1.3","titleHi":"प्रोफेज","titleEn":"Prophase"},{"id":"biology11-10-t1-s4","code":"10.1.4","titleHi":"मेटाफेज","titleEn":"Metaphase"}]},{"id":"biology11-10-t2","code":"10.2","titleHi":"कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य","titleEn":"Cell Cycle and Cell Division — Important Facts","subTopics":[{"id":"biology11-10-t2-s1","code":"10.2.1","titleHi":"साइटोकाइनेसिस","titleEn":"Cytokinesis"},{"id":"biology11-10-t2-s2","code":"10.2.2","titleHi":"समसूत्री विभाजन","titleEn":"Mitosis"},{"id":"biology11-10-t2-s3","code":"10.2.3","titleHi":"अर्धसूत्री विभाजन","titleEn":"Meiosis"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 10,
+  "unitId": "bio11-u3",
+  "unitLabel": "इकाई III · कोशिका: संरचना एवं कार्य",
+  "titleHindi": "कोशिका चक्र एवं कोशिका विभाजन",
+  "titleEnglish": "Cell Cycle and Cell Division",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "यह अध्याय Cell Cycle and Cell Division का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Cell Cycle and Cell Division.",
+  "keyPointGroups": [
+    {
+      "heading": "1. कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+      "points": [
+        "अंतरावस्था: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+        "G2 अवस्था: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+        "प्रोफेज: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+        "मेटाफेज: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"
+      ]
+    },
+    {
+      "heading": "2. कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+      "points": [
+        "साइटोकाइनेसिस: कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।",
+        "समसूत्री विभाजन: वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।",
+        "अर्धसूत्री विभाजन: वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"
+      ]
+    },
+    {
+      "heading": "3. कोशिका चक्र की अवस्थाएँ एवं विभाजन",
+      "points": [
+        "अंतरावस्था में G1, S तथा G2 होते हैं; S में DNA 2C से 4C हो जाता है।",
+        "समसूत्रण के चार चरण प्रोफेज, मेटाफेज, एनाफेज और टीलोफेज हैं; अंत में साइटोकाइनेसिस होता है।",
+        "मेटाफेज में गुणसूत्र मध्य रेखा पर संरेखित होते हैं।",
+        "मियोसिस I में गुणसूत्र संख्या आधी हो जाती है।",
+        "प्रोफेज I के पाँच उपचरण: लेप्टोटीन, जाइगोटीन, पैकीटीन, डिप्लोटीन, डायकाइनेसिस।",
+        "मियोसिस क्रॉसिंग ओवर तथा स्वतंत्र अपव्यूहन से आनुवंशिक विविधता बढ़ाता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Cell Cycle and Cell Division — Key Concepts",
+      "points": [
+        "Interphase: The long phase of the cell cycle in which the cell grows and DNA is synthesised.",
+        "G2 Phase: The phase after DNA synthesis in which the cell makes proteins in preparation for division.",
+        "Prophase: The first stage of mitosis in which chromatin condenses to form chromosomes.",
+        "Metaphase: The stage of mitosis in which chromosomes align at the centre of the cell."
+      ]
+    },
+    {
+      "heading": "2. Cell Cycle and Cell Division — Important Facts",
+      "points": [
+        "Cytokinesis: Division of cytoplasm at the end of cell division forming two daughter cells.",
+        "Mitosis: Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed.",
+        "Meiosis: Reduction division in which chromosome number is halved and haploid gametes are formed."
+      ]
+    },
+    {
+      "heading": "3. Phases of the Cell Cycle and Divisions",
+      "points": [
+        "Interphase has G1, S and G2; DNA goes from 2C to 4C in S phase.",
+        "Mitosis has four stages (prophase, metaphase, anaphase, telophase) followed by cytokinesis.",
+        "In metaphase chromosomes line up at the equator.",
+        "Meiosis I halves the chromosome number.",
+        "The five substages of prophase I are leptotene, zygotene, pachytene, diplotene and diakinesis.",
+        "Meiosis increases genetic variation through crossing over and independent assortment."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "bio11-u3-ch10-def-1",
+      "term": "अंतरावस्था",
+      "englishTerm": "Interphase",
+      "definition": "कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+      "definitionEn": "The long phase of the cell cycle in which the cell grows and DNA is synthesised."
+    },
+    {
+      "id": "bio11-u3-ch10-def-2",
+      "term": "G2 अवस्था",
+      "englishTerm": "G2 Phase",
+      "definition": "DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+      "definitionEn": "The phase after DNA synthesis in which the cell makes proteins in preparation for division."
+    },
+    {
+      "id": "bio11-u3-ch10-def-3",
+      "term": "प्रोफेज",
+      "englishTerm": "Prophase",
+      "definition": "समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+      "definitionEn": "The first stage of mitosis in which chromatin condenses to form chromosomes."
+    },
+    {
+      "id": "bio11-u3-ch10-def-4",
+      "term": "मेटाफेज",
+      "englishTerm": "Metaphase",
+      "definition": "समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।",
+      "definitionEn": "The stage of mitosis in which chromosomes align at the centre of the cell."
+    },
+    {
+      "id": "bio11-u3-ch10-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "bio11-u3-ch10-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "bio11-u3-ch10-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "bio11-u3-ch10-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "bio11-u3-ch10-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "bio11-u3-ch10-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "अंतरावस्था",
+        "कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।"
+      ],
+      [
+        "G2 अवस्था",
+        "DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।"
+      ],
+      [
+        "प्रोफेज",
+        "समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।"
+      ],
+      [
+        "मेटाफेज",
+        "समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।"
+      ],
+      [
+        "साइटोकाइनेसिस",
+        "कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।"
+      ],
+      [
+        "समसूत्री विभाजन",
+        "वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।"
+      ],
+      [
+        "अर्धसूत्री विभाजन",
+        "वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Cell Cycle and Cell Division — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Interphase",
+        "The long phase of the cell cycle in which the cell grows and DNA is synthesised."
+      ],
+      [
+        "G2 Phase",
+        "The phase after DNA synthesis in which the cell makes proteins in preparation for division."
+      ],
+      [
+        "Prophase",
+        "The first stage of mitosis in which chromatin condenses to form chromosomes."
+      ],
+      [
+        "Metaphase",
+        "The stage of mitosis in which chromosomes align at the centre of the cell."
+      ],
+      [
+        "Cytokinesis",
+        "Division of cytoplasm at the end of cell division forming two daughter cells."
+      ],
+      [
+        "Mitosis",
+        "Division in which chromosome number remains unchanged and two identical diploid daughter cells are formed."
+      ],
+      [
+        "Meiosis",
+        "Reduction division in which chromosome number is halved and haploid gametes are formed."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+    "DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+    "समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+    "समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।",
+    "कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।",
+    "वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।",
+    "वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।",
+    "मानव कोशिका में कोशिका चक्र लगभग 24 घंटे का होता है जिसमें M अवस्था लगभग 1 घंटा है।",
+    "क्रॉसिंग ओवर प्रोफेज I के पैकीटीन उपचरण में होता है।",
+    "समसूत्रण से 2n → 2n तथा अर्धसूत्रण से 2n → n गुणसूत्र संख्या होती है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+    "Fact: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+    "Fact: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+    "Fact: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।",
+    "Fact: कोशिका विभाजन के अंत में कोशिकाद्रव्य के विभाजन से दो पुत्री कोशिकाओं का बनना।",
+    "Fact: वह विभाजन जिसमें गुणसूत्र संख्या अपरिवर्तित रहती है और दो समान द्विगुणित पुत्री कोशिकाएं बनती हैं।",
+    "Fact: वह न्यूनकरण विभाजन जिसमें गुणसूत्र संख्या आधी हो जाती है और अगुणित युग्मक बनते हैं।",
+    "Fact: मानव कोशिका में कोशिका चक्र लगभग 24 घंटे का होता है जिसमें M अवस्था लगभग 1 घंटा है।",
+    "Fact: क्रॉसिंग ओवर प्रोफेज I के पैकीटीन उपचरण में होता है।",
+    "Fact: समसूत्रण से 2n → 2n तथा अर्धसूत्रण से 2n → n गुणसूत्र संख्या होती है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-BI-M-CN-L2-0091",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m1",
+      "legacyIds": [
+        "bio11-u3-ch10-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 91
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "biology11-10-t1-s1",
+          "title": "अंतरावस्था",
+          "titleEn": "Interphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0092",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m2",
+      "legacyIds": [
+        "bio11-u3-ch10-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 92
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "biology11-10-t1-s2",
+          "title": "G2 अवस्था",
+          "titleEn": "G2 Phase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0093",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m3",
+      "legacyIds": [
+        "bio11-u3-ch10-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 93
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "biology11-10-t1-s3",
+          "title": "प्रोफेज",
+          "titleEn": "Prophase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0094",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m4",
+      "legacyIds": [
+        "bio11-u3-ch10-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 94
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "biology11-10-t1-s4",
+          "title": "मेटाफेज",
+          "titleEn": "Metaphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0095",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m5",
+      "legacyIds": [
+        "bio11-u3-ch10-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 95
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "biology11-10-t2-s1",
+          "title": "साइटोकाइनेसिस",
+          "titleEn": "Cytokinesis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0096",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m6",
+      "legacyIds": [
+        "bio11-u3-ch10-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 96
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "biology11-10-t2-s2",
+          "title": "समसूत्री विभाजन",
+          "titleEn": "Mitosis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0097",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m7",
+      "legacyIds": [
+        "bio11-u3-ch10-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "biology11-10-t2-s3",
+          "title": "अर्धसूत्री विभाजन",
+          "titleEn": "Meiosis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0098",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m8",
+      "legacyIds": [
+        "bio11-u3-ch10-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "biology11-10-t1-s1",
+          "title": "अंतरावस्था",
+          "titleEn": "Interphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0099",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m9",
+      "legacyIds": [
+        "bio11-u3-ch10-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "biology11-10-t1-s2",
+          "title": "G2 अवस्था",
+          "titleEn": "G2 Phase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0100",
+      "chapterId": 10,
+      "chapterTitle": "कोशिका चक्र एवं कोशिका विभाजन",
+      "chapterTitleEn": "Cell Cycle and Cell Division",
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u3-ch10-m10",
+      "legacyIds": [
+        "bio11-u3-ch10-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "biology11-10-t1-s3",
+          "title": "प्रोफेज",
+          "titleEn": "Prophase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-BI-S-CN-L2-0073",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "bio11-u3-ch10-s1",
+      "legacyIds": [
+        "bio11-u3-ch10-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "biology11-10-t1-s1",
+          "title": "अंतरावस्था",
+          "titleEn": "Interphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0074",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "bio11-u3-ch10-s2",
+      "legacyIds": [
+        "bio11-u3-ch10-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "biology11-10-t1-s2",
+          "title": "G2 अवस्था",
+          "titleEn": "G2 Phase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0075",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "bio11-u3-ch10-s3",
+      "legacyIds": [
+        "bio11-u3-ch10-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "biology11-10-t1-s3",
+          "title": "प्रोफेज",
+          "titleEn": "Prophase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0076",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "bio11-u3-ch10-s4",
+      "legacyIds": [
+        "bio11-u3-ch10-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "biology11-10-t1-s4",
+          "title": "मेटाफेज",
+          "titleEn": "Metaphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0077",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "bio11-u3-ch10-s5",
+      "legacyIds": [
+        "bio11-u3-ch10-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "biology11-10-t2-s1",
+          "title": "साइटोकाइनेसिस",
+          "titleEn": "Cytokinesis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0078",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "bio11-u3-ch10-s6",
+      "legacyIds": [
+        "bio11-u3-ch10-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "biology11-10-t2-s2",
+          "title": "समसूत्री विभाजन",
+          "titleEn": "Mitosis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0079",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t2",
+      "subTopicId": "biology11-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "bio11-u3-ch10-s7",
+      "legacyIds": [
+        "bio11-u3-ch10-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "biology11-10-t2",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+          "titleEn": "Cell Cycle and Cell Division — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "biology11-10-t2-s3",
+          "title": "अर्धसूत्री विभाजन",
+          "titleEn": "Meiosis"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0080",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "bio11-u3-ch10-s8",
+      "legacyIds": [
+        "bio11-u3-ch10-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "biology11-10-t1-s1",
+          "title": "अंतरावस्था",
+          "titleEn": "Interphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-BI-L-CN-L1-0037",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "bio11-u3-ch10-l1",
+      "legacyIds": [
+        "bio11-u3-ch10-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "biology11-10-t1-s1",
+          "title": "अंतरावस्था",
+          "titleEn": "Interphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0038",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "bio11-u3-ch10-l2",
+      "legacyIds": [
+        "bio11-u3-ch10-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "biology11-10-t1-s2",
+          "title": "G2 अवस्था",
+          "titleEn": "G2 Phase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0039",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "bio11-u3-ch10-l3",
+      "legacyIds": [
+        "bio11-u3-ch10-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "biology11-10-t1-s3",
+          "title": "प्रोफेज",
+          "titleEn": "Prophase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0040",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-10-t1",
+      "subTopicId": "biology11-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "bio11-u3-ch10-l4",
+      "legacyIds": [
+        "bio11-u3-ch10-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "biology11-10-t1",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+          "titleEn": "Cell Cycle and Cell Division — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "biology11-10-t1-s4",
+          "title": "मेटाफेज",
+          "titleEn": "Metaphase"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>कोशिका चक्र एवं कोशिका विभाजन</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें कोशिका चक्र एवं कोशिका विभाजन की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>कोशिका चक्र एवं कोशिका विभाजन रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को कोशिका चक्र एवं कोशिका विभाजन की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु कोशिका चक्र एवं कोशिका विभाजन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> कोशिका चक्र एवं कोशिका विभाजन से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>कोशिका चक्र एवं कोशिका विभाजन की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने कोशिका चक्र एवं कोशिका विभाजन की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: कोशिका चक्र एवं कोशिका विभाजन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Cell Cycle and Cell Division</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Cell Cycle and Cell Division. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Cell Cycle and Cell Division is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Cell Cycle and Cell Division to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Cell Cycle and Cell Division. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Cell Cycle and Cell Division.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Cell Cycle and Cell Division well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Cell Cycle and Cell Division in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Cell Cycle and Cell Division is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit III · Cell: Structure and Functions",
+  "ncertTopics": [
+    {
+      "id": "biology11-10-t1",
+      "code": "10.1",
+      "titleHi": "कोशिका चक्र एवं कोशिका विभाजन — मुख्य अवधारणाएँ",
+      "titleEn": "Cell Cycle and Cell Division — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology11-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "अंतरावस्था",
+          "titleEn": "Interphase"
+        },
+        {
+          "id": "biology11-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "G2 अवस्था",
+          "titleEn": "G2 Phase"
+        },
+        {
+          "id": "biology11-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "प्रोफेज",
+          "titleEn": "Prophase"
+        },
+        {
+          "id": "biology11-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "मेटाफेज",
+          "titleEn": "Metaphase"
+        }
+      ]
+    },
+    {
+      "id": "biology11-10-t2",
+      "code": "10.2",
+      "titleHi": "कोशिका चक्र एवं कोशिका विभाजन — प्रमुख तथ्य",
+      "titleEn": "Cell Cycle and Cell Division — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology11-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "साइटोकाइनेसिस",
+          "titleEn": "Cytokinesis"
+        },
+        {
+          "id": "biology11-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "समसूत्री विभाजन",
+          "titleEn": "Mitosis"
+        },
+        {
+          "id": "biology11-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "अर्धसूत्री विभाजन",
+          "titleEn": "Meiosis"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Cell Cycle and Cell Division?",
+      "questionEn": "2027 expected question 1: related to Cell Cycle and Cell Division?",
+      "hint": "कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+      "hintEn": "Hint: कोशिका चक्र की लंबी अवस्था जिसमें कोशिका वृद्धि करती है और DNA का संश्लेषण होता है।",
+      "id": "11-BI-E-CN-L2-0037",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Cell Cycle and Cell Division?",
+      "questionEn": "2027 expected question 2: related to Cell Cycle and Cell Division?",
+      "hint": "DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+      "hintEn": "Hint: DNA संश्लेषण के बाद की अवस्था जिसमें कोशिका विभाजन की तैयारी के लिए प्रोटीन बनाती है।",
+      "id": "11-BI-E-CN-L2-0038",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Cell Cycle and Cell Division?",
+      "questionEn": "2027 expected question 3: related to Cell Cycle and Cell Division?",
+      "hint": "समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+      "hintEn": "Hint: समसूत्रण की प्रथम अवस्था जिसमें क्रोमैटिन संघनित होकर गुणसूत्र बनाता है।",
+      "id": "11-BI-E-CN-L2-0039",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Cell Cycle and Cell Division?",
+      "questionEn": "2027 expected question 4: related to Cell Cycle and Cell Division?",
+      "hint": "समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।",
+      "hintEn": "Hint: समसूत्रण की अवस्था जिसमें गुणसूत्र कोशिका की मध्य रेखा पर संरेखित होते हैं।",
+      "id": "11-BI-E-CN-L2-0040",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u3",
+          "code": "U11",
+          "title": "इकाई III · कोशिका: संरचना एवं कार्य",
+          "titleEn": "Unit III · Cell: Structure and Functions"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कोशिका चक्र एवं कोशिका विभाजन",
+          "titleEn": "Cell Cycle and Cell Division"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

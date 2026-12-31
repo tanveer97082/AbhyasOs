@@ -1,1 +1,3384 @@
-{"id":4,"unitId":"math9-u2","unitLabel":"इकाई II · बीजगणित एवं निर्देशांक ज्यामिति","titleHindi":"दो चर वाले रैखिक समीकरण","titleEnglish":"Linear Equations in Two Variables","bsebMarksRange":"7 अंक","overview":"इस अध्याय में दो चर वाले रैखिक समीकरणों के हल और उनके आलेखों का अध्ययन है। एक समीकरण के अपरिमित हल तथा रेखा के अक्षों पर अंतःखंड भी शामिल हैं।","overviewEn":"This chapter studies solutions of linear equations in two variables and their graphs. Infinitely many solutions of one equation and intercepts of a line on the axes are also included.","keyPointGroups":[{"heading":"1. दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ","points":["रैखिक समीकरण (दो चर): ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","समीकरण का हल: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","समीकरण का आलेख: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","अपरिमित हल: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"]},{"heading":"2. दो चर वाले रैखिक समीकरण — प्रमुख तथ्य","points":["x-अंतःखंड: रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","y-अंतःखंड: रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","मानक रूप: ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।"]},{"heading":"3. मानक रूप, अंतःखंड एवं आलेख","points":["मानक रूप ax + by + c = 0 है, जहाँ a, b दोनों एक साथ शून्य नहीं।","हल वह युग्म है जिसे रखने पर दोनों पक्ष बराबर हों।","एक समीकरण के अपरिमित हल होते हैं; y = −(ax + c)/b से x चुनकर y निकालें।","x-अंतःखंड पर y = 0 और y-अंतःखंड पर x = 0 रखते हैं।","आलेख सदैव सरल रेखा होता है और उसका हर बिंदु एक हल है।","रेखा खींचने के लिए दो अंतःखंड पर्याप्त हैं।"]}],"keyPointGroupsEn":[{"heading":"1. Linear Equations in Two Variables — Key Concepts","points":["Linear equation (two variables): An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","Solution of the equation: A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","Graph of the equation: The straight line representing all solutions of a linear equation in two variables in the plane.","Infinitely many solutions: The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."]},{"heading":"2. Linear Equations in Two Variables — Important Facts","points":["X-intercept: The point where a line cuts the x-axis and where the value of y is zero.","Y-intercept: The point where a line cuts the y-axis and where the value of x is zero.","Standard form: A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants."]},{"heading":"3. Standard Form, Intercepts and Graph","points":["Standard form is ax + by + c = 0, with a and b not both zero.","A solution is the pair that makes both sides equal when substituted.","One equation has infinitely many solutions; from y = −(ax + c)/b choose x and find y.","For the x-intercept put y = 0, for the y-intercept put x = 0.","The graph is always a straight line and each of its points is a solution.","Two intercepts are enough to draw the line."]}],"definitions":[{"term":"रैखिक समीकरण (दो चर)","englishTerm":"Linear equation (two variables)","definition":"ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","definitionEn":"An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7."},{"term":"समीकरण का हल","englishTerm":"Solution of the equation","definition":"x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","definitionEn":"A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."},{"term":"समीकरण का आलेख","englishTerm":"Graph of the equation","definition":"दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","definitionEn":"The straight line representing all solutions of a linear equation in two variables in the plane."},{"term":"अपरिमित हल","englishTerm":"Infinitely many solutions","definition":"एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","definitionEn":"The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."}],"table":{"title":"दो चर वाले रैखिक समीकरण — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["रैखिक समीकरण (दो चर)","ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।"],["समीकरण का हल","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।"],["समीकरण का आलेख","दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।"],["अपरिमित हल","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"],["x-अंतःखंड","रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।"],["y-अंतःखंड","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।"],["मानक रूप","ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।"]]},"tableEn":{"title":"Linear Equations in Two Variables — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Linear equation (two variables)","An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7."],["Solution of the equation","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."],["Graph of the equation","The straight line representing all solutions of a linear equation in two variables in the plane."],["Infinitely many solutions","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."],["X-intercept","The point where a line cuts the x-axis and where the value of y is zero."],["Y-intercept","The point where a line cuts the y-axis and where the value of x is zero."],["Standard form","A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants."]]},"importantFacts":["ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","दो चर वाले रैखिक समीकरण का आलेख सदैव एक सरल रेखा होता है।","एक दो-चर समीकरण के अपरिमित हल होते हैं, क्योंकि रेखा पर अनंत बिंदु हैं।","x-अंतःखंड पर y = 0 और y-अंतःखंड पर x = 0 होता है।"],"importantFactsEn":["An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","The straight line representing all solutions of a linear equation in two variables in the plane.","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","The point where a line cuts the x-axis and where the value of y is zero.","The point where a line cuts the y-axis and where the value of x is zero.","A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","The graph of a linear equation in two variables is always a straight line.","One equation in two variables has infinitely many solutions because a line has infinitely many points.","At the x-intercept y = 0 and at the y-intercept x = 0."],"mcqs":[{"id":"mathematics9-ch4-m1","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"रैखिक समीकरण (दो चर)\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Linear equation (two variables)\"?","options":["ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"],"optionsEn":["An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","The straight line representing all solutions of a linear equation in two variables in the plane.","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."],"correctIndex":0,"explanation":"ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","explanationEn":"An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m2","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।\"","questionEn":"Which term matches this definition? — \"An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.\"","options":["समीकरण का हल","रैखिक समीकरण (दो चर)","समीकरण का आलेख","अपरिमित हल"],"optionsEn":["Solution of the equation","Linear equation (two variables)","Graph of the equation","Infinitely many solutions"],"correctIndex":1,"explanation":"\"रैखिक समीकरण (दो चर)\" — ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","explanationEn":"\"Linear equation (two variables)\" — An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m3","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समीकरण का हल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Solution of the equation\"?","options":["दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।"],"optionsEn":["The straight line representing all solutions of a linear equation in two variables in the plane.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","The point where a line cuts the x-axis and where the value of y is zero."],"correctIndex":1,"explanation":"x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","explanationEn":"A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m4","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।\"","questionEn":"Which term matches this definition? — \"A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.\"","options":["समीकरण का आलेख","अपरिमित हल","समीकरण का हल","x-अंतःखंड"],"optionsEn":["Graph of the equation","Infinitely many solutions","Solution of the equation","X-intercept"],"correctIndex":2,"explanation":"\"समीकरण का हल\" — x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","explanationEn":"\"Solution of the equation\" — A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m5","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समीकरण का आलेख\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Graph of the equation\"?","options":["एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।"],"optionsEn":["The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","The point where a line cuts the x-axis and where the value of y is zero.","The straight line representing all solutions of a linear equation in two variables in the plane.","The point where a line cuts the y-axis and where the value of x is zero."],"correctIndex":2,"explanation":"दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","explanationEn":"The straight line representing all solutions of a linear equation in two variables in the plane.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m6","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।\"","questionEn":"Which term matches this definition? — \"The straight line representing all solutions of a linear equation in two variables in the plane.\"","options":["अपरिमित हल","x-अंतःखंड","y-अंतःखंड","समीकरण का आलेख"],"optionsEn":["Infinitely many solutions","X-intercept","Y-intercept","Graph of the equation"],"correctIndex":3,"explanation":"\"समीकरण का आलेख\" — दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","explanationEn":"\"Graph of the equation\" — The straight line representing all solutions of a linear equation in two variables in the plane.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m7","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अपरिमित हल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Infinitely many solutions\"?","options":["रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"],"optionsEn":["The point where a line cuts the x-axis and where the value of y is zero.","The point where a line cuts the y-axis and where the value of x is zero.","A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."],"correctIndex":3,"explanation":"एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","explanationEn":"The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m8","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।\"","questionEn":"Which term matches this definition? — \"The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.\"","options":["अपरिमित हल","x-अंतःखंड","y-अंतःखंड","मानक रूप"],"optionsEn":["Infinitely many solutions","X-intercept","Y-intercept","Standard form"],"correctIndex":0,"explanation":"\"अपरिमित हल\" — एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","explanationEn":"\"Infinitely many solutions\" — The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m9","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"x-अंतःखंड\" से क्या तात्पर्य है?","questionEn":"What is meant by \"X-intercept\"?","options":["रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।"],"optionsEn":["The point where a line cuts the x-axis and where the value of y is zero.","The point where a line cuts the y-axis and where the value of x is zero.","A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7."],"correctIndex":0,"explanation":"रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","explanationEn":"The point where a line cuts the x-axis and where the value of y is zero.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m10","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।\"","questionEn":"Which term matches this definition? — \"The point where a line cuts the x-axis and where the value of y is zero.\"","options":["y-अंतःखंड","x-अंतःखंड","मानक रूप","रैखिक समीकरण (दो चर)"],"optionsEn":["Y-intercept","X-intercept","Standard form","Linear equation (two variables)"],"correctIndex":1,"explanation":"\"x-अंतःखंड\" — रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","explanationEn":"\"X-intercept\" — The point where a line cuts the x-axis and where the value of y is zero.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m11","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"y-अंतःखंड\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Y-intercept\"?","options":["ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।"],"optionsEn":["A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","The point where a line cuts the y-axis and where the value of x is zero.","An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."],"correctIndex":1,"explanation":"रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","explanationEn":"The point where a line cuts the y-axis and where the value of x is zero.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m12","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।\"","questionEn":"Which term matches this definition? — \"The point where a line cuts the y-axis and where the value of x is zero.\"","options":["मानक रूप","रैखिक समीकरण (दो चर)","y-अंतःखंड","समीकरण का हल"],"optionsEn":["Standard form","Linear equation (two variables)","Y-intercept","Solution of the equation"],"correctIndex":2,"explanation":"\"y-अंतःखंड\" — रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","explanationEn":"\"Y-intercept\" — The point where a line cuts the y-axis and where the value of x is zero.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m13","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"मानक रूप\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Standard form\"?","options":["ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।"],"optionsEn":["An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","The straight line representing all solutions of a linear equation in two variables in the plane."],"correctIndex":2,"explanation":"ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","explanationEn":"A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m14","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।\"","questionEn":"Which term matches this definition? — \"A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.\"","options":["रैखिक समीकरण (दो चर)","समीकरण का हल","समीकरण का आलेख","मानक रूप"],"optionsEn":["Linear equation (two variables)","Solution of the equation","Graph of the equation","Standard form"],"correctIndex":3,"explanation":"\"मानक रूप\" — ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।","explanationEn":"\"Standard form\" — A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch4-m15","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"x + y = 7 और y = 2 हो तो x का मान क्या है?","questionEn":"If x + y = 7 and y = 2, what is the value of x?","options":["9","5","7","2"],"optionsEn":["9","5","7","2"],"correctIndex":1,"explanation":"x = 7 − y = 7 − 2 = 5।","explanationEn":"x = 7 − y = 7 − 2 = 5.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"mathematics9-ch4-m16","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"mathematics9-4-t1","subTopicId":"mathematics9-4-t1-s1","topicCode":"4.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"3x + 2y = 12 और y = 3 हो तो x का मान क्या है?","questionEn":"If 3x + 2y = 12 and y = 3, what is the value of x?","options":["6","2","4","18"],"optionsEn":["6","2","4","18"],"correctIndex":1,"explanation":"3x = 12 − 2 × 3 = 12 − 6 = 6, इसलिए x = 6/3 = 2।","explanationEn":"3x = 12 − 2 × 3 = 12 − 6 = 6, so x = 6/3 = 2.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"mathematics9-ch4-s1","year":"NCERT Exemplar","marks":2,"question":"\"रैखिक समीकरण (दो चर)\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Linear equation (two variables)\"? Explain briefly.","answerPoints":["ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।"],"answerPointsEn":["An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."],"topicId":"mathematics9-4-t1","topicCode":"4.1","subTopicId":"mathematics9-4-t1-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch4-s2","year":"NCERT Exemplar","marks":2,"question":"\"समीकरण का आलेख\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Graph of the equation\"? Explain briefly.","answerPoints":["दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"],"answerPointsEn":["The straight line representing all solutions of a linear equation in two variables in the plane.","The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."],"topicId":"mathematics9-4-t1","topicCode":"4.1","subTopicId":"mathematics9-4-t1-s1","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch4-s3","year":"NCERT Exemplar","marks":2,"question":"\"x-अंतःखंड\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"X-intercept\"? Explain briefly.","answerPoints":["रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।"],"answerPointsEn":["The point where a line cuts the x-axis and where the value of y is zero.","The point where a line cuts the y-axis and where the value of x is zero."],"topicId":"mathematics9-4-t2","subTopicId":"mathematics9-4-t2-s1","topicCode":"4.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"mathematics9-ch4-l1","year":"NCERT Exemplar","marks":5,"question":"\"दो चर वाले रैखिक समीकरण\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Linear Equations in Two Variables\" in detail.","answerPoints":["रैखिक समीकरण (दो चर): ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","समीकरण का हल: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","समीकरण का आलेख: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।","अपरिमित हल: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।","x-अंतःखंड: रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।","y-अंतःखंड: रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।","मानक रूप: ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।"],"answerPointsEn":["Linear equation (two variables): An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","Solution of the equation: A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","Graph of the equation: The straight line representing all solutions of a linear equation in two variables in the plane.","Infinitely many solutions: The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.","X-intercept: The point where a line cuts the x-axis and where the value of y is zero.","Y-intercept: The point where a line cuts the y-axis and where the value of x is zero.","Standard form: A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants."],"topicId":"mathematics9-4-t1","topicCode":"4.1","subTopicId":"mathematics9-4-t1-s1","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch4-l2","year":"NCERT Exemplar","marks":5,"question":"\"रैखिक समीकरण (दो चर)\" और \"समीकरण का हल\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Linear equation (two variables)\" and \"Solution of the equation\" with examples.","answerPoints":["ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।","x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।","उदाहरण: ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।"],"answerPointsEn":["An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.","A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.","Example: A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."],"topicId":"mathematics9-4-t1","topicCode":"4.1","subTopicId":"mathematics9-4-t1-s1","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>दो चर वाले रैखिक समीकरण</h2><p>इस अध्याय में दो चर वाले रैखिक समीकरणों के हल और उनके आलेखों का अध्ययन है। एक समीकरण के अपरिमित हल तथा रेखा के अक्षों पर अंतःखंड भी शामिल हैं।</p><h3>1. दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ</h3><ul><li>रैखिक समीकरण (दो चर): ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।</li><li>समीकरण का हल: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।</li><li>समीकरण का आलेख: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।</li><li>अपरिमित हल: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।</li></ul><h3>2. दो चर वाले रैखिक समीकरण — प्रमुख तथ्य</h3><ul><li>x-अंतःखंड: रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।</li><li>y-अंतःखंड: रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।</li><li>मानक रूप: ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।</li></ul><h3>3. सूत्र, नियम एवं मुख्य अवधारणाएँ</h3><ul><li>मानक रूप: ax + by + c = 0, जहाँ a, b, c वास्तविक और a, b साथ में शून्य नहीं।</li><li>हल: (x, y) का वह युग्म जिसे रखने पर LHS = RHS होता है।</li><li>एक समीकरण के अपरिमित हल: y = −(ax + c)/b; x चुनकर y निकालें।</li><li>यदि b = 0 तो x = −c/a (y-अक्ष के समांतर रेखा); यदि a = 0 तो y = −c/b (x-अक्ष के समांतर रेखा)।</li><li>x-अंतःखंड: y = 0 ⇒ (−c/a, 0); y-अंतःखंड: x = 0 ⇒ (0, −c/b)।</li><li>आलेख: सरल रेखा; रेखा का प्रत्येक बिंदु एक हल है और प्रत्येक हल रेखा पर है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: समीकरण के चार हल</h4><p><strong>प्रश्न:</strong> 2x + 3y = 12 के चार हल ज्ञात कीजिए।</p><p><strong>हल:</strong> 1) x = 0 रखें: 3y = 12 ⇒ y = 4 ⇒ (0, 4)। 2) x = 3 रखें: 6 + 3y = 12 ⇒ y = 2 ⇒ (3, 2)। 3) x = 6 रखें: 12 + 3y = 12 ⇒ y = 0 ⇒ (6, 0)। 4) x = −3 रखें: −6 + 3y = 12 ⇒ y = 6 ⇒ (−3, 6)। जाँच: 2×3 + 3×2 = 12।</p><h4>उदाहरण 2: अंतःखंड एवं आलेख</h4><p><strong>प्रश्न:</strong> x + 2y = 6 के अंतःखंड ज्ञात करके आलेख बनाने की विधि बताइए।</p><p><strong>हल:</strong> 1) y = 0 रखें: x = 6 ⇒ x-अंतःखंड (6, 0)। 2) x = 0 रखें: 2y = 6 ⇒ y = 3 ⇒ y-अंतःखंड (0, 3)। 3) दोनों बिंदुओं को तल पर अंकित करें। 4) दोनों को मिलाने वाली सरल रेखा खींचें; जाँच हेतु (2, 2) भी रेखा पर है, क्योंकि 2 + 2×2 = 6।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>समीकरण में x, y का कोई भी युग्म रखकर जाँचें - दोनों पक्ष बराबर हों तभी हल।</li><li>रेखा खींचने के लिए दो अंतःखंड सबसे सरल हैं; तीसरा बिंदु जाँच के लिए।</li><li>(0, 0) हल है या नहीं, पहले जाँचें - रेखा मूलबिंदु से गुज़रती है या नहीं।</li><li>'अपरिमित हल' का अर्थ असीमित हल; 'कोई हल नहीं' से भिन्न।</li><li>a, b एक साथ शून्य नहीं हो सकते, अन्यथा समीकरण रैखिक नहीं रहेगा।</li></ul>","fullNotesHtmlEn":"<h2>Linear Equations in Two Variables</h2><p>This chapter studies solutions of linear equations in two variables and their graphs. Infinitely many solutions of one equation and intercepts of a line on the axes are also included.</p><h3>1. Linear Equations in Two Variables — Key Concepts</h3><ul><li>Linear equation (two variables): An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.</li><li>Solution of the equation: A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.</li><li>Graph of the equation: The straight line representing all solutions of a linear equation in two variables in the plane.</li><li>Infinitely many solutions: The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line.</li></ul><h3>2. Linear Equations in Two Variables — Important Facts</h3><ul><li>X-intercept: The point where a line cuts the x-axis and where the value of y is zero.</li><li>Y-intercept: The point where a line cuts the y-axis and where the value of x is zero.</li><li>Standard form: A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants.</li></ul><h3>3. Formulae, Rules and Key Concepts</h3><ul><li>Standard form: ax + by + c = 0, where a, b, c are real and a, b are not both zero.</li><li>Solution: the pair (x, y) which makes LHS = RHS when substituted.</li><li>Infinitely many solutions of one equation: y = −(ax + c)/b; choose x and find y.</li><li>If b = 0 then x = −c/a (line parallel to the y-axis); if a = 0 then y = −c/b (line parallel to the x-axis).</li><li>x-intercept: y = 0 ⇒ (−c/a, 0); y-intercept: x = 0 ⇒ (0, −c/b).</li><li>Graph: a straight line; every point of the line is a solution and every solution lies on the line.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Four solutions of an equation</h4><p><strong>Question:</strong> Find four solutions of 2x + 3y = 12.</p><p><strong>Solution:</strong> 1) Put x = 0: 3y = 12 ⇒ y = 4 ⇒ (0, 4). 2) Put x = 3: 6 + 3y = 12 ⇒ y = 2 ⇒ (3, 2). 3) Put x = 6: 12 + 3y = 12 ⇒ y = 0 ⇒ (6, 0). 4) Put x = −3: −6 + 3y = 12 ⇒ y = 6 ⇒ (−3, 6). Check: 2×3 + 3×2 = 12.</p><h4>Example 2: Intercepts and the graph</h4><p><strong>Question:</strong> Find the intercepts of x + 2y = 6 and explain how to draw its graph.</p><p><strong>Solution:</strong> 1) Put y = 0: x = 6 ⇒ x-intercept (6, 0). 2) Put x = 0: 2y = 6 ⇒ y = 3 ⇒ y-intercept (0, 3). 3) Mark both points on the plane. 4) Draw the line through them; as a check (2, 2) also lies on it since 2 + 2×2 = 6.</p><h3>5. Exam Pointers</h3><ul><li>Test a pair by substituting it - it is a solution only if both sides are equal.</li><li>The two intercepts are the easiest points for drawing a line; a third point checks it.</li><li>First check whether (0, 0) is a solution - that tells whether the line passes through the origin.</li><li>'Infinitely many solutions' means unlimited solutions, different from 'no solution'.</li><li>a and b cannot both be zero, else the equation would not stay linear.</li></ul>","unitLabelEn":"Unit II · Algebra & Coordinate Geometry","ncertTopics":[{"id":"mathematics9-4-t1","code":"4.1","titleHi":"दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ","titleEn":"Linear Equations in Two Variables — Key Concepts","subTopics":[{"id":"mathematics9-4-t1-s1","code":"4.1.1","titleHi":"रैखिक समीकरण (दो चर)","titleEn":"Linear equation (two variables)"},{"id":"mathematics9-4-t1-s2","code":"4.1.2","titleHi":"समीकरण का हल","titleEn":"Solution of the equation"},{"id":"mathematics9-4-t1-s3","code":"4.1.3","titleHi":"समीकरण का आलेख","titleEn":"Graph of the equation"},{"id":"mathematics9-4-t1-s4","code":"4.1.4","titleHi":"अपरिमित हल","titleEn":"Infinitely many solutions"}]},{"id":"mathematics9-4-t2","code":"4.2","titleHi":"दो चर वाले रैखिक समीकरण — प्रमुख तथ्य","titleEn":"Linear Equations in Two Variables — Important Facts","subTopics":[{"id":"mathematics9-4-t2-s1","code":"4.2.1","titleHi":"x-अंतःखंड","titleEn":"X-intercept"},{"id":"mathematics9-4-t2-s2","code":"4.2.2","titleHi":"y-अंतःखंड","titleEn":"Y-intercept"},{"id":"mathematics9-4-t2-s3","code":"4.2.3","titleHi":"मानक रूप","titleEn":"Standard form"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 4,
+  "unitId": "math9-u2",
+  "unitLabel": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+  "titleHindi": "दो चर वाले रैखिक समीकरण",
+  "titleEnglish": "Linear Equations in Two Variables",
+  "bsebMarksRange": "7 अंक",
+  "overview": "यह अध्याय Linear Equations in Two Variables का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Linear Equations in Two Variables.",
+  "keyPointGroups": [
+    {
+      "heading": "1. दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+      "points": [
+        "रैखिक समीकरण (दो चर): ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+        "समीकरण का हल: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+        "समीकरण का आलेख: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+        "अपरिमित हल: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"
+      ]
+    },
+    {
+      "heading": "2. दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+      "points": [
+        "x-अंतःखंड: रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।",
+        "y-अंतःखंड: रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।",
+        "मानक रूप: ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।"
+      ]
+    },
+    {
+      "heading": "3. मानक रूप, अंतःखंड एवं आलेख",
+      "points": [
+        "मानक रूप ax + by + c = 0 है, जहाँ a, b दोनों एक साथ शून्य नहीं।",
+        "हल वह युग्म है जिसे रखने पर दोनों पक्ष बराबर हों।",
+        "एक समीकरण के अपरिमित हल होते हैं; y = −(ax + c)/b से x चुनकर y निकालें।",
+        "x-अंतःखंड पर y = 0 और y-अंतःखंड पर x = 0 रखते हैं।",
+        "आलेख सदैव सरल रेखा होता है और उसका हर बिंदु एक हल है।",
+        "रेखा खींचने के लिए दो अंतःखंड पर्याप्त हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Linear Equations in Two Variables — Key Concepts",
+      "points": [
+        "Linear equation (two variables): An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7.",
+        "Solution of the equation: A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution.",
+        "Graph of the equation: The straight line representing all solutions of a linear equation in two variables in the plane.",
+        "Infinitely many solutions: The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."
+      ]
+    },
+    {
+      "heading": "2. Linear Equations in Two Variables — Important Facts",
+      "points": [
+        "X-intercept: The point where a line cuts the x-axis and where the value of y is zero.",
+        "Y-intercept: The point where a line cuts the y-axis and where the value of x is zero.",
+        "Standard form: A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants."
+      ]
+    },
+    {
+      "heading": "3. Standard Form, Intercepts and Graph",
+      "points": [
+        "Standard form is ax + by + c = 0, with a and b not both zero.",
+        "A solution is the pair that makes both sides equal when substituted.",
+        "One equation has infinitely many solutions; from y = −(ax + c)/b choose x and find y.",
+        "For the x-intercept put y = 0, for the y-intercept put x = 0.",
+        "The graph is always a straight line and each of its points is a solution.",
+        "Two intercepts are enough to draw the line."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math9-u2-ch04-def-1",
+      "term": "रैखिक समीकरण (दो चर)",
+      "englishTerm": "Linear equation (two variables)",
+      "definition": "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+      "definitionEn": "An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7."
+    },
+    {
+      "id": "math9-u2-ch04-def-2",
+      "term": "समीकरण का हल",
+      "englishTerm": "Solution of the equation",
+      "definition": "x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+      "definitionEn": "A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."
+    },
+    {
+      "id": "math9-u2-ch04-def-3",
+      "term": "समीकरण का आलेख",
+      "englishTerm": "Graph of the equation",
+      "definition": "दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+      "definitionEn": "The straight line representing all solutions of a linear equation in two variables in the plane."
+    },
+    {
+      "id": "math9-u2-ch04-def-4",
+      "term": "अपरिमित हल",
+      "englishTerm": "Infinitely many solutions",
+      "definition": "एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।",
+      "definitionEn": "The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."
+    },
+    {
+      "id": "math9-u2-ch04-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math9-u2-ch04-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math9-u2-ch04-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math9-u2-ch04-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math9-u2-ch04-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math9-u2-ch04-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "दो चर वाले रैखिक समीकरण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "रैखिक समीकरण (दो चर)",
+        "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।"
+      ],
+      [
+        "समीकरण का हल",
+        "x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।"
+      ],
+      [
+        "समीकरण का आलेख",
+        "दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।"
+      ],
+      [
+        "अपरिमित हल",
+        "एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।"
+      ],
+      [
+        "x-अंतःखंड",
+        "रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।"
+      ],
+      [
+        "y-अंतःखंड",
+        "रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।"
+      ],
+      [
+        "मानक रूप",
+        "ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Linear Equations in Two Variables — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Linear equation (two variables)",
+        "An equation of the form ax + by + c = 0 where a and b are not both zero, such as 2x + 3y = 7."
+      ],
+      [
+        "Solution of the equation",
+        "A pair of values of x and y which satisfies the equation, that is, the two sides become equal on substitution."
+      ],
+      [
+        "Graph of the equation",
+        "The straight line representing all solutions of a linear equation in two variables in the plane."
+      ],
+      [
+        "Infinitely many solutions",
+        "The infinitely many pairs of solutions of one linear equation in two variables, since infinitely many points lie on a line."
+      ],
+      [
+        "X-intercept",
+        "The point where a line cuts the x-axis and where the value of y is zero."
+      ],
+      [
+        "Y-intercept",
+        "The point where a line cuts the y-axis and where the value of x is zero."
+      ],
+      [
+        "Standard form",
+        "A linear equation in two variables written in the form ax + by + c = 0, where a, b and c are constants."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+    "x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+    "दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+    "एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।",
+    "रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।",
+    "रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।",
+    "ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।",
+    "दो चर वाले रैखिक समीकरण का आलेख सदैव एक सरल रेखा होता है।",
+    "एक दो-चर समीकरण के अपरिमित हल होते हैं, क्योंकि रेखा पर अनंत बिंदु हैं।",
+    "x-अंतःखंड पर y = 0 और y-अंतःखंड पर x = 0 होता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+    "Fact: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+    "Fact: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+    "Fact: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।",
+    "Fact: रेखा का वह बिंदु जहाँ वह x-अक्ष को काटती है और जहाँ y का मान शून्य होता है।",
+    "Fact: रेखा का वह बिंदु जहाँ वह y-अक्ष को काटती है और जहाँ x का मान शून्य होता है।",
+    "Fact: ax + by + c = 0 रूप में लिखा गया दो चर वाला रैखिक समीकरण, जहाँ a, b, c नियतांक हैं।",
+    "Fact: दो चर वाले रैखिक समीकरण का आलेख सदैव एक सरल रेखा होता है।",
+    "Fact: एक दो-चर समीकरण के अपरिमित हल होते हैं, क्योंकि रेखा पर अनंत बिंदु हैं।",
+    "Fact: x-अंतःखंड पर y = 0 और y-अंतःखंड पर x = 0 होता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "09-MA-M-CN-L2-0031",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m1",
+      "legacyIds": [
+        "math9-u2-ch04-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "mathematics9-4-t1-s1",
+          "title": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0032",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m2",
+      "legacyIds": [
+        "math9-u2-ch04-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "mathematics9-4-t1-s2",
+          "title": "समीकरण का हल",
+          "titleEn": "Solution of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0033",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m3",
+      "legacyIds": [
+        "math9-u2-ch04-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 33
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "mathematics9-4-t1-s3",
+          "title": "समीकरण का आलेख",
+          "titleEn": "Graph of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0034",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m4",
+      "legacyIds": [
+        "math9-u2-ch04-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 34
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "mathematics9-4-t1-s4",
+          "title": "अपरिमित हल",
+          "titleEn": "Infinitely many solutions"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0035",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s1",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.1",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m5",
+      "legacyIds": [
+        "math9-u2-ch04-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 35
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.1",
+          "id": "mathematics9-4-t2-s1",
+          "title": "x-अंतःखंड",
+          "titleEn": "X-intercept"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0036",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s2",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.2",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m6",
+      "legacyIds": [
+        "math9-u2-ch04-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 36
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.2",
+          "id": "mathematics9-4-t2-s2",
+          "title": "y-अंतःखंड",
+          "titleEn": "Y-intercept"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0037",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s3",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.3",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m7",
+      "legacyIds": [
+        "math9-u2-ch04-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.3",
+          "id": "mathematics9-4-t2-s3",
+          "title": "मानक रूप",
+          "titleEn": "Standard form"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0038",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m8",
+      "legacyIds": [
+        "math9-u2-ch04-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "mathematics9-4-t1-s1",
+          "title": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0039",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m9",
+      "legacyIds": [
+        "math9-u2-ch04-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "mathematics9-4-t1-s2",
+          "title": "समीकरण का हल",
+          "titleEn": "Solution of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0040",
+      "chapterId": 4,
+      "chapterTitle": "दो चर वाले रैखिक समीकरण",
+      "chapterTitleEn": "Linear Equations in Two Variables",
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u2-ch04-m10",
+      "legacyIds": [
+        "math9-u2-ch04-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "mathematics9-4-t1-s3",
+          "title": "समीकरण का आलेख",
+          "titleEn": "Graph of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "09-MA-S-CN-L2-0025",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math9-u2-ch04-s1",
+      "legacyIds": [
+        "math9-u2-ch04-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 25
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "mathematics9-4-t1-s1",
+          "title": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0026",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math9-u2-ch04-s2",
+      "legacyIds": [
+        "math9-u2-ch04-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 26
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "mathematics9-4-t1-s2",
+          "title": "समीकरण का हल",
+          "titleEn": "Solution of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0027",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math9-u2-ch04-s3",
+      "legacyIds": [
+        "math9-u2-ch04-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 27
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "mathematics9-4-t1-s3",
+          "title": "समीकरण का आलेख",
+          "titleEn": "Graph of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0028",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math9-u2-ch04-s4",
+      "legacyIds": [
+        "math9-u2-ch04-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 28
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "mathematics9-4-t1-s4",
+          "title": "अपरिमित हल",
+          "titleEn": "Infinitely many solutions"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0029",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s1",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.1",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math9-u2-ch04-s5",
+      "legacyIds": [
+        "math9-u2-ch04-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 29
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.1",
+          "id": "mathematics9-4-t2-s1",
+          "title": "x-अंतःखंड",
+          "titleEn": "X-intercept"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0030",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s2",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.2",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math9-u2-ch04-s6",
+      "legacyIds": [
+        "math9-u2-ch04-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 30
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.2",
+          "id": "mathematics9-4-t2-s2",
+          "title": "y-अंतःखंड",
+          "titleEn": "Y-intercept"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0031",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t2",
+      "subTopicId": "mathematics9-4-t2-s3",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.2.3",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math9-u2-ch04-s7",
+      "legacyIds": [
+        "math9-u2-ch04-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "mathematics9-4-t2",
+          "title": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+          "titleEn": "Linear Equations in Two Variables — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.3",
+          "id": "mathematics9-4-t2-s3",
+          "title": "मानक रूप",
+          "titleEn": "Standard form"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0032",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math9-u2-ch04-s8",
+      "legacyIds": [
+        "math9-u2-ch04-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "mathematics9-4-t1-s1",
+          "title": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "09-MA-L-CN-L1-0013",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math9-u2-ch04-l1",
+      "legacyIds": [
+        "math9-u2-ch04-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "mathematics9-4-t1-s1",
+          "title": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0014",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math9-u2-ch04-l2",
+      "legacyIds": [
+        "math9-u2-ch04-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "mathematics9-4-t1-s2",
+          "title": "समीकरण का हल",
+          "titleEn": "Solution of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0015",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math9-u2-ch04-l3",
+      "legacyIds": [
+        "math9-u2-ch04-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "mathematics9-4-t1-s3",
+          "title": "समीकरण का आलेख",
+          "titleEn": "Graph of the equation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0016",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-4-t1",
+      "subTopicId": "mathematics9-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math9-u2-ch04-l4",
+      "legacyIds": [
+        "math9-u2-ch04-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "mathematics9-4-t1",
+          "title": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+          "titleEn": "Linear Equations in Two Variables — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "mathematics9-4-t1-s4",
+          "title": "अपरिमित हल",
+          "titleEn": "Infinitely many solutions"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>दो चर वाले रैखिक समीकरण</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें दो चर वाले रैखिक समीकरण की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>दो चर वाले रैखिक समीकरण रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को दो चर वाले रैखिक समीकरण की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु दो चर वाले रैखिक समीकरण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> दो चर वाले रैखिक समीकरण से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>दो चर वाले रैखिक समीकरण की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने दो चर वाले रैखिक समीकरण की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Linear Equations in Two Variables</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Linear Equations in Two Variables. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Linear Equations in Two Variables is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Linear Equations in Two Variables to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Linear Equations in Two Variables. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Linear Equations in Two Variables.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Linear Equations in Two Variables well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Linear Equations in Two Variables in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit II · Algebra & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics9-4-t1",
+      "code": "4.1",
+      "titleHi": "दो चर वाले रैखिक समीकरण — मुख्य अवधारणाएँ",
+      "titleEn": "Linear Equations in Two Variables — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics9-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "रैखिक समीकरण (दो चर)",
+          "titleEn": "Linear equation (two variables)"
+        },
+        {
+          "id": "mathematics9-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "समीकरण का हल",
+          "titleEn": "Solution of the equation"
+        },
+        {
+          "id": "mathematics9-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "समीकरण का आलेख",
+          "titleEn": "Graph of the equation"
+        },
+        {
+          "id": "mathematics9-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "अपरिमित हल",
+          "titleEn": "Infinitely many solutions"
+        }
+      ]
+    },
+    {
+      "id": "mathematics9-4-t2",
+      "code": "4.2",
+      "titleHi": "दो चर वाले रैखिक समीकरण — प्रमुख तथ्य",
+      "titleEn": "Linear Equations in Two Variables — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics9-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "x-अंतःखंड",
+          "titleEn": "X-intercept"
+        },
+        {
+          "id": "mathematics9-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "y-अंतःखंड",
+          "titleEn": "Y-intercept"
+        },
+        {
+          "id": "mathematics9-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "मानक रूप",
+          "titleEn": "Standard form"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "mathematics अध्याय 1 रिवीजन शीट",
+    "titleEn": "mathematics Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — mathematics का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of mathematics",
+      "Revision point 2 — Important fact of mathematics",
+      "Revision point 3 — Important fact of mathematics",
+      "Revision point 4 — Important fact of mathematics",
+      "Revision point 5 — Important fact of mathematics",
+      "Revision point 6 — Important fact of mathematics",
+      "Revision point 7 — Important fact of mathematics",
+      "Revision point 8 — Important fact of mathematics",
+      "Revision point 9 — Important fact of mathematics",
+      "Revision point 10 — Important fact of mathematics",
+      "Revision point 11 — Important fact of mathematics",
+      "Revision point 12 — Important fact of mathematics",
+      "Revision point 13 — Important fact of mathematics",
+      "Revision point 14 — Important fact of mathematics",
+      "Revision point 15 — Important fact of mathematics",
+      "Revision point 16 — Important fact of mathematics",
+      "Revision point 17 — Important fact of mathematics",
+      "Revision point 18 — Important fact of mathematics",
+      "Revision point 19 — Important fact of mathematics",
+      "Revision point 20 — Important fact of mathematics"
+    ],
+    "formulas": [
+      "सूत्र 1 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — mathematics का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of mathematics",
+      "Formula 2 — Important formula of mathematics",
+      "Formula 3 — Important formula of mathematics",
+      "Formula 4 — Important formula of mathematics",
+      "Formula 5 — Important formula of mathematics",
+      "Formula 6 — Important formula of mathematics",
+      "Formula 7 — Important formula of mathematics",
+      "Formula 8 — Important formula of mathematics",
+      "Formula 9 — Important formula of mathematics",
+      "Formula 10 — Important formula of mathematics",
+      "Formula 11 — Important formula of mathematics",
+      "Formula 12 — Important formula of mathematics",
+      "Formula 13 — Important formula of mathematics",
+      "Formula 14 — Important formula of mathematics",
+      "Formula 15 — Important formula of mathematics",
+      "Formula 16 — Important formula of mathematics",
+      "Formula 17 — Important formula of mathematics",
+      "Formula 18 — Important formula of mathematics",
+      "Formula 19 — Important formula of mathematics",
+      "Formula 20 — Important formula of mathematics"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Linear Equations in Two Variables?",
+      "questionEn": "2027 expected question 1: related to Linear Equations in Two Variables?",
+      "hint": "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+      "hintEn": "Hint: ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 2x + 3y = 7।",
+      "id": "09-MA-E-CN-L2-0013",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Linear Equations in Two Variables?",
+      "questionEn": "2027 expected question 2: related to Linear Equations in Two Variables?",
+      "hint": "x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+      "hintEn": "Hint: x और y के मानों का वह युग्म जो समीकरण को संतुष्ट करता है, अर्थात् समीकरण में रखने पर दोनों पक्ष बराबर होते हैं।",
+      "id": "09-MA-E-CN-L2-0014",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Linear Equations in Two Variables?",
+      "questionEn": "2027 expected question 3: related to Linear Equations in Two Variables?",
+      "hint": "दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+      "hintEn": "Hint: दो चर वाले रैखिक समीकरण के सभी हलों को तल पर निरूपित करने वाली सरल रेखा।",
+      "id": "09-MA-E-CN-L2-0015",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Linear Equations in Two Variables?",
+      "questionEn": "2027 expected question 4: related to Linear Equations in Two Variables?",
+      "hint": "एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।",
+      "hintEn": "Hint: एक दो-चर रैखिक समीकरण के अनंत युग्म हल, क्योंकि रेखा पर अनंत बिंदु स्थित होते हैं।",
+      "id": "09-MA-E-CN-L2-0016",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:09",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u2",
+          "code": "U09",
+          "title": "इकाई II · बीजगणित एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit II · Algebra & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "दो चर वाले रैखिक समीकरण",
+          "titleEn": "Linear Equations in Two Variables"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

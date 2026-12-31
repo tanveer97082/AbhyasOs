@@ -1,11 +1,13 @@
 {
   "schemaVersion": "2.0.0",
   "source": "pyq_data/competitive/olympiad_ntse/competitive_pyq_sets.json",
+  "introduction": "introduction.json",
+  "taxonomy": "taxonomy.json",
   "totals": {
-    "files": 5,
-    "mcqs": 52,
-    "shortQuestions": 16,
-    "longQuestions": 11
+    "files": 23,
+    "mcqs": 268,
+    "shortQuestions": 88,
+    "longQuestions": 65
   },
   "chapters": [
     {
@@ -13,10 +15,12 @@
       "classId": "class11",
       "subjectId": "physics",
       "chapterId": 1,
+      "title": "Mechanics PYQ 2025",
+      "titleEn": "",
       "years": [
         2025
       ],
-      "setCount": 2,
+      "setCount": 1,
       "mcqCount": 12,
       "shortCount": 4,
       "longCount": 3
@@ -26,6 +30,8 @@
       "classId": "class11cbse",
       "subjectId": "physics",
       "chapterId": 2,
+      "title": "Class 11 Physics ऊष्मागतिकी PYQ 2025",
+      "titleEn": "",
       "years": [
         2025
       ],
@@ -39,6 +45,8 @@
       "classId": "class11cbse",
       "subjectId": "physics",
       "chapterId": 3,
+      "title": "Class 11 Physics विद्युतचुंबकत्व PYQ 2025",
+      "titleEn": "",
       "years": [
         2025
       ],
@@ -52,6 +60,8 @@
       "classId": "class11cbse",
       "subjectId": "physics",
       "chapterId": 4,
+      "title": "Class 11 Physics आधुनिक भौतिकी PYQ 2025",
+      "titleEn": "",
       "years": [
         2025
       ],
@@ -65,6 +75,8 @@
       "classId": "class11cbse",
       "subjectId": "physics",
       "chapterId": 5,
+      "title": "Class 11 Physics प्रकाशिकी PYQ 2025",
+      "titleEn": "",
       "years": [
         2025
       ],
@@ -72,6 +84,294 @@
       "mcqCount": 10,
       "shortCount": 3,
       "longCount": 2
+    },
+    {
+      "file": "chemistry/ch01.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 1,
+      "title": "Chemistry अध्याय 1 — पदार्थ की कुछ मूल अवधारणाएँ",
+      "titleEn": "Chemistry Chapter 1 — Basic Concepts of Chemistry",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "chemistry/ch02.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 2,
+      "title": "Chemistry अध्याय 2 — परमाणु संरचना",
+      "titleEn": "Chemistry Chapter 2 — Structure of Atom",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "chemistry/ch03.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 3,
+      "title": "Chemistry अध्याय 3 — तत्वों का वर्गीकरण",
+      "titleEn": "Chemistry Chapter 3 — Classification of Elements",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "chemistry/ch04.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 4,
+      "title": "Chemistry अध्याय 4 — रासायनिक बंधन",
+      "titleEn": "Chemistry Chapter 4 — Chemical Bonding",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "chemistry/ch05.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 5,
+      "title": "Chemistry अध्याय 5 — ऊष्मागतिकी",
+      "titleEn": "Chemistry Chapter 5 — Thermodynamics",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "chemistry/ch06.json",
+      "classId": "class11cbse",
+      "subjectId": "chemistry",
+      "chapterId": 6,
+      "title": "Chemistry अध्याय 6 — साम्यावस्था",
+      "titleEn": "Chemistry Chapter 6 — Equilibrium",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch01.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 1,
+      "title": "Biology अध्याय 1 — जीव जगत",
+      "titleEn": "Biology Chapter 1 — The Living World",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch02.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 2,
+      "title": "Biology अध्याय 2 — जैविक वर्गीकरण",
+      "titleEn": "Biology Chapter 2 — Biological Classification",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch03.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 3,
+      "title": "Biology अध्याय 3 — पादप जगत",
+      "titleEn": "Biology Chapter 3 — Plant Kingdom",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch04.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 4,
+      "title": "Biology अध्याय 4 — पशु जगत",
+      "titleEn": "Biology Chapter 4 — Animal Kingdom",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch05.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 5,
+      "title": "Biology अध्याय 5 — कोशिका की रचना",
+      "titleEn": "Biology Chapter 5 — Cell Structure",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "biology/ch06.json",
+      "classId": "class11cbse",
+      "subjectId": "biology",
+      "chapterId": 6,
+      "title": "Biology अध्याय 6 — कोशिका चक्र और कोशिका विभाजन",
+      "titleEn": "Biology Chapter 6 — Cell Cycle and Division",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch01.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "title": "Mathematics अध्याय 1 — समुच्चय",
+      "titleEn": "Mathematics Chapter 1 — Sets",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch02.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 2,
+      "title": "Mathematics अध्याय 2 — संबंध और फलन",
+      "titleEn": "Mathematics Chapter 2 — Relations and Functions",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch03.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 3,
+      "title": "Mathematics अध्याय 3 — त्रिकोणमितीय फलन",
+      "titleEn": "Mathematics Chapter 3 — Trigonometric Functions",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch04.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 4,
+      "title": "Mathematics अध्याय 4 — गणितीय आगमन",
+      "titleEn": "Mathematics Chapter 4 — Mathematical Induction",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch05.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 5,
+      "title": "Mathematics अध्याय 5 — सम्मिश्र संख्याएँ",
+      "titleEn": "Mathematics Chapter 5 — Complex Numbers",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "mathematics/ch06.json",
+      "classId": "class11cbse",
+      "subjectId": "mathematics",
+      "chapterId": 6,
+      "title": "Mathematics अध्याय 6 — रैखिक असमानताएँ",
+      "titleEn": "Mathematics Chapter 6 — Linear Inequalities",
+      "years": [
+        2025,
+        2026
+      ],
+      "setCount": 1,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
     }
   ]
 }

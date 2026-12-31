@@ -12,7 +12,7 @@
   ],
   "mcqs": [
     {
-      "id": "comp-phy-5-2025-q1",
+      "id": "11-PH-M-CN-L2-6122",
       "chapterId": 1,
       "topicId": "physics-5-t1",
       "topicCode": "T1",
@@ -45,15 +45,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q1",
+      "legacyIds": [
+        "comp-phy-5-2025-q1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "T1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6122
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q2",
+      "id": "11-PH-M-CN-L2-6123",
       "chapterId": 2,
       "topicId": "physics-5-t2",
       "topicCode": "T2",
@@ -86,15 +161,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q2",
+      "legacyIds": [
+        "comp-phy-5-2025-q2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 2,
+          "topicCode": "T2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6123
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q3",
+      "id": "11-PH-M-CN-L2-6124",
       "chapterId": 3,
       "topicId": "physics-5-t3",
       "topicCode": "T3",
@@ -127,15 +277,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q3",
+      "legacyIds": [
+        "comp-phy-5-2025-q3"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 3,
+          "topicCode": "T3"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6124
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q4",
+      "id": "11-PH-M-CN-L2-6125",
       "chapterId": 4,
       "topicId": "physics-5-t4",
       "topicCode": "T4",
@@ -168,15 +393,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q4",
+      "legacyIds": [
+        "comp-phy-5-2025-q4"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 4,
+          "topicCode": "T4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6125
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q5",
+      "id": "11-PH-M-CN-L2-6126",
       "chapterId": 5,
       "topicId": "physics-5-t5",
       "topicCode": "T5",
@@ -209,15 +509,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q5",
+      "legacyIds": [
+        "comp-phy-5-2025-q5"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "T5"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6126
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q6",
+      "id": "11-PH-M-CN-L2-6127",
       "chapterId": 6,
       "topicId": "physics-5-t6",
       "topicCode": "T6",
@@ -250,15 +625,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q6",
+      "legacyIds": [
+        "comp-phy-5-2025-q6"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 6,
+          "topicCode": "T6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6127
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q7",
+      "id": "11-PH-M-CN-L2-6128",
       "chapterId": 7,
       "topicId": "physics-5-t7",
       "topicCode": "T7",
@@ -291,15 +741,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q7",
+      "legacyIds": [
+        "comp-phy-5-2025-q7"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 7,
+          "topicCode": "T7"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6128
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q8",
+      "id": "11-PH-M-CN-L2-6129",
       "chapterId": 8,
       "topicId": "physics-5-t8",
       "topicCode": "T8",
@@ -332,15 +857,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q8",
+      "legacyIds": [
+        "comp-phy-5-2025-q8"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "T8"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6129
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q9",
+      "id": "11-PH-M-CN-L2-6130",
       "chapterId": 9,
       "topicId": "physics-5-t9",
       "topicCode": "T9",
@@ -373,15 +973,90 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q9",
+      "legacyIds": [
+        "comp-phy-5-2025-q9"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 9,
+          "topicCode": "T9"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6130
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-q10",
+      "id": "11-PH-M-CN-L2-6131",
       "chapterId": 10,
       "topicId": "physics-5-t10",
       "topicCode": "T10",
@@ -414,17 +1089,92 @@
       "layer": 3,
       "board": "ALL",
       "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
         "mcq",
+        "medium:bilingual",
         "neet",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:neet-pyq",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:mcq"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-q10",
+      "legacyIds": [
+        "comp-phy-5-2025-q10"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 10,
+          "topicCode": "T10"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6131
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
     {
-      "id": "comp-phy-5-2025-sq1",
+      "id": "11-PH-S-CN-L3-0142",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics प्रकाशिकी short question 1",
@@ -448,13 +1198,108 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-sq1",
+      "legacyIds": [
+        "comp-phy-5-2025-sq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        },
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 142
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-sq2",
+      "id": "11-PH-S-CN-L3-0143",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics प्रकाशिकी short question 2",
@@ -478,13 +1323,108 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-sq2",
+      "legacyIds": [
+        "comp-phy-5-2025-sq2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        },
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 143
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-sq3",
+      "id": "11-PH-S-CN-L3-0144",
       "marks": 2,
       "year": 2025,
       "question": "Class 11 Physics प्रकाशिकी short question 3",
@@ -508,15 +1448,110 @@
       "board": "ALL",
       "tags": [
         "2-marks",
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:2",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-sq3",
+      "legacyIds": [
+        "comp-phy-5-2025-sq3"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        },
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 144
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "longQuestions": [
     {
-      "id": "comp-phy-5-2025-lq1",
+      "id": "11-PH-L-CN-L3-0066",
       "marks": 5,
       "year": 2025,
       "question": "Class 11 Physics प्रकाशिकी long question 1",
@@ -540,13 +1575,108 @@
       "board": "ALL",
       "tags": [
         "5-marks",
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-lq1",
+      "legacyIds": [
+        "comp-phy-5-2025-lq1"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        },
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 66
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     },
     {
-      "id": "comp-phy-5-2025-lq2",
+      "id": "11-PH-L-CN-L3-0067",
       "marks": 5,
       "year": 2025,
       "question": "Class 11 Physics प्रकाशिकी long question 2",
@@ -570,10 +1700,105 @@
       "board": "ALL",
       "tags": [
         "5-marks",
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "has:formula",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
         "olympiad",
-        "pyq"
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long"
       ],
-      "classId": "class11cbse"
+      "classId": "class11cbse",
+      "legacyId": "comp-phy-5-2025-lq2",
+      "legacyIds": [
+        "comp-phy-5-2025-lq2"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        },
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 5,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 67
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "Class 11 Physics प्रकाशिकी PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "meta": {

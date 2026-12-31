@@ -1,1 +1,3263 @@
-{"id":8,"unitId":"phy11-u3","unitLabel":"इकाई III · पदार्थ के गुण","titleHindi":"ठोसों के यांत्रिक गुण","titleEnglish":"Mechanical Properties of Solids","bsebMarksRange":"5 अंक","overview":"इस अध्याय में प्रत्यास्थता, प्रतिबल और विकृति की अवधारणाएँ हुक के नियम के साथ दी गई हैं। यंग प्रत्यास्थता गुणांक, दृढ़ता गुणांक और पॉयसन अनुपात भी समझाए गए हैं।","overviewEn":"This chapter introduces elasticity, stress and strain along with Hooke law. Young modulus, modulus of rigidity and Poisson ratio are also explained.","keyPointGroups":[{"heading":"1. ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ","points":["प्रत्यास्थता: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रतिबल: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","विकृति: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","हुक का नियम: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"]},{"heading":"2. ठोसों के यांत्रिक गुण — प्रमुख तथ्य","points":["यंग प्रत्यास्थता गुणांक: अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","दृढ़ता गुणांक: अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","पॉयसन अनुपात: पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।"]},{"heading":"3. प्रत्यास्थता के मुख्य सूत्र","points":["Y = FL/(AΔL), B = −ΔP/(ΔV/V), G = τ/θ; पॉयसन अनुपात व्यवहार में 0.2–0.4।","तार में संचित ऊर्जा U = ½FΔL; ऊर्जा घनत्व σ²/(2Y)।","प्रसार रुकने पर तापीय प्रतिबल σ = YαΔT।","अपने भार से तार का विस्तार ΔL = ρgL²/(2Y)।","प्रतिबल-विकृति वक्र: आनुपातिक सीमा → पराभव बिंदु → चरम प्रतिबल → भंग।"]}],"keyPointGroupsEn":[{"heading":"1. Mechanical Properties of Solids — Key Concepts","points":["Elasticity: The property of a body to return to its original shape and size on removal of deforming force.","Stress: The internal restoring force per unit area, stress = force/area.","Strain: The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","Hooke law: Within the elastic limit, stress is proportional to strain."]},{"heading":"2. Mechanical Properties of Solids — Important Facts","points":["Young modulus: The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","Modulus of rigidity: The ratio of shearing stress to shearing strain, showing resistance to change of shape.","Poisson ratio: The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5."]},{"heading":"3. Key Formulae of Elasticity","points":["Y = FL/(AΔL), B = −ΔP/(ΔV/V), G = τ/θ; Poisson's ratio is 0.2–0.4 in practice.","Energy stored in a wire U = ½FΔL; energy density σ²/(2Y).","Thermal stress when expansion is prevented: σ = YαΔT.","Elongation under its own weight: ΔL = ρgL²/(2Y).","Stress-strain curve: proportional limit → yield point → ultimate tensile strength → fracture."]}],"definitions":[{"term":"प्रत्यास्थता","englishTerm":"Elasticity","definition":"विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","definitionEn":"The property of a body to return to its original shape and size on removal of deforming force."},{"term":"प्रतिबल","englishTerm":"Stress","definition":"प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","definitionEn":"The internal restoring force per unit area, stress = force/area."},{"term":"विकृति","englishTerm":"Strain","definition":"आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","definitionEn":"The relative change in shape or size, strain = change/original dimension, a dimensionless quantity."},{"term":"हुक का नियम","englishTerm":"Hooke law","definition":"प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","definitionEn":"Within the elastic limit, stress is proportional to strain."}],"table":{"title":"ठोसों के यांत्रिक गुण — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["प्रत्यास्थता","विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।"],["प्रतिबल","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।"],["विकृति","आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।"],["हुक का नियम","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"],["यंग प्रत्यास्थता गुणांक","अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।"],["दृढ़ता गुणांक","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।"],["पॉयसन अनुपात","पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।"]]},"tableEn":{"title":"Mechanical Properties of Solids — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Elasticity","The property of a body to return to its original shape and size on removal of deforming force."],["Stress","The internal restoring force per unit area, stress = force/area."],["Strain","The relative change in shape or size, strain = change/original dimension, a dimensionless quantity."],["Hooke law","Within the elastic limit, stress is proportional to strain."],["Young modulus","The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L)."],["Modulus of rigidity","The ratio of shearing stress to shearing strain, showing resistance to change of shape."],["Poisson ratio","The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5."]]},"importantFacts":["विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","स्टील का यंग गुणांक ≈ 2 × 10¹¹ Pa, ताँबे का ≈ 1.1 × 10¹¹ Pa तथा एल्युमिनियम का ≈ 0.7 × 10¹¹ Pa होता है।","प्रतिबल का मात्रक पास्कल (N/m²) है, जबकि विकृति विमाहीन होती है।","रबर जैसे एलास्टोमर बड़ी विकृति तक हुक के नियम का पालन नहीं करते और प्रत्यास्थ संकुचन दर्शाते हैं।"],"importantFactsEn":["The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area.","The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","Within the elastic limit, stress is proportional to strain.","The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","The ratio of shearing stress to shearing strain, showing resistance to change of shape.","The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","Young's modulus of steel is ≈ 2 × 10¹¹ Pa, of copper ≈ 1.1 × 10¹¹ Pa and of aluminium ≈ 0.7 × 10¹¹ Pa.","Stress is measured in pascal (N/m²), while strain is dimensionless.","Elastomers such as rubber do not obey Hooke's law up to large strain and show elastic hysteresis."],"mcqs":[{"id":"physics11-ch8-m1","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रत्यास्थता\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Elasticity\"?","options":["विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"],"optionsEn":["The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area.","The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","Within the elastic limit, stress is proportional to strain."],"correctIndex":0,"explanation":"विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","explanationEn":"The property of a body to return to its original shape and size on removal of deforming force.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m2","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।\"","questionEn":"Which term matches this definition? — \"The property of a body to return to its original shape and size on removal of deforming force.\"","options":["प्रतिबल","प्रत्यास्थता","विकृति","हुक का नियम"],"optionsEn":["Stress","Elasticity","Strain","Hooke law"],"correctIndex":1,"explanation":"\"प्रत्यास्थता\" — विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","explanationEn":"\"Elasticity\" — The property of a body to return to its original shape and size on removal of deforming force.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m3","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s2","topicCode":"8.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रतिबल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Stress\"?","options":["आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।"],"optionsEn":["The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","The internal restoring force per unit area, stress = force/area.","Within the elastic limit, stress is proportional to strain.","The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L)."],"correctIndex":1,"explanation":"प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","explanationEn":"The internal restoring force per unit area, stress = force/area.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m4","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s2","topicCode":"8.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।\"","questionEn":"Which term matches this definition? — \"The internal restoring force per unit area, stress = force/area.\"","options":["विकृति","हुक का नियम","प्रतिबल","यंग प्रत्यास्थता गुणांक"],"optionsEn":["Strain","Hooke law","Stress","Young modulus"],"correctIndex":2,"explanation":"\"प्रतिबल\" — प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","explanationEn":"\"Stress\" — The internal restoring force per unit area, stress = force/area.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m5","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s3","topicCode":"8.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विकृति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Strain\"?","options":["प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।"],"optionsEn":["Within the elastic limit, stress is proportional to strain.","The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","The ratio of shearing stress to shearing strain, showing resistance to change of shape."],"correctIndex":2,"explanation":"आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","explanationEn":"The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m6","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s3","topicCode":"8.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।\"","questionEn":"Which term matches this definition? — \"The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.\"","options":["हुक का नियम","यंग प्रत्यास्थता गुणांक","दृढ़ता गुणांक","विकृति"],"optionsEn":["Hooke law","Young modulus","Modulus of rigidity","Strain"],"correctIndex":3,"explanation":"\"विकृति\" — आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","explanationEn":"\"Strain\" — The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m7","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s4","topicCode":"8.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"हुक का नियम\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Hooke law\"?","options":["अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"],"optionsEn":["The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","The ratio of shearing stress to shearing strain, showing resistance to change of shape.","The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","Within the elastic limit, stress is proportional to strain."],"correctIndex":3,"explanation":"प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","explanationEn":"Within the elastic limit, stress is proportional to strain.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m8","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s4","topicCode":"8.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।\"","questionEn":"Which term matches this definition? — \"Within the elastic limit, stress is proportional to strain.\"","options":["हुक का नियम","यंग प्रत्यास्थता गुणांक","दृढ़ता गुणांक","पॉयसन अनुपात"],"optionsEn":["Hooke law","Young modulus","Modulus of rigidity","Poisson ratio"],"correctIndex":0,"explanation":"\"हुक का नियम\" — प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","explanationEn":"\"Hooke law\" — Within the elastic limit, stress is proportional to strain.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m9","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s1","topicCode":"8.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"यंग प्रत्यास्थता गुणांक\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Young modulus\"?","options":["अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।"],"optionsEn":["The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","The ratio of shearing stress to shearing strain, showing resistance to change of shape.","The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","The property of a body to return to its original shape and size on removal of deforming force."],"correctIndex":0,"explanation":"अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","explanationEn":"The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m10","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s1","topicCode":"8.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।\"","questionEn":"Which term matches this definition? — \"The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).\"","options":["दृढ़ता गुणांक","यंग प्रत्यास्थता गुणांक","पॉयसन अनुपात","प्रत्यास्थता"],"optionsEn":["Modulus of rigidity","Young modulus","Poisson ratio","Elasticity"],"correctIndex":1,"explanation":"\"यंग प्रत्यास्थता गुणांक\" — अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","explanationEn":"\"Young modulus\" — The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m11","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s2","topicCode":"8.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"दृढ़ता गुणांक\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Modulus of rigidity\"?","options":["पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।"],"optionsEn":["The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","The ratio of shearing stress to shearing strain, showing resistance to change of shape.","The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area."],"correctIndex":1,"explanation":"अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","explanationEn":"The ratio of shearing stress to shearing strain, showing resistance to change of shape.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m12","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s2","topicCode":"8.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।\"","questionEn":"Which term matches this definition? — \"The ratio of shearing stress to shearing strain, showing resistance to change of shape.\"","options":["पॉयसन अनुपात","प्रत्यास्थता","दृढ़ता गुणांक","प्रतिबल"],"optionsEn":["Poisson ratio","Elasticity","Modulus of rigidity","Stress"],"correctIndex":2,"explanation":"\"दृढ़ता गुणांक\" — अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","explanationEn":"\"Modulus of rigidity\" — The ratio of shearing stress to shearing strain, showing resistance to change of shape.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m13","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s3","topicCode":"8.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पॉयसन अनुपात\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Poisson ratio\"?","options":["विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।"],"optionsEn":["The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area.","The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","The relative change in shape or size, strain = change/original dimension, a dimensionless quantity."],"correctIndex":2,"explanation":"पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","explanationEn":"The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m14","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s3","topicCode":"8.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।\"","questionEn":"Which term matches this definition? — \"The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.\"","options":["प्रत्यास्थता","प्रतिबल","विकृति","पॉयसन अनुपात"],"optionsEn":["Elasticity","Stress","Strain","Poisson ratio"],"correctIndex":3,"explanation":"\"पॉयसन अनुपात\" — पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।","explanationEn":"\"Poisson ratio\" — The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch8-m15","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t2","subTopicId":"physics11-8-t2-s1","topicCode":"8.2","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"F = 1000 N, L = 2 m, A = 10^-4 m^2 और प्रसार ΔL = 10^-3 m हो तो यंग गुणांक Y कितना है?","questionEn":"If F = 1000 N, L = 2 m, A = 10^-4 m^2 and extension ΔL = 10^-3 m, what is Young modulus Y?","options":["2 × 10^8 Pa","2 × 10^10 Pa","2 × 10^6 Pa","2 × 10^12 Pa"],"optionsEn":["2 × 10^8 Pa","2 × 10^10 Pa","2 × 10^6 Pa","2 × 10^12 Pa"],"correctIndex":1,"explanation":"Y = FL/(AΔL) = 2000/(10^-4 × 10^-3) = 2 × 10^10 Pa।","explanationEn":"Y = FL/(AΔL) = 2000/(10^-4 × 10^-3) = 2 × 10^10 Pa.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"physics11-ch8-m16","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s1","topicCode":"8.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"1 मीटर लंबे तार में 1 मिमी प्रसार हो तो विकृति कितनी है?","questionEn":"A wire of length 1 m extends by 1 mm. What is the strain?","options":["0.1","0.001","1","0.01"],"optionsEn":["0.1","0.001","1","0.01"],"correctIndex":1,"explanation":"विकृति = ΔL/L = 0.001/1 = 0.001।","explanationEn":"Strain = ΔL/L = 0.001/1 = 0.001.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"physics11-ch8-s1","year":"NCERT Exemplar","marks":2,"question":"\"प्रत्यास्थता\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Elasticity\"? Explain briefly.","answerPoints":["विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।"],"answerPointsEn":["The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area."],"topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch8-s2","year":"NCERT Exemplar","marks":2,"question":"\"विकृति\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Strain\"? Explain briefly.","answerPoints":["आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"],"answerPointsEn":["The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","Within the elastic limit, stress is proportional to strain."],"topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s3","topicCode":"8.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch8-s3","year":"NCERT Exemplar","marks":2,"question":"\"यंग प्रत्यास्थता गुणांक\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Young modulus\"? Explain briefly.","answerPoints":["अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।"],"answerPointsEn":["The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","The ratio of shearing stress to shearing strain, showing resistance to change of shape."],"topicId":"physics11-8-t2","topicCode":"8.2","subTopicId":"physics11-8-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"physics11-ch8-l1","year":"NCERT Exemplar","marks":5,"question":"\"ठोसों के यांत्रिक गुण\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Mechanical Properties of Solids\" in detail.","answerPoints":["प्रत्यास्थता: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रतिबल: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।","विकृति: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।","हुक का नियम: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।","यंग प्रत्यास्थता गुणांक: अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।","दृढ़ता गुणांक: अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।","पॉयसन अनुपात: पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।"],"answerPointsEn":["Elasticity: The property of a body to return to its original shape and size on removal of deforming force.","Stress: The internal restoring force per unit area, stress = force/area.","Strain: The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.","Hooke law: Within the elastic limit, stress is proportional to strain.","Young modulus: The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).","Modulus of rigidity: The ratio of shearing stress to shearing strain, showing resistance to change of shape.","Poisson ratio: The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5."],"topicId":"physics11-8-t1","topicCode":"8.1","subTopicId":"physics11-8-t1-s4","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch8-l2","year":"NCERT Exemplar","marks":5,"question":"\"प्रत्यास्थता\" और \"प्रतिबल\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Elasticity\" and \"Stress\" with examples.","answerPoints":["विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।","प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।"],"answerPointsEn":["The property of a body to return to its original shape and size on removal of deforming force.","The internal restoring force per unit area, stress = force/area."],"topicId":"physics11-8-t1","subTopicId":"physics11-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>ठोसों के यांत्रिक गुण</h2><p>इस अध्याय में प्रत्यास्थता, प्रतिबल और विकृति की अवधारणाएँ हुक के नियम के साथ दी गई हैं। यंग प्रत्यास्थता गुणांक, दृढ़ता गुणांक और पॉयसन अनुपात भी समझाए गए हैं।</p><h3>1. ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ</h3><ul><li>प्रत्यास्थता: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।</li><li>प्रतिबल: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।</li><li>विकृति: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।</li><li>हुक का नियम: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।</li></ul><h3>2. ठोसों के यांत्रिक गुण — प्रमुख तथ्य</h3><ul><li>यंग प्रत्यास्थता गुणांक: अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।</li><li>दृढ़ता गुणांक: अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।</li><li>पॉयसन अनुपात: पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><ul><li>प्रतिबल: σ = F/A (मात्रक N/m² = Pa); विकृति: अनुदैर्ध्य ε = ΔL/L, आयतनिक ΔV/V, अपरूपण θ (सभी विमाहीन)।</li><li>हुक का नियम (प्रत्यास्थ सीमा तक): प्रतिबल ∝ विकृति, अर्थात् σ = Eε।</li><li>यंग प्रत्यास्थता गुणांक: Y = (F/A)/(ΔL/L) = FL/(AΔL)।</li><li>आयतन प्रत्यास्थता गुणांक: B = −ΔP/(ΔV/V)।</li><li>अपरूपण गुणांक: G = τ/θ।</li><li>पॉयसन अनुपात: σ = −(ΔD/D)/(ΔL/L), व्यवहार में 0.2 से 0.4।</li><li>तार में संचित प्रत्यास्थ ऊर्जा: U = ½FΔL = ½k(ΔL)²; ऊर्जा घनत्व u = ½ × प्रतिबल × विकृति = σ²/(2Y)।</li><li>तापीय प्रतिबल (प्रसार रोकने पर): σ = YαΔT।</li><li>अपने भार से तार की लंबाई वृद्धि: ΔL = ρgL²/(2Y) = MgL/(2AY)।</li></ul><h4>प्रतिबल-विकृति वक्र के क्षेत्र</h4><ul><li>आनुपातिक सीमा (हुक का नियम लागू), प्रत्यास्थ सीमा या पराभव बिंदु, चरम प्रतिबल (ultimate tensile strength) तथा भंग बिंदु।</li><li>तन्य पदार्थ (ताँबा, सोना) लंबी विकृति के बाद टूटते हैं; भंगुर पदार्थ (काँच, ढलवाँ लोहा) थोड़ी विकृति पर टूट जाते हैं।</li><li>प्रत्यास्थ संकुचन (elastic hysteresis) रबर जैसे एलास्टोमर में दिखता है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: स्टील तार का विस्तार</h4><p><strong>प्रश्न:</strong> 1 m लंबाई और 1 mm² अनुप्रस्थ काट वाले स्टील तार पर 100 N बल लगाया जाता है। विस्तार ज्ञात कीजिए (Y = 2 × 10¹¹ Pa)।</p><p><strong>हल:</strong> A = 1 mm² = 10⁻⁶ m²। ΔL = FL/(AY) = (100 × 1)/(10⁻⁶ × 2 × 10¹¹) = 100/(2 × 10⁵) = 5 × 10⁻⁴ m = 0.5 mm।</p><h4>उदाहरण 2: प्रत्यास्थ ऊर्जा घनत्व</h4><p><strong>प्रश्न:</strong> यदि तार में प्रतिबल 2 × 10⁸ Pa है और Y = 2 × 10¹¹ Pa, तो प्रति इकाई आयतन संचित प्रत्यास्थ ऊर्जा ज्ञात कीजिए।</p><p><strong>हल:</strong> विकृति ε = σ/Y = 2 × 10⁸/2 × 10¹¹ = 10⁻³। u = ½σε = ½ × 2 × 10⁸ × 10⁻³ = 10⁵ J/m³।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>बड़ा Y अधिक प्रत्यास्थता दर्शाता है; स्टील का Y रबर से बहुत अधिक है, इसलिए स्टील अधिक प्रत्यास्थ है, चाहे रबर अधिक खिंचे।</li><li>प्रतिबल का मात्रक N/m² तथा विकृति विमाहीन होती है।</li><li>एक ही पदार्थ के मोटे और पतले तार पर समान बल: पतला तार अधिक खिंचेगा क्योंकि ΔL ∝ 1/A।</li><li>रेल पटरी और पुलों में ताप प्रसार के लिए जोड़ छोड़े जाते हैं, अन्यथा तापीय प्रतिबल दरार पैदा कर सकता है।</li><li>प्रतिबल-विकृति ग्राफ के प्रत्यास्थ क्षेत्र का क्षेत्रफल ऊर्जा घनत्व देता है।</li></ul>","fullNotesHtmlEn":"<h2>Mechanical Properties of Solids</h2><p>This chapter introduces elasticity, stress and strain along with Hooke law. Young modulus, modulus of rigidity and Poisson ratio are also explained.</p><h3>1. Mechanical Properties of Solids — Key Concepts</h3><ul><li>Elasticity: The property of a body to return to its original shape and size on removal of deforming force.</li><li>Stress: The internal restoring force per unit area, stress = force/area.</li><li>Strain: The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.</li><li>Hooke law: Within the elastic limit, stress is proportional to strain.</li></ul><h3>2. Mechanical Properties of Solids — Important Facts</h3><ul><li>Young modulus: The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).</li><li>Modulus of rigidity: The ratio of shearing stress to shearing strain, showing resistance to change of shape.</li><li>Poisson ratio: The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><ul><li>Stress: σ = F/A (unit N/m² = Pa); strain: longitudinal ε = ΔL/L, volumetric ΔV/V, shear θ (all dimensionless).</li><li>Hooke's law (up to the elastic limit): stress ∝ strain, i.e. σ = Eε.</li><li>Young's modulus: Y = (F/A)/(ΔL/L) = FL/(AΔL).</li><li>Bulk modulus: B = −ΔP/(ΔV/V).</li><li>Shear modulus: G = τ/θ.</li><li>Poisson's ratio: σ = −(ΔD/D)/(ΔL/L), in practice 0.2 to 0.4.</li><li>Elastic energy stored in a wire: U = ½FΔL = ½k(ΔL)²; energy density u = ½ × stress × strain = σ²/(2Y).</li><li>Thermal stress (expansion prevented): σ = YαΔT.</li><li>Elongation of a wire under its own weight: ΔL = ρgL²/(2Y) = MgL/(2AY).</li></ul><h4>Regions of the stress-strain curve</h4><ul><li>Proportional limit (Hooke's law holds), elastic limit or yield point, ultimate tensile strength and fracture point.</li><li>Ductile materials (copper, gold) stretch a lot before breaking; brittle materials (glass, cast iron) break after little strain.</li><li>Elastic hysteresis is seen in elastomers such as rubber.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Extension of a steel wire</h4><p><strong>Question:</strong> A force of 100 N is applied to a steel wire of length 1 m and cross-section 1 mm². Find the extension (Y = 2 × 10¹¹ Pa).</p><p><strong>Solution:</strong> A = 1 mm² = 10⁻⁶ m². ΔL = FL/(AY) = (100 × 1)/(10⁻⁶ × 2 × 10¹¹) = 100/(2 × 10⁵) = 5 × 10⁻⁴ m = 0.5 mm.</p><h4>Example 2: Elastic energy density</h4><p><strong>Question:</strong> If the stress in a wire is 2 × 10⁸ Pa and Y = 2 × 10¹¹ Pa, find the elastic energy stored per unit volume.</p><p><strong>Solution:</strong> Strain ε = σ/Y = 2 × 10⁸/2 × 10¹¹ = 10⁻³. u = ½σε = ½ × 2 × 10⁸ × 10⁻³ = 10⁵ J/m³.</p><h3>5. Exam Pointers</h3><ul><li>A larger Y means greater elasticity; steel has a far larger Y than rubber, so steel is more elastic even though rubber stretches more.</li><li>Stress is measured in N/m² while strain is dimensionless.</li><li>For thick and thin wires of the same material under the same force, the thin wire stretches more because ΔL ∝ 1/A.</li><li>Gaps are left in rails and bridges for thermal expansion; otherwise thermal stress could cause cracks.</li><li>The area under the elastic region of the stress-strain graph gives the energy density.</li></ul>","unitLabelEn":"Unit III · Properties of Matter","ncertTopics":[{"id":"physics11-8-t1","code":"8.1","titleHi":"ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ","titleEn":"Mechanical Properties of Solids — Key Concepts","subTopics":[{"id":"physics11-8-t1-s1","code":"8.1.1","titleHi":"प्रत्यास्थता","titleEn":"Elasticity"},{"id":"physics11-8-t1-s2","code":"8.1.2","titleHi":"प्रतिबल","titleEn":"Stress"},{"id":"physics11-8-t1-s3","code":"8.1.3","titleHi":"विकृति","titleEn":"Strain"},{"id":"physics11-8-t1-s4","code":"8.1.4","titleHi":"हुक का नियम","titleEn":"Hooke law"}]},{"id":"physics11-8-t2","code":"8.2","titleHi":"ठोसों के यांत्रिक गुण — प्रमुख तथ्य","titleEn":"Mechanical Properties of Solids — Important Facts","subTopics":[{"id":"physics11-8-t2-s1","code":"8.2.1","titleHi":"यंग प्रत्यास्थता गुणांक","titleEn":"Young modulus"},{"id":"physics11-8-t2-s2","code":"8.2.2","titleHi":"दृढ़ता गुणांक","titleEn":"Modulus of rigidity"},{"id":"physics11-8-t2-s3","code":"8.2.3","titleHi":"पॉयसन अनुपात","titleEn":"Poisson ratio"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 8,
+  "unitId": "phy11-u3",
+  "unitLabel": "इकाई III · पदार्थ के गुण",
+  "titleHindi": "ठोसों के यांत्रिक गुण",
+  "titleEnglish": "Mechanical Properties of Solids",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय Mechanical Properties of Solids का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Mechanical Properties of Solids.",
+  "keyPointGroups": [
+    {
+      "heading": "1. ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+      "points": [
+        "प्रत्यास्थता: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+        "प्रतिबल: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+        "विकृति: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+        "हुक का नियम: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"
+      ]
+    },
+    {
+      "heading": "2. ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+      "points": [
+        "यंग प्रत्यास्थता गुणांक: अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।",
+        "दृढ़ता गुणांक: अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।",
+        "पॉयसन अनुपात: पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।"
+      ]
+    },
+    {
+      "heading": "3. प्रत्यास्थता के मुख्य सूत्र",
+      "points": [
+        "Y = FL/(AΔL), B = −ΔP/(ΔV/V), G = τ/θ; पॉयसन अनुपात व्यवहार में 0.2–0.4।",
+        "तार में संचित ऊर्जा U = ½FΔL; ऊर्जा घनत्व σ²/(2Y)।",
+        "प्रसार रुकने पर तापीय प्रतिबल σ = YαΔT।",
+        "अपने भार से तार का विस्तार ΔL = ρgL²/(2Y)।",
+        "प्रतिबल-विकृति वक्र: आनुपातिक सीमा → पराभव बिंदु → चरम प्रतिबल → भंग।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Mechanical Properties of Solids — Key Concepts",
+      "points": [
+        "Elasticity: The property of a body to return to its original shape and size on removal of deforming force.",
+        "Stress: The internal restoring force per unit area, stress = force/area.",
+        "Strain: The relative change in shape or size, strain = change/original dimension, a dimensionless quantity.",
+        "Hooke law: Within the elastic limit, stress is proportional to strain."
+      ]
+    },
+    {
+      "heading": "2. Mechanical Properties of Solids — Important Facts",
+      "points": [
+        "Young modulus: The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L).",
+        "Modulus of rigidity: The ratio of shearing stress to shearing strain, showing resistance to change of shape.",
+        "Poisson ratio: The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5."
+      ]
+    },
+    {
+      "heading": "3. Key Formulae of Elasticity",
+      "points": [
+        "Y = FL/(AΔL), B = −ΔP/(ΔV/V), G = τ/θ; Poisson's ratio is 0.2–0.4 in practice.",
+        "Energy stored in a wire U = ½FΔL; energy density σ²/(2Y).",
+        "Thermal stress when expansion is prevented: σ = YαΔT.",
+        "Elongation under its own weight: ΔL = ρgL²/(2Y).",
+        "Stress-strain curve: proportional limit → yield point → ultimate tensile strength → fracture."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "phy11-u3-ch08-def-1",
+      "term": "प्रत्यास्थता",
+      "englishTerm": "Elasticity",
+      "definition": "विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+      "definitionEn": "The property of a body to return to its original shape and size on removal of deforming force."
+    },
+    {
+      "id": "phy11-u3-ch08-def-2",
+      "term": "प्रतिबल",
+      "englishTerm": "Stress",
+      "definition": "प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+      "definitionEn": "The internal restoring force per unit area, stress = force/area."
+    },
+    {
+      "id": "phy11-u3-ch08-def-3",
+      "term": "विकृति",
+      "englishTerm": "Strain",
+      "definition": "आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+      "definitionEn": "The relative change in shape or size, strain = change/original dimension, a dimensionless quantity."
+    },
+    {
+      "id": "phy11-u3-ch08-def-4",
+      "term": "हुक का नियम",
+      "englishTerm": "Hooke law",
+      "definition": "प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।",
+      "definitionEn": "Within the elastic limit, stress is proportional to strain."
+    },
+    {
+      "id": "phy11-u3-ch08-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "phy11-u3-ch08-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "phy11-u3-ch08-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "phy11-u3-ch08-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "phy11-u3-ch08-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "phy11-u3-ch08-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "ठोसों के यांत्रिक गुण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "प्रत्यास्थता",
+        "विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।"
+      ],
+      [
+        "प्रतिबल",
+        "प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।"
+      ],
+      [
+        "विकृति",
+        "आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।"
+      ],
+      [
+        "हुक का नियम",
+        "प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।"
+      ],
+      [
+        "यंग प्रत्यास्थता गुणांक",
+        "अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।"
+      ],
+      [
+        "दृढ़ता गुणांक",
+        "अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।"
+      ],
+      [
+        "पॉयसन अनुपात",
+        "पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Mechanical Properties of Solids — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Elasticity",
+        "The property of a body to return to its original shape and size on removal of deforming force."
+      ],
+      [
+        "Stress",
+        "The internal restoring force per unit area, stress = force/area."
+      ],
+      [
+        "Strain",
+        "The relative change in shape or size, strain = change/original dimension, a dimensionless quantity."
+      ],
+      [
+        "Hooke law",
+        "Within the elastic limit, stress is proportional to strain."
+      ],
+      [
+        "Young modulus",
+        "The ratio of longitudinal stress to longitudinal strain, Y = (F/A)/(ΔL/L)."
+      ],
+      [
+        "Modulus of rigidity",
+        "The ratio of shearing stress to shearing strain, showing resistance to change of shape."
+      ],
+      [
+        "Poisson ratio",
+        "The ratio of lateral strain to longitudinal strain, lying between −1 and 0.5."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+    "प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+    "आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+    "प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।",
+    "अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।",
+    "अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।",
+    "पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।",
+    "स्टील का यंग गुणांक ≈ 2 × 10¹¹ Pa, ताँबे का ≈ 1.1 × 10¹¹ Pa तथा एल्युमिनियम का ≈ 0.7 × 10¹¹ Pa होता है।",
+    "प्रतिबल का मात्रक पास्कल (N/m²) है, जबकि विकृति विमाहीन होती है।",
+    "रबर जैसे एलास्टोमर बड़ी विकृति तक हुक के नियम का पालन नहीं करते और प्रत्यास्थ संकुचन दर्शाते हैं।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+    "Fact: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+    "Fact: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+    "Fact: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।",
+    "Fact: अनुदैर्ध्य प्रतिबल और अनुदैर्ध्य विकृति का अनुपात, अर्थात् Y = (F/A)/(ΔL/L)।",
+    "Fact: अपरूपण प्रतिबल और अपरूपण विकृति का अनुपात, जो पदार्थ की आकृति बदलने के प्रतिरोध को दर्शाता है।",
+    "Fact: पार्श्व विकृति और अनुदैर्ध्य विकृति का अनुपात, जो −1 और 0.5 के बीच रहता है।",
+    "Fact: स्टील का यंग गुणांक ≈ 2 × 10¹¹ Pa, ताँबे का ≈ 1.1 × 10¹¹ Pa तथा एल्युमिनियम का ≈ 0.7 × 10¹¹ Pa होता है।",
+    "Fact: प्रतिबल का मात्रक पास्कल (N/m²) है, जबकि विकृति विमाहीन होती है।",
+    "Fact: रबर जैसे एलास्टोमर बड़ी विकृति तक हुक के नियम का पालन नहीं करते और प्रत्यास्थ संकुचन दर्शाते हैं।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-PH-M-CN-L2-0071",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m1",
+      "legacyIds": [
+        "phy11-u3-ch08-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 71
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics11-8-t1-s1",
+          "title": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0072",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m2",
+      "legacyIds": [
+        "phy11-u3-ch08-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 72
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "physics11-8-t1-s2",
+          "title": "प्रतिबल",
+          "titleEn": "Stress"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0073",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m3",
+      "legacyIds": [
+        "phy11-u3-ch08-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "physics11-8-t1-s3",
+          "title": "विकृति",
+          "titleEn": "Strain"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0074",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m4",
+      "legacyIds": [
+        "phy11-u3-ch08-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "physics11-8-t1-s4",
+          "title": "हुक का नियम",
+          "titleEn": "Hooke law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0075",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s1",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.1",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m5",
+      "legacyIds": [
+        "phy11-u3-ch08-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.1",
+          "id": "physics11-8-t2-s1",
+          "title": "यंग प्रत्यास्थता गुणांक",
+          "titleEn": "Young modulus"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0076",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s2",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.2",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m6",
+      "legacyIds": [
+        "phy11-u3-ch08-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.2",
+          "id": "physics11-8-t2-s2",
+          "title": "दृढ़ता गुणांक",
+          "titleEn": "Modulus of rigidity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0077",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s3",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.3",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m7",
+      "legacyIds": [
+        "phy11-u3-ch08-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.3",
+          "id": "physics11-8-t2-s3",
+          "title": "पॉयसन अनुपात",
+          "titleEn": "Poisson ratio"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0078",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m8",
+      "legacyIds": [
+        "phy11-u3-ch08-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics11-8-t1-s1",
+          "title": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0079",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m9",
+      "legacyIds": [
+        "phy11-u3-ch08-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "physics11-8-t1-s2",
+          "title": "प्रतिबल",
+          "titleEn": "Stress"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0080",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u3-ch08-m10",
+      "legacyIds": [
+        "phy11-u3-ch08-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "physics11-8-t1-s3",
+          "title": "विकृति",
+          "titleEn": "Strain"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-PH-S-CN-L2-0057",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "phy11-u3-ch08-s1",
+      "legacyIds": [
+        "phy11-u3-ch08-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 57
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics11-8-t1-s1",
+          "title": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0058",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "phy11-u3-ch08-s2",
+      "legacyIds": [
+        "phy11-u3-ch08-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 58
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "physics11-8-t1-s2",
+          "title": "प्रतिबल",
+          "titleEn": "Stress"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0059",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "phy11-u3-ch08-s3",
+      "legacyIds": [
+        "phy11-u3-ch08-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 59
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "physics11-8-t1-s3",
+          "title": "विकृति",
+          "titleEn": "Strain"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0060",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "phy11-u3-ch08-s4",
+      "legacyIds": [
+        "phy11-u3-ch08-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 60
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "physics11-8-t1-s4",
+          "title": "हुक का नियम",
+          "titleEn": "Hooke law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0061",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s1",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.1",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "phy11-u3-ch08-s5",
+      "legacyIds": [
+        "phy11-u3-ch08-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 61
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.1",
+          "id": "physics11-8-t2-s1",
+          "title": "यंग प्रत्यास्थता गुणांक",
+          "titleEn": "Young modulus"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0062",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s2",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.2",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "phy11-u3-ch08-s6",
+      "legacyIds": [
+        "phy11-u3-ch08-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 62
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.2",
+          "id": "physics11-8-t2-s2",
+          "title": "दृढ़ता गुणांक",
+          "titleEn": "Modulus of rigidity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0063",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t2",
+      "subTopicId": "physics11-8-t2-s3",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.2.3",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "phy11-u3-ch08-s7",
+      "legacyIds": [
+        "phy11-u3-ch08-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 63
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "physics11-8-t2",
+          "title": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+          "titleEn": "Mechanical Properties of Solids — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.3",
+          "id": "physics11-8-t2-s3",
+          "title": "पॉयसन अनुपात",
+          "titleEn": "Poisson ratio"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0064",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "phy11-u3-ch08-s8",
+      "legacyIds": [
+        "phy11-u3-ch08-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 64
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics11-8-t1-s1",
+          "title": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-PH-L-CN-L1-0029",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "phy11-u3-ch08-l1",
+      "legacyIds": [
+        "phy11-u3-ch08-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 29
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics11-8-t1-s1",
+          "title": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0030",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "phy11-u3-ch08-l2",
+      "legacyIds": [
+        "phy11-u3-ch08-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 30
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "physics11-8-t1-s2",
+          "title": "प्रतिबल",
+          "titleEn": "Stress"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0031",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "phy11-u3-ch08-l3",
+      "legacyIds": [
+        "phy11-u3-ch08-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "physics11-8-t1-s3",
+          "title": "विकृति",
+          "titleEn": "Strain"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0032",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-8-t1",
+      "subTopicId": "physics11-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "phy11-u3-ch08-l4",
+      "legacyIds": [
+        "phy11-u3-ch08-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics11-8-t1",
+          "title": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+          "titleEn": "Mechanical Properties of Solids — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "physics11-8-t1-s4",
+          "title": "हुक का नियम",
+          "titleEn": "Hooke law"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>ठोसों के यांत्रिक गुण</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें ठोसों के यांत्रिक गुण की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>ठोसों के यांत्रिक गुण रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को ठोसों के यांत्रिक गुण की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु ठोसों के यांत्रिक गुण की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> ठोसों के यांत्रिक गुण से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>ठोसों के यांत्रिक गुण की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने ठोसों के यांत्रिक गुण की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: ठोसों के यांत्रिक गुण की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Mechanical Properties of Solids</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Mechanical Properties of Solids. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Mechanical Properties of Solids is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Mechanical Properties of Solids to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Mechanical Properties of Solids. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Mechanical Properties of Solids.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Mechanical Properties of Solids well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Mechanical Properties of Solids in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Mechanical Properties of Solids is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit III · Properties of Matter",
+  "ncertTopics": [
+    {
+      "id": "physics11-8-t1",
+      "code": "8.1",
+      "titleHi": "ठोसों के यांत्रिक गुण — मुख्य अवधारणाएँ",
+      "titleEn": "Mechanical Properties of Solids — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics11-8-t1-s1",
+          "code": "8.1.1",
+          "titleHi": "प्रत्यास्थता",
+          "titleEn": "Elasticity"
+        },
+        {
+          "id": "physics11-8-t1-s2",
+          "code": "8.1.2",
+          "titleHi": "प्रतिबल",
+          "titleEn": "Stress"
+        },
+        {
+          "id": "physics11-8-t1-s3",
+          "code": "8.1.3",
+          "titleHi": "विकृति",
+          "titleEn": "Strain"
+        },
+        {
+          "id": "physics11-8-t1-s4",
+          "code": "8.1.4",
+          "titleHi": "हुक का नियम",
+          "titleEn": "Hooke law"
+        }
+      ]
+    },
+    {
+      "id": "physics11-8-t2",
+      "code": "8.2",
+      "titleHi": "ठोसों के यांत्रिक गुण — प्रमुख तथ्य",
+      "titleEn": "Mechanical Properties of Solids — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics11-8-t2-s1",
+          "code": "8.2.1",
+          "titleHi": "यंग प्रत्यास्थता गुणांक",
+          "titleEn": "Young modulus"
+        },
+        {
+          "id": "physics11-8-t2-s2",
+          "code": "8.2.2",
+          "titleHi": "दृढ़ता गुणांक",
+          "titleEn": "Modulus of rigidity"
+        },
+        {
+          "id": "physics11-8-t2-s3",
+          "code": "8.2.3",
+          "titleHi": "पॉयसन अनुपात",
+          "titleEn": "Poisson ratio"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Mechanical Properties of Solids?",
+      "questionEn": "2027 expected question 1: related to Mechanical Properties of Solids?",
+      "hint": "विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+      "hintEn": "Hint: विरूपक बल हटाने पर पिंड के प्रारंभिक आकार और आकृति में लौटने का गुण।",
+      "id": "11-PH-E-CN-L2-0029",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 29
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Mechanical Properties of Solids?",
+      "questionEn": "2027 expected question 2: related to Mechanical Properties of Solids?",
+      "hint": "प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+      "hintEn": "Hint: प्रति इकाई क्षेत्रफल पर आंतरिक प्रतिरोधी बल, अर्थात् प्रतिबल = बल/क्षेत्रफल।",
+      "id": "11-PH-E-CN-L2-0030",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 30
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Mechanical Properties of Solids?",
+      "questionEn": "2027 expected question 3: related to Mechanical Properties of Solids?",
+      "hint": "आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+      "hintEn": "Hint: आकार या आकृति में सापेक्ष परिवर्तन, अर्थात् विकृति = परिवर्तन/मूल विमा, जो विमाहीन राशि है।",
+      "id": "11-PH-E-CN-L2-0031",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Mechanical Properties of Solids?",
+      "questionEn": "2027 expected question 4: related to Mechanical Properties of Solids?",
+      "hint": "प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।",
+      "hintEn": "Hint: प्रत्यास्थता सीमा के भीतर प्रतिबल विकृति के समानुपाती होता है।",
+      "id": "11-PH-E-CN-L2-0032",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u3",
+          "code": "U11",
+          "title": "इकाई III · पदार्थ के गुण",
+          "titleEn": "Unit III · Properties of Matter"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

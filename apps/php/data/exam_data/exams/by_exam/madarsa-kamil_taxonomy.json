@@ -1,0 +1,240 @@
+{
+  "packId": "madarsa-kamil_taxonomy",
+  "title": "Bihar Madarsa Board — Kamil Exam (Graduation Equivalent) - Complete Taxonomy",
+  "titleHi": "बिहार मदरसा बोर्ड — कामिल परीक्षा (स्नातक समतुल्य) - पूर्ण वर्गीकरण",
+  "description": "Complete taxonomic classification of all madarsa-kamil topics, chapters, subjects, and difficulty levels.",
+  "descriptionHi": "सभी madarsa-kamil विषयों, अध्यायों, विषयों और कठिनाई स्तरों का पूर्ण वर्गीकरण।",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-31",
+  "subjects": {
+    "quran": {
+      "nameEn": "Quran",
+      "tier": "board",
+      "totalNotes": 12,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    },
+    "hadith": {
+      "nameEn": "Hadith",
+      "tier": "board",
+      "totalNotes": 12,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    },
+    "fiqh": {
+      "nameEn": "Fiqh",
+      "tier": "board",
+      "totalNotes": 12,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    },
+    "history": {
+      "nameEn": "History",
+      "tier": "board",
+      "totalNotes": 10,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "board",
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "seerah": {
+      "nameEn": "Seerah",
+      "tier": "board",
+      "totalNotes": 8,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    },
+    "arabic": {
+      "nameEn": "Arabic",
+      "tier": "board",
+      "totalNotes": 12,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "board",
+        "competitive",
+        "arabic",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "urdu": {
+      "nameEn": "Urdu",
+      "tier": "board",
+      "totalNotes": 10,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "board",
+        "competitive",
+        "urdu",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "aqeedah": {
+      "nameEn": "Aqeedah",
+      "tier": "board",
+      "totalNotes": 8,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    },
+    "akhlaq": {
+      "nameEn": "Akhlaq",
+      "tier": "board",
+      "totalNotes": 8,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "hadith",
+        "board",
+        "competitive",
+        "quran",
+        "arabic",
+        "mcq",
+        "islamic",
+        "concept",
+        "pyq",
+        "definition",
+        "fiqh"
+      ]
+    }
+  },
+  "difficultyLevels": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "layers": {
+    "1": "foundation",
+    "2": "board",
+    "3": "competitive"
+  },
+  "marks": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "questionTypes": [
+    "mcq",
+    "short",
+    "long"
+  ],
+  "tagsCanonical": [
+    "mcq",
+    "concept",
+    "definition",
+    "pyq",
+    "ncert",
+    "board",
+    "competitive",
+    "olympiad",
+    "ntse",
+    "under10",
+    "foundation",
+    "short",
+    "long",
+    "ncert-exemplar",
+    "board-official",
+    "high-yield",
+    "2-marks",
+    "5-marks",
+    "1-mark",
+    "easy",
+    "medium",
+    "hard",
+    "neet",
+    "jee-main",
+    "islamic",
+    "madarsa",
+    "urdu",
+    "arabic"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

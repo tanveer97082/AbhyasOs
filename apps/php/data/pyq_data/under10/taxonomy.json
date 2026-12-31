@@ -1,0 +1,85 @@
+{
+  "packId": "under10_taxonomy",
+  "title": "Under-10 / Foundation - Complete Taxonomy",
+  "titleHi": "अंडर-10 / फाउंडेशन - पूर्ण वर्गीकरण",
+  "description": "Complete taxonomic classification of all Under-10 and Foundation topics, chapters, subjects, and difficulty levels.",
+  "descriptionHi": "सभी अंडर-10 और फाउंडेशन विषयों, अध्यायों, विषयों और कठिनाई स्तरों का पूर्ण वर्गीकरण।",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-31",
+  "subjects": {
+    "science": {
+      "nameHi": "विज्ञान",
+      "nameEn": "Science",
+      "tier": "under10",
+      "classes": [
+        "class6",
+        "class7",
+        "class8"
+      ],
+      "totalSets": 3,
+      "totalQuestions": 75
+    },
+    "mathematics": {
+      "nameHi": "गणित",
+      "nameEn": "Mathematics",
+      "tier": "under10",
+      "classes": [
+        "class6",
+        "class7",
+        "class8"
+      ],
+      "totalSets": 3,
+      "totalQuestions": 75
+    },
+    "english": {
+      "nameHi": "अंग्रेजी",
+      "nameEn": "English",
+      "tier": "under10",
+      "classes": [
+        "class6",
+        "class7",
+        "class8"
+      ],
+      "totalSets": 3,
+      "totalQuestions": 75
+    },
+    "hindi": {
+      "nameHi": "हिन्दी",
+      "nameEn": "Hindi",
+      "tier": "under10",
+      "classes": [
+        "class6",
+        "class7",
+        "class8"
+      ],
+      "totalSets": 3,
+      "totalQuestions": 75
+    }
+  },
+  "difficultyLevels": [
+    "easy",
+    "medium"
+  ],
+  "layers": {
+    "1": "foundation"
+  },
+  "marks": [
+    1,
+    2
+  ],
+  "questionTypes": [
+    "mcq",
+    "short",
+    "long"
+  ],
+  "tagsCanonical": [
+    "under10",
+    "foundation",
+    "pyq",
+    "concept",
+    "definition",
+    "ncert"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

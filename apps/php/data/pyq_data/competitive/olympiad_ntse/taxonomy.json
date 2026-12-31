@@ -1,0 +1,75 @@
+{
+  "packId": "olympiad_ntse_taxonomy",
+  "title": "Olympiad & NTSE - Complete Taxonomy",
+  "titleHi": "ओलंपियाड और एनटीएसई - पूर्ण वर्गीकरण",
+  "description": "Complete taxonomic classification of all Olympiad and NTSE topics, chapters, subjects, and difficulty levels.",
+  "descriptionHi": "सभी ओलंपियाड और एनटीएसई विषयों, अध्यायों, विषयों और कठिनाई स्तरों का पूर्ण वर्गीकरण।",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-31",
+  "subjects": {
+    "physics": {
+      "nameHi": "भौतिक विज्ञान",
+      "nameEn": "Physics",
+      "tier": "olympiad",
+      "topics": [],
+      "totalSets": 6,
+      "totalQuestions": 300
+    },
+    "chemistry": {
+      "nameHi": "रसायन विज्ञान",
+      "nameEn": "Chemistry",
+      "tier": "olympiad",
+      "topics": [],
+      "totalSets": 6,
+      "totalQuestions": 300
+    },
+    "biology": {
+      "nameHi": "जीव विज्ञान",
+      "nameEn": "Biology",
+      "tier": "olympiad",
+      "topics": [],
+      "totalSets": 6,
+      "totalQuestions": 300
+    },
+    "mathematics": {
+      "nameHi": "गणित",
+      "nameEn": "Mathematics",
+      "tier": "olympiad",
+      "topics": [],
+      "totalSets": 6,
+      "totalQuestions": 300
+    }
+  },
+  "difficultyLevels": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "layers": {
+    "1": "foundation",
+    "2": "board",
+    "3": "competitive"
+  },
+  "marks": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "questionTypes": [
+    "mcq",
+    "short",
+    "long"
+  ],
+  "tagsCanonical": [
+    "olympiad",
+    "ntse",
+    "competitive",
+    "pyq",
+    "concept",
+    "definition",
+    "ncert"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

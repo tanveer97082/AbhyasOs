@@ -185,7 +185,8 @@
     subjectsArr: null,
     taxonomy: null,
     papers: null,
-    notices: null
+    notices: null,
+    chapters: {}
   };
 
   function getSubjectsText() {
@@ -227,6 +228,40 @@
     return cache.notices;
   }
 
+  function loadChapterJsonSync(sid, chMeta) {
+    var chNum = Math.max(1, Number((chMeta && (chMeta.i || chMeta.id)) || 1));
+    var key = sid + ":" + chNum;
+    if (Object.prototype.hasOwnProperty.call(cache.chapters, key)) return cache.chapters[key];
+    var lowSid = String(sid || "").toLowerCase();
+    var isCbse = lowSid.indexOf("cb") !== -1;
+    var clsMatch = lowSid.match(/(1[012]|[6-9])/);
+    var clsNum = clsMatch ? clsMatch[1] : "12";
+    var baseSub = lowSid.replace(/(bseb|cb)?(1[012]|[6-9])$/, "");
+    var pad = chNum < 10 ? "0" + chNum : String(chNum);
+    var candidates = [];
+    candidates.push("./notes_data/boards/" + (isCbse ? "cbse" : "bseb") + "/class" + clsNum + "/" + baseSub + "/ch" + pad + ".json");
+    if (chMeta && chMeta.f) candidates.push("./notes_data/" + chMeta.f);
+    candidates.push("./notes_data/boards/" + (isCbse ? "bseb" : "cbse") + "/class" + clsNum + "/" + baseSub + "/ch" + pad + ".json");
+    var parsed = null;
+    for (var k = 0; k < candidates.length; k++) {
+      var txt = loadTextSync(candidates[k]);
+      if (txt && txt.charAt(0) === "{") {
+        try {
+          var obj = JSON.parse(txt);
+          if (obj && typeof obj === "object") {
+            obj.id = Number(obj.id || chNum);
+            if (!obj.titleHindi && chMeta && chMeta.h) obj.titleHindi = chMeta.h;
+            if (!obj.titleEnglish && chMeta && chMeta.e) obj.titleEnglish = chMeta.e;
+            parsed = obj;
+            break;
+          }
+        } catch (_e) {}
+      }
+    }
+    cache.chapters[key] = parsed;
+    return parsed;
+  }
+
   function buildSubjectJson(sid, chapterIdsJson) {
     var arr = getSubjectsArr();
     var sub = null;
@@ -241,11 +276,29 @@
     try { ids = JSON.parse(chapterIdsJson || "[]"); } catch (_e) { ids = []; }
     var idSet = {};
     if (Array.isArray(ids)) {
-      ids.forEach(function (id) { idSet[id] = true; });
+      ids.forEach(function (id) { idSet[Number(id)] = true; });
     }
-    var chapters = (sub.c || []).filter(function (c) {
-      return !ids.length || idSet[c.i];
+    var chMetas = (sub.c || []).filter(function (c) {
+      return !ids.length || idSet[Number(c.i || c.id)];
     });
+    var chapters = [];
+    for (var j = 0; j < chMetas.length; j++) {
+      var full = loadChapterJsonSync(sid, chMetas[j]);
+      if (full) {
+        chapters.push(full);
+      } else {
+        chapters.push({
+          id: Number(chMetas[j].i || chMetas[j].id || (j + 1)),
+          unitId: chMetas[j].u || "",
+          unitLabel: chMetas[j].l || "",
+          titleHindi: chMetas[j].h || "",
+          titleEnglish: chMetas[j].e || "",
+          mcqs: [],
+          shortQuestions: [],
+          longQuestions: []
+        });
+      }
+    }
     return JSON.stringify({
       id: sid,
       nameHindi: sub.h,
@@ -789,6 +842,45 @@
       resolveCb(cb, payload);
     },
     fetchLiveCommunityState: function (cb) { resolveCb(cb, "{}"); },
+    adminFetchChapterNotes: function (cls, sub, chId, cb) {
+      var cleanCls = String(cls || "class12").replace(/[^a-z0-9]/gi, "");
+      var cleanSub = String(sub || "physics").toLowerCase().replace(/[^a-z0-9_]/gi, "");
+      var chNum = Math.max(1, Number(chId || 1));
+      var chPad = chNum < 10 ? "0" + chNum : String(chNum);
+      var urlBseb = "./notes_data/boards/bseb/" + cleanCls + "/" + cleanSub + "/ch" + chPad + ".json";
+      var urlCbse = "./notes_data/boards/cbse/" + cleanCls + "/" + cleanSub + "/ch" + chPad + ".json";
+      fetch(urlBseb)
+        .then(function (r) { return r.ok ? r.json() : fetch(urlCbse).then(function (r2) { return r2.ok ? r2.json() : null; }); })
+        .then(function (data) {
+          var payload;
+          if (data) {
+            var chObj = (data.chapters && data.chapters[0]) ? data.chapters[0] : data;
+            payload = JSON.stringify({
+              ok: true,
+              op: "fetch",
+              titleEnglish: chObj.titleEnglish || chObj.title || ("Chapter " + chNum),
+              titleHindi: chObj.titleHindi || chObj.titleEnglish || ("अध्याय " + chNum),
+              overview: chObj.overview || chObj.summary || "",
+              overviewEn: chObj.overviewEn || chObj.overview || "",
+              fullNotesHtml: chObj.fullNotesHtml || "",
+              fullNotesHtmlEn: chObj.fullNotesHtmlEn || "",
+              status: chObj.status || "published",
+              version: chObj.version || 1
+            });
+          } else {
+            payload = JSON.stringify({ ok: false, error: "Chapter JSON not found (" + cleanCls + "/" + cleanSub + "/ch" + chPad + ")" });
+          }
+          if (typeof window.onNativeAdminChapterNotesResult === "function") {
+            window.onNativeAdminChapterNotesResult(cb || "admin_chapter_notes", payload);
+          }
+        })
+        .catch(function () {
+          var errPayload = JSON.stringify({ ok: false, error: "Unable to load chapter notes locally." });
+          if (typeof window.onNativeAdminChapterNotesResult === "function") {
+            window.onNativeAdminChapterNotesResult(cb || "admin_chapter_notes", errPayload);
+          }
+        });
+    },
     submitLeaderboardResult: function () { resolveCb(lastStringArg(Array.prototype.slice.call(arguments)), "{}"); },
     explainInAasanBhasha: function () { resolveCb(lastStringArg(Array.prototype.slice.call(arguments)), "{}"); },
     evaluateSubjectiveAnswer: function () { resolveCb(lastStringArg(Array.prototype.slice.call(arguments)), "{}"); },
@@ -800,9 +892,18 @@
     syncWidgetTargetProgress: function () { notifyShell("stateChanged"); },
     syncCountdownWidget: function () {},
     syncCloudVault: function () {},
-    syncRoleChrome: function () {},
+    syncRoleChrome: function (effectiveRole, demoStudentActive) {
+      var cleanRole = String(effectiveRole || "").trim().toLowerCase();
+      var showStudent = !!demoStudentActive || cleanRole === "student" || cleanRole === "topper" || cleanRole === "";
+      notifyShell("roleChrome", { role: cleanRole, showStudent: showStudent });
+    },
+    setAdminHomeTab: function (tab) {
+      notifyShell("adminHomeTab", { tab: String(tab || "home") });
+    },
     setFocusTimerActive: function (active) { notifyShell("focusTimer", { active: !!active }); },
+    setExamMode: function (active) { notifyShell("examMode", { active: !!active }); },
     setXpHubFullscreen: function (active) { notifyShell("xpHubFullscreen", { active: !!active }); },
+    setLeaderboardPage: function (active) { notifyShell("leaderboardPage", { active: !!active }); },
     setPolicyConsentAccepted: function () {},
     performOptionHapticFeedback: function () {
       if (state.hapticFeedback && navigator.vibrate) {
@@ -854,7 +955,7 @@
         var reports = (res[2] && Array.isArray(res[2].reports)) ? res[2].reports : [];
         var logs = (res[3] && Array.isArray(res[3].logs)) ? res[3].logs : [];
         var payload = ov.ok === false
-          ? { error: ov.error || "Sign in via View as Admin to load real data." }
+          ? { error: ov.error || "Sign in as an admin to load real data." }
           : {
               users: users.map(function (u) {
                 return { uid: String(u.id), displayName: u.name || u.email, email: u.email, role: u.role || "student", classLevel: u.student_class || "", board: u.board || "", banned: !!u.is_banned };
@@ -1019,6 +1120,21 @@
       } else if (fnName && typeof window[fnName] === "function") {
         try { window[fnName](); } catch (_e) {}
       }
+    } else if (msg.type === "adminSync") {
+      var refBtn = document.getElementById("btnPortalRoleRefreshAdmin") || document.getElementById("btnPortalAdminRefresh");
+      if (refBtn) refBtn.click();
+      else if (typeof window.refreshDashboard === "function") {
+        try { window.refreshDashboard(); } catch (_e) {}
+      }
+    } else if (msg.type === "openAdminTab") {
+      if (typeof window.__AbhyasOpenAdminTab === "function") {
+        try { window.__AbhyasOpenAdminTab(String(msg.tab || "users")); } catch (_e) {}
+      } else {
+        refreshFromStorage();
+        var el = document.querySelector('[data-portal-role-admin-tab="' + String(msg.tab || "users") + '"]') ||
+          document.querySelector('[data-adm-console-go="' + String(msg.tab || "users") + '"]');
+        if (el) el.click();
+      }
     } else if (msg.type === "authResult") {
       refreshFromStorage();
       if (typeof window.onNativeGoogleAuthResult === "function") {
@@ -1026,4 +1142,52 @@
       }
     }
   });
+
+  /* Watch portal DOM for fullscreen/overlay views (auth gate, setup wizard, XP hub,
+     leaderboard, and modal backdrops) so the outer simulator shell hides background
+     bars and floating FABs cleanly across every screen. */
+  var lastShellSync = { auth: null, ob: null, adm: null, ov: null };
+  function syncPortalScreenStateToShell() {
+    var authOpen = !!document.querySelector(".portal-auth-fullscreen, #portalAuthBackdrop");
+    var obOpen = !!document.getElementById("portalOnboardingBackdrop");
+    var admOpen = !!document.getElementById("portalAdminBackdrop");
+    var ovOpen = !!document.querySelector(".onboarding-backdrop, .bs-backdrop, .portal-pdf-backdrop, .portal-modal-backdrop");
+    if (authOpen !== lastShellSync.auth) {
+      lastShellSync.auth = authOpen;
+      notifyShell("authFullscreen", { active: authOpen });
+    }
+    if (obOpen !== lastShellSync.ob) {
+      lastShellSync.ob = obOpen;
+      notifyShell("onboardingActive", { active: obOpen });
+    }
+    if (admOpen !== lastShellSync.adm) {
+      lastShellSync.adm = admOpen;
+      notifyShell("adminPanelOpen", { active: admOpen });
+    }
+    if (ovOpen !== lastShellSync.ov) {
+      lastShellSync.ov = ovOpen;
+      notifyShell("portalOverlayOpen", { active: ovOpen });
+    }
+  }
+  function startPortalScreenObserver() {
+    if (!document.body || typeof MutationObserver !== "function") return;
+    syncPortalScreenStateToShell();
+    var rafPending = false;
+    var observer = new MutationObserver(function () {
+      if (rafPending) return;
+      rafPending = true;
+      var run = function () {
+        rafPending = false;
+        syncPortalScreenStateToShell();
+      };
+      if (typeof queueMicrotask === "function") queueMicrotask(run);
+      else setTimeout(run, 0);
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startPortalScreenObserver);
+  } else {
+    startPortalScreenObserver();
+  }
 })();

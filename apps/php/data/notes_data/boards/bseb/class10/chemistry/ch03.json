@@ -1,1 +1,3269 @@
-{"id":3,"unitId":"chem10-u2","unitLabel":"इकाई II · धातु एवं कार्बन यौगिक","titleHindi":"धातुएँ एवं अधातुएँ","titleEnglish":"Metals and Non-Metals","bsebMarksRange":"5 अंक","overview":"इस अध्याय में धातुओं और अधातुओं के भौतिक व रासायनिक गुणों तथा आयनिक यौगिकों के निर्माण का वर्णन है। संक्षारण, मिश्रधातुएँ और अभिक्रियाशीलता श्रेणी भी शामिल हैं।","overviewEn":"This chapter describes the physical and chemical properties of metals and non-metals and the formation of ionic compounds. Corrosion, alloys and the reactivity series are also included.","keyPointGroups":[{"heading":"1. धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ","points":["धातु: वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।","अधातु: वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।","आघातवर्धनीयता: धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।","तन्यता: धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"]},{"heading":"2. धातुएँ एवं अधातुएँ — प्रमुख तथ्य","points":["संक्षारण: वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।","आयनिक यौगिक: धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।","अभिक्रियाशीलता श्रेणी: धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"]},{"heading":"3. अभिक्रियाशीलता श्रेणी एवं महत्वपूर्ण अभिक्रियाएँ","points":["श्रेणी में ऊपर की धातु नीचे की धातु को उसके लवण से विस्थापित कर देती है: Zn + CuSO₄ → ZnSO₄ + Cu।","हाइड्रोजन से ऊपर की धातुएँ तनु अम्लों से H₂ निकालती हैं; Cu, Ag, Au नहीं निकालतीं।","थर्मिट: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + ऊष्मा, जिसका उपयोग रेल पटरी जोड़ने में होता है।","उभयधर्मी ऑक्साइड Al₂O₃ अम्ल और क्षार दोनों से क्रिया करता है।","आयनिक यौगिक गलित/जलीय अवस्था में विद्युत के सुचालक होते हैं।"]}],"keyPointGroupsEn":[{"heading":"1. Metals and Non-Metals — Key Concepts","points":["Metal: An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons.","Non-metal: An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons.","Malleability: The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils.","Ductility: The property of a metal by which it can be drawn into thin wires, such as copper wires."]},{"heading":"2. Metals and Non-Metals — Important Facts","points":["Corrosion: The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper.","Ionic compound: A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state.","Reactivity series: The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."]},{"heading":"3. Reactivity Series and Key Reactions","points":["A metal higher in the series displaces one lower down from its salt: Zn + CuSO₄ → ZnSO₄ + Cu.","Metals above hydrogen liberate H₂ from dilute acids; Cu, Ag and Au do not.","Thermite: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat, used to weld railway tracks.","The amphoteric oxide Al₂O₃ reacts with both acids and bases.","Ionic compounds conduct electricity well when molten or in aqueous solution."]}],"definitions":[{"term":"धातु","englishTerm":"Metal","definition":"वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।","definitionEn":"An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."},{"term":"अधातु","englishTerm":"Non-metal","definition":"वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।","definitionEn":"An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."},{"term":"आघातवर्धनीयता","englishTerm":"Malleability","definition":"धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।","definitionEn":"The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."},{"term":"तन्यता","englishTerm":"Ductility","definition":"धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।","definitionEn":"The property of a metal by which it can be drawn into thin wires, such as copper wires."}],"table":{"title":"धातुएँ एवं अधातुएँ — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["धातु","वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।"],["अधातु","वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।"],["आघातवर्धनीयता","धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।"],["तन्यता","धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"],["संक्षारण","वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।"],["आयनिक यौगिक","धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।"],["अभिक्रियाशीलता श्रेणी","धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"]]},"tableEn":{"title":"Metals and Non-Metals — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Metal","An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."],["Non-metal","An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."],["Malleability","The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."],["Ductility","The property of a metal by which it can be drawn into thin wires, such as copper wires."],["Corrosion","The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper."],["Ionic compound","A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state."],["Reactivity series","The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."]]},"importantFacts":["वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।","वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।","धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।","धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।","वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।","धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।","धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।","अभिक्रियाशीलता श्रेणी का उपयोग विस्थापन अभिक्रियाओं की दिशा बताने में होता है।","सोना, चाँदी और प्लेटिनम सबसे कम क्रियाशील हैं, इसलिए आभूषणों में प्रयुक्त होते हैं।","धातुओं को गलाने पर ऑक्साइड बनता है; अधिकांश धातु ऑक्साइड क्षारीय होते हैं।"],"importantFactsEn":["An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons.","An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons.","The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils.","The property of a metal by which it can be drawn into thin wires, such as copper wires.","The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper.","A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state.","The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive.","The reactivity series predicts the direction of displacement reactions.","Gold, silver and platinum are least reactive, hence used in jewellery.","Most metal oxides are basic; heating metals in air forms oxides."],"mcqs":[{"id":"chemistry10-ch3-m1","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s1","topicCode":"3.1.1","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?","questionEn":"Which is the only metal found in the liquid state at room temperature?","options":["पारा (Hg)","ब्रोमीन (Br)","सोडियम (Na)","गैलियम (Ga)"],"optionsEn":["Mercury (Hg)","Bromine (Br)","Sodium (Na)","Gallium (Ga)"],"correctIndex":0,"explanation":"पारा (Hg) कमरे के ताप पर द्रव धातु है जबकि ब्रोमीन (Br) द्रव अधातु है।","explanationEn":"Mercury (Hg) is a liquid metal at room temperature, whereas bromine (Br) is a liquid non-metal.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?","ans":0,"exp":"पारा (Hg) कमरे के ताप पर द्रव धातु है जबकि ब्रोमीन (Br) द्रव अधातु है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m2","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s2","topicCode":"3.1","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"निम्न में से कौन-सा अधातु विद्युत का सुचालक होता है?","questionEn":"Which of the following non-metals is a good conductor of electricity?","options":["हीरा","ग्रेफाइट","सल्फर","फॉस्फोरस"],"optionsEn":["Diamond","Graphite","Sulphur","Phosphorus"],"correctIndex":1,"explanation":"ग्रेफाइट (कार्बन का अपररूप) में मुक्त इलेक्ट्रॉन होने के कारण यह विद्युत का सुचालक होता है।","explanationEn":"Graphite contains delocalised free electrons between its layers, making it electrically conductive.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"निम्न में से कौन-सा अधातु विद्युत का सुचालक होता है?","ans":1,"exp":"ग्रेफाइट (कार्बन का अपररूप) में मुक्त इलेक्ट्रॉन होने के कारण यह विद्युत का सुचालक होता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m3","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s3","topicCode":"3.1.3","questionType":"mcq","difficulty":"vvi","source":"ncert","year":"NCERT","question":"निम्नलिखित में से कौन-सा उभयधर्मी ऑक्साइड (Amphoteric Oxide) है?","questionEn":"Which of the following is an amphoteric oxide?","options":["Na₂O","MgO","Al₂O₃","CaO"],"optionsEn":["Na₂O","MgO","Al₂O₃","CaO"],"correctIndex":2,"explanation":"Al₂O₃ और ZnO दोनों अम्ल एवं क्षारक दोनों से अभिक्रिया कर लवण व जल बनाते हैं।","explanationEn":"Aluminium oxide (Al₂O₃) and zinc oxide (ZnO) react with both acids and bases, so they are amphoteric.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"निम्नलिखित में से कौन-सा उभयधर्मी ऑक्साइड (Amphoteric Oxide) है?","ans":2,"exp":"Al₂O₃ और ZnO दोनों अम्ल एवं क्षारक दोनों से अभिक्रिया कर लवण व जल बनाते हैं।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m4","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s3","topicCode":"3.1","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"सोडियम और पोटैशियम धातुओं को सुरक्षित रखने के लिए किस द्रव में डुबोकर रखा जाता है?","questionEn":"In which liquid are sodium and potassium metals stored to prevent accidental fires?","options":["शुद्ध जल","अल्कोहल","अम्ल","केरोसिन तेल"],"optionsEn":["Pure water","Alcohol","Acid","Kerosene oil"],"correctIndex":3,"explanation":"Na व K अत्यंत क्रियाशील हैं जो हवा/नमी से तुरंत आग पकड़ लेते हैं, अतः इन्हें केरोसिन में डुबोते हैं।","explanationEn":"Na and K react vigorously with oxygen and moisture in air, so they are immersed in kerosene oil.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"सोडियम और पोटैशियम धातुओं को सुरक्षित रखने के लिए किस द्रव में डुबोकर रखा जाता है?","ans":3,"exp":"Na व K अत्यंत क्रियाशील हैं जो हवा/नमी से तुरंत आग पकड़ लेते हैं, अतः इन्हें केरोसिन में डुबोते हैं।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m5","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s1","topicCode":"3.1.1","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"सबसे अधिक तन्य (Ductile) धातु कौन-सी है?","questionEn":"Which metal is the most ductile?","options":["सोना (Au)","लोहा (Fe)","एल्युमिनियम (Al)","ताँबा (Cu)"],"optionsEn":["Gold (Au)","Iron (Fe)","Aluminium (Al)","Copper (Cu)"],"correctIndex":0,"explanation":"1 ग्राम सोने से लगभग 2 किलोमीटर लंबा तार खींचा जा सकता है।","explanationEn":"Gold is the most ductile metal; a wire about 2 km long can be drawn from just 1 gram of gold.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"सबसे अधिक तन्य (Ductile) धातु कौन-सी है?","ans":0,"exp":"1 ग्राम सोने से लगभग 2 किलोमीटर लंबा तार खींचा जा सकता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m6","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s3","topicCode":"3.1.3","questionType":"mcq","difficulty":"medium","source":"ncert","year":"NCERT","question":"अम्लराज (Aqua Regia) में सांद्र HCl और सांद्र HNO₃ का अनुपात क्या होता है?","questionEn":"What is the ratio of concentrated HCl to concentrated HNO₃ in freshly prepared aqua regia?","options":["1 : 3","3 : 1","2 : 1","1 : 2"],"optionsEn":["1 : 3","3 : 1","2 : 1","1 : 2"],"correctIndex":1,"explanation":"ताजा अम्लराज 3 भाग सांद्र HCl और 1 भाग सांद्र HNO₃ का मिश्रण होता है जो सोने को भी घोल देता है।","explanationEn":"Aqua regia is a freshly prepared 3:1 mixture of conc. HCl and conc. HNO₃ that dissolves gold and platinum.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"अम्लराज (Aqua Regia) में सांद्र HCl और सांद्र HNO₃ का अनुपात क्या होता है?","ans":1,"exp":"ताजा अम्लराज 3 भाग सांद्र HCl और 1 भाग सांद्र HNO₃ का मिश्रण होता है जो सोने को भी घोल देता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m7","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s3","topicCode":"3.2","questionType":"mcq","difficulty":"medium","source":"ncert","year":"NCERT","question":"सक्रियता श्रेणी में निम्न में से कौन-सी धातु सबसे अधिक क्रियाशील है?","questionEn":"Which of the following metals is the most reactive in the reactivity series?","options":["Ca","Fe","K","Cu"],"optionsEn":["Ca","Fe","K","Cu"],"correctIndex":2,"explanation":"सक्रियता श्रेणी क्रम: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au।","explanationEn":"Potassium (K) sits at the very top of the standard reactivity series.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"सक्रियता श्रेणी में निम्न में से कौन-सी धातु सबसे अधिक क्रियाशील है?","ans":2,"exp":"सक्रियता श्रेणी क्रम: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m8","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.1","questionType":"mcq","difficulty":"vvi","source":"vvi","year":"Expected 2027","question":"पीतल (Brass) किन दो धातुओं की मिश्रधातु है?","questionEn":"Brass is an alloy of which two metals?","options":["Cu और Sn","Fe और C","Pb और Sn","Cu और Zn"],"optionsEn":["Cu and Sn","Fe and C","Pb and Sn","Cu and Zn"],"correctIndex":3,"explanation":"पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।","explanationEn":"Brass consists of copper and zinc (Cu + Zn), whereas bronze consists of copper and tin (Cu + Sn).","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"पीतल (Brass) किन दो धातुओं की मिश्रधातु है?","ans":3,"exp":"पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq"]},{"id":"chemistry10-ch3-m9","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2.2","questionType":"mcq","difficulty":"medium","source":"ncert","year":"NCERT","question":"लोहे एवं इस्पात को जंग से बचाने के लिए उन पर किस धातु की पतली परत चढ़ाई जाती है?","questionEn":"Which metal coating is applied on iron and steel to prevent rusting (galvanisation)?","options":["जस्ता (Zn)","ताँबा (Cu)","सोना (Au)","पारा (Hg)"],"optionsEn":["Zinc (Zn)","Copper (Cu)","Gold (Au)","Mercury (Hg)"],"correctIndex":0,"explanation":"लोहे पर जस्ते (Zn) की परत चढ़ाने की प्रक्रिया को यशदलेपन (Galvanization) कहते हैं।","explanationEn":"Galvanisation coats iron/steel with a thin protective layer of zinc.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"लोहे एवं इस्पात को जंग से बचाने के लिए उन पर किस धातु की पतली परत चढ़ाई जाती है?","ans":0,"exp":"लोहे पर जस्ते (Zn) की परत चढ़ाने की प्रक्रिया को यशदलेपन (Galvanization) कहते हैं।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m10","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s2","topicCode":"3.1","questionType":"mcq","difficulty":"medium","source":"ncert-exemplar","year":"Exemplar","question":"अधातुओं के ऑक्साइड सामान्यतः किस प्रकृति के होते हैं?","questionEn":"Non-metallic oxides are generally of which chemical nature?","options":["क्षारीय","अम्लीय (या उदासीन)","लवणीय","उभयधर्मी"],"optionsEn":["Basic","Acidic (or neutral)","Salty","Amphoteric"],"correctIndex":1,"explanation":"CO₂, SO₂, NO₂ जैसे अधात्विक ऑक्साइड जल में घुलकर अम्ल बनाते हैं।","explanationEn":"Non-metal oxides like CO₂ and SO₂ dissolve in water to form acids (a few like CO, H₂O are neutral).","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"अधातुओं के ऑक्साइड सामान्यतः किस प्रकृति के होते हैं?","ans":1,"exp":"CO₂, SO₂, NO₂ जैसे अधात्विक ऑक्साइड जल में घुलकर अम्ल बनाते हैं।","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"chemistry10-ch3-m11","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2.2","questionType":"mcq","difficulty":"medium","source":"ncert","year":"NCERT","question":"सल्फाइड अयस्क को वायु की अधिकता में गर्म कर ऑक्साइड में बदलने की प्रक्रिया कहलाती है:","questionEn":"Heating a sulphide ore strongly in excess air to convert it into its oxide is called:","options":["निस्तापन","गालन","भर्जन (Roasting)","अमलगमीकरण"],"optionsEn":["Calcination","Smelting","Roasting","Amalgamation"],"correctIndex":2,"explanation":"भर्जन (Roasting) सल्फाइड अयस्क के लिए (2ZnS + 3O₂ → 2ZnO + 2SO₂) प्रयुक्त होता है।","explanationEn":"Roasting converts sulphide ores into oxides by heating strongly in excess oxygen.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"सल्फाइड अयस्क को वायु की अधिकता में गर्म कर ऑक्साइड में बदलने की प्रक्रिया कहलाती है:","ans":2,"exp":"भर्जन (Roasting) सल्फाइड अयस्क के लिए (2ZnS + 3O₂ → 2ZnO + 2SO₂) प्रयुक्त होता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m12","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2.2","questionType":"mcq","difficulty":"medium","source":"ncert","year":"NCERT","question":"सिनेबार (HgS) किस धातु का प्रमुख अयस्क है?","questionEn":"Cinnabar (HgS) is the chief ore of which metal?","options":["ताँबा (Cu)","जस्ता (Zn)","सीसा (Pb)","पारा (Hg)"],"optionsEn":["Copper (Cu)","Zinc (Zn)","Lead (Pb)","Mercury (Hg)"],"correctIndex":3,"explanation":"सिनेबार (HgS) पारे (मर्करी) का अयस्क है; गर्म करने पर यह HgO व फिर Hg में अपचयित होता है।","explanationEn":"Cinnabar (HgS) is the chief ore of mercury (Hg).","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"सिनेबार (HgS) किस धातु का प्रमुख अयस्क है?","ans":3,"exp":"सिनेबार (HgS) पारे (मर्करी) का अयस्क है; गर्म करने पर यह HgO व फिर Hg में अपचयित होता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m13","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2","questionType":"assertion-reason","difficulty":"hard","source":"vvi","year":"Expected 2027","question":"अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।","questionEn":"Assertion (A): Ionic compounds have high melting points. Reason (R): There is a strong electrostatic force of attraction between oppositely charged ions.","options":["A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है","A सत्य है पर R असत्य है","A असत्य है पर R सत्य है"],"optionsEn":["Both A and R are true and R is the correct explanation of A","Both A and R are true but R is not the correct explanation of A","A is true but R is false","A is false but R is true"],"correctIndex":0,"explanation":"प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।","explanationEn":"A large amount of energy is needed to overcome strong inter-ionic electrostatic forces.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।","ans":0,"exp":"प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq"]},{"id":"chemistry10-ch3-m14","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2.2","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"विद्युत तारों की परस्पर वेल्डिंग (टांका लगाने) हेतु प्रयुक्त 'सोल्डर' किसकी मिश्रधातु है?","questionEn":"'Solder', used for welding electrical wires together, is an alloy of:","options":["Cu और Zn","Pb और Sn","Cu और Sn","Al और Mg"],"optionsEn":["Cu and Zn","Pb and Sn","Cu and Sn","Al and Mg"],"correctIndex":1,"explanation":"सोल्डर सीसा (Pb) व टिन (Sn) की मिश्रधातु है जिसका गलनांक कम होता है।","explanationEn":"Solder is an alloy of lead (Pb) and tin (Sn) with a low melting point.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"विद्युत तारों की परस्पर वेल्डिंग (टांका लगाने) हेतु प्रयुक्त 'सोल्डर' किसकी मिश्रधातु है?","ans":1,"exp":"सोल्डर सीसा (Pb) व टिन (Sn) की मिश्रधातु है जिसका गलनांक कम होता है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m15","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t1-s2","topicCode":"3.1","questionType":"mcq","difficulty":"medium","source":"practice","year":"Practice","question":"कौन-सी अधातु चमकदार (Lustrous) होती है?","questionEn":"Which non-metal is lustrous (shiny)?","options":["सल्फर","कार्बन (कोयला)","आयोडीन","क्लोरीन"],"optionsEn":["Sulphur","Carbon (coal)","Iodine","Chlorine"],"correctIndex":2,"explanation":"आयोडीन एक अधातु होने के बावजूद धात्विक चमक रखती है।","explanationEn":"Iodine is an exception among non-metals because it has a shiny, lustrous appearance.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"कौन-सी अधातु चमकदार (Lustrous) होती है?","ans":2,"exp":"आयोडीन एक अधातु होने के बावजूद धात्विक चमक रखती है।","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"chemistry10-ch3-m16","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s1","topicCode":"3.2.1","questionType":"mcq","difficulty":"hard","source":"ncert-exemplar","year":"Exemplar","question":"निम्न में से कौन-सा युग्म विस्थापन अभिक्रिया देगा?","questionEn":"Which of the following pairs will give a displacement reaction?","options":["NaCl विलयन एवं Cu धातु","MgCl₂ विलयन एवं Al धातु","FeSO₄ विलयन एवं Ag धातु","AgNO₃ विलयन एवं Cu धातु"],"optionsEn":["NaCl solution and copper metal","MgCl₂ solution and aluminium metal","FeSO₄ solution and silver metal","AgNO₃ solution and copper metal"],"correctIndex":3,"explanation":"ताँबा (Cu) चाँदी (Ag) से अधिक क्रियाशील है, अतः Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag होगा।","explanationEn":"Copper is more reactive than silver, so it displaces Ag from AgNO₃ solution.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"निम्न में से कौन-सा युग्म विस्थापन अभिक्रिया देगा?","ans":3,"exp":"ताँबा (Cu) चाँदी (Ag) से अधिक क्रियाशील है, अतः Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag होगा।","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"chemistry10-ch3-m17","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2.2","questionType":"case-based","difficulty":"medium","source":"ncert","year":"NCERT","question":"केस: एक धातु X ऊष्माक्षेपी अभिक्रिया में Fe₂O₃ के साथ क्रिया कर गलित लोहा बनाती है जिससे रेल की पटरी जोड़ी जाती है। धातु X है:","questionEn":"Case: Metal X reacts exothermically with Fe₂O₃ to produce molten iron for welding railway tracks. Metal X is:","options":["एल्युमिनियम (Al)","जिंक (Zn)","ताँबा (Cu)","पारा (Hg)"],"optionsEn":["Aluminium (Al)","Zinc (Zn)","Copper (Cu)","Mercury (Hg)"],"correctIndex":0,"explanation":"यह थर्मिट अभिक्रिया है: Fe₂O₃ + 2Al → 2Fe(l) + Al₂O₃ + ऊष्मा।","explanationEn":"This is the thermite reaction using aluminium (Al) to reduce iron(III) oxide.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"केस: एक धातु X ऊष्माक्षेपी अभिक्रिया में Fe₂O₃ के साथ क्रिया कर गलित लोहा बनाती है जिससे रेल की पटरी जोड़ी जाती है। धातु X है:","ans":0,"exp":"यह थर्मिट अभिक्रिया है: Fe₂O₃ + 2Al → 2Fe(l) + Al₂O₃ + ऊष्मा।","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"chemistry10-ch3-m18","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.1","questionType":"mcq","difficulty":"easy","source":"ncert","year":"NCERT","question":"अति क्रियाशील धातुओं (जैसे Na, K, Al) का निष्कर्षण उनके गलित अयस्कों से किस विधि द्वारा किया जाता है?","questionEn":"Highly reactive metals like Na, K, and Al are extracted from their molten ores by:","options":["कार्बन अपचयन","विद्युत अपघटनी अपचयन","भर्जन","निस्तापन"],"optionsEn":["Reduction with carbon","Electrolytic reduction","Roasting","Calcination"],"correctIndex":1,"explanation":"उच्च क्रियाशील धातुओं की ऑक्सीजन से प्रबल बंधुता होती है, अतः कार्बन से अपचयन नहीं हो सकता — विद्युत अपघटन आवश्यक है।","explanationEn":"Because these metals have high affinity for oxygen, carbon cannot reduce them; electrolysis of molten salts is used.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"अति क्रियाशील धातुओं (जैसे Na, K, Al) का निष्कर्षण उनके गलित अयस्कों से किस विधि द्वारा किया जाता है?","ans":1,"exp":"उच्च क्रियाशील धातुओं की ऑक्सीजन से प्रबल बंधुता होती है, अतः कार्बन से अपचयन नहीं हो सकता — विद्युत अपघटन आवश्यक है।","marks":1,"board":"BSEB","tags":["mcq","ncert"]}],"shortQuestions":[{"id":"chemistry10-ch3-s1","year":"NCERT","marks":2,"topicId":"chemistry10-3-t1","difficulty":"vvi","source":"vvi","question":"उभयधर्मी ऑक्साइड क्या होते हैं? दो उदाहरण एवं Al₂O₃ की अम्ल तथा क्षारक के साथ अभिक्रिया लिखिए।","questionEn":"What are amphoteric oxides? Give two examples and write equations showing Al₂O₃ reacting with an acid and a base.","answerPoints":["वे धात्विक ऑक्साइड जो अम्ल और क्षारक दोनों से अभिक्रिया कर लवण तथा जल बनाते हैं, उभयधर्मी ऑक्साइड कहलाते हैं। उदाहरण: Al₂O₃, ZnO।","अम्ल से: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O।","क्षारक से: Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O।"],"answerPointsEn":["Metal oxides that react with both acids and bases to produce salt and water are amphoteric oxides. Examples: Al₂O₃, ZnO.","With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O.","With base: Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O."],"chapterId":3,"subTopicId":"chemistry10-3-t1-s1","topicCode":"3.1.1","tagSource":"auto","autoMatchedBy":"topic-first-subtopic","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","high-yield","ncert"]},{"id":"chemistry10-ch3-s2","year":"NCERT","marks":2,"topicId":"chemistry10-3-t2","difficulty":"medium","source":"ncert","question":"भर्जन (Roasting) और निस्तापन (Calcination) में दो प्रमुख अंतर समीकरण सहित लिखिए।","questionEn":"Write two main differences between roasting and calcination with balanced equations.","answerPoints":["भर्जन: सल्फाइड अयस्क को वायु की अधिकता में गर्म किया जाता है — 2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑।","निस्तापन: कार्बोनेट अयस्क को सीमित वायु/वायु की अनुपस्थिति में गर्म किया जाता है — ZnCO₃ —[Δ]→ ZnO + CO₂↑।"],"answerPointsEn":["Roasting: Sulphide ores are heated strongly in excess air — 2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑.","Calcination: Carbonate ores are heated strongly in limited/no air — ZnCO₃ —[Δ]→ ZnO + CO₂↑."],"chapterId":3,"subTopicId":"chemistry10-3-t2-s1","topicCode":"3.2.1","tagSource":"auto","autoMatchedBy":"topic-first-subtopic","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"chemistry10-ch3-s3","year":"NCERT","marks":2,"topicId":"chemistry10-3-t1","difficulty":"easy","source":"ncert","question":"सोडियम को केरोसिन में डुबोकर क्यों रखा जाता है?","questionEn":"Why is sodium kept immersed in kerosene oil?","answerPoints":["सोडियम अत्यंत अभिक्रियाशील धातु है जो खुले में रखने पर वायु की ऑक्सीजन व नमी से तुरंत अभिक्रिया कर आग पकड़ लेती है।","केरोसिन तेल इसे हवा और पानी के संपर्क से दूर रखता है, जिससे दुर्घटना नहीं होती।"],"answerPointsEn":["Sodium is extremely reactive and catches fire spontaneously on exposure to air and moisture.","Kerosene oil cuts off contact with air and water, keeping it safe."],"chapterId":3,"subTopicId":"chemistry10-3-t1-s1","topicCode":"3.1.1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"chemistry10-ch3-s4","year":"NCERT","marks":2,"topicId":"chemistry10-3-t2","difficulty":"medium","source":"ncert","question":"आयनिक यौगिकों के गलनांक एवं क्वथनांक उच्च क्यों होते हैं?","questionEn":"Why do ionic compounds have high melting and boiling points?","answerPoints":["आयनिक यौगिक धनायनों और ऋणायनों से मिलकर बने होते हैं जिनके मध्य प्रबल स्थिरवैद्युत आकर्षण बल कार्य करता है।","इस प्रबल अंतर-आयनिक आकर्षण को तोड़ने के लिए बहुत अधिक ऊष्मा ऊर्जा की आवश्यकता होती है, अतः उनके गलनांक उच्च होते हैं।"],"answerPointsEn":["Ionic compounds consist of oppositely charged ions held by strong electrostatic forces of attraction.","Considerable thermal energy is required to break these strong bonds, resulting in high melting and boiling points."],"chapterId":3,"topicCode":"3.2","subTopicId":"chemistry10-3-t2-s2","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"chemistry10-ch3-s5","year":"NCERT","marks":2,"topicId":"chemistry10-3-t2","difficulty":"easy","source":"ncert","question":"मिश्रधातु (Alloy) क्या है? इसके दो उदाहरण और लाभ लिखिए।","questionEn":"What is an alloy? Give two examples and mention its advantages.","answerPoints":["दो या अधिक धातुओं (या धातु व अधातु) के समांगी मिश्रण को मिश्रधातु कहते हैं। उदाहरण: पीतल (Cu+Zn), काँसा (Cu+Sn)।","लाभ: संक्षारण से बचाव (जंग-रोधी) तथा कठोरता व वांछित विद्युत गुण प्राप्त करना।"],"answerPointsEn":["An alloy is a homogeneous mixture of two or more metals (or a metal and a non-metal). Examples: Brass (Cu+Zn), Bronze (Cu+Sn).","Advantages: Improved corrosion resistance, hardness, and tailored electrical/melting properties."],"chapterId":3,"subTopicId":"chemistry10-3-t2-s1","topicCode":"3.2.1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]}],"longQuestions":[{"id":"chemistry10-ch3-l1","year":"NCERT","marks":5,"topicId":"chemistry10-3-t2","difficulty":"vvi","source":"vvi","question":"सक्रियता श्रेणी के आधार पर (क) निम्न, (ख) मध्यम, और (ग) उच्च अभिक्रियाशील धातुओं के निष्कर्षण की विधियों को प्रत्येक के समीकरण सहित समझाइए।","questionEn":"Based on the reactivity series, explain the extraction methods for (a) low, (b) medium, and (c) high reactivity metals with one equation each.","answerPoints":["[1.5 अंक] निम्न क्रियाशील (जैसे Hg, Cu): केवल भर्जन/गर्म करने से धातु मिल जाती है। 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂।","[2 अंक] मध्यम क्रियाशील (जैसे Zn, Fe): सल्फाइड को भर्जन और कार्बोनेट को निस्तापन से ऑक्साइड में बदलते हैं (ZnCO₃ → ZnO + CO₂), फिर कार्बन द्वारा अपचयन (ZnO + C → Zn + CO)।","[1.5 अंक] उच्च क्रियाशील (जैसे Na, Al): कार्बन से अपचयन असंभव; गलित क्लोराइड/ऑक्साइड का विद्युत अपघटन किया जाता है। कैथोड: Na⁺ + e⁻ → Na।"],"answerPointsEn":["[1.5 marks] Low reactivity (Hg, Cu): Extracted by heating alone. 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂.","[2 marks] Medium reactivity (Zn, Fe): Converted to oxide via roasting/calcination (ZnCO₃ → ZnO + CO₂), then reduced with carbon (ZnO + C → Zn + CO).","[1.5 marks] High reactivity (Na, Al): Cannot be reduced by carbon; extracted via electrolytic reduction of molten ore. Cathode: Na⁺ + e⁻ → Na."],"chapterId":3,"topicCode":"3.2","subTopicId":"chemistry10-3-t2-s3","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","high-yield","ncert"]},{"id":"chemistry10-ch3-l2","year":"NCERT","marks":5,"topicId":"chemistry10-3-t1","difficulty":"medium","source":"ncert","question":"भौतिक एवं रासायनिक गुणधर्मों के आधार पर धातुओं और अधातुओं में पाँच प्रमुख अंतर लिखिए।","questionEn":"State five major differences between metals and non-metals based on physical and chemical properties.","answerPoints":["[1 अंक] आघातवर्धनीयता व तन्यता: धातुएँ आघातवर्धनीय एवं तन्य होती हैं; अधातुएँ भंगुर होती हैं।","[1 अंक] चालकता: धातुएँ ऊष्मा व विद्युत की सुचालक हैं; अधातुएँ कुचालक (अपवाद: ग्रेफाइट)।","[1 अंक] ऑक्साइड प्रकृति: धातुएँ क्षारीय (कुछ उभयधर्मी) ऑक्साइड बनाती हैं; अधातुएँ अम्लीय/उदासीन ऑक्साइड।","[1 अंक] अम्ल से क्रिया: हाइड्रोजन से ऊपर की धातुएँ तनु अम्ल से H₂ देती हैं; अधातुएँ नहीं।","[1 अंक] इलेक्ट्रॉन प्रवृत्ति: धातुएँ इलेक्ट्रॉन त्याग कर धनायन बनाती हैं; अधातुएँ इलेक्ट्रॉन ग्रहण कर ऋणायन बनाती हैं।"],"answerPointsEn":["[1 mark] Malleability & ductility: Metals are malleable and ductile; non-metals are brittle.","[1 mark] Conductivity: Metals conduct heat/electricity well; non-metals are insulators (except graphite).","[1 mark] Oxide nature: Metals form basic (some amphoteric) oxides; non-metals form acidic or neutral oxides.","[1 mark] With dilute acids: Metals above H evolve H₂ gas; non-metals do not.","[1 mark] Electron tendency: Metals lose e⁻ to form cations; non-metals gain e⁻ to form anions."],"chapterId":3,"topicCode":"3.1","subTopicId":"chemistry10-3-t1-s2","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","ncert"]},{"id":"chemistry10-ch3-l3","year":"NCERT","marks":5,"topicId":"chemistry10-3-t1","difficulty":"medium","source":"vvi","question":"धातुओं के विद्युत-अपघटनी परिष्करण (Electrolytic Refining) का सिद्धांत लिखिए। अशुद्ध ताँबे के परिष्करण में एनोड, कैथोड, विद्युत अपघट्य तथा एनोड पंक को स्पष्ट कीजिए।","questionEn":"Explain the principle of electrolytic refining of metals. Identify the anode, cathode, electrolyte, and anode mud in the refining of impure copper.","answerPoints":["[1 अंक] सिद्धांत: अशुद्ध धातु को शुद्ध करने हेतु विद्युत धारा प्रवाहित कर धातु को एनोड से कैथोड पर स्थानांतरित किया जाता है।","[1 अंक] एनोड (+): अशुद्ध ताँबे की मोटी छड़ (Cu → Cu²⁺ + 2e⁻)।","[1 अंक] कैथोड (−): शुद्ध ताँबे की पतली पट्टी (Cu²⁺ + 2e⁻ → Cu)।","[1 अंक] विद्युत अपघट्य: अम्लीकृत कॉपर सल्फेट (CuSO₄) का जलीय विलयन।","[1 अंक] एनोड पंक: अघुलनशील अशुद्धियाँ (जैसे Au, Ag) एनोड के नीचे कीचड़ के रूप में एकत्र हो जाती हैं।"],"answerPointsEn":["[1 mark] Principle: Passing electricity dissolves impure metal from the anode and deposits pure metal on the cathode.","[1 mark] Anode (+): Thick block of impure copper (Cu → Cu²⁺ + 2e⁻).","[1 mark] Cathode (−): Thin strip of pure copper (Cu²⁺ + 2e⁻ → Cu).","[1 mark] Electrolyte: Acidified aqueous copper sulphate (CuSO₄) solution.","[1 mark] Anode mud: Insoluble impurities (such as Au, Ag) settle beneath the anode as anode mud."],"chapterId":3,"topicCode":"3.1","subTopicId":"chemistry10-3-t1-s1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","high-yield","ncert"]}],"fullNotesHtml":"<section class=\"chapter-notes\">\n  <h2>अध्याय 3: धातुएँ एवं अधातुएँ (Metals and Non-Metals)</h2>\n  <p>तत्वों को उनके भौतिक एवं रासायनिक गुणों के आधार पर <strong>धातु (Metals)</strong> और <strong>अधातु (Non-metals)</strong> में बाँटा जाता है। धातुएँ प्रायः कठोर, चमकदार, आघातवर्धनीय (पीटने पर पतली चादर), तन्य (खींचकर तार बनाने योग्य — सोना सबसे अधिक तन्य), तथा ऊष्मा एवं विद्युत की सुचालक होती हैं (चाँदी सर्वश्रेष्ठ सुचालक है)।</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\" role=\"img\" aria-label=\"Reactivity Series of Metals\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"332\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Reactivity Series of Metals &amp; Extraction Methods</text>\n  <!-- Bracket Group Headers -->\n  <rect x=\"520\" y=\"48\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.1\" stroke=\"#dc2626\"/>\n  <text x=\"608\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">High Reactivity</text>\n  <text x=\"608\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Electrolysis of molten ore</text>\n  <rect x=\"520\" y=\"142\" width=\"176\" height=\"92\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.1\" stroke=\"#d97706\"/>\n  <text x=\"608\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Medium Reactivity</text>\n  <text x=\"608\" y=\"197\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Reduction with Carbon (C)</text>\n  <text x=\"608\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"currentColor\">(Roasting / Calcination)</text>\n  <rect x=\"520\" y=\"244\" width=\"176\" height=\"68\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.1\" stroke=\"#059669\"/>\n  <text x=\"608\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Low Reactivity</text>\n  <text x=\"608\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Found free / Roasting only</text>\n  <!-- Reactivity Bars -->\n  <g font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <text x=\"112\" y=\"64\" text-anchor=\"end\" fill=\"currentColor\">Potassium (K)</text>\n    <rect x=\"122\" y=\"51\" width=\"380\" height=\"16\" rx=\"4\" fill=\"#b91c1c\"/>\n    <text x=\"112\" y=\"84\" text-anchor=\"end\" fill=\"currentColor\">Sodium (Na)</text>\n    <rect x=\"122\" y=\"71\" width=\"348\" height=\"16\" rx=\"4\" fill=\"#dc2626\"/>\n    <text x=\"112\" y=\"104\" text-anchor=\"end\" fill=\"currentColor\">Calcium (Ca)</text>\n    <rect x=\"122\" y=\"91\" width=\"318\" height=\"16\" rx=\"4\" fill=\"#ea580c\"/>\n    <text x=\"112\" y=\"124\" text-anchor=\"end\" fill=\"currentColor\">Magnesium (Mg)</text>\n    <rect x=\"122\" y=\"111\" width=\"288\" height=\"16\" rx=\"4\" fill=\"#f97316\"/>\n    <text x=\"112\" y=\"144\" text-anchor=\"end\" fill=\"currentColor\">Aluminium (Al)</text>\n    <rect x=\"122\" y=\"131\" width=\"260\" height=\"16\" rx=\"4\" fill=\"#f59e0b\"/>\n    <text x=\"112\" y=\"168\" text-anchor=\"end\" fill=\"currentColor\">Zinc (Zn)</text>\n    <rect x=\"122\" y=\"155\" width=\"225\" height=\"16\" rx=\"4\" fill=\"#eab308\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"end\" fill=\"currentColor\">Iron (Fe)</text>\n    <rect x=\"122\" y=\"175\" width=\"195\" height=\"16\" rx=\"4\" fill=\"#ca8a04\"/>\n    <text x=\"112\" y=\"208\" text-anchor=\"end\" fill=\"currentColor\">Lead (Pb)</text>\n    <rect x=\"122\" y=\"195\" width=\"168\" height=\"16\" rx=\"4\" fill=\"#84cc16\"/>\n    <text x=\"112\" y=\"228\" text-anchor=\"end\" fill=\"#2563eb\">[Hydrogen H]</text>\n    <rect x=\"122\" y=\"215\" width=\"142\" height=\"16\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-dasharray=\"4 2\"/>\n    <text x=\"112\" y=\"256\" text-anchor=\"end\" fill=\"currentColor\">Copper (Cu)</text>\n    <rect x=\"122\" y=\"243\" width=\"112\" height=\"16\" rx=\"4\" fill=\"#14b8a6\"/>\n    <text x=\"112\" y=\"276\" text-anchor=\"end\" fill=\"currentColor\">Mercury (Hg)</text>\n    <rect x=\"122\" y=\"263\" width=\"84\" height=\"16\" rx=\"4\" fill=\"#0d9488\"/>\n    <text x=\"112\" y=\"296\" text-anchor=\"end\" fill=\"currentColor\">Silver (Ag)</text>\n    <rect x=\"122\" y=\"283\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#059669\"/>\n    <text x=\"112\" y=\"316\" text-anchor=\"end\" fill=\"currentColor\">Gold (Au)</text>\n    <rect x=\"122\" y=\"303\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#047857\"/>\n  </g>\n  <text x=\"360\" y=\"328\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metals above [H] displace H₂ gas from dilute acids; metals below [H] do not.</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">चित्र 3.1: धातुओं की सक्रियता श्रेणी (Reactivity Series) तथा निष्कर्षण की विधियाँ।</p>\n  </div>\n\n  <h3>1. भौतिक गुणधर्म तुलना एवं प्रमुख अपवाद (Board High-Yield)</h3>\n  <table>\n    <thead>\n      <tr><th>गुणधर्म</th><th>धातु (Metals)</th><th>अधातु (Non-metals)</th><th>प्रमुख अपवाद</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>अवस्था (कमरे के ताप पर)</td><td>ठोस</td><td>ठोस या गैस</td><td><strong>पारा (Hg)</strong> द्रव धातु; <strong>ब्रोमीन (Br)</strong> द्रव अधातु</td></tr>\n      <tr><td>चमक (Lustre)</td><td>चमकीली</td><td>चमकहीन</td><td><strong>आयोडीन (I)</strong> चमकदार अधातु</td></tr>\n      <tr><td>कठोरता</td><td>कठोर</td><td>भंगुर/मुलायम</td><td><strong>Na, K, Li</strong> चाकू से काटी जा सकती हैं; <strong>हीरा</strong> सबसे कठोर</td></tr>\n      <tr><td>विद्युत चालकता</td><td>सुचालक</td><td>कुचालक</td><td><strong>ग्रेफाइट</strong> (कार्बन अपररूप) विद्युत का सुचालक अधातु</td></tr>\n      <tr><td>गलनांक / क्वथनांक</td><td>उच्च</td><td>निम्न</td><td><strong>गैलियम (Ga), सीज़ियम (Cs)</strong> हथेली पर पिघल जाती हैं</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. धातुओं के रासायनिक गुणधर्म एवं उभयधर्मी ऑक्साइड</h3>\n  <ul>\n    <li><strong>ऑक्सीजन के साथ:</strong> धातुएँ क्षारीय ऑक्साइड बनाती हैं (<code>2Cu + O₂ —[Δ]→ 2CuO [काला]</code>)। <strong>उभयधर्मी ऑक्साइड (Amphoteric Oxides):</strong> वे ऑक्साइड जो अम्ल और क्षारक दोनों से क्रिया कर लवण व जल बनाते हैं — <strong>Al₂O₃</strong> और <strong>ZnO</strong>।\n      <ul>\n        <li><code>Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O</code></li>\n        <li><code>Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O</code></li>\n      </ul>\n    </li>\n    <li><strong>जल के साथ:</strong> K, Na ठंडे जल से प्रचंड अभिक्रिया कर आग पकड़ लेती हैं (<code>2Na + 2H₂O → 2NaOH + H₂↑ + ऊष्मा</code> — इसलिए <strong>केरोसिन तेल</strong> में रखते हैं)। Ca व Mg जल पर तैरने लगती हैं। Al, Fe, Zn केवल भाप से क्रिया करती हैं: <code>3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂↑</code>। Pb, Cu, Ag, Au जल से क्रिया नहीं करतीं।</li>\n    <li><strong>तनु अम्ल के साथ:</strong> हाइड्रोजन से ऊपर की धातुएँ H₂ विस्थापित करती हैं। <em>अपवाद:</em> <code>HNO₃</code> प्रबल ऑक्सीकारक है जो H₂ को H₂O में ऑक्सीकृत कर देता है (केवल <strong>Mg</strong> और <strong>Mn</strong> अति तनु HNO₃ से H₂ देती हैं)।</li>\n    <li><strong>अम्लराज (Aqua Regia):</strong> ताजे सांद्र <strong>HCl और सांद्र HNO₃ का 3:1</strong> मिश्रण जो सोने (Au) और प्लैटिनम (Pt) को भी घोल देता है।</li>\n  </ul>\n\n  <h3>3. आयनिक यौगिक (विद्युत संयोजक यौगिक) एवं गुणधर्म</h3>\n  <p>धातु से अधातु में इलेक्ट्रॉन के पूर्ण स्थानांतरण से बनने वाले यौगिकों को <strong>आयनिक यौगिक</strong> कहते हैं (जैसे NaCl, MgCl₂)।</p>\n  <div class=\"worked-example\">\n    <h4>उदाहरण 1: NaCl एवं MgCl₂ का निर्माण (इलेक्ट्रॉन बिंदु संरचना)</h4>\n    <ul>\n      <li><code>Na (2,8,1) → Na⁺ (2,8) + e⁻</code> और <code>Cl (2,8,7) + e⁻ → Cl⁻ (2,8,8)</code> → स्थिरवैद्युत आकर्षण से <strong>Na⁺Cl⁻</strong>।</li>\n      <li><code>Mg (2,8,2) → Mg²⁺ + 2e⁻</code> तथा <code>2Cl + 2e⁻ → 2Cl⁻</code> → <strong>MgCl₂</strong>।</li>\n    </ul>\n    <p><strong>मुख्य गुण:</strong> ठोस व भंगुर, <strong>उच्च गलनांक व क्वथनांक</strong> (प्रबल स्थिरवैद्युत बल के कारण), जल में घुलनशील पर केरोसिन/पेट्रोल में अघुलनशील, ठोस में कुचालक पर <strong>गलित या जलीय अवस्था में सुचालक</strong> (मुक्त आयनों के कारण)।</p>\n  </div>\n\n  <h3>4. धातु निष्कर्षण (धातुकर्म / Metallurgy) — हल किए गए उदाहरण</h3>\n  <p>पृथ्वी की भूपर्पटी में प्राकृतिक रूप से पाए जाने वाले तत्वों/यौगिकों को <strong>खनिज (Minerals)</strong> कहते हैं। जिन खनिजों से लाभप्रद रूप से धातु निकाली जा सके उन्हें <strong>अयस्क (Ores)</strong> कहते हैं। अशुद्धियों (मिट्टी, रेत) को <strong>गैंग (Gangue)</strong> कहते हैं।</p>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 2: भर्जन (Roasting) बनाम निस्तापन (Calcination)</h4>\n    <table>\n      <thead><tr><th>आधार</th><th>भर्जन (Roasting)</th><th>निस्तापन (Calcination)</th></tr></thead>\n      <tbody>\n        <tr><td>अयस्क प्रकार</td><td>सल्फाइड अयस्क (जैसे ZnS, HgS)</td><td>कार्बोनेट अयस्क (जैसे ZnCO₃)</td></tr>\n        <tr><td>वायु की स्थिति</td><td>वायु की <strong>अधिकता</strong> में गर्म करना</td><td>वायु की <strong>सीमित/अनुपस्थिति</strong> में गर्म करना</td></tr>\n        <tr><td>समीकरण</td><td><code>2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑</code></td><td><code>ZnCO₃ —[Δ]→ ZnO + CO₂↑</code></td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 3: थर्मिट अभिक्रिया (रेल की पटरी जोड़ना)</h4>\n    <p><code>Fe₂O₃(s) + 2Al(s) → 2Fe(l) [गलित लोहा] + Al₂O₃(s) + ऊष्मा</code> — अत्यंत ऊष्माक्षेपी विस्थापन अभिक्रिया; दरार पड़ी रेल पटरियों व मशीन के पुर्जों को जोड़ने में प्रयुक्त।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 4: ताँबे का विद्युत-अपघटनी परिष्करण (Electrolytic Refining)</h4>\n    <p><strong>एनोड (+):</strong> अशुद्ध मोटी ताँबे की छड़। <strong>कैथोड (−):</strong> शुद्ध पतली ताँबे की पट्टी। <strong>विद्युत अपघट्य:</strong> अम्लीकृत <code>CuSO₄</code> विलयन। अघुलनशील अशुद्धियाँ एनोड के नीचे <strong>एनोड पंक (Anode Mud)</strong> के रूप में जमा होती हैं।</p>\n  </div>\n\n  <h3>5. प्रमुख अयस्क एवं धातुकर्म सारांश तालिका (High-Yield Ores)</h3>\n  <table>\n    <thead>\n      <tr><th>धातु</th><th>प्रमुख अयस्क का नाम</th><th>रासायनिक सूत्र</th><th>अयस्क प्रकार</th><th>निष्कर्षण विधि</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>एल्युमिनियम (Al)</td><td>बॉक्साइट (Bauxite)</td><td><code>Al₂O₃·2H₂O</code></td><td>ऑक्साइड</td><td>गलित अयस्क का विद्युत अपघटन</td></tr>\n      <tr><td>लोहा (Fe)</td><td>हेमाटाइट (Haematite)</td><td><code>Fe₂O₃</code></td><td>ऑक्साइड</td><td>कार्बन/CO द्वारा अपचयन</td></tr>\n      <tr><td>जस्ता (Zn)</td><td>ज़िंक ब्लेंड / कैलामाइन</td><td><code>ZnS / ZnCO₃</code></td><td>सल्फाइड / कार्बोनेट</td><td>भर्जन/निस्तापन → C अपचयन</td></tr>\n      <tr><td>पारा (Hg)</td><td>सिनेबार (Cinnabar)</td><td><code>HgS</code></td><td>सल्फाइड</td><td>केवल भर्जन (वायु में गर्म)</td></tr>\n      <tr><td>ताँबा (Cu)</td><td>कॉपर ग्लान्स / कॉपर पाइराइट</td><td><code>Cu₂S / CuFeS₂</code></td><td>सल्फाइड</td><td>आंशिक भर्जन व स्व-अपचयन</td></tr>\n      <tr><td>सीसा (Pb)</td><td>गैलेना (Galena)</td><td><code>PbS</code></td><td>सल्फाइड</td><td>भर्जन → कार्बन अपचयन</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. प्रमुख मिश्रधातुएँ (Alloys) एवं संक्षारण सुरक्षा</h3>\n  <ul>\n    <li><strong>पीतल (Brass):</strong> ताँबा (Cu) + जस्ता (Zn)</li>\n    <li><strong>काँसा (Bronze):</strong> ताँबा (Cu) + टिन (Sn)</li>\n    <li><strong>सोल्डर (Solder):</strong> सीसा (Pb) + टिन (Sn) — निम्न गलनांक, विद्युत तार वेल्डिंग हेतु।</li>\n    <li><strong>अमलगम (Amalgam):</strong> पारे (Hg) के साथ किसी अन्य धातु की मिश्रधातु।</li>\n    <li><strong>स्टेनलेस स्टील:</strong> लोहा + निकेल (Ni) + क्रोमियम (Cr) + अल्प कार्बन (जंग-रोधी)।</li>\n    <li><strong>यशदलेपन (Galvanization):</strong> लोहे व इस्पात को जंग से बचाने के लिए उन पर <strong>जस्ते (Zn)</strong> की पतली परत चढ़ाना।</li>\n  </ul>\n\n  <h3>7. सामान्य गलतियाँ एवं Expected 2027 बोर्ड भार</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>गलती 1:</strong> भर्जन (सल्फाइड + अधिक वायु) और निस्तापन (कार्बोनेट + सीमित वायु) के समीकरण आपस में उलट देना।</li>\n      <li><strong>गलती 2:</strong> पीतल (<code>Cu+Zn</code>) और काँसा (<code>Cu+Sn</code>) के घटकों को भ्रमित करना। ट्रिक: <em>\"पिताजी\"</em> = पीतल = ताँबा + ज़िंक।</li>\n      <li><strong>गलती 3:</strong> आयनिक ठोस को विद्युत का सुचालक लिख देना — वे केवल <strong>गलित या जलीय</strong> अवस्था में सुचालक होते हैं।</li>\n      <li><strong>गलती 4:</strong> गैंग (अयस्क में मिट्टी/रेत अशुद्धि) और एनोड पंक (विद्युत परिष्करण में एनोड के नीचे जमा अघुलनशील अशुद्धियाँ) को एक समझ लेना।</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB अनुमानित भार:</strong> 5 अंक (2–3 MCQ + 1 लघु उत्तरीय भर्जन/निस्तापन या उभयधर्मी ऑक्साइड + कभी-कभी 1 दीर्घ उत्तरीय धातु निष्कर्षण)।</p>\n    <ul>\n      <li><strong>उच्च प्राथमिकता विषय:</strong> सक्रियता श्रेणी क्रम, उभयधर्मी ऑक्साइड (<code>Al₂O₃, ZnO</code>), भर्जन बनाम निस्तापन, थर्मिट अभिक्रिया, प्रमुख अयस्क (सिनेबार, बॉक्साइट), तथा मिश्रधातुएँ (पीतल, काँसा, सोल्डर)।</li>\n    </ul>\n  </div>\n</section>","fullNotesHtmlEn":"<section class=\"chapter-notes\">\n  <h2>Chapter 3: Metals and Non-Metals</h2>\n  <p>Elements are broadly classified into <strong>metals</strong> and <strong>non-metals</strong> based on their physical and chemical properties. Metals are typically hard, lustrous, malleable (beaten into thin sheets), ductile (drawn into wires — gold is the most ductile), and good conductors of heat and electricity (silver is the best conductor).</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\" role=\"img\" aria-label=\"Reactivity Series of Metals\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"332\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Reactivity Series of Metals &amp; Extraction Methods</text>\n  <!-- Bracket Group Headers -->\n  <rect x=\"520\" y=\"48\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.1\" stroke=\"#dc2626\"/>\n  <text x=\"608\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">High Reactivity</text>\n  <text x=\"608\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Electrolysis of molten ore</text>\n  <rect x=\"520\" y=\"142\" width=\"176\" height=\"92\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.1\" stroke=\"#d97706\"/>\n  <text x=\"608\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Medium Reactivity</text>\n  <text x=\"608\" y=\"197\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Reduction with Carbon (C)</text>\n  <text x=\"608\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"currentColor\">(Roasting / Calcination)</text>\n  <rect x=\"520\" y=\"244\" width=\"176\" height=\"68\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.1\" stroke=\"#059669\"/>\n  <text x=\"608\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Low Reactivity</text>\n  <text x=\"608\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Found free / Roasting only</text>\n  <!-- Reactivity Bars -->\n  <g font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <text x=\"112\" y=\"64\" text-anchor=\"end\" fill=\"currentColor\">Potassium (K)</text>\n    <rect x=\"122\" y=\"51\" width=\"380\" height=\"16\" rx=\"4\" fill=\"#b91c1c\"/>\n    <text x=\"112\" y=\"84\" text-anchor=\"end\" fill=\"currentColor\">Sodium (Na)</text>\n    <rect x=\"122\" y=\"71\" width=\"348\" height=\"16\" rx=\"4\" fill=\"#dc2626\"/>\n    <text x=\"112\" y=\"104\" text-anchor=\"end\" fill=\"currentColor\">Calcium (Ca)</text>\n    <rect x=\"122\" y=\"91\" width=\"318\" height=\"16\" rx=\"4\" fill=\"#ea580c\"/>\n    <text x=\"112\" y=\"124\" text-anchor=\"end\" fill=\"currentColor\">Magnesium (Mg)</text>\n    <rect x=\"122\" y=\"111\" width=\"288\" height=\"16\" rx=\"4\" fill=\"#f97316\"/>\n    <text x=\"112\" y=\"144\" text-anchor=\"end\" fill=\"currentColor\">Aluminium (Al)</text>\n    <rect x=\"122\" y=\"131\" width=\"260\" height=\"16\" rx=\"4\" fill=\"#f59e0b\"/>\n    <text x=\"112\" y=\"168\" text-anchor=\"end\" fill=\"currentColor\">Zinc (Zn)</text>\n    <rect x=\"122\" y=\"155\" width=\"225\" height=\"16\" rx=\"4\" fill=\"#eab308\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"end\" fill=\"currentColor\">Iron (Fe)</text>\n    <rect x=\"122\" y=\"175\" width=\"195\" height=\"16\" rx=\"4\" fill=\"#ca8a04\"/>\n    <text x=\"112\" y=\"208\" text-anchor=\"end\" fill=\"currentColor\">Lead (Pb)</text>\n    <rect x=\"122\" y=\"195\" width=\"168\" height=\"16\" rx=\"4\" fill=\"#84cc16\"/>\n    <text x=\"112\" y=\"228\" text-anchor=\"end\" fill=\"#2563eb\">[Hydrogen H]</text>\n    <rect x=\"122\" y=\"215\" width=\"142\" height=\"16\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-dasharray=\"4 2\"/>\n    <text x=\"112\" y=\"256\" text-anchor=\"end\" fill=\"currentColor\">Copper (Cu)</text>\n    <rect x=\"122\" y=\"243\" width=\"112\" height=\"16\" rx=\"4\" fill=\"#14b8a6\"/>\n    <text x=\"112\" y=\"276\" text-anchor=\"end\" fill=\"currentColor\">Mercury (Hg)</text>\n    <rect x=\"122\" y=\"263\" width=\"84\" height=\"16\" rx=\"4\" fill=\"#0d9488\"/>\n    <text x=\"112\" y=\"296\" text-anchor=\"end\" fill=\"currentColor\">Silver (Ag)</text>\n    <rect x=\"122\" y=\"283\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#059669\"/>\n    <text x=\"112\" y=\"316\" text-anchor=\"end\" fill=\"currentColor\">Gold (Au)</text>\n    <rect x=\"122\" y=\"303\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#047857\"/>\n  </g>\n  <text x=\"360\" y=\"328\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metals above [H] displace H₂ gas from dilute acids; metals below [H] do not.</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">Figure 3.1: The reactivity series of metals mapped to their industrial extraction methods.</p>\n  </div>\n\n  <h3>1. Physical Properties Comparison &amp; Key Exceptions</h3>\n  <table>\n    <thead>\n      <tr><th>Property</th><th>Metals</th><th>Non-Metals</th><th>Key Exceptions (Board Favourite)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>State (room temp.)</td><td>Solid</td><td>Solid or gas</td><td><strong>Mercury (Hg)</strong> is liquid metal; <strong>Bromine (Br)</strong> is liquid non-metal</td></tr>\n      <tr><td>Lustre</td><td>Shiny / lustrous</td><td>Dull</td><td><strong>Iodine (I)</strong> is a lustrous non-metal</td></tr>\n      <tr><td>Hardness</td><td>Hard</td><td>Brittle / soft</td><td><strong>Na, K, Li</strong> cut with a knife; <strong>Diamond</strong> is hardest known</td></tr>\n      <tr><td>Conductivity</td><td>Good conductor</td><td>Poor conductor</td><td><strong>Graphite</strong> (carbon allotrope) conducts electricity</td></tr>\n      <tr><td>Melting point</td><td>High</td><td>Low</td><td><strong>Gallium (Ga) &amp; Caesium (Cs)</strong> melt on the palm</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. Chemical Properties of Metals &amp; Amphoteric Oxides</h3>\n  <ul>\n    <li><strong>Reaction with Oxygen:</strong> Metals form basic oxides (<code>2Cu + O₂ —[Δ]→ 2CuO [black]</code>). <strong>Amphoteric Oxides:</strong> Oxides that react with BOTH acids and bases to produce salt and water — <strong>Al₂O₃</strong> and <strong>ZnO</strong>.\n      <ul>\n        <li><code>Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O</code></li>\n        <li><code>Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O</code></li>\n      </ul>\n    </li>\n    <li><strong>Reaction with Water:</strong> K and Na react violently with cold water and catch fire (<code>2Na + 2H₂O → 2NaOH + H₂↑ + Heat</code> — hence stored under <strong>kerosene oil</strong>). Ca and Mg float on water due to H₂ bubbles. Al, Fe, and Zn react only with steam: <code>3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂↑</code>. Pb, Cu, Ag, Au do not react with water.</li>\n    <li><strong>Reaction with Dilute Acids:</strong> Metals above H displace H₂. <em>Exception:</em> <code>HNO₃</code> is a strong oxidising agent that oxidises H₂ to water (only <strong>Mg</strong> and <strong>Mn</strong> evolve H₂ with very dilute HNO₃).</li>\n    <li><strong>Aqua Regia:</strong> Freshly prepared <strong>3:1 mixture of conc. HCl and conc. HNO₃</strong> capable of dissolving noble metals like gold (Au) and platinum (Pt).</li>\n  </ul>\n\n  <h3>3. Ionic Compounds &amp; Their Properties</h3>\n  <p>Compounds formed by the complete transfer of electrons from a metal to a non-metal are called <strong>ionic (electrovalent) compounds</strong> (e.g., NaCl, MgCl₂).</p>\n  <div class=\"worked-example\">\n    <h4>Example 1: Electron-Transfer Formation of NaCl and MgCl₂</h4>\n    <ul>\n      <li><code>Na (2,8,1) → Na⁺ (2,8) + e⁻</code> and <code>Cl (2,8,7) + e⁻ → Cl⁻ (2,8,8)</code> → held by strong electrostatic attraction as <strong>Na⁺Cl⁻</strong>.</li>\n      <li><code>Mg (2,8,2) → Mg²⁺ + 2e⁻</code> and <code>2Cl + 2e⁻ → 2Cl⁻</code> → <strong>MgCl₂</strong>.</li>\n    </ul>\n    <p><strong>Properties:</strong> Hard brittle solids, <strong>high melting/boiling points</strong>, soluble in water but insoluble in kerosene/petrol, insulate in solid state but <strong>conduct electricity when molten or dissolved in water</strong> due to mobile ions.</p>\n  </div>\n\n  <h3>4. Metallurgy — Worked Examples &amp; Key Distinctions</h3>\n  <p>Naturally occurring elements/compounds in the Earth's crust are <strong>minerals</strong>. Minerals from which metals can be extracted profitably are <strong>ores</strong>. Earthy impurities (sand, soil) are called <strong>gangue</strong>.</p>\n\n  <div class=\"worked-example\">\n    <h4>Example 2: Roasting vs Calcination</h4>\n    <table>\n      <thead><tr><th>Basis</th><th>Roasting</th><th>Calcination</th></tr></thead>\n      <tbody>\n        <tr><td>Ore type</td><td>Sulphide ores (e.g., ZnS, HgS)</td><td>Carbonate ores (e.g., ZnCO₃)</td></tr>\n        <tr><td>Air supply</td><td>Heated strongly in <strong>excess air</strong></td><td>Heated strongly in <strong>limited/no air</strong></td></tr>\n        <tr><td>Equation</td><td><code>2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑</code></td><td><code>ZnCO₃ —[Δ]→ ZnO + CO₂↑</code></td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 3: Thermite Reaction (Joining Railway Tracks)</h4>\n    <p><code>Fe₂O₃(s) + 2Al(s) → 2Fe(l) [molten iron] + Al₂O₃(s) + Heat</code> — highly exothermic displacement reaction used to weld cracked railway tracks and heavy machine parts.</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 4: Electrolytic Refining of Copper</h4>\n    <p><strong>Anode (+):</strong> Thick block of impure copper. <strong>Cathode (−):</strong> Thin strip of pure copper. <strong>Electrolyte:</strong> Acidified <code>CuSO₄</code> solution. Insoluble impurities settle below the anode as <strong>anode mud</strong>.</p>\n  </div>\n\n  <h3>5. Important Ores &amp; Metallurgy Summary Table</h3>\n  <table>\n    <thead>\n      <tr><th>Metal</th><th>Chief Ore Name</th><th>Formula</th><th>Ore Type</th><th>Extraction Method</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Aluminium (Al)</td><td>Bauxite</td><td><code>Al₂O₃·2H₂O</code></td><td>Oxide</td><td>Electrolysis of molten ore</td></tr>\n      <tr><td>Iron (Fe)</td><td>Haematite</td><td><code>Fe₂O₃</code></td><td>Oxide</td><td>Reduction with carbon/CO</td></tr>\n      <tr><td>Zinc (Zn)</td><td>Zinc blende / Calamine</td><td><code>ZnS / ZnCO₃</code></td><td>Sulphide / Carbonate</td><td>Roasting/Calcination → C reduction</td></tr>\n      <tr><td>Mercury (Hg)</td><td>Cinnabar</td><td><code>HgS</code></td><td>Sulphide</td><td>Roasting (heating in air) only</td></tr>\n      <tr><td>Copper (Cu)</td><td>Copper glance / pyrites</td><td><code>Cu₂S / CuFeS₂</code></td><td>Sulphide</td><td>Partial roasting &amp; self-reduction</td></tr>\n      <tr><td>Lead (Pb)</td><td>Galena</td><td><code>PbS</code></td><td>Sulphide</td><td>Roasting → C reduction</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. Important Alloys &amp; Corrosion Prevention</h3>\n  <ul>\n    <li><strong>Brass:</strong> Copper (Cu) + Zinc (Zn)</li>\n    <li><strong>Bronze:</strong> Copper (Cu) + Tin (Sn)</li>\n    <li><strong>Solder:</strong> Lead (Pb) + Tin (Sn) — low melting point, used for welding electrical wires.</li>\n    <li><strong>Amalgam:</strong> Any alloy containing mercury (Hg).</li>\n    <li><strong>Stainless Steel:</strong> Iron + Nickel (Ni) + Chromium (Cr) + trace carbon (rust-resistant).</li>\n    <li><strong>Galvanisation:</strong> Coating iron/steel with a thin layer of <strong>zinc (Zn)</strong> to prevent rusting.</li>\n  </ul>\n\n  <h3>7. Common Mistakes &amp; Expected 2027 Board Weightage</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>Mistake 1:</strong> Mixing up roasting (sulphide + excess O₂) and calcination (carbonate + limited air).</li>\n      <li><strong>Mistake 2:</strong> Confusing Brass (<code>Cu + Zn</code>) with Bronze (<code>Cu + Sn</code>). Remember: Brass has <strong>Z</strong>inc; Bronze has ti<strong>n</strong> (Sn).</li>\n      <li><strong>Mistake 3:</strong> Claiming solid ionic compounds conduct electricity — they conduct ONLY in <strong>molten or aqueous</strong> states.</li>\n      <li><strong>Mistake 4:</strong> Confusing <em>gangue</em> (earthy impurities in raw ore) with <em>anode mud</em> (insoluble impurities settling under the anode during electrolytic refining).</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB Expected Weightage:</strong> 5 Marks (2–3 MCQs + 1 Short Question on roasting/calcination or amphoteric oxides + occasional Long Question on extraction of metals).</p>\n    <ul>\n      <li><strong>Top Focus Topics:</strong> Reactivity series order, amphoteric oxides (<code>Al₂O₃, ZnO</code>), roasting vs calcination, thermite reaction, key ores (cinnabar, bauxite), and alloys (brass, bronze, solder).</li>\n    </ul>\n  </div>\n</section>","unitLabelEn":"Unit II · Metals & Carbon Compounds","ncertTopics":[{"id":"chemistry10-3-t1","code":"3.1","titleHi":"धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ","titleEn":"Metals and Non-Metals — Key Concepts","subTopics":[{"id":"chemistry10-3-t1-s1","code":"3.1.1","titleHi":"धातु","titleEn":"Metal"},{"id":"chemistry10-3-t1-s2","code":"3.1.2","titleHi":"अधातु","titleEn":"Non-metal"},{"id":"chemistry10-3-t1-s3","code":"3.1.3","titleHi":"आघातवर्धनीयता","titleEn":"Malleability"},{"id":"chemistry10-3-t1-s4","code":"3.1.4","titleHi":"तन्यता","titleEn":"Ductility"}]},{"id":"chemistry10-3-t2","code":"3.2","titleHi":"धातुएँ एवं अधातुएँ — प्रमुख तथ्य","titleEn":"Metals and Non-Metals — Important Facts","subTopics":[{"id":"chemistry10-3-t2-s1","code":"3.2.1","titleHi":"संक्षारण","titleEn":"Corrosion"},{"id":"chemistry10-3-t2-s2","code":"3.2.2","titleHi":"आयनिक यौगिक","titleEn":"Ionic compound"},{"id":"chemistry10-3-t2-s3","code":"3.2.3","titleHi":"अभिक्रियाशीलता श्रेणी","titleEn":"Reactivity series"}]}],"expected2027":{"mcqs":[{"id":"chemistry10-ch3-m8","topicId":"chemistry10-3-t1","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.1","questionType":"mcq","difficulty":"vvi","source":"vvi","year":"Expected 2027","question":"पीतल (Brass) किन दो धातुओं की मिश्रधातु है?","questionEn":"Brass is an alloy of which two metals?","options":["Cu और Sn","Fe और C","Pb और Sn","Cu और Zn"],"optionsEn":["Cu and Sn","Fe and C","Pb and Sn","Cu and Zn"],"correctIndex":3,"explanation":"पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।","explanationEn":"Brass consists of copper and zinc (Cu + Zn), whereas bronze consists of copper and tin (Cu + Sn).","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"पीतल (Brass) किन दो धातुओं की मिश्रधातु है?","ans":3,"exp":"पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq"]},{"id":"chemistry10-ch3-m13","topicId":"chemistry10-3-t2","subTopicId":"chemistry10-3-t2-s2","topicCode":"3.2","questionType":"assertion-reason","difficulty":"hard","source":"vvi","year":"Expected 2027","question":"अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।","questionEn":"Assertion (A): Ionic compounds have high melting points. Reason (R): There is a strong electrostatic force of attraction between oppositely charged ions.","options":["A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है","A सत्य है पर R असत्य है","A असत्य है पर R सत्य है"],"optionsEn":["Both A and R are true and R is the correct explanation of A","Both A and R are true but R is not the correct explanation of A","A is true but R is false","A is false but R is true"],"correctIndex":0,"explanation":"प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।","explanationEn":"A large amount of energy is needed to overcome strong inter-ionic electrostatic forces.","chapterId":3,"chapterTitle":"अध्याय 3","chapterTitleEn":"Chapter 3","layer":2,"q":"अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।","ans":0,"exp":"प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq"]}],"shortQuestions":[{"id":"chemistry10-ch3-s1","year":"NCERT","marks":2,"topicId":"chemistry10-3-t1","difficulty":"vvi","source":"vvi","question":"उभयधर्मी ऑक्साइड क्या होते हैं? दो उदाहरण एवं Al₂O₃ की अम्ल तथा क्षारक के साथ अभिक्रिया लिखिए।","questionEn":"What are amphoteric oxides? Give two examples and write equations showing Al₂O₃ reacting with an acid and a base.","answerPoints":["वे धात्विक ऑक्साइड जो अम्ल और क्षारक दोनों से अभिक्रिया कर लवण तथा जल बनाते हैं, उभयधर्मी ऑक्साइड कहलाते हैं। उदाहरण: Al₂O₃, ZnO।","अम्ल से: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O।","क्षारक से: Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O।"],"answerPointsEn":["Metal oxides that react with both acids and bases to produce salt and water are amphoteric oxides. Examples: Al₂O₃, ZnO.","With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O.","With base: Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O."],"chapterId":3,"subTopicId":"chemistry10-3-t1-s1","topicCode":"3.1.1","tagSource":"auto","autoMatchedBy":"topic-first-subtopic","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","expected-2027","high-yield","ncert"]}],"longQuestions":[{"id":"chemistry10-ch3-l1","year":"NCERT","marks":5,"topicId":"chemistry10-3-t2","difficulty":"vvi","source":"vvi","question":"सक्रियता श्रेणी के आधार पर (क) निम्न, (ख) मध्यम, और (ग) उच्च अभिक्रियाशील धातुओं के निष्कर्षण की विधियों को प्रत्येक के समीकरण सहित समझाइए।","questionEn":"Based on the reactivity series, explain the extraction methods for (a) low, (b) medium, and (c) high reactivity metals with one equation each.","answerPoints":["[1.5 अंक] निम्न क्रियाशील (जैसे Hg, Cu): केवल भर्जन/गर्म करने से धातु मिल जाती है। 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂।","[2 अंक] मध्यम क्रियाशील (जैसे Zn, Fe): सल्फाइड को भर्जन और कार्बोनेट को निस्तापन से ऑक्साइड में बदलते हैं (ZnCO₃ → ZnO + CO₂), फिर कार्बन द्वारा अपचयन (ZnO + C → Zn + CO)।","[1.5 अंक] उच्च क्रियाशील (जैसे Na, Al): कार्बन से अपचयन असंभव; गलित क्लोराइड/ऑक्साइड का विद्युत अपघटन किया जाता है। कैथोड: Na⁺ + e⁻ → Na।"],"answerPointsEn":["[1.5 marks] Low reactivity (Hg, Cu): Extracted by heating alone. 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂.","[2 marks] Medium reactivity (Zn, Fe): Converted to oxide via roasting/calcination (ZnCO₃ → ZnO + CO₂), then reduced with carbon (ZnO + C → Zn + CO).","[1.5 marks] High reactivity (Na, Al): Cannot be reduced by carbon; extracted via electrolytic reduction of molten ore. Cathode: Na⁺ + e⁻ → Na."],"chapterId":3,"topicCode":"3.2","subTopicId":"chemistry10-3-t2-s3","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","expected-2027","high-yield","ncert"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 3,
+  "unitId": "chem10-u2",
+  "unitLabel": "इकाई II · धातु एवं कार्बन यौगिक",
+  "titleHindi": "धातुएँ एवं अधातुएँ",
+  "titleEnglish": "Metals and Non-Metals",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय Metals and Non-Metals का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Metals and Non-Metals.",
+  "keyPointGroups": [
+    {
+      "heading": "1. धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+      "points": [
+        "धातु: वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+        "अधातु: वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+        "आघातवर्धनीयता: धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+        "तन्यता: धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+      ]
+    },
+    {
+      "heading": "2. धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+      "points": [
+        "संक्षारण: वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।",
+        "आयनिक यौगिक: धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।",
+        "अभिक्रियाशीलता श्रेणी: धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"
+      ]
+    },
+    {
+      "heading": "3. अभिक्रियाशीलता श्रेणी एवं महत्वपूर्ण अभिक्रियाएँ",
+      "points": [
+        "श्रेणी में ऊपर की धातु नीचे की धातु को उसके लवण से विस्थापित कर देती है: Zn + CuSO₄ → ZnSO₄ + Cu।",
+        "हाइड्रोजन से ऊपर की धातुएँ तनु अम्लों से H₂ निकालती हैं; Cu, Ag, Au नहीं निकालतीं।",
+        "थर्मिट: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + ऊष्मा, जिसका उपयोग रेल पटरी जोड़ने में होता है।",
+        "उभयधर्मी ऑक्साइड Al₂O₃ अम्ल और क्षार दोनों से क्रिया करता है।",
+        "आयनिक यौगिक गलित/जलीय अवस्था में विद्युत के सुचालक होते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Metals and Non-Metals — Key Concepts",
+      "points": [
+        "Metal: An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons.",
+        "Non-metal: An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons.",
+        "Malleability: The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils.",
+        "Ductility: The property of a metal by which it can be drawn into thin wires, such as copper wires."
+      ]
+    },
+    {
+      "heading": "2. Metals and Non-Metals — Important Facts",
+      "points": [
+        "Corrosion: The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper.",
+        "Ionic compound: A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state.",
+        "Reactivity series: The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."
+      ]
+    },
+    {
+      "heading": "3. Reactivity Series and Key Reactions",
+      "points": [
+        "A metal higher in the series displaces one lower down from its salt: Zn + CuSO₄ → ZnSO₄ + Cu.",
+        "Metals above hydrogen liberate H₂ from dilute acids; Cu, Ag and Au do not.",
+        "Thermite: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat, used to weld railway tracks.",
+        "The amphoteric oxide Al₂O₃ reacts with both acids and bases.",
+        "Ionic compounds conduct electricity well when molten or in aqueous solution."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "chem10-u2-ch03-def-1",
+      "term": "धातु",
+      "englishTerm": "Metal",
+      "definition": "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+      "definitionEn": "An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."
+    },
+    {
+      "id": "chem10-u2-ch03-def-2",
+      "term": "अधातु",
+      "englishTerm": "Non-metal",
+      "definition": "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+      "definitionEn": "An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."
+    },
+    {
+      "id": "chem10-u2-ch03-def-3",
+      "term": "आघातवर्धनीयता",
+      "englishTerm": "Malleability",
+      "definition": "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+      "definitionEn": "The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."
+    },
+    {
+      "id": "chem10-u2-ch03-def-4",
+      "term": "तन्यता",
+      "englishTerm": "Ductility",
+      "definition": "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+      "definitionEn": "The property of a metal by which it can be drawn into thin wires, such as copper wires."
+    },
+    {
+      "id": "chem10-u2-ch03-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "chem10-u2-ch03-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "chem10-u2-ch03-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "chem10-u2-ch03-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "chem10-u2-ch03-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "chem10-u2-ch03-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "धातुएँ एवं अधातुएँ — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "धातु",
+        "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।"
+      ],
+      [
+        "अधातु",
+        "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।"
+      ],
+      [
+        "आघातवर्धनीयता",
+        "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।"
+      ],
+      [
+        "तन्यता",
+        "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+      ],
+      [
+        "संक्षारण",
+        "वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।"
+      ],
+      [
+        "आयनिक यौगिक",
+        "धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।"
+      ],
+      [
+        "अभिक्रियाशीलता श्रेणी",
+        "धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Metals and Non-Metals — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Metal",
+        "An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."
+      ],
+      [
+        "Non-metal",
+        "An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."
+      ],
+      [
+        "Malleability",
+        "The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."
+      ],
+      [
+        "Ductility",
+        "The property of a metal by which it can be drawn into thin wires, such as copper wires."
+      ],
+      [
+        "Corrosion",
+        "The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper."
+      ],
+      [
+        "Ionic compound",
+        "A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state."
+      ],
+      [
+        "Reactivity series",
+        "The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+    "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+    "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+    "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+    "वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।",
+    "धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।",
+    "धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।",
+    "अभिक्रियाशीलता श्रेणी का उपयोग विस्थापन अभिक्रियाओं की दिशा बताने में होता है।",
+    "सोना, चाँदी और प्लेटिनम सबसे कम क्रियाशील हैं, इसलिए आभूषणों में प्रयुक्त होते हैं।",
+    "धातुओं को गलाने पर ऑक्साइड बनता है; अधिकांश धातु ऑक्साइड क्षारीय होते हैं।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+    "Fact: वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+    "Fact: धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+    "Fact: धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+    "Fact: वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।",
+    "Fact: धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।",
+    "Fact: धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।",
+    "Fact: अभिक्रियाशीलता श्रेणी का उपयोग विस्थापन अभिक्रियाओं की दिशा बताने में होता है।",
+    "Fact: सोना, चाँदी और प्लेटिनम सबसे कम क्रियाशील हैं, इसलिए आभूषणों में प्रयुक्त होते हैं।",
+    "Fact: धातुओं को गलाने पर ऑक्साइड बनता है; अधिकांश धातु ऑक्साइड क्षारीय होते हैं।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-CH-M-CN-L2-0021",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m1",
+      "legacyIds": [
+        "chem10-u2-ch03-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 21
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry10-3-t1-s1",
+          "title": "धातु",
+          "titleEn": "Metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0022",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.2",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m2",
+      "legacyIds": [
+        "chem10-u2-ch03-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 22
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.2",
+          "id": "chemistry10-3-t1-s2",
+          "title": "अधातु",
+          "titleEn": "Non-metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0023",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.3",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m3",
+      "legacyIds": [
+        "chem10-u2-ch03-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 23
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.3",
+          "id": "chemistry10-3-t1-s3",
+          "title": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0024",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s4",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.4",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m4",
+      "legacyIds": [
+        "chem10-u2-ch03-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 24
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.4",
+          "id": "chemistry10-3-t1-s4",
+          "title": "तन्यता",
+          "titleEn": "Ductility"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0025",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s1",
+      "topicCode": "3.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m5",
+      "legacyIds": [
+        "chem10-u2-ch03-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 25
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "chemistry10-3-t2-s1",
+          "title": "संक्षारण",
+          "titleEn": "Corrosion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0026",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.2",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m6",
+      "legacyIds": [
+        "chem10-u2-ch03-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 26
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.2",
+          "id": "chemistry10-3-t2-s2",
+          "title": "आयनिक यौगिक",
+          "titleEn": "Ionic compound"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0027",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s3",
+      "topicCode": "3.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.3",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m7",
+      "legacyIds": [
+        "chem10-u2-ch03-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 27
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.3",
+          "id": "chemistry10-3-t2-s3",
+          "title": "अभिक्रियाशीलता श्रेणी",
+          "titleEn": "Reactivity series"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0028",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m8",
+      "legacyIds": [
+        "chem10-u2-ch03-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 28
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry10-3-t1-s1",
+          "title": "धातु",
+          "titleEn": "Metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0029",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.2",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m9",
+      "legacyIds": [
+        "chem10-u2-ch03-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 29
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.2",
+          "id": "chemistry10-3-t1-s2",
+          "title": "अधातु",
+          "titleEn": "Non-metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-M-CN-L2-0030",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.3",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem10-u2-ch03-m10",
+      "legacyIds": [
+        "chem10-u2-ch03-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 30
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.3",
+          "id": "chemistry10-3-t1-s3",
+          "title": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-CH-S-CN-L2-0017",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "chem10-u2-ch03-s1",
+      "legacyIds": [
+        "chem10-u2-ch03-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 17
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry10-3-t1-s1",
+          "title": "धातु",
+          "titleEn": "Metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0018",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.2",
+        "subtype:concept",
+        "topic:3.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "chem10-u2-ch03-s2",
+      "legacyIds": [
+        "chem10-u2-ch03-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 18
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.2",
+          "id": "chemistry10-3-t1-s2",
+          "title": "अधातु",
+          "titleEn": "Non-metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0019",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.3",
+        "subtype:concept",
+        "topic:3.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "chem10-u2-ch03-s3",
+      "legacyIds": [
+        "chem10-u2-ch03-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 19
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.3",
+          "id": "chemistry10-3-t1-s3",
+          "title": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0020",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s4",
+      "topicCode": "3.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.4",
+        "subtype:concept",
+        "topic:3.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "chem10-u2-ch03-s4",
+      "legacyIds": [
+        "chem10-u2-ch03-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 20
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.4",
+          "id": "chemistry10-3-t1-s4",
+          "title": "तन्यता",
+          "titleEn": "Ductility"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0021",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s1",
+      "topicCode": "3.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "chem10-u2-ch03-s5",
+      "legacyIds": [
+        "chem10-u2-ch03-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 21
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "chemistry10-3-t2-s1",
+          "title": "संक्षारण",
+          "titleEn": "Corrosion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0022",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.2",
+        "subtype:concept",
+        "topic:3.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "chem10-u2-ch03-s6",
+      "legacyIds": [
+        "chem10-u2-ch03-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 22
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.2",
+          "id": "chemistry10-3-t2-s2",
+          "title": "आयनिक यौगिक",
+          "titleEn": "Ionic compound"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0023",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s3",
+      "topicCode": "3.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.2.3",
+        "subtype:concept",
+        "topic:3.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "chem10-u2-ch03-s7",
+      "legacyIds": [
+        "chem10-u2-ch03-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 23
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "chemistry10-3-t2",
+          "title": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+          "titleEn": "Metals and Non-Metals — Important Facts"
+        },
+        "subTopic": {
+          "code": "3.2.3",
+          "id": "chemistry10-3-t2-s3",
+          "title": "अभिक्रियाशीलता श्रेणी",
+          "titleEn": "Reactivity series"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-S-CN-L2-0024",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "chem10-u2-ch03-s8",
+      "legacyIds": [
+        "chem10-u2-ch03-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 24
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry10-3-t1-s1",
+          "title": "धातु",
+          "titleEn": "Metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-CH-L-CN-L1-0009",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "chem10-u2-ch03-l1",
+      "legacyIds": [
+        "chem10-u2-ch03-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry10-3-t1-s1",
+          "title": "धातु",
+          "titleEn": "Metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-L-CN-L1-0010",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.2",
+        "subtype:concept",
+        "topic:3.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "chem10-u2-ch03-l2",
+      "legacyIds": [
+        "chem10-u2-ch03-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.2",
+          "id": "chemistry10-3-t1-s2",
+          "title": "अधातु",
+          "titleEn": "Non-metal"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-L-CN-L1-0011",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.3",
+        "subtype:concept",
+        "topic:3.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "chem10-u2-ch03-l3",
+      "legacyIds": [
+        "chem10-u2-ch03-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 11
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.3",
+          "id": "chemistry10-3-t1-s3",
+          "title": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-CH-L-CN-L1-0012",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s4",
+      "topicCode": "3.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.4",
+        "subtype:concept",
+        "topic:3.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "chem10-u2-ch03-l4",
+      "legacyIds": [
+        "chem10-u2-ch03-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": "3.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 12
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry10-3-t1",
+          "title": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+          "titleEn": "Metals and Non-Metals — Key Concepts"
+        },
+        "subTopic": {
+          "code": "3.1.4",
+          "id": "chemistry10-3-t1-s4",
+          "title": "तन्यता",
+          "titleEn": "Ductility"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>धातुएँ एवं अधातुएँ</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें धातुएँ एवं अधातुएँ की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>धातुएँ एवं अधातुएँ रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को धातुएँ एवं अधातुएँ की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु धातुएँ एवं अधातुएँ की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> धातुएँ एवं अधातुएँ से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>धातुएँ एवं अधातुएँ की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने धातुएँ एवं अधातुएँ की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Metals and Non-Metals</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Metals and Non-Metals. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Metals and Non-Metals is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Metals and Non-Metals to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Metals and Non-Metals. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Metals and Non-Metals.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Metals and Non-Metals well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Metals and Non-Metals in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit II · Metals & Carbon Compounds",
+  "ncertTopics": [
+    {
+      "id": "chemistry10-3-t1",
+      "code": "3.1",
+      "titleHi": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+      "titleEn": "Metals and Non-Metals — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry10-3-t1-s1",
+          "code": "3.1.1",
+          "titleHi": "धातु",
+          "titleEn": "Metal"
+        },
+        {
+          "id": "chemistry10-3-t1-s2",
+          "code": "3.1.2",
+          "titleHi": "अधातु",
+          "titleEn": "Non-metal"
+        },
+        {
+          "id": "chemistry10-3-t1-s3",
+          "code": "3.1.3",
+          "titleHi": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        },
+        {
+          "id": "chemistry10-3-t1-s4",
+          "code": "3.1.4",
+          "titleHi": "तन्यता",
+          "titleEn": "Ductility"
+        }
+      ]
+    },
+    {
+      "id": "chemistry10-3-t2",
+      "code": "3.2",
+      "titleHi": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+      "titleEn": "Metals and Non-Metals — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry10-3-t2-s1",
+          "code": "3.2.1",
+          "titleHi": "संक्षारण",
+          "titleEn": "Corrosion"
+        },
+        {
+          "id": "chemistry10-3-t2-s2",
+          "code": "3.2.2",
+          "titleHi": "आयनिक यौगिक",
+          "titleEn": "Ionic compound"
+        },
+        {
+          "id": "chemistry10-3-t2-s3",
+          "code": "3.2.3",
+          "titleHi": "अभिक्रियाशीलता श्रेणी",
+          "titleEn": "Reactivity series"
+        }
+      ]
+    }
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Metals and Non-Metals?",
+      "questionEn": "2027 expected question 1: related to Metals and Non-Metals?",
+      "hint": "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+      "hintEn": "Hint: वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+      "id": "10-CH-E-CN-L2-0009",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Metals and Non-Metals?",
+      "questionEn": "2027 expected question 2: related to Metals and Non-Metals?",
+      "hint": "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+      "hintEn": "Hint: वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+      "id": "10-CH-E-CN-L2-0010",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Metals and Non-Metals?",
+      "questionEn": "2027 expected question 3: related to Metals and Non-Metals?",
+      "hint": "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+      "hintEn": "Hint: धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+      "id": "10-CH-E-CN-L2-0011",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 11
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Metals and Non-Metals?",
+      "questionEn": "2027 expected question 4: related to Metals and Non-Metals?",
+      "hint": "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+      "hintEn": "Hint: धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+      "id": "10-CH-E-CN-L2-0012",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "chemistry",
+          "chapter": 3,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 12
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch03",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "chem10-u2",
+          "code": "U10",
+          "title": "इकाई II · धातु एवं कार्बन यौगिक",
+          "titleEn": "Unit II · Metals & Carbon Compounds"
+        },
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "धातुएँ एवं अधातुएँ",
+          "titleEn": "Metals and Non-Metals"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

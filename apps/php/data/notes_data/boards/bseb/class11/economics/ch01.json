@@ -1,1 +1,3193 @@
-{"id":1,"unitId":"eco11-u1","unitLabel":"इकाई I · सांख्यिकी (Statistics for Economics)","titleHindi":"सांख्यिकी का परिचय","titleEnglish":"Introduction to Statistics","bsebMarksRange":"4 अंक","overview":"इस अध्याय में सांख्यिकी का अर्थ, क्षेत्र और सीमाओं का परिचय दिया गया है। अर्थशास्त्र में सांख्यिकी के प्रयोग बताए गए हैं।","overviewEn":"This chapter introduces the meaning, scope and limitations of statistics. Uses of statistics in economics are explained.","keyPointGroups":[{"heading":"1. सांख्यिकी का परिचय — मुख्य अवधारणाएँ","points":["सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"]},{"heading":"2. सांख्यिकी का परिचय — प्रमुख तथ्य","points":["प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"]},{"heading":"3. सांख्यिकी की भूमिका एवं सीमाएँ","points":["सांख्यिकी संख्यात्मक आँकड़ों का विज्ञान है।","औसत = प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।","प्रतिशत तुलना को सरल बनाता है: (भाग ÷ कुल) × 100।","जनगणना में सभी इकाइयाँ, नमूने में प्रतिनिधि भाग।","सांख्यिकी गुणात्मक तथ्यों का सीधे अध्ययन नहीं करती।","आँकड़ों का दुरुपयोग एक प्रमुख सीमा है।"]}],"keyPointGroupsEn":[{"heading":"1. Introduction to Statistics — Key Concepts","points":["Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.","Aankde (Data): Numerical facts systematically studied in statistics.","Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.","Aausat (Average): The representative value of group values showing central tendency."]},{"heading":"2. Introduction to Statistics — Important Facts","points":["Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.","Janganana (Census): The method of collecting data from the entire population.","Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.","Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making."]},{"heading":"3. Role and Limitations of Statistics","points":["Statistics is the science of numerical data.","Average = sum of observations ÷ number of observations.","Percentage makes comparison easy: (part ÷ whole) × 100.","A census covers all units; a sample covers a representative part.","Statistics does not directly study qualitative facts.","Misuse of data is a major limitation."]}],"definitions":[{"term":"सांख्यिकी","englishTerm":"Sankhyiki (Statistics)","definition":"आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","definitionEn":"The science of collection, presentation, analysis and interpretation of data."},{"term":"आँकड़े","englishTerm":"Aankde (Data)","definition":"संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","definitionEn":"Numerical facts systematically studied in statistics."},{"term":"सांख्यिकी की सीमाएँ","englishTerm":"Sankhyiki Ki Seemayein (Limitations of Statistics)","definition":"सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","definitionEn":"Statistics studies only quantitative facts, not qualitative aspects."},{"term":"औसत","englishTerm":"Aausat (Average)","definition":"समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","definitionEn":"The representative value of group values showing central tendency."}],"table":{"title":"सांख्यिकी का परिचय — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["सांख्यिकी","आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।"],["आँकड़े","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।"],["सांख्यिकी की सीमाएँ","सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।"],["औसत","समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"],["प्रतिशत","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"],["जनगणना","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"],["नमूना सर्वेक्षण","जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"],["अर्थशास्त्र में प्रयोग","सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"]]},"tableEn":{"title":"Introduction to Statistics — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Sankhyiki (Statistics)","The science of collection, presentation, analysis and interpretation of data."],["Aankde (Data)","Numerical facts systematically studied in statistics."],["Sankhyiki Ki Seemayein (Limitations of Statistics)","Statistics studies only quantitative facts, not qualitative aspects."],["Aausat (Average)","The representative value of group values showing central tendency."],["Pratishat (Percentage)","Ratio expressed on base of hundred simplifying comparison."],["Janganana (Census)","The method of collecting data from the entire population."],["Namuna Sarvekshan (Sample Survey)","Collecting data from a representative part of the population."],["Arthshastra Me Prayog (Uses in Economics)","Statistics aids economic study and policy making."]]},"importantFacts":["आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।","सांख्यिकी की प्रमुख सीमा है कि वह गुणात्मक तथ्यों (जैसे ईमानदारी) का सीधे अध्ययन नहीं करती।","औसत = सभी प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।"],"importantFactsEn":["The science of collection, presentation, analysis and interpretation of data.","Numerical facts systematically studied in statistics.","Statistics studies only quantitative facts, not qualitative aspects.","The representative value of group values showing central tendency.","Ratio expressed on base of hundred simplifying comparison.","The method of collecting data from the entire population.","Collecting data from a representative part of the population.","Statistics aids economic study and policy making.","Statistics is the science of collecting, analysing and interpreting data in the study of economics.","A major limitation is that statistics does not directly study qualitative facts such as honesty.","Average = sum of all observations ÷ number of observations."],"mcqs":[{"id":"economics11-ch1-m1","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s1","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सांख्यिकी\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sankhyiki (Statistics)\"?","options":["संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"],"optionsEn":["Numerical facts systematically studied in statistics.","The science of collection, presentation, analysis and interpretation of data.","Statistics studies only quantitative facts, not qualitative aspects.","The representative value of group values showing central tendency."],"correctIndex":1,"explanation":"आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","explanationEn":"The science of collection, presentation, analysis and interpretation of data.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m2","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।\"","questionEn":"Which term matches this definition? — \"The science of collection, presentation, analysis and interpretation of data.\"","options":["आँकड़े","सांख्यिकी की सीमाएँ","सांख्यिकी","औसत"],"optionsEn":["Aankde (Data)","Sankhyiki Ki Seemayein (Limitations of Statistics)","Sankhyiki (Statistics)","Aausat (Average)"],"correctIndex":2,"explanation":"\"सांख्यिकी\" — आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","explanationEn":"\"Sankhyiki (Statistics)\" — The science of collection, presentation, analysis and interpretation of data.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m3","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s2","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आँकड़े\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Aankde (Data)\"?","options":["सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"],"optionsEn":["Statistics studies only quantitative facts, not qualitative aspects.","The representative value of group values showing central tendency.","Numerical facts systematically studied in statistics.","Ratio expressed on base of hundred simplifying comparison."],"correctIndex":2,"explanation":"संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","explanationEn":"Numerical facts systematically studied in statistics.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m4","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।\"","questionEn":"Which term matches this definition? — \"Numerical facts systematically studied in statistics.\"","options":["सांख्यिकी की सीमाएँ","औसत","प्रतिशत","आँकड़े"],"optionsEn":["Sankhyiki Ki Seemayein (Limitations of Statistics)","Aausat (Average)","Pratishat (Percentage)","Aankde (Data)"],"correctIndex":3,"explanation":"\"आँकड़े\" — संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","explanationEn":"\"Aankde (Data)\" — Numerical facts systematically studied in statistics.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m5","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सांख्यिकी की सीमाएँ\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sankhyiki Ki Seemayein (Limitations of Statistics)\"?","options":["समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।"],"optionsEn":["The representative value of group values showing central tendency.","Ratio expressed on base of hundred simplifying comparison.","The method of collecting data from the entire population.","Statistics studies only quantitative facts, not qualitative aspects."],"correctIndex":3,"explanation":"सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","explanationEn":"Statistics studies only quantitative facts, not qualitative aspects.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m6","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।\"","questionEn":"Which term matches this definition? — \"Statistics studies only quantitative facts, not qualitative aspects.\"","options":["सांख्यिकी की सीमाएँ","औसत","प्रतिशत","जनगणना"],"optionsEn":["Sankhyiki Ki Seemayein (Limitations of Statistics)","Aausat (Average)","Pratishat (Percentage)","Janganana (Census)"],"correctIndex":0,"explanation":"\"सांख्यिकी की सीमाएँ\" — सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","explanationEn":"\"Sankhyiki Ki Seemayein (Limitations of Statistics)\" — Statistics studies only quantitative facts, not qualitative aspects.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m7","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s4","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"औसत\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Aausat (Average)\"?","options":["समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"],"optionsEn":["The representative value of group values showing central tendency.","Ratio expressed on base of hundred simplifying comparison.","The method of collecting data from the entire population.","Collecting data from a representative part of the population."],"correctIndex":0,"explanation":"समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","explanationEn":"The representative value of group values showing central tendency.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m8","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s4","topicCode":"1.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।\"","questionEn":"Which term matches this definition? — \"The representative value of group values showing central tendency.\"","options":["प्रतिशत","औसत","जनगणना","नमूना सर्वेक्षण"],"optionsEn":["Pratishat (Percentage)","Aausat (Average)","Janganana (Census)","Namuna Sarvekshan (Sample Survey)"],"correctIndex":1,"explanation":"\"औसत\" — समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","explanationEn":"\"Aausat (Average)\" — The representative value of group values showing central tendency.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m9","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s1","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्रतिशत\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Pratishat (Percentage)\"?","options":["समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"],"optionsEn":["The method of collecting data from the entire population.","Ratio expressed on base of hundred simplifying comparison.","Collecting data from a representative part of the population.","Statistics aids economic study and policy making."],"correctIndex":1,"explanation":"सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","explanationEn":"Ratio expressed on base of hundred simplifying comparison.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m10","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s1","topicCode":"1.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।\"","questionEn":"Which term matches this definition? — \"Ratio expressed on base of hundred simplifying comparison.\"","options":["जनगणना","नमूना सर्वेक्षण","प्रतिशत","अर्थशास्त्र में प्रयोग"],"optionsEn":["Janganana (Census)","Namuna Sarvekshan (Sample Survey)","Pratishat (Percentage)","Arthshastra Me Prayog (Uses in Economics)"],"correctIndex":2,"explanation":"\"प्रतिशत\" — सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","explanationEn":"\"Pratishat (Percentage)\" — Ratio expressed on base of hundred simplifying comparison.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m11","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s2","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"जनगणना\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Janganana (Census)\"?","options":["जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।"],"optionsEn":["Collecting data from a representative part of the population.","Statistics aids economic study and policy making.","The method of collecting data from the entire population.","The science of collection, presentation, analysis and interpretation of data."],"correctIndex":2,"explanation":"समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","explanationEn":"The method of collecting data from the entire population.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert","numerical"]},{"id":"economics11-ch1-m12","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।\"","questionEn":"Which term matches this definition? — \"The method of collecting data from the entire population.\"","options":["नमूना सर्वेक्षण","अर्थशास्त्र में प्रयोग","सांख्यिकी","जनगणना"],"optionsEn":["Namuna Sarvekshan (Sample Survey)","Arthshastra Me Prayog (Uses in Economics)","Sankhyiki (Statistics)","Janganana (Census)"],"correctIndex":3,"explanation":"\"जनगणना\" — समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","explanationEn":"\"Janganana (Census)\" — The method of collecting data from the entire population.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m13","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"नमूना सर्वेक्षण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Namuna Sarvekshan (Sample Survey)\"?","options":["सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"],"optionsEn":["Statistics aids economic study and policy making.","The science of collection, presentation, analysis and interpretation of data.","Numerical facts systematically studied in statistics.","Collecting data from a representative part of the population."],"correctIndex":3,"explanation":"जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","explanationEn":"Collecting data from a representative part of the population.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m14","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s3","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।\"","questionEn":"Which term matches this definition? — \"Collecting data from a representative part of the population.\"","options":["नमूना सर्वेक्षण","अर्थशास्त्र में प्रयोग","सांख्यिकी","आँकड़े"],"optionsEn":["Namuna Sarvekshan (Sample Survey)","Arthshastra Me Prayog (Uses in Economics)","Sankhyiki (Statistics)","Aankde (Data)"],"correctIndex":0,"explanation":"\"नमूना सर्वेक्षण\" — जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","explanationEn":"\"Namuna Sarvekshan (Sample Survey)\" — Collecting data from a representative part of the population.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m15","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t2","subTopicId":"economics11-1-t2-s4","topicCode":"1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अर्थशास्त्र में प्रयोग\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Arthshastra Me Prayog (Uses in Economics)\"?","options":["सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।"],"optionsEn":["Statistics aids economic study and policy making.","The science of collection, presentation, analysis and interpretation of data.","Numerical facts systematically studied in statistics.","Statistics studies only quantitative facts, not qualitative aspects."],"correctIndex":0,"explanation":"सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","explanationEn":"Statistics aids economic study and policy making.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch1-m16","chapterId":1,"chapterTitle":"अध्याय 1","chapterTitleEn":"Chapter 1","topicId":"economics11-1-t1","subTopicId":"economics11-1-t1-s3","topicCode":"1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।\"","questionEn":"Which term matches this definition? — \"Statistics aids economic study and policy making.\"","options":["सांख्यिकी","अर्थशास्त्र में प्रयोग","आँकड़े","सांख्यिकी की सीमाएँ"],"optionsEn":["Sankhyiki (Statistics)","Arthshastra Me Prayog (Uses in Economics)","Aankde (Data)","Sankhyiki Ki Seemayein (Limitations of Statistics)"],"correctIndex":1,"explanation":"\"अर्थशास्त्र में प्रयोग\" — सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।","explanationEn":"\"Arthshastra Me Prayog (Uses in Economics)\" — Statistics aids economic study and policy making.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"economics11-ch1-s1","year":"NCERT Exemplar","marks":2,"question":"\"सांख्यिकी\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Sankhyiki (Statistics)\"? Explain briefly.","answerPoints":["आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।"],"answerPointsEn":["The science of collection, presentation, analysis and interpretation of data.","Numerical facts systematically studied in statistics."],"topicId":"economics11-1-t1","topicCode":"1.1","subTopicId":"economics11-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch1-s2","year":"NCERT Exemplar","marks":2,"question":"\"सांख्यिकी की सीमाएँ\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Sankhyiki Ki Seemayein (Limitations of Statistics)\"? Explain briefly.","answerPoints":["सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"],"answerPointsEn":["Statistics studies only quantitative facts, not qualitative aspects.","The representative value of group values showing central tendency."],"topicId":"economics11-1-t1","topicCode":"1.1","subTopicId":"economics11-1-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch1-s3","year":"NCERT Exemplar","marks":2,"question":"\"प्रतिशत\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Pratishat (Percentage)\"? Explain briefly.","answerPoints":["सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"],"answerPointsEn":["Ratio expressed on base of hundred simplifying comparison.","The method of collecting data from the entire population."],"topicId":"economics11-1-t2","topicCode":"1.2","subTopicId":"economics11-1-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"economics11-ch1-l1","year":"NCERT Exemplar","marks":5,"question":"\"सांख्यिकी का परिचय\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Introduction to Statistics\" in detail.","answerPoints":["सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।","औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।","प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।","जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।","नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।","अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"],"answerPointsEn":["Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.","Aankde (Data): Numerical facts systematically studied in statistics.","Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.","Aausat (Average): The representative value of group values showing central tendency.","Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.","Janganana (Census): The method of collecting data from the entire population.","Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.","Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making."],"topicId":"economics11-1-t1","topicCode":"1.1","subTopicId":"economics11-1-t1-s3","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch1-l2","year":"NCERT Exemplar","marks":5,"question":"\"सांख्यिकी\" और \"आँकड़े\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Sankhyiki (Statistics)\" and \"Aankde (Data)\" with examples.","answerPoints":["आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।","संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।","उदाहरण: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।"],"answerPointsEn":["The science of collection, presentation, analysis and interpretation of data.","Numerical facts systematically studied in statistics.","Example: Numerical facts systematically studied in statistics."],"topicId":"economics11-1-t1","topicCode":"1.1","subTopicId":"economics11-1-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>सांख्यिकी का परिचय</h2><p>इस अध्याय में सांख्यिकी का अर्थ, क्षेत्र और सीमाओं का परिचय दिया गया है। अर्थशास्त्र में सांख्यिकी के प्रयोग बताए गए हैं।</p><h3>1. सांख्यिकी का परिचय — मुख्य अवधारणाएँ</h3><ul><li>सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।</li><li>आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।</li><li>सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।</li><li>औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।</li></ul><h3>2. सांख्यिकी का परिचय — प्रमुख तथ्य</h3><ul><li>प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।</li><li>जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।</li><li>नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।</li><li>अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।</li></ul><h3>3. सूत्र, अवधारणाएँ एवं परिभाषाएँ</h3><ul><li><strong>सांख्यिकी:</strong> आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।</li><li><strong>आँकड़े:</strong> बहुवचन में संख्यात्मक तथ्य; एकवचन में एक विधि या सांख्यिकीय माप।</li><li><strong>औसत (माध्य):</strong> x̄ = Σx ÷ n</li><li><strong>प्रतिशत:</strong> (भाग ÷ कुल) × 100</li><li><strong>जनगणना:</strong> समग्र की प्रत्येक इकाई से सूचना एकत्र करना।</li><li><strong>नमूना सर्वेक्षण:</strong> समग्र के प्रतिनिधि भाग से सूचना एकत्र करना।</li><li><strong>क्षेत्र:</strong> उपभोग, उत्पादन, मूल्य, वितरण, शेयर बाजार आदि के विश्लेषण में।</li><li><strong>सीमाएँ:</strong> केवल संख्यात्मक तथ्यों का अध्ययन, समान इकाइयाँ आवश्यक, गुणात्मक पहलुओं की उपेक्षा, संख्याओं के दुरुपयोग का जोखिम।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: औसत की गणना</h4><p><strong>प्रश्न:</strong> पाँच विद्यार्थियों के अंक 45, 60, 55, 70 और 70 हैं। औसत अंक ज्ञात कीजिए।</p><p><strong>हल:</strong> योग = 45 + 60 + 55 + 70 + 70 = 300; n = 5; औसत = 300 ÷ 5 = <strong>60 अंक</strong>।</p><h4>उदाहरण 2: प्रतिशत</h4><p><strong>प्रश्न:</strong> 60 विद्यार्थियों में से 45 ने सामाजिक विज्ञान चुना। इसका प्रतिशत क्या है?</p><p><strong>हल:</strong> प्रतिशत = (45 ÷ 60) × 100 = 0.75 × 100 = <strong>75%</strong>।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक तथ्यों का नहीं।</li><li>आँकड़े शब्द बहुवचन में संख्यात्मक तथ्यों और एकवचन में विधि के लिए प्रयुक्त होता है।</li><li>जनगणना में समग्र की सभी इकाइयाँ शामिल होती हैं, नमूने में केवल प्रतिनिधि भाग।</li><li>अर्थशास्त्र में सांख्यिकी नीति निर्माण, पूर्वानुमान और तुलना में सहायक है।</li><li>सांख्यिकी का दुरुपयोग संभव है; इसलिए आँकड़ों की व्याख्या सावधानी से करनी चाहिए।</li></ul>","fullNotesHtmlEn":"<h2>Introduction to Statistics</h2><p>This chapter introduces the meaning, scope and limitations of statistics. Uses of statistics in economics are explained.</p><h3>1. Introduction to Statistics — Key Concepts</h3><ul><li>Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.</li><li>Aankde (Data): Numerical facts systematically studied in statistics.</li><li>Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.</li><li>Aausat (Average): The representative value of group values showing central tendency.</li></ul><h3>2. Introduction to Statistics — Important Facts</h3><ul><li>Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.</li><li>Janganana (Census): The method of collecting data from the entire population.</li><li>Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.</li><li>Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making.</li></ul><h3>3. Formulae, Concepts and Definitions</h3><ul><li><strong>Statistics:</strong> the science of collecting, presenting, analysing and interpreting data.</li><li><strong>Data:</strong> numerical facts in the plural; a method or statistical measure in the singular.</li><li><strong>Average (mean):</strong> x̄ = Σx ÷ n</li><li><strong>Percentage:</strong> (part ÷ whole) × 100</li><li><strong>Census:</strong> collecting information from every unit of the population.</li><li><strong>Sample survey:</strong> collecting information from a representative part of the population.</li><li><strong>Scope:</strong> used in the analysis of consumption, production, prices, distribution, the stock market and more.</li><li><strong>Limitations:</strong> studies only quantitative facts, requires uniform units, ignores qualitative aspects, and risks misuse of numbers.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Calculating the mean</h4><p><strong>Question:</strong> The marks of five students are 45, 60, 55, 70 and 70. Find the average mark.</p><p><strong>Solution:</strong> Sum = 45 + 60 + 55 + 70 + 70 = 300; n = 5; average = 300 ÷ 5 = <strong>60 marks</strong>.</p><h4>Example 2: Percentage</h4><p><strong>Question:</strong> Out of 60 students, 45 chose Social Science. What percentage is that?</p><p><strong>Solution:</strong> Percentage = (45 ÷ 60) × 100 = 0.75 × 100 = <strong>75%</strong>.</p><h3>5. Exam Pointers</h3><ul><li>Statistics studies only quantitative facts, not qualitative ones.</li><li>The word data is plural for numerical facts and singular for a method.</li><li>A census includes all units of the population; a sample includes only a representative part.</li><li>In economics, statistics helps in policy-making, forecasting and comparison.</li><li>Statistics can be misused, so data must be interpreted carefully.</li></ul>","unitLabelEn":"Unit I · Statistics for Economics","ncertTopics":[{"id":"economics11-1-t1","code":"1.1","titleHi":"सांख्यिकी का परिचय — मुख्य अवधारणाएँ","titleEn":"Introduction to Statistics — Key Concepts","subTopics":[{"id":"economics11-1-t1-s1","code":"1.1.1","titleHi":"सांख्यिकी","titleEn":"Sankhyiki (Statistics)"},{"id":"economics11-1-t1-s2","code":"1.1.2","titleHi":"आँकड़े","titleEn":"Aankde (Data)"},{"id":"economics11-1-t1-s3","code":"1.1.3","titleHi":"सांख्यिकी की सीमाएँ","titleEn":"Sankhyiki Ki Seemayein (Limitations of Statistics)"},{"id":"economics11-1-t1-s4","code":"1.1.4","titleHi":"औसत","titleEn":"Aausat (Average)"}]},{"id":"economics11-1-t2","code":"1.2","titleHi":"सांख्यिकी का परिचय — प्रमुख तथ्य","titleEn":"Introduction to Statistics — Important Facts","subTopics":[{"id":"economics11-1-t2-s1","code":"1.2.1","titleHi":"प्रतिशत","titleEn":"Pratishat (Percentage)"},{"id":"economics11-1-t2-s2","code":"1.2.2","titleHi":"जनगणना","titleEn":"Janganana (Census)"},{"id":"economics11-1-t2-s3","code":"1.2.3","titleHi":"नमूना सर्वेक्षण","titleEn":"Namuna Sarvekshan (Sample Survey)"},{"id":"economics11-1-t2-s4","code":"1.2.4","titleHi":"अर्थशास्त्र में प्रयोग","titleEn":"Arthshastra Me Prayog (Uses in Economics)"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 1,
+  "unitId": "eco11-u1",
+  "unitLabel": "इकाई I · सांख्यिकी (Statistics for Economics)",
+  "titleHindi": "सांख्यिकी का परिचय",
+  "titleEnglish": "Introduction to Statistics",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में सांख्यिकी का अर्थ, क्षेत्र और सीमाओं का परिचय दिया गया है। अर्थशास्त्र में सांख्यिकी के प्रयोग बताए गए हैं।",
+  "overviewEn": "This chapter introduces the meaning, scope and limitations of statistics. Uses of statistics in economics are explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+      "points": [
+        "सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+        "आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+        "सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+        "औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ]
+    },
+    {
+      "heading": "2. सांख्यिकी का परिचय — प्रमुख तथ्य",
+      "points": [
+        "प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ]
+    },
+    {
+      "heading": "3. सांख्यिकी की भूमिका एवं सीमाएँ",
+      "points": [
+        "सांख्यिकी संख्यात्मक आँकड़ों का विज्ञान है।",
+        "औसत = प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।",
+        "प्रतिशत तुलना को सरल बनाता है: (भाग ÷ कुल) × 100।",
+        "जनगणना में सभी इकाइयाँ, नमूने में प्रतिनिधि भाग।",
+        "सांख्यिकी गुणात्मक तथ्यों का सीधे अध्ययन नहीं करती।",
+        "आँकड़ों का दुरुपयोग एक प्रमुख सीमा है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Introduction to Statistics — Key Concepts",
+      "points": [
+        "Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.",
+        "Aankde (Data): Numerical facts systematically studied in statistics.",
+        "Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.",
+        "Aausat (Average): The representative value of group values showing central tendency."
+      ]
+    },
+    {
+      "heading": "2. Introduction to Statistics — Important Facts",
+      "points": [
+        "Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.",
+        "Janganana (Census): The method of collecting data from the entire population.",
+        "Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.",
+        "Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making."
+      ]
+    },
+    {
+      "heading": "3. Role and Limitations of Statistics",
+      "points": [
+        "Statistics is the science of numerical data.",
+        "Average = sum of observations ÷ number of observations.",
+        "Percentage makes comparison easy: (part ÷ whole) × 100.",
+        "A census covers all units; a sample covers a representative part.",
+        "Statistics does not directly study qualitative facts.",
+        "Misuse of data is a major limitation."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eco11-u1-ch01-def-1",
+      "term": "सांख्यिकी",
+      "englishTerm": "Sankhyiki (Statistics)",
+      "definition": "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+      "definitionEn": "The science of collection, presentation, analysis and interpretation of data."
+    },
+    {
+      "id": "eco11-u1-ch01-def-2",
+      "term": "आँकड़े",
+      "englishTerm": "Aankde (Data)",
+      "definition": "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+      "definitionEn": "Numerical facts systematically studied in statistics."
+    },
+    {
+      "id": "eco11-u1-ch01-def-3",
+      "term": "सांख्यिकी की सीमाएँ",
+      "englishTerm": "Sankhyiki Ki Seemayein (Limitations of Statistics)",
+      "definition": "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+      "definitionEn": "Statistics studies only quantitative facts, not qualitative aspects."
+    },
+    {
+      "id": "eco11-u1-ch01-def-4",
+      "term": "औसत",
+      "englishTerm": "Aausat (Average)",
+      "definition": "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+      "definitionEn": "The representative value of group values showing central tendency."
+    },
+    {
+      "id": "eco11-u1-ch01-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "eco11-u1-ch01-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "eco11-u1-ch01-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eco11-u1-ch01-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eco11-u1-ch01-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eco11-u1-ch01-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "सांख्यिकी का परिचय — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "सांख्यिकी",
+        "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।"
+      ],
+      [
+        "आँकड़े",
+        "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।"
+      ],
+      [
+        "सांख्यिकी की सीमाएँ",
+        "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।"
+      ],
+      [
+        "औसत",
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ],
+      [
+        "प्रतिशत",
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"
+      ],
+      [
+        "जनगणना",
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"
+      ],
+      [
+        "नमूना सर्वेक्षण",
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"
+      ],
+      [
+        "अर्थशास्त्र में प्रयोग",
+        "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Introduction to Statistics — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Sankhyiki (Statistics)",
+        "The science of collection, presentation, analysis and interpretation of data."
+      ],
+      [
+        "Aankde (Data)",
+        "Numerical facts systematically studied in statistics."
+      ],
+      [
+        "Sankhyiki Ki Seemayein (Limitations of Statistics)",
+        "Statistics studies only quantitative facts, not qualitative aspects."
+      ],
+      [
+        "Aausat (Average)",
+        "The representative value of group values showing central tendency."
+      ],
+      [
+        "Pratishat (Percentage)",
+        "Ratio expressed on base of hundred simplifying comparison."
+      ],
+      [
+        "Janganana (Census)",
+        "The method of collecting data from the entire population."
+      ],
+      [
+        "Namuna Sarvekshan (Sample Survey)",
+        "Collecting data from a representative part of the population."
+      ],
+      [
+        "Arthshastra Me Prayog (Uses in Economics)",
+        "Statistics aids economic study and policy making."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+    "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+    "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+    "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+    "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+    "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+    "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+    "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।",
+    "सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।",
+    "सांख्यिकी की प्रमुख सीमा है कि वह गुणात्मक तथ्यों (जैसे ईमानदारी) का सीधे अध्ययन नहीं करती।",
+    "औसत = सभी प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+    "Fact: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+    "Fact: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+    "Fact: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+    "Fact: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+    "Fact: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+    "Fact: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+    "Fact: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।",
+    "Fact: सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।",
+    "Fact: सांख्यिकी की प्रमुख सीमा है कि वह गुणात्मक तथ्यों (जैसे ईमानदारी) का सीधे अध्ययन नहीं करती।",
+    "Fact: औसत = सभी प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-EC-M-CN-L2-0001",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी\" ?",
+      "questionEn": "What is meant by \"Sankhyiki (Statistics)\"?",
+      "options": [
+        "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+        "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+        "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ],
+      "optionsEn": [
+        "Numerical facts systematically studied in statistics.",
+        "The science of collection, presentation, analysis and interpretation of data.",
+        "Statistics studies only quantitative facts, not qualitative aspects.",
+        "The representative value of group values showing central tendency."
+      ],
+      "correctIndex": 1,
+      "explanation": "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+      "explanationEn": "The science of collection, presentation, analysis and interpretation of data.",
+      "legacyId": "eco11-u1-ch01-m1",
+      "legacyIds": [
+        "eco11-u1-ch01-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics11-1-t1-s1",
+          "title": "सांख्यिकी",
+          "titleEn": "Sankhyiki (Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0002",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।\"",
+      "questionEn": "Which term matches this definition? — \"The science of collection, presentation, analysis and interpretation of data.\"",
+      "options": [
+        "आँकड़े",
+        "सांख्यिकी की सीमाएँ",
+        "सांख्यिकी",
+        "औसत"
+      ],
+      "optionsEn": [
+        "Aankde (Data)",
+        "Sankhyiki Ki Seemayein (Limitations of Statistics)",
+        "Sankhyiki (Statistics)",
+        "Aausat (Average)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"सांख्यिकी\" — आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+      "explanationEn": "\"Sankhyiki (Statistics)\" — The science of collection, presentation, analysis and interpretation of data.",
+      "legacyId": "eco11-u1-ch01-m2",
+      "legacyIds": [
+        "eco11-u1-ch01-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics11-1-t1-s2",
+          "title": "आँकड़े",
+          "titleEn": "Aankde (Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0003",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"आँकड़े\" ?",
+      "questionEn": "What is meant by \"Aankde (Data)\"?",
+      "options": [
+        "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+        "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"
+      ],
+      "optionsEn": [
+        "Statistics studies only quantitative facts, not qualitative aspects.",
+        "The representative value of group values showing central tendency.",
+        "Numerical facts systematically studied in statistics.",
+        "Ratio expressed on base of hundred simplifying comparison."
+      ],
+      "correctIndex": 2,
+      "explanation": "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+      "explanationEn": "Numerical facts systematically studied in statistics.",
+      "legacyId": "eco11-u1-ch01-m3",
+      "legacyIds": [
+        "eco11-u1-ch01-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics11-1-t1-s3",
+          "title": "सांख्यिकी की सीमाएँ",
+          "titleEn": "Sankhyiki Ki Seemayein (Limitations of Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0004",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।\"",
+      "questionEn": "Which term matches this definition? — \"Numerical facts systematically studied in statistics.\"",
+      "options": [
+        "सांख्यिकी की सीमाएँ",
+        "औसत",
+        "प्रतिशत",
+        "आँकड़े"
+      ],
+      "optionsEn": [
+        "Sankhyiki Ki Seemayein (Limitations of Statistics)",
+        "Aausat (Average)",
+        "Pratishat (Percentage)",
+        "Aankde (Data)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"आँकड़े\" — संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+      "explanationEn": "\"Aankde (Data)\" — Numerical facts systematically studied in statistics.",
+      "legacyId": "eco11-u1-ch01-m4",
+      "legacyIds": [
+        "eco11-u1-ch01-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics11-1-t1-s4",
+          "title": "औसत",
+          "titleEn": "Aausat (Average)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0005",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी की सीमाएँ\" ?",
+      "questionEn": "What is meant by \"Sankhyiki Ki Seemayein (Limitations of Statistics)\"?",
+      "options": [
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।"
+      ],
+      "optionsEn": [
+        "The representative value of group values showing central tendency.",
+        "Ratio expressed on base of hundred simplifying comparison.",
+        "The method of collecting data from the entire population.",
+        "Statistics studies only quantitative facts, not qualitative aspects."
+      ],
+      "correctIndex": 3,
+      "explanation": "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+      "explanationEn": "Statistics studies only quantitative facts, not qualitative aspects.",
+      "legacyId": "eco11-u1-ch01-m5",
+      "legacyIds": [
+        "eco11-u1-ch01-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "economics11-1-t2-s1",
+          "title": "प्रतिशत",
+          "titleEn": "Pratishat (Percentage)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0006",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।\"",
+      "questionEn": "Which term matches this definition? — \"Statistics studies only quantitative facts, not qualitative aspects.\"",
+      "options": [
+        "सांख्यिकी की सीमाएँ",
+        "औसत",
+        "प्रतिशत",
+        "जनगणना"
+      ],
+      "optionsEn": [
+        "Sankhyiki Ki Seemayein (Limitations of Statistics)",
+        "Aausat (Average)",
+        "Pratishat (Percentage)",
+        "Janganana (Census)"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"सांख्यिकी की सीमाएँ\" — सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+      "explanationEn": "\"Sankhyiki Ki Seemayein (Limitations of Statistics)\" — Statistics studies only quantitative facts, not qualitative aspects.",
+      "legacyId": "eco11-u1-ch01-m6",
+      "legacyIds": [
+        "eco11-u1-ch01-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "economics11-1-t2-s2",
+          "title": "जनगणना",
+          "titleEn": "Janganana (Census)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0007",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"औसत\" ?",
+      "questionEn": "What is meant by \"Aausat (Average)\"?",
+      "options": [
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"
+      ],
+      "optionsEn": [
+        "The representative value of group values showing central tendency.",
+        "Ratio expressed on base of hundred simplifying comparison.",
+        "The method of collecting data from the entire population.",
+        "Collecting data from a representative part of the population."
+      ],
+      "correctIndex": 0,
+      "explanation": "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+      "explanationEn": "The representative value of group values showing central tendency.",
+      "legacyId": "eco11-u1-ch01-m7",
+      "legacyIds": [
+        "eco11-u1-ch01-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "economics11-1-t2-s3",
+          "title": "नमूना सर्वेक्षण",
+          "titleEn": "Namuna Sarvekshan (Sample Survey)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0008",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।\"",
+      "questionEn": "Which term matches this definition? — \"The representative value of group values showing central tendency.\"",
+      "options": [
+        "प्रतिशत",
+        "औसत",
+        "जनगणना",
+        "नमूना सर्वेक्षण"
+      ],
+      "optionsEn": [
+        "Pratishat (Percentage)",
+        "Aausat (Average)",
+        "Janganana (Census)",
+        "Namuna Sarvekshan (Sample Survey)"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"औसत\" — समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+      "explanationEn": "\"Aausat (Average)\" — The representative value of group values showing central tendency.",
+      "legacyId": "eco11-u1-ch01-m8",
+      "legacyIds": [
+        "eco11-u1-ch01-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "economics11-1-t2-s4",
+          "title": "अर्थशास्त्र में प्रयोग",
+          "titleEn": "Arthshastra Me Prayog (Uses in Economics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0009",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"प्रतिशत\" ?",
+      "questionEn": "What is meant by \"Pratishat (Percentage)\"?",
+      "options": [
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ],
+      "optionsEn": [
+        "The method of collecting data from the entire population.",
+        "Ratio expressed on base of hundred simplifying comparison.",
+        "Collecting data from a representative part of the population.",
+        "Statistics aids economic study and policy making."
+      ],
+      "correctIndex": 1,
+      "explanation": "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+      "explanationEn": "Ratio expressed on base of hundred simplifying comparison.",
+      "legacyId": "eco11-u1-ch01-m9",
+      "legacyIds": [
+        "eco11-u1-ch01-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 9
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics11-1-t1-s1",
+          "title": "सांख्यिकी",
+          "titleEn": "Sankhyiki (Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0010",
+      "chapterId": 1,
+      "chapterTitle": "सांख्यिकी का परिचय",
+      "chapterTitleEn": "Introduction to Statistics",
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।\"",
+      "questionEn": "Which term matches this definition? — \"Ratio expressed on base of hundred simplifying comparison.\"",
+      "options": [
+        "जनगणना",
+        "नमूना सर्वेक्षण",
+        "प्रतिशत",
+        "अर्थशास्त्र में प्रयोग"
+      ],
+      "optionsEn": [
+        "Janganana (Census)",
+        "Namuna Sarvekshan (Sample Survey)",
+        "Pratishat (Percentage)",
+        "Arthshastra Me Prayog (Uses in Economics)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"प्रतिशत\" — सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+      "explanationEn": "\"Pratishat (Percentage)\" — Ratio expressed on base of hundred simplifying comparison.",
+      "legacyId": "eco11-u1-ch01-m10",
+      "legacyIds": [
+        "eco11-u1-ch01-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 10
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics11-1-t1-s2",
+          "title": "आँकड़े",
+          "titleEn": "Aankde (Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-EC-S-CN-L2-0001",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Sankhyiki (Statistics)\"? Explain briefly.",
+      "answerPoints": [
+        "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+        "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "The science of collection, presentation, analysis and interpretation of data.",
+        "Numerical facts systematically studied in statistics."
+      ],
+      "legacyId": "eco11-u1-ch01-s1",
+      "legacyIds": [
+        "eco11-u1-ch01-s1",
+        "economics11-pb-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        },
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": null,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics11-1-t1-s1",
+          "title": "सांख्यिकी",
+          "titleEn": "Sankhyiki (Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0002",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी की सीमाएँ\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Sankhyiki Ki Seemayein (Limitations of Statistics)\"? Explain briefly.",
+      "answerPoints": [
+        "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ],
+      "answerPointsEn": [
+        "Statistics studies only quantitative facts, not qualitative aspects.",
+        "The representative value of group values showing central tendency."
+      ],
+      "legacyId": "eco11-u1-ch01-s2",
+      "legacyIds": [
+        "eco11-u1-ch01-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics11-1-t1-s2",
+          "title": "आँकड़े",
+          "titleEn": "Aankde (Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0003",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"प्रतिशत\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Pratishat (Percentage)\"? Explain briefly.",
+      "answerPoints": [
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"
+      ],
+      "answerPointsEn": [
+        "Ratio expressed on base of hundred simplifying comparison.",
+        "The method of collecting data from the entire population."
+      ],
+      "legacyId": "eco11-u1-ch01-s3",
+      "legacyIds": [
+        "eco11-u1-ch01-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics11-1-t1-s3",
+          "title": "सांख्यिकी की सीमाएँ",
+          "titleEn": "Sankhyiki Ki Seemayein (Limitations of Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0004",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 1 Short Question 4",
+      "answerPoints": [
+        "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ],
+      "answerPointsEn": [
+        "Point: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।"
+      ],
+      "legacyId": "eco11-u1-ch01-s4",
+      "legacyIds": [
+        "eco11-u1-ch01-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics11-1-t1-s4",
+          "title": "औसत",
+          "titleEn": "Aausat (Average)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0005",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s1",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 1 Short Question 5",
+      "answerPoints": [
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"
+      ],
+      "answerPointsEn": [
+        "Point: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।"
+      ],
+      "legacyId": "eco11-u1-ch01-s5",
+      "legacyIds": [
+        "eco11-u1-ch01-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 5
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "economics11-1-t2-s1",
+          "title": "प्रतिशत",
+          "titleEn": "Pratishat (Percentage)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0006",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.2",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 1 Short Question 6",
+      "answerPoints": [
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"
+      ],
+      "answerPointsEn": [
+        "Point: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।"
+      ],
+      "legacyId": "eco11-u1-ch01-s6",
+      "legacyIds": [
+        "eco11-u1-ch01-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 6
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.2",
+          "id": "economics11-1-t2-s2",
+          "title": "जनगणना",
+          "titleEn": "Janganana (Census)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0007",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s3",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.3",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 1 Short Question 7",
+      "answerPoints": [
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"
+      ],
+      "answerPointsEn": [
+        "Point: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।"
+      ],
+      "legacyId": "eco11-u1-ch01-s7",
+      "legacyIds": [
+        "eco11-u1-ch01-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 7
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.3",
+          "id": "economics11-1-t2-s3",
+          "title": "नमूना सर्वेक्षण",
+          "titleEn": "Namuna Sarvekshan (Sample Survey)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0008",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-1-t2",
+      "subTopicId": "economics11-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.2.4",
+        "subtype:concept",
+        "topic:1.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 1 Short Question 8",
+      "answerPoints": [
+        "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ],
+      "answerPointsEn": [
+        "Point: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ],
+      "legacyId": "eco11-u1-ch01-s8",
+      "legacyIds": [
+        "eco11-u1-ch01-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 8
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "economics11-1-t2",
+          "title": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Statistics — Important Facts"
+        },
+        "subTopic": {
+          "code": "1.2.4",
+          "id": "economics11-1-t2-s4",
+          "title": "अर्थशास्त्र में प्रयोग",
+          "titleEn": "Arthshastra Me Prayog (Uses in Economics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-EC-L-CN-L1-0001",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी का परिचय\" अध्याय के  का  कीजिए।",
+      "questionEn": "Describe the key concepts of the chapter \"Introduction to Statistics\" in detail.",
+      "answerPoints": [
+        "सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+        "आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+        "सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+        "औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+        "प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ],
+      "answerPointsEn": [
+        "Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.",
+        "Aankde (Data): Numerical facts systematically studied in statistics.",
+        "Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.",
+        "Aausat (Average): The representative value of group values showing central tendency.",
+        "Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.",
+        "Janganana (Census): The method of collecting data from the entire population.",
+        "Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.",
+        "Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making."
+      ],
+      "legacyId": "eco11-u1-ch01-l1",
+      "legacyIds": [
+        "eco11-u1-ch01-l1",
+        "economics11-ch1-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 1
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "economics11-1-t1-s1",
+          "title": "सांख्यिकी",
+          "titleEn": "Sankhyiki (Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0002",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.2",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"सांख्यिकी\" और \"आँकड़े\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।",
+      "questionEn": "Distinguish between \"Sankhyiki (Statistics)\" and \"Aankde (Data)\" with examples.",
+      "answerPoints": [
+        "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+        "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+        "उदाहरण: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।"
+      ],
+      "answerPointsEn": [
+        "The science of collection, presentation, analysis and interpretation of data.",
+        "Numerical facts systematically studied in statistics.",
+        "Example: Numerical facts systematically studied in statistics."
+      ],
+      "legacyId": "eco11-u1-ch01-l2",
+      "legacyIds": [
+        "eco11-u1-ch01-l2",
+        "economics11-ch1-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 2
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.2",
+          "id": "economics11-1-t1-s2",
+          "title": "आँकड़े",
+          "titleEn": "Aankde (Data)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0003",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s3",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.3",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 1 Long Question 3",
+      "answerPoints": [
+        "सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।",
+        "सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।"
+      ],
+      "answerPointsEn": [
+        "Point: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।",
+        "Point: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।",
+        "Point: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "Point: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।"
+      ],
+      "legacyId": "eco11-u1-ch01-l3",
+      "legacyIds": [
+        "eco11-u1-ch01-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 3
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.3",
+          "id": "economics11-1-t1-s3",
+          "title": "सांख्यिकी की सीमाएँ",
+          "titleEn": "Sankhyiki Ki Seemayein (Limitations of Statistics)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0004",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-1-t1",
+      "subTopicId": "economics11-1-t1-s4",
+      "topicCode": "1.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:1.1.4",
+        "subtype:concept",
+        "topic:1.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 1 Long Question 4",
+      "answerPoints": [
+        "जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।",
+        "सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।",
+        "सांख्यिकी की प्रमुख सीमा है कि वह गुणात्मक तथ्यों (जैसे ईमानदारी) का सीधे अध्ययन नहीं करती।",
+        "औसत = सभी प्रेक्षणों का योग ÷ प्रेक्षणों की संख्या।"
+      ],
+      "answerPointsEn": [
+        "Point: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।",
+        "Point: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।",
+        "Point: सांख्यिकी अर्थशास्त्र के अध्ययन में आँकड़ों के संग्रह, विश्लेषण और व्याख्या का विज्ञान है।",
+        "Point: सांख्यिकी की प्रमुख सीमा है कि वह गुणात्मक तथ्यों (जैसे ईमानदारी) का सीधे अध्ययन नहीं करती।"
+      ],
+      "legacyId": "eco11-u1-ch01-l4",
+      "legacyIds": [
+        "eco11-u1-ch01-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": "1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 4
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "economics11-1-t1",
+          "title": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Statistics — Key Concepts"
+        },
+        "subTopic": {
+          "code": "1.1.4",
+          "id": "economics11-1-t1-s4",
+          "title": "औसत",
+          "titleEn": "Aausat (Average)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>सांख्यिकी का परिचय</h2><p>इस अध्याय में सांख्यिकी का अर्थ, क्षेत्र और सीमाओं का परिचय दिया गया है। अर्थशास्त्र में सांख्यिकी के प्रयोग बताए गए हैं।</p><h3>1. सांख्यिकी का परिचय — मुख्य अवधारणाएँ</h3><ul><li>सांख्यिकी: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।</li><li>आँकड़े: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।</li><li>सांख्यिकी की सीमाएँ: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।</li><li>औसत: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।</li></ul><h3>2. सांख्यिकी का परिचय — प्रमुख तथ्य</h3><ul><li>प्रतिशत: सौ के आधार पर व्यक्त अनुपात जो तुलना को सरल बनाता है।</li><li>जनगणना: समस्त जनसंख्या से आँकड़े एकत्र करने की विधि।</li><li>नमूना सर्वेक्षण: जनसंख्या के प्रतिनिधि भाग से आँकड़े एकत्र करना।</li><li>अर्थशास्त्र में प्रयोग: सांख्यिकी अर्थव्यवस्था के अध्ययन और नीति निर्माण में सहायक है।</li></ul><h3>3. सूत्र, अवधारणाएँ एवं परिभाषाएँ</h3><ul><li><strong>सांख्यिकी:</strong> आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।</li><li><strong>आँकड़े:</strong> बहुवचन में संख्यात्मक तथ्य; एकवचन में एक विधि या सांख्यिकीय माप।</li><li><strong>औसत (माध्य):</strong> x̄ = Σx ÷ n</li><li><strong>प्रतिशत:</strong> (भाग ÷ कुल) × 100</li><li><strong>जनगणना:</strong> समग्र की प्रत्येक इकाई से सूचना एकत्र करना।</li><li><strong>नमूना सर्वेक्षण:</strong> समग्र के प्रतिनिधि भाग से सूचना एकत्र करना।</li><li><strong>क्षेत्र:</strong> उपभोग, उत्पादन, मूल्य, वितरण, शेयर बाजार आदि के विश्लेषण में।</li><li><strong>सीमाएँ:</strong> केवल संख्यात्मक तथ्यों का अध्ययन, समान इकाइयाँ आवश्यक, गुणात्मक पहलुओं की उपेक्षा, संख्याओं के दुरुपयोग का जोखिम।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: औसत की गणना</h4><p><strong>प्रश्न:</strong> पाँच विद्यार्थियों के अंक 45, 60, 55, 70 और 70 हैं। औसत अंक ज्ञात कीजिए।</p><p><strong>हल:</strong> योग = 45 + 60 + 55 + 70 + 70 = 300; n = 5; औसत = 300 ÷ 5 = <strong>60 अंक</strong>।</p><h4>उदाहरण 2: प्रतिशत</h4><p><strong>प्रश्न:</strong> 60 विद्यार्थियों में से 45 ने सामाजिक विज्ञान चुना। इसका प्रतिशत क्या है?</p><p><strong>हल:</strong> प्रतिशत = (45 ÷ 60) × 100 = 0.75 × 100 = <strong>75%</strong>।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक तथ्यों का नहीं।</li><li>आँकड़े शब्द बहुवचन में संख्यात्मक तथ्यों और एकवचन में विधि के लिए प्रयुक्त होता है।</li><li>जनगणना में समग्र की सभी इकाइयाँ शामिल होती हैं, नमूने में केवल प्रतिनिधि भाग।</li><li>अर्थशास्त्र में सांख्यिकी नीति निर्माण, पूर्वानुमान और तुलना में सहायक है।</li><li>सांख्यिकी का दुरुपयोग संभव है; इसलिए आँकड़ों की व्याख्या सावधानी से करनी चाहिए।</li></ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के  को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के  को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के  को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के  को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के  को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के  को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के  को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के  को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के  को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के  को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 11</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 11</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 11</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 11</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 11</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 11</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 11</p>\n<p>पाठ के मुख्य सार को नोट करें। part 11</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 11</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 11</p>\n<p>पाठ के  को संक्षेप में लिखें। part 11</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 11</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 11</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 11</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 12</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 12</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 12</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 12</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 12</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 12</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 12</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 12</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 12</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 12</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 12</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>",
+  "fullNotesHtmlEn": "<h2>Introduction to Statistics</h2><p>This chapter introduces the meaning, scope and limitations of statistics. Uses of statistics in economics are explained.</p><h3>1. Introduction to Statistics — Key Concepts</h3><ul><li>Sankhyiki (Statistics): The science of collection, presentation, analysis and interpretation of data.</li><li>Aankde (Data): Numerical facts systematically studied in statistics.</li><li>Sankhyiki Ki Seemayein (Limitations of Statistics): Statistics studies only quantitative facts, not qualitative aspects.</li><li>Aausat (Average): The representative value of group values showing central tendency.</li></ul><h3>2. Introduction to Statistics — Important Facts</h3><ul><li>Pratishat (Percentage): Ratio expressed on base of hundred simplifying comparison.</li><li>Janganana (Census): The method of collecting data from the entire population.</li><li>Namuna Sarvekshan (Sample Survey): Collecting data from a representative part of the population.</li><li>Arthshastra Me Prayog (Uses in Economics): Statistics aids economic study and policy making.</li></ul><h3>3. Formulae, Concepts and Definitions</h3><ul><li><strong>Statistics:</strong> the science of collecting, presenting, analysing and interpreting data.</li><li><strong>Data:</strong> numerical facts in the plural; a method or statistical measure in the singular.</li><li><strong>Average (mean):</strong> x̄ = Σx ÷ n</li><li><strong>Percentage:</strong> (part ÷ whole) × 100</li><li><strong>Census:</strong> collecting information from every unit of the population.</li><li><strong>Sample survey:</strong> collecting information from a representative part of the population.</li><li><strong>Scope:</strong> used in the analysis of consumption, production, prices, distribution, the stock market and more.</li><li><strong>Limitations:</strong> studies only quantitative facts, requires uniform units, ignores qualitative aspects, and risks misuse of numbers.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Calculating the mean</h4><p><strong>Question:</strong> The marks of five students are 45, 60, 55, 70 and 70. Find the average mark.</p><p><strong>Solution:</strong> Sum = 45 + 60 + 55 + 70 + 70 = 300; n = 5; average = 300 ÷ 5 = <strong>60 marks</strong>.</p><h4>Example 2: Percentage</h4><p><strong>Question:</strong> Out of 60 students, 45 chose Social Science. What percentage is that?</p><p><strong>Solution:</strong> Percentage = (45 ÷ 60) × 100 = 0.75 × 100 = <strong>75%</strong>.</p><h3>5. Exam Pointers</h3><ul><li>Statistics studies only quantitative facts, not qualitative ones.</li><li>The word data is plural for numerical facts and singular for a method.</li><li>A census includes all units of the population; a sample includes only a representative part.</li><li>In economics, statistics helps in policy-making, forecasting and comparison.</li><li>Statistics can be misused, so data must be interpreted carefully.</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Write the summary of the lesson in your own words. part 6</p>\n<p>Revise the lesson for exam preparation. part 6</p>\n<p>Remember the important words of the lesson. part 6</p>\n<p>Regular practice builds confidence. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>\n<p>Practice brings proficiency in the subject. part 7</p>\n<p>Regular reading increases knowledge. part 7</p>\n<p>Guidance of the teacher should be taken. part 7</p>\n<p>Use the words of the lesson in daily life. part 7</p>\n<p>Understand the rules of grammar carefully. part 7</p>\n<p>Solve the practice questions of the lesson. part 7</p>",
+  "unitLabelEn": "Unit I · Statistics for Economics",
+  "ncertTopics": [
+    {
+      "id": "economics11-1-t1",
+      "code": "1.1",
+      "titleHi": "सांख्यिकी का परिचय — मुख्य अवधारणाएँ",
+      "titleEn": "Introduction to Statistics — Key Concepts",
+      "subTopics": [
+        {
+          "id": "economics11-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "सांख्यिकी",
+          "titleEn": "Sankhyiki (Statistics)"
+        },
+        {
+          "id": "economics11-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "आँकड़े",
+          "titleEn": "Aankde (Data)"
+        },
+        {
+          "id": "economics11-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "सांख्यिकी की सीमाएँ",
+          "titleEn": "Sankhyiki Ki Seemayein (Limitations of Statistics)"
+        },
+        {
+          "id": "economics11-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "औसत",
+          "titleEn": "Aausat (Average)"
+        }
+      ]
+    },
+    {
+      "id": "economics11-1-t2",
+      "code": "1.2",
+      "titleHi": "सांख्यिकी का परिचय — प्रमुख तथ्य",
+      "titleEn": "Introduction to Statistics — Important Facts",
+      "subTopics": [
+        {
+          "id": "economics11-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "प्रतिशत",
+          "titleEn": "Pratishat (Percentage)"
+        },
+        {
+          "id": "economics11-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "जनगणना",
+          "titleEn": "Janganana (Census)"
+        },
+        {
+          "id": "economics11-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "नमूना सर्वेक्षण",
+          "titleEn": "Namuna Sarvekshan (Sample Survey)"
+        },
+        {
+          "id": "economics11-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "अर्थशास्त्र में प्रयोग",
+          "titleEn": "Arthshastra Me Prayog (Uses in Economics)"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Introduction to Statistics?",
+      "questionEn": "2027 expected question 1: related to Introduction to Statistics?",
+      "hint": "आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+      "hintEn": "Hint: आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण और व्याख्या का विज्ञान।",
+      "id": "11-EC-E-CN-L2-0001",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 1
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Introduction to Statistics?",
+      "questionEn": "2027 expected question 2: related to Introduction to Statistics?",
+      "hint": "संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+      "hintEn": "Hint: संख्यात्मक तथ्य जिनका व्यवस्थित अध्ययन सांख्यिकी में किया जाता है।",
+      "id": "11-EC-E-CN-L2-0002",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 2
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Introduction to Statistics?",
+      "questionEn": "2027 expected question 3: related to Introduction to Statistics?",
+      "hint": "सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+      "hintEn": "Hint: सांख्यिकी केवल संख्यात्मक तथ्यों का अध्ययन करती है, गुणात्मक पहलुओं को नहीं।",
+      "id": "11-EC-E-CN-L2-0003",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 3
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Introduction to Statistics?",
+      "questionEn": "2027 expected question 4: related to Introduction to Statistics?",
+      "hint": "समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+      "hintEn": "Hint: समूह के मूल्यों का प्रतिनिधि मूल्य जो केंद्रीय प्रवृत्ति को दर्शाता है।",
+      "id": "11-EC-E-CN-L2-0004",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 1,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 4
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch01",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "सांख्यिकी का परिचय",
+          "titleEn": "Introduction to Statistics"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

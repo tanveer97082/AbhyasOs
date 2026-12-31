@@ -341,7 +341,7 @@ internal fun MainActivity.updateTopBarVisibility() {
         !isFullScreenReading && !isExamModeActive
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
     val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
-    binding.topAppBar.btnTopBarTarget.visibility = studentBadgesVis
+    binding.topAppBar.btnTopBarTarget.visibility = View.GONE
     binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis

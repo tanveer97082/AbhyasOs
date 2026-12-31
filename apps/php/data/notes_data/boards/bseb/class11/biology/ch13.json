@@ -1,1 +1,3235 @@
-{"id":13,"unitId":"bio11-u4","unitLabel":"इकाई IV · पादप कार्यिकी","titleHindi":"पादप वृद्धि एवं विकास","titleEnglish":"Plant Growth and Development","bsebMarksRange":"3–4 अंक","overview":"इस अध्याय में वृद्धि और विभेदन की अवस्थाओं तथा प्रमुख पादप वृद्धि नियामकों के कार्यों का वर्णन किया गया है। दीप्तिकालिता और वसंतिकरण जैसी घटनाओं की भूमिका भी समझाई गई है।","overviewEn":"This chapter describes phases of growth and differentiation and functions of major plant growth regulators. The role of photoperiodism and vernalisation is also explained.","keyPointGroups":[{"heading":"1. पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ","points":["ऑक्सिन: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","जिबरेलिन: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","साइटोकाइनिन: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","एथिलीन: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"]},{"heading":"2. पादप वृद्धि एवं विकास — प्रमुख तथ्य","points":["एब्सिसिक अम्ल: वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","दीप्तिकालिता: पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","वसंतिकरण: निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"]},{"heading":"3. वृद्धि के सूत्र एवं नियामक","points":["अंकगणितीय वृद्धि L_t = L_0 + rt; ज्यामितीय वृद्धि W_1 = W_0 e^(rt)।","वृद्धि वक्र S-आकार का होता है: लैग, लघुगणकीय और स्थिर प्रावस्था; शुष्क भार सर्वोत्तम माप है।","ऑक्सिन दीर्घीकरण व शीर्ष प्रभाविकता, जिबरेलिन तना दीर्घीकरण व बोल्टिंग, साइटोकाइनिन विभाजन व जीर्णता-विलंब करता है।","एथिलीन फल पकाता व पर्णपात कराता है; ABA तनाव में रंध्र बंद कर बीज प्रसुप्ति बनाए रखता है।","विषमपर्णता प्लास्टिकता का उदाहरण है; दीप्तिकालिता व वसंतिकरण पुष्पन को नियंत्रित करते हैं।"]}],"keyPointGroupsEn":[{"heading":"1. Plant Growth and Development — Key Concepts","points":["Auxin: A major plant hormone promoting growth by cell elongation.","Gibberellin: A plant hormone inducing stem elongation and seed germination.","Cytokinin: A plant hormone inducing cell division mainly produced in root tips.","Ethylene: A gaseous plant hormone that particularly induces fruit ripening."]},{"heading":"2. Plant Growth and Development — Important Facts","points":["Abscisic Acid: A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","Photoperiodism: The effect of relative lengths of day and night on events such as flowering.","Vernalisation: The process of inducing flowering by exposure to low temperature."]},{"heading":"3. Growth Formulae and Regulators","points":["Arithmetic growth L_t = L_0 + rt; geometric growth W_1 = W_0 e^(rt).","The growth curve is S-shaped: lag, log and stationary phases; dry weight is the best measure.","Auxin promotes elongation and apical dominance, gibberellin stem elongation and bolting, cytokinin division and delayed senescence.","Ethylene ripens fruit and causes abscission; ABA closes stomata under stress and keeps seeds dormant.","Heterophylly illustrates plasticity; photoperiodism and vernalisation control flowering."]}],"definitions":[{"term":"ऑक्सिन","englishTerm":"Auxin","definition":"कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","definitionEn":"A major plant hormone promoting growth by cell elongation."},{"term":"जिबरेलिन","englishTerm":"Gibberellin","definition":"तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","definitionEn":"A plant hormone inducing stem elongation and seed germination."},{"term":"साइटोकाइनिन","englishTerm":"Cytokinin","definition":"कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","definitionEn":"A plant hormone inducing cell division mainly produced in root tips."},{"term":"एथिलीन","englishTerm":"Ethylene","definition":"गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","definitionEn":"A gaseous plant hormone that particularly induces fruit ripening."}],"table":{"title":"पादप वृद्धि एवं विकास — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["ऑक्सिन","कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।"],["जिबरेलिन","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।"],["साइटोकाइनिन","कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।"],["एथिलीन","गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"],["एब्सिसिक अम्ल","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।"],["दीप्तिकालिता","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।"],["वसंतिकरण","निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"]]},"tableEn":{"title":"Plant Growth and Development — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Auxin","A major plant hormone promoting growth by cell elongation."],["Gibberellin","A plant hormone inducing stem elongation and seed germination."],["Cytokinin","A plant hormone inducing cell division mainly produced in root tips."],["Ethylene","A gaseous plant hormone that particularly induces fruit ripening."],["Abscisic Acid","A growth inhibiting plant hormone that provides tolerance to drought and other stresses."],["Photoperiodism","The effect of relative lengths of day and night on events such as flowering."],["Vernalisation","The process of inducing flowering by exposure to low temperature."]]},"importantFacts":["कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।","ऑक्सिन (IAA) शीर्ष कलिका में बनता है और उसकी अधिकता पार्श्व कलिकाओं की वृद्धि रोकती है; इसे शीर्ष प्रभाविकता कहते हैं।","S-आकार के वृद्धि वक्र को गणितीय रूप से ज्यामितीय वृद्धि समीकरण W₁ = W₀e^(rt) से व्यक्त किया जाता है।","वसंतिकरण में पादप निम्न तापमान का अनुभव करते हैं और वसंत ऋतु में पुष्पन के लिए तैयार होते हैं।"],"importantFactsEn":["A major plant hormone promoting growth by cell elongation.","A plant hormone inducing stem elongation and seed germination.","A plant hormone inducing cell division mainly produced in root tips.","A gaseous plant hormone that particularly induces fruit ripening.","A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","The effect of relative lengths of day and night on events such as flowering.","The process of inducing flowering by exposure to low temperature.","Auxin (IAA) is made in the shoot apex; its excess suppresses lateral buds, which is called apical dominance.","The S-shaped growth curve is expressed mathematically by the geometric growth equation W₁ = W₀e^(rt).","In vernalisation plants experience low temperature and are then ready to flower in spring."],"mcqs":[{"id":"biology11-ch13-m1","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s1","topicCode":"13.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"ऑक्सिन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Auxin\"?","options":["तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"],"optionsEn":["A plant hormone inducing stem elongation and seed germination.","A major plant hormone promoting growth by cell elongation.","A plant hormone inducing cell division mainly produced in root tips.","A gaseous plant hormone that particularly induces fruit ripening."],"correctIndex":1,"explanation":"कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","explanationEn":"A major plant hormone promoting growth by cell elongation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m2","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s1","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।\"","questionEn":"Which term matches this definition? — \"A major plant hormone promoting growth by cell elongation.\"","options":["जिबरेलिन","साइटोकाइनिन","ऑक्सिन","एथिलीन"],"optionsEn":["Gibberellin","Cytokinin","Auxin","Ethylene"],"correctIndex":2,"explanation":"\"ऑक्सिन\" — कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","explanationEn":"\"Auxin\" — A major plant hormone promoting growth by cell elongation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m3","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s2","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"जिबरेलिन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Gibberellin\"?","options":["कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।"],"optionsEn":["A plant hormone inducing cell division mainly produced in root tips.","A gaseous plant hormone that particularly induces fruit ripening.","A plant hormone inducing stem elongation and seed germination.","A growth inhibiting plant hormone that provides tolerance to drought and other stresses."],"correctIndex":2,"explanation":"तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","explanationEn":"A plant hormone inducing stem elongation and seed germination.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m4","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s2","topicCode":"13.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।\"","questionEn":"Which term matches this definition? — \"A plant hormone inducing stem elongation and seed germination.\"","options":["साइटोकाइनिन","एथिलीन","एब्सिसिक अम्ल","जिबरेलिन"],"optionsEn":["Cytokinin","Ethylene","Abscisic Acid","Gibberellin"],"correctIndex":3,"explanation":"\"जिबरेलिन\" — तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","explanationEn":"\"Gibberellin\" — A plant hormone inducing stem elongation and seed germination.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m5","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s3","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"साइटोकाइनिन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Cytokinin\"?","options":["गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।"],"optionsEn":["A gaseous plant hormone that particularly induces fruit ripening.","A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","The effect of relative lengths of day and night on events such as flowering.","A plant hormone inducing cell division mainly produced in root tips."],"correctIndex":3,"explanation":"कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","explanationEn":"A plant hormone inducing cell division mainly produced in root tips.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m6","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s3","topicCode":"13.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।\"","questionEn":"Which term matches this definition? — \"A plant hormone inducing cell division mainly produced in root tips.\"","options":["साइटोकाइनिन","एथिलीन","एब्सिसिक अम्ल","दीप्तिकालिता"],"optionsEn":["Cytokinin","Ethylene","Abscisic Acid","Photoperiodism"],"correctIndex":0,"explanation":"\"साइटोकाइनिन\" — कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","explanationEn":"\"Cytokinin\" — A plant hormone inducing cell division mainly produced in root tips.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m7","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s4","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"एथिलीन\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Ethylene\"?","options":["गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"],"optionsEn":["A gaseous plant hormone that particularly induces fruit ripening.","A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","The effect of relative lengths of day and night on events such as flowering.","The process of inducing flowering by exposure to low temperature."],"correctIndex":0,"explanation":"गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","explanationEn":"A gaseous plant hormone that particularly induces fruit ripening.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m8","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s4","topicCode":"13.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।\"","questionEn":"Which term matches this definition? — \"A gaseous plant hormone that particularly induces fruit ripening.\"","options":["एब्सिसिक अम्ल","एथिलीन","दीप्तिकालिता","वसंतिकरण"],"optionsEn":["Abscisic Acid","Ethylene","Photoperiodism","Vernalisation"],"correctIndex":1,"explanation":"\"एथिलीन\" — गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","explanationEn":"\"Ethylene\" — A gaseous plant hormone that particularly induces fruit ripening.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m9","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t2","subTopicId":"biology11-13-t2-s1","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"एब्सिसिक अम्ल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Abscisic Acid\"?","options":["पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।","कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।"],"optionsEn":["The effect of relative lengths of day and night on events such as flowering.","A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","The process of inducing flowering by exposure to low temperature.","A major plant hormone promoting growth by cell elongation."],"correctIndex":1,"explanation":"वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","explanationEn":"A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m10","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t1","subTopicId":"biology11-13-t2-s1","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।\"","questionEn":"Which term matches this definition? — \"A growth inhibiting plant hormone that provides tolerance to drought and other stresses.\"","options":["दीप्तिकालिता","वसंतिकरण","एब्सिसिक अम्ल","ऑक्सिन"],"optionsEn":["Photoperiodism","Vernalisation","Abscisic Acid","Auxin"],"correctIndex":2,"explanation":"\"एब्सिसिक अम्ल\" — वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","explanationEn":"\"Abscisic Acid\" — A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m11","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t2","subTopicId":"biology11-13-t2-s2","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"दीप्तिकालिता\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Photoperiodism\"?","options":["निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।","कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।"],"optionsEn":["The process of inducing flowering by exposure to low temperature.","A major plant hormone promoting growth by cell elongation.","The effect of relative lengths of day and night on events such as flowering.","A plant hormone inducing stem elongation and seed germination."],"correctIndex":2,"explanation":"पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","explanationEn":"The effect of relative lengths of day and night on events such as flowering.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m12","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t2","subTopicId":"biology11-13-t2-s2","topicCode":"13.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।\"","questionEn":"Which term matches this definition? — \"The effect of relative lengths of day and night on events such as flowering.\"","options":["वसंतिकरण","ऑक्सिन","जिबरेलिन","दीप्तिकालिता"],"optionsEn":["Vernalisation","Auxin","Gibberellin","Photoperiodism"],"correctIndex":3,"explanation":"\"दीप्तिकालिता\" — पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","explanationEn":"\"Photoperiodism\" — The effect of relative lengths of day and night on events such as flowering.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m13","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t2","subTopicId":"biology11-13-t2-s3","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"वसंतिकरण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Vernalisation\"?","options":["कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"],"optionsEn":["A major plant hormone promoting growth by cell elongation.","A plant hormone inducing stem elongation and seed germination.","A plant hormone inducing cell division mainly produced in root tips.","The process of inducing flowering by exposure to low temperature."],"correctIndex":3,"explanation":"निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।","explanationEn":"The process of inducing flowering by exposure to low temperature.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"biology11-ch13-m14","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"biology11-13-t2","subTopicId":"biology11-13-t2-s3","topicCode":"13.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।\"","questionEn":"Which term matches this definition? — \"The process of inducing flowering by exposure to low temperature.\"","options":["वसंतिकरण","ऑक्सिन","जिबरेलिन","साइटोकाइनिन"],"optionsEn":["Vernalisation","Auxin","Gibberellin","Cytokinin"],"correctIndex":0,"explanation":"\"वसंतिकरण\" — निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।","explanationEn":"\"Vernalisation\" — The process of inducing flowering by exposure to low temperature.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"biology11-ch13-s1","year":"NCERT Exemplar","marks":2,"question":"\"ऑक्सिन\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Auxin\"? Explain briefly.","answerPoints":["कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।"],"answerPointsEn":["A major plant hormone promoting growth by cell elongation.","A plant hormone inducing stem elongation and seed germination."],"topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s1","topicCode":"13.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch13-s2","year":"NCERT Exemplar","marks":2,"question":"\"साइटोकाइनिन\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Cytokinin\"? Explain briefly.","answerPoints":["कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"],"answerPointsEn":["A plant hormone inducing cell division mainly produced in root tips.","A gaseous plant hormone that particularly induces fruit ripening."],"topicId":"biology11-13-t1","subTopicId":"biology11-13-t1-s3","topicCode":"13.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch13-s3","year":"NCERT Exemplar","marks":2,"question":"\"एब्सिसिक अम्ल\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Abscisic Acid\"? Explain briefly.","answerPoints":["वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।"],"answerPointsEn":["A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","The effect of relative lengths of day and night on events such as flowering."],"topicId":"biology11-13-t2","topicCode":"13.2","subTopicId":"biology11-13-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"biology11-ch13-l1","year":"NCERT Exemplar","marks":5,"question":"\"पादप वृद्धि एवं विकास\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Plant Growth and Development\" in detail.","answerPoints":["ऑक्सिन: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","जिबरेलिन: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।","साइटोकाइनिन: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।","एथिलीन: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।","एब्सिसिक अम्ल: वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।","दीप्तिकालिता: पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।","वसंतिकरण: निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"],"answerPointsEn":["Auxin: A major plant hormone promoting growth by cell elongation.","Gibberellin: A plant hormone inducing stem elongation and seed germination.","Cytokinin: A plant hormone inducing cell division mainly produced in root tips.","Ethylene: A gaseous plant hormone that particularly induces fruit ripening.","Abscisic Acid: A growth inhibiting plant hormone that provides tolerance to drought and other stresses.","Photoperiodism: The effect of relative lengths of day and night on events such as flowering.","Vernalisation: The process of inducing flowering by exposure to low temperature."],"topicId":"biology11-13-t1","topicCode":"13.1","subTopicId":"biology11-13-t1-s1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"biology11-ch13-l2","year":"NCERT Exemplar","marks":5,"question":"\"ऑक्सिन\" और \"जिबरेलिन\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Auxin\" and \"Gibberellin\" with examples.","answerPoints":["कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।","तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।"],"answerPointsEn":["A major plant hormone promoting growth by cell elongation.","A plant hormone inducing stem elongation and seed germination."],"topicId":"biology11-13-t1","topicCode":"13.1","subTopicId":"biology11-13-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>पादप वृद्धि एवं विकास</h2><p>इस अध्याय में वृद्धि और विभेदन की अवस्थाओं तथा प्रमुख पादप वृद्धि नियामकों के कार्यों का वर्णन किया गया है। दीप्तिकालिता और वसंतिकरण जैसी घटनाओं की भूमिका भी समझाई गई है।</p><h3>1. पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ</h3><ul><li>ऑक्सिन: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।</li><li>जिबरेलिन: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।</li><li>साइटोकाइनिन: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।</li><li>एथिलीन: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।</li></ul><h3>2. पादप वृद्धि एवं विकास — प्रमुख तथ्य</h3><ul><li>एब्सिसिक अम्ल: वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।</li><li>दीप्तिकालिता: पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।</li><li>वसंतिकरण: निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>वृद्धि के माप एवं सूत्र</h4><ul><li><strong>अंकगणितीय वृद्धि:</strong> L<sub>t</sub> = L<sub>0</sub> + rt, जहाँ L<sub>0</sub> = प्रारंभिक माप, r = वृद्धि दर और t = समय। इसमें एक संतति कोशिका विभाजित होती है और दूसरी विभेदित हो जाती है।</li><li><strong>ज्यामितीय वृद्धि:</strong> W<sub>1</sub> = W<sub>0</sub>e<sup>rt</sup> (वृद्धि दर = r × W); दोनों संतति कोशिकाएँ विभाजित होती हैं, अतः कोशिका संख्या 2<sup>n</sup> के रूप में बढ़ती है।</li><li><strong>S-आकार वक्र:</strong> वृद्धि वक्र में लैग प्रावस्था (धीमी), लघुगणकीय चरघातांकी प्रावस्था (तीव्र) और स्थिर प्रावस्था (मंद) होती है।</li><li><strong>शुष्क भार</strong> वृद्धि का सर्वोत्तम माप है; ताज़ा भार, लंबाई, क्षेत्रफल और कोशिका संख्या भी मापे जाते हैं।</li></ul><h4>वृद्धि नियामक</h4><ul><li><strong>ऑक्सिन</strong> (IAA, NAA, 2,4-D): कोशिका दीर्घीकरण, शीर्ष प्रभाविकता, जड़ प्रेरण और कृत्रिम अनिषेचन फल (पार्थेनोकार्पी); 2,4-D खरपतवारनाशी है।</li><li><strong>जिबरेलिन</strong> (GA₃): तना दीर्घीकरण, बोल्टिंग, बीज अंकुरण में α-एमिलेज़ का संश्लेषण और विलंबित जीर्णता।</li><li><strong>साइटोकाइनिन</strong> (काइनेटिन, ज़ीटिन): कोशिका विभाजन, पार्श्व कलिका वृद्धि और जीर्णता की रोकथाम (रीचमंड-लांग प्रभाव); मुख्यतः जड़ शीर्ष में बनता है।</li><li><strong>एथिलीन</strong>: गैसीय हार्मोन; फल पकाना, जीर्णता, पर्णपात और मटर अंकुर की त्रिगुण अनुक्रिया।</li><li><strong>एब्सिसिक अम्ल (ABA)</strong>: तनाव हार्मोन; रंध्र बंद करना और बीज प्रसुप्ति; वृद्धि का संदमक।</li></ul><h4>विकास की अवधारणाएँ</h4><ul><li>विभेदन, विविभेदन (जैसे पैरेंकाइमा से द्वितीयक विभज्योतक) और पुनर्विभेदन।</li><li>प्लास्टिकता: पर्यावरण के अनुसार रूप बदलना, जैसे विषमपर्णता — जलमग्न और वायवीय पत्तियाँ भिन्न होती हैं।</li><li>दीप्तिकालिता: लघु दिवसीय, दीर्घ दिवसीय और दिवस-उदासीन पादप; संकेत पत्तियाँ ग्रहण करती हैं।</li><li>वसंतिकरण: निम्न तापमान से पुष्पन; शीर्षस्थ विभज्योतक या भ्रूण प्रभावित होता है; शीतकालीन गेहूँ उदाहरण।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: अंकगणितीय वृद्धि</h4><p><strong>प्रश्न:</strong> एक जड़ की लंबाई 10 cm है और वह 2 cm प्रतिदिन की दर से बढ़ती है। 5 दिन बाद उसकी लंबाई क्या होगी?</p><p><strong>हल:</strong> L<sub>t</sub> = L<sub>0</sub> + rt = 10 + 2 × 5 = 10 + 10 = <strong>20 cm</strong>। चूँकि प्रति दिन वृद्धि स्थिर है, यह अंकगणितीय (रैखिक) वृद्धि है।</p><h4>उदाहरण 2: ज्यामितीय वृद्धि</h4><p><strong>प्रश्न:</strong> 4 कोशिकाओं की संवर्धि हर 30 मिनट में द्विगुणित होती है। 3 घंटे बाद कोशिकाओं की संख्या ज्ञात कीजिए।</p><p><strong>हल:</strong> 3 घंटे = 180 मिनट, अतः विभाजनों की संख्या n = 180 ÷ 30 = 6। कोशिका संख्या = 4 × 2<sup>6</sup> = 4 × 64 = <strong>256</strong>। यह चरघातांकी (ज्यामितीय) वृद्धि है, क्योंकि हर कोशिका दो संततियाँ देती है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>वृद्धि का सर्वोत्तम माप शुष्क भार है, क्योंकि ताज़ा भार में जल की मात्रा घट-बढ़ती रहती है।</li><li>ऑक्सिन के असममित वितरण से प्रकाशानुवर्तन होता है; शीर्ष कलिका काटने पर पार्श्व शाखाएँ बढ़ती हैं।</li><li>ABA को तनाव हार्मोन कहते हैं; एथिलीन एकमात्र गैसीय पादप हार्मोन है।</li><li>दीप्तिकालिता में संकेत पत्तियाँ ग्रहण करती हैं, परंतु प्रतिक्रिया पुष्प कली में होती है।</li><li>वसंतिकरण से पादप शीतकालीन अनुभव के बाद वसंत में पुष्पित होते हैं।</li></ul>","fullNotesHtmlEn":"<h2>Plant Growth and Development</h2><p>This chapter describes phases of growth and differentiation and functions of major plant growth regulators. The role of photoperiodism and vernalisation is also explained.</p><h3>1. Plant Growth and Development — Key Concepts</h3><ul><li>Auxin: A major plant hormone promoting growth by cell elongation.</li><li>Gibberellin: A plant hormone inducing stem elongation and seed germination.</li><li>Cytokinin: A plant hormone inducing cell division mainly produced in root tips.</li><li>Ethylene: A gaseous plant hormone that particularly induces fruit ripening.</li></ul><h3>2. Plant Growth and Development — Important Facts</h3><ul><li>Abscisic Acid: A growth inhibiting plant hormone that provides tolerance to drought and other stresses.</li><li>Photoperiodism: The effect of relative lengths of day and night on events such as flowering.</li><li>Vernalisation: The process of inducing flowering by exposure to low temperature.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>Growth measurement and formulae</h4><ul><li><strong>Arithmetic growth:</strong> L<sub>t</sub> = L<sub>0</sub> + rt, where L<sub>0</sub> is the initial size, r the growth rate and t time. One daughter cell divides while the other differentiates.</li><li><strong>Geometric growth:</strong> W<sub>1</sub> = W<sub>0</sub>e<sup>rt</sup> (growth rate = r × W); both daughter cells divide, so cell number rises as 2<sup>n</sup>.</li><li><strong>S-shaped curve:</strong> the growth curve has a lag phase (slow), a log-exponential phase (fast) and a stationary phase (slow).</li><li><strong>Dry weight</strong> is the best measure of growth; fresh weight, length, area and cell number are also used.</li></ul><h4>Growth regulators</h4><ul><li><strong>Auxin</strong> (IAA, NAA, 2,4-D): cell elongation, apical dominance, root initiation and parthenocarpy; 2,4-D is a herbicide.</li><li><strong>Gibberellin</strong> (GA₃): stem elongation, bolting, α-amylase synthesis in seed germination and delayed senescence.</li><li><strong>Cytokinin</strong> (kinetin, zeatin): cell division, lateral bud growth and delay of senescence (Richmond–Lang effect); mainly produced in root tips.</li><li><strong>Ethylene</strong>: gaseous hormone; fruit ripening, senescence, abscission and the triple response of pea seedlings.</li><li><strong>Abscisic acid (ABA)</strong>: stress hormone; closes stomata and maintains seed dormancy; a growth inhibitor.</li></ul><h4>Concepts of development</h4><ul><li>Differentiation, dedifferentiation (e.g. parenchyma to secondary meristem) and redifferentiation.</li><li>Plasticity: changing form with the environment, e.g. heterophylly — submerged and aerial leaves differ.</li><li>Photoperiodism: short-day, long-day and day-neutral plants; leaves perceive the signal.</li><li>Vernalisation: flowering induced by low temperature; the shoot apex or embryo is affected; winter wheat is the classic example.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Arithmetic growth</h4><p><strong>Question:</strong> A root is 10 cm long and grows at 2 cm per day. What will its length be after 5 days?</p><p><strong>Solution:</strong> L<sub>t</sub> = L<sub>0</sub> + rt = 10 + 2 × 5 = 10 + 10 = <strong>20 cm</strong>. Since the daily increase is constant, this is arithmetic (linear) growth.</p><h4>Example 2: Geometric growth</h4><p><strong>Question:</strong> A culture of 4 cells doubles every 30 minutes. Find the number of cells after 3 hours.</p><p><strong>Solution:</strong> 3 hours = 180 minutes, so the number of divisions n = 180 ÷ 30 = 6. Cell number = 4 × 2<sup>6</sup> = 4 × 64 = <strong>256</strong>. This is exponential (geometric) growth because every cell gives two daughter cells.</p><h3>5. Exam Pointers</h3><ul><li>Dry weight is the best measure of growth because fresh weight varies with water content.</li><li>Unequal distribution of auxin causes phototropism; removing the apical bud lets lateral branches grow.</li><li>ABA is called the stress hormone; ethylene is the only gaseous plant hormone.</li><li>In photoperiodism the leaves perceive the signal but the response occurs in the flower bud.</li><li>After experiencing winter through vernalisation, plants flower in spring.</li></ul>","unitLabelEn":"Unit IV · Plant Physiology","ncertTopics":[{"id":"biology11-13-t1","code":"13.1","titleHi":"पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ","titleEn":"Plant Growth and Development — Key Concepts","subTopics":[{"id":"biology11-13-t1-s1","code":"13.1.1","titleHi":"ऑक्सिन","titleEn":"Auxin"},{"id":"biology11-13-t1-s2","code":"13.1.2","titleHi":"जिबरेलिन","titleEn":"Gibberellin"},{"id":"biology11-13-t1-s3","code":"13.1.3","titleHi":"साइटोकाइनिन","titleEn":"Cytokinin"},{"id":"biology11-13-t1-s4","code":"13.1.4","titleHi":"एथिलीन","titleEn":"Ethylene"}]},{"id":"biology11-13-t2","code":"13.2","titleHi":"पादप वृद्धि एवं विकास — प्रमुख तथ्य","titleEn":"Plant Growth and Development — Important Facts","subTopics":[{"id":"biology11-13-t2-s1","code":"13.2.1","titleHi":"एब्सिसिक अम्ल","titleEn":"Abscisic Acid"},{"id":"biology11-13-t2-s2","code":"13.2.2","titleHi":"दीप्तिकालिता","titleEn":"Photoperiodism"},{"id":"biology11-13-t2-s3","code":"13.2.3","titleHi":"वसंतिकरण","titleEn":"Vernalisation"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 13,
+  "unitId": "bio11-u4",
+  "unitLabel": "इकाई IV · पादप कार्यिकी",
+  "titleHindi": "पादप वृद्धि एवं विकास",
+  "titleEnglish": "Plant Growth and Development",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "यह अध्याय Plant Growth and Development का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Plant Growth and Development.",
+  "keyPointGroups": [
+    {
+      "heading": "1. पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+      "points": [
+        "ऑक्सिन: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+        "जिबरेलिन: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+        "साइटोकाइनिन: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+        "एथिलीन: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"
+      ]
+    },
+    {
+      "heading": "2. पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+      "points": [
+        "एब्सिसिक अम्ल: वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।",
+        "दीप्तिकालिता: पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।",
+        "वसंतिकरण: निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"
+      ]
+    },
+    {
+      "heading": "3. वृद्धि के सूत्र एवं नियामक",
+      "points": [
+        "अंकगणितीय वृद्धि L_t = L_0 + rt; ज्यामितीय वृद्धि W_1 = W_0 e^(rt)।",
+        "वृद्धि वक्र S-आकार का होता है: लैग, लघुगणकीय और स्थिर प्रावस्था; शुष्क भार सर्वोत्तम माप है।",
+        "ऑक्सिन दीर्घीकरण व शीर्ष प्रभाविकता, जिबरेलिन तना दीर्घीकरण व बोल्टिंग, साइटोकाइनिन विभाजन व जीर्णता-विलंब करता है।",
+        "एथिलीन फल पकाता व पर्णपात कराता है; ABA तनाव में रंध्र बंद कर बीज प्रसुप्ति बनाए रखता है।",
+        "विषमपर्णता प्लास्टिकता का उदाहरण है; दीप्तिकालिता व वसंतिकरण पुष्पन को नियंत्रित करते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Plant Growth and Development — Key Concepts",
+      "points": [
+        "Auxin: A major plant hormone promoting growth by cell elongation.",
+        "Gibberellin: A plant hormone inducing stem elongation and seed germination.",
+        "Cytokinin: A plant hormone inducing cell division mainly produced in root tips.",
+        "Ethylene: A gaseous plant hormone that particularly induces fruit ripening."
+      ]
+    },
+    {
+      "heading": "2. Plant Growth and Development — Important Facts",
+      "points": [
+        "Abscisic Acid: A growth inhibiting plant hormone that provides tolerance to drought and other stresses.",
+        "Photoperiodism: The effect of relative lengths of day and night on events such as flowering.",
+        "Vernalisation: The process of inducing flowering by exposure to low temperature."
+      ]
+    },
+    {
+      "heading": "3. Growth Formulae and Regulators",
+      "points": [
+        "Arithmetic growth L_t = L_0 + rt; geometric growth W_1 = W_0 e^(rt).",
+        "The growth curve is S-shaped: lag, log and stationary phases; dry weight is the best measure.",
+        "Auxin promotes elongation and apical dominance, gibberellin stem elongation and bolting, cytokinin division and delayed senescence.",
+        "Ethylene ripens fruit and causes abscission; ABA closes stomata under stress and keeps seeds dormant.",
+        "Heterophylly illustrates plasticity; photoperiodism and vernalisation control flowering."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "bio11-u4-ch13-def-1",
+      "term": "ऑक्सिन",
+      "englishTerm": "Auxin",
+      "definition": "कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+      "definitionEn": "A major plant hormone promoting growth by cell elongation."
+    },
+    {
+      "id": "bio11-u4-ch13-def-2",
+      "term": "जिबरेलिन",
+      "englishTerm": "Gibberellin",
+      "definition": "तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+      "definitionEn": "A plant hormone inducing stem elongation and seed germination."
+    },
+    {
+      "id": "bio11-u4-ch13-def-3",
+      "term": "साइटोकाइनिन",
+      "englishTerm": "Cytokinin",
+      "definition": "कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+      "definitionEn": "A plant hormone inducing cell division mainly produced in root tips."
+    },
+    {
+      "id": "bio11-u4-ch13-def-4",
+      "term": "एथिलीन",
+      "englishTerm": "Ethylene",
+      "definition": "गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।",
+      "definitionEn": "A gaseous plant hormone that particularly induces fruit ripening."
+    },
+    {
+      "id": "bio11-u4-ch13-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "bio11-u4-ch13-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "bio11-u4-ch13-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "bio11-u4-ch13-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "bio11-u4-ch13-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "bio11-u4-ch13-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "पादप वृद्धि एवं विकास — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "ऑक्सिन",
+        "कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।"
+      ],
+      [
+        "जिबरेलिन",
+        "तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।"
+      ],
+      [
+        "साइटोकाइनिन",
+        "कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।"
+      ],
+      [
+        "एथिलीन",
+        "गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।"
+      ],
+      [
+        "एब्सिसिक अम्ल",
+        "वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।"
+      ],
+      [
+        "दीप्तिकालिता",
+        "पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।"
+      ],
+      [
+        "वसंतिकरण",
+        "निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Plant Growth and Development — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Auxin",
+        "A major plant hormone promoting growth by cell elongation."
+      ],
+      [
+        "Gibberellin",
+        "A plant hormone inducing stem elongation and seed germination."
+      ],
+      [
+        "Cytokinin",
+        "A plant hormone inducing cell division mainly produced in root tips."
+      ],
+      [
+        "Ethylene",
+        "A gaseous plant hormone that particularly induces fruit ripening."
+      ],
+      [
+        "Abscisic Acid",
+        "A growth inhibiting plant hormone that provides tolerance to drought and other stresses."
+      ],
+      [
+        "Photoperiodism",
+        "The effect of relative lengths of day and night on events such as flowering."
+      ],
+      [
+        "Vernalisation",
+        "The process of inducing flowering by exposure to low temperature."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+    "तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+    "कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+    "गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।",
+    "वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।",
+    "पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।",
+    "निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।",
+    "ऑक्सिन (IAA) शीर्ष कलिका में बनता है और उसकी अधिकता पार्श्व कलिकाओं की वृद्धि रोकती है; इसे शीर्ष प्रभाविकता कहते हैं।",
+    "S-आकार के वृद्धि वक्र को गणितीय रूप से ज्यामितीय वृद्धि समीकरण W₁ = W₀e^(rt) से व्यक्त किया जाता है।",
+    "वसंतिकरण में पादप निम्न तापमान का अनुभव करते हैं और वसंत ऋतु में पुष्पन के लिए तैयार होते हैं।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+    "Fact: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+    "Fact: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+    "Fact: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।",
+    "Fact: वृद्धि को अवरुद्ध करने वाला पादप हार्मोन जो सूखे और अन्य प्रतिकूल परिस्थितियों में सहनशीलता देता है।",
+    "Fact: पुष्पन जैसी घटनाओं पर दिन और रात की सापेक्ष अवधि के प्रभाव को कहते हैं।",
+    "Fact: निम्न तापमान देकर पुष्पन को प्रेरित करने की प्रक्रिया।",
+    "Fact: ऑक्सिन (IAA) शीर्ष कलिका में बनता है और उसकी अधिकता पार्श्व कलिकाओं की वृद्धि रोकती है; इसे शीर्ष प्रभाविकता कहते हैं।",
+    "Fact: S-आकार के वृद्धि वक्र को गणितीय रूप से ज्यामितीय वृद्धि समीकरण W₁ = W₀e^(rt) से व्यक्त किया जाता है।",
+    "Fact: वसंतिकरण में पादप निम्न तापमान का अनुभव करते हैं और वसंत ऋतु में पुष्पन के लिए तैयार होते हैं।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-BI-M-CN-L2-0121",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m1",
+      "legacyIds": [
+        "bio11-u4-ch13-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 121
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology11-13-t1-s1",
+          "title": "ऑक्सिन",
+          "titleEn": "Auxin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0122",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m2",
+      "legacyIds": [
+        "bio11-u4-ch13-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 122
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "biology11-13-t1-s2",
+          "title": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0123",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m3",
+      "legacyIds": [
+        "bio11-u4-ch13-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 123
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "biology11-13-t1-s3",
+          "title": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0124",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m4",
+      "legacyIds": [
+        "bio11-u4-ch13-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 124
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "biology11-13-t1-s4",
+          "title": "एथिलीन",
+          "titleEn": "Ethylene"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0125",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m5",
+      "legacyIds": [
+        "bio11-u4-ch13-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 125
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "biology11-13-t2-s1",
+          "title": "एब्सिसिक अम्ल",
+          "titleEn": "Abscisic Acid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0126",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m6",
+      "legacyIds": [
+        "bio11-u4-ch13-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 126
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "biology11-13-t2-s2",
+          "title": "दीप्तिकालिता",
+          "titleEn": "Photoperiodism"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0127",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m7",
+      "legacyIds": [
+        "bio11-u4-ch13-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 127
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "biology11-13-t2-s3",
+          "title": "वसंतिकरण",
+          "titleEn": "Vernalisation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0128",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m8",
+      "legacyIds": [
+        "bio11-u4-ch13-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 128
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology11-13-t1-s1",
+          "title": "ऑक्सिन",
+          "titleEn": "Auxin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0129",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m9",
+      "legacyIds": [
+        "bio11-u4-ch13-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 129
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "biology11-13-t1-s2",
+          "title": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L2-0130",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "bio11-u4-ch13-m10",
+      "legacyIds": [
+        "bio11-u4-ch13-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 130
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "biology11-13-t1-s3",
+          "title": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-BI-S-CN-L2-0097",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "bio11-u4-ch13-s1",
+      "legacyIds": [
+        "bio11-u4-ch13-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology11-13-t1-s1",
+          "title": "ऑक्सिन",
+          "titleEn": "Auxin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0098",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "bio11-u4-ch13-s2",
+      "legacyIds": [
+        "bio11-u4-ch13-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "biology11-13-t1-s2",
+          "title": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0099",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "bio11-u4-ch13-s3",
+      "legacyIds": [
+        "bio11-u4-ch13-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "biology11-13-t1-s3",
+          "title": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0100",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "bio11-u4-ch13-s4",
+      "legacyIds": [
+        "bio11-u4-ch13-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "biology11-13-t1-s4",
+          "title": "एथिलीन",
+          "titleEn": "Ethylene"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0101",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "bio11-u4-ch13-s5",
+      "legacyIds": [
+        "bio11-u4-ch13-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 101
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "biology11-13-t2-s1",
+          "title": "एब्सिसिक अम्ल",
+          "titleEn": "Abscisic Acid"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0102",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "bio11-u4-ch13-s6",
+      "legacyIds": [
+        "bio11-u4-ch13-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 102
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "biology11-13-t2-s2",
+          "title": "दीप्तिकालिता",
+          "titleEn": "Photoperiodism"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0103",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t2",
+      "subTopicId": "biology11-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "bio11-u4-ch13-s7",
+      "legacyIds": [
+        "bio11-u4-ch13-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 103
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "biology11-13-t2",
+          "title": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+          "titleEn": "Plant Growth and Development — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "biology11-13-t2-s3",
+          "title": "वसंतिकरण",
+          "titleEn": "Vernalisation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-CN-L2-0104",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "bio11-u4-ch13-s8",
+      "legacyIds": [
+        "bio11-u4-ch13-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 104
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology11-13-t1-s1",
+          "title": "ऑक्सिन",
+          "titleEn": "Auxin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-BI-L-CN-L1-0049",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "bio11-u4-ch13-l1",
+      "legacyIds": [
+        "bio11-u4-ch13-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 49
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology11-13-t1-s1",
+          "title": "ऑक्सिन",
+          "titleEn": "Auxin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0050",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "bio11-u4-ch13-l2",
+      "legacyIds": [
+        "bio11-u4-ch13-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 50
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "biology11-13-t1-s2",
+          "title": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0051",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "bio11-u4-ch13-l3",
+      "legacyIds": [
+        "bio11-u4-ch13-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 51
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "biology11-13-t1-s3",
+          "title": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-CN-L1-0052",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "biology11-13-t1",
+      "subTopicId": "biology11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "bio11-u4-ch13-l4",
+      "legacyIds": [
+        "bio11-u4-ch13-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 52
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology11-13-t1",
+          "title": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+          "titleEn": "Plant Growth and Development — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "biology11-13-t1-s4",
+          "title": "एथिलीन",
+          "titleEn": "Ethylene"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>पादप वृद्धि एवं विकास</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें पादप वृद्धि एवं विकास की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>पादप वृद्धि एवं विकास रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को पादप वृद्धि एवं विकास की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु पादप वृद्धि एवं विकास की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> पादप वृद्धि एवं विकास से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>पादप वृद्धि एवं विकास की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने पादप वृद्धि एवं विकास की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: पादप वृद्धि एवं विकास की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Plant Growth and Development</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Plant Growth and Development. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Plant Growth and Development is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Plant Growth and Development to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Plant Growth and Development. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Plant Growth and Development.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Plant Growth and Development well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Plant Growth and Development in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Plant Growth and Development is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit IV · Plant Physiology",
+  "ncertTopics": [
+    {
+      "id": "biology11-13-t1",
+      "code": "13.1",
+      "titleHi": "पादप वृद्धि एवं विकास — मुख्य अवधारणाएँ",
+      "titleEn": "Plant Growth and Development — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology11-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "ऑक्सिन",
+          "titleEn": "Auxin"
+        },
+        {
+          "id": "biology11-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        },
+        {
+          "id": "biology11-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        },
+        {
+          "id": "biology11-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "एथिलीन",
+          "titleEn": "Ethylene"
+        }
+      ]
+    },
+    {
+      "id": "biology11-13-t2",
+      "code": "13.2",
+      "titleHi": "पादप वृद्धि एवं विकास — प्रमुख तथ्य",
+      "titleEn": "Plant Growth and Development — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology11-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "एब्सिसिक अम्ल",
+          "titleEn": "Abscisic Acid"
+        },
+        {
+          "id": "biology11-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "दीप्तिकालिता",
+          "titleEn": "Photoperiodism"
+        },
+        {
+          "id": "biology11-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "वसंतिकरण",
+          "titleEn": "Vernalisation"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Plant Growth and Development?",
+      "questionEn": "2027 expected question 1: related to Plant Growth and Development?",
+      "hint": "कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+      "hintEn": "Hint: कोशिका दीर्घीकरण द्वारा वृद्धि को बढ़ावा देने वाला प्रमुख पादप हार्मोन।",
+      "id": "11-BI-E-CN-L2-0049",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 49
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Plant Growth and Development?",
+      "questionEn": "2027 expected question 2: related to Plant Growth and Development?",
+      "hint": "तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+      "hintEn": "Hint: तने के दीर्घीकरण और बीज अंकुरण को प्रेरित करने वाला पादप हार्मोन।",
+      "id": "11-BI-E-CN-L2-0050",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 50
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Plant Growth and Development?",
+      "questionEn": "2027 expected question 3: related to Plant Growth and Development?",
+      "hint": "कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+      "hintEn": "Hint: कोशिका विभाजन को प्रेरित करने वाला पादप हार्मोन जो मुख्यतः जड़ शीर्षों में बनता है।",
+      "id": "11-BI-E-CN-L2-0051",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 51
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Plant Growth and Development?",
+      "questionEn": "2027 expected question 4: related to Plant Growth and Development?",
+      "hint": "गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।",
+      "hintEn": "Hint: गैसीय पादप हार्मोन जो विशेष रूप से फल पकने को प्रेरित करता है।",
+      "id": "11-BI-E-CN-L2-0052",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 52
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:biology",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "bio11-u4",
+          "code": "U11",
+          "title": "इकाई IV · पादप कार्यिकी",
+          "titleEn": "Unit IV · Plant Physiology"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

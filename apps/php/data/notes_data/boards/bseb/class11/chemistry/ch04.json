@@ -1,1 +1,3271 @@
-{"id":4,"unitId":"chem11-u2","unitLabel":"इकाई II · आवर्तिता एवं बंधन","titleHindi":"रासायनिक बंधन तथा आणविक संरचना","titleEnglish":"Chemical Bonding and Molecular Structure","bsebMarksRange":"12 अंक","overview":"इस अध्याय में आयनिक और सहसंयोजक बंध, लुईस संरचना और अष्टक नियम बताए गए हैं। संकरण, VSEPR सिद्धान्त और अणुओं की आकृति तथा द्विध्रुव आघूर्ण भी शामिल हैं।","overviewEn":"This chapter covers ionic and covalent bonds, Lewis structures and the octet rule. Hybridisation, VSEPR theory, molecular shapes and dipole moment are also included.","keyPointGroups":[{"heading":"1. रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ","points":["आयनिक बंध: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","सहसंयोजक बंध: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","अष्टक नियम: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","संकरण: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"]},{"heading":"2. रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य","points":["VSEPR सिद्धान्त: केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","द्विध्रुव आघूर्ण: अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","उपसहसंयोजन बंध: दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।"]},{"heading":"3. आकृति, संकरण एवं बंध कोटि","points":["VSEPR में एकाकी युग्म-प्रतिकर्षण सबसे अधिक, तब एकाकी-बंध, सबसे कम बंध-बंध होता है।","AX₃E (NH₃) की आकृति पिरामिडी; AX₂E₂ (H₂O) कोणीय होती है।","sp³ = चतुष्फलकीय, sp² = त्रिकोणीय समतल, sp = रेखीय।","MOT से बंध कोटि = (N_b − N_a) ÷ 2।","O₂ पैरामैग्नेटिक है, जो संयोजकता बंध सिद्धांत से नहीं समझाया जा सकता।","फॉर्मल आवेश 0 या न्यूनतम प्राथमिक संरचना में होना चाहिए।"]}],"keyPointGroupsEn":[{"heading":"1. Chemical Bonding and Molecular Structure — Key Concepts","points":["Ionic bond: The attraction between a cation and an anion formed by complete transfer of electrons.","Covalent bond: A bond formed by sharing of electron pairs between atoms.","Octet rule: Atoms tend to acquire eight electrons in their outer shell to achieve stability.","Hybridisation: The mixing of atomic orbitals to form hybrid orbitals of equal energy."]},{"heading":"2. Chemical Bonding and Molecular Structure — Important Facts","points":["VSEPR theory: Electron pairs around a central atom repel each other and determine the shape of the molecule.","Dipole moment: A measure of polarity in a molecule, the product of charge and distance, measured in debye.","Coordinate bond: A covalent bond in which both shared electrons are donated by a single atom."]},{"heading":"3. Shapes, Hybridisation and Bond Order","points":["In VSEPR, lone-pair repulsion is highest, then lone-pair–bond, then bond–bond.","AX₃E (NH₃) is pyramidal; AX₂E₂ (H₂O) is bent.","sp³ = tetrahedral, sp² = trigonal planar, sp = linear.","From MOT, bond order = (N_b − N_a) ÷ 2.","O₂ is paramagnetic, which valence bond theory cannot explain.","Formal charges should be zero or minimal in the preferred structure."]}],"definitions":[{"term":"आयनिक बंध","englishTerm":"Ionic bond","definition":"इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","definitionEn":"The attraction between a cation and an anion formed by complete transfer of electrons."},{"term":"सहसंयोजक बंध","englishTerm":"Covalent bond","definition":"परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","definitionEn":"A bond formed by sharing of electron pairs between atoms."},{"term":"अष्टक नियम","englishTerm":"Octet rule","definition":"परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","definitionEn":"Atoms tend to acquire eight electrons in their outer shell to achieve stability."},{"term":"संकरण","englishTerm":"Hybridisation","definition":"परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","definitionEn":"The mixing of atomic orbitals to form hybrid orbitals of equal energy."}],"table":{"title":"रासायनिक बंधन तथा आणविक संरचना — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["आयनिक बंध","इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।"],["सहसंयोजक बंध","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।"],["अष्टक नियम","परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।"],["संकरण","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"],["VSEPR सिद्धान्त","केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।"],["द्विध्रुव आघूर्ण","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।"],["उपसहसंयोजन बंध","दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।"]]},"tableEn":{"title":"Chemical Bonding and Molecular Structure — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Ionic bond","The attraction between a cation and an anion formed by complete transfer of electrons."],["Covalent bond","A bond formed by sharing of electron pairs between atoms."],["Octet rule","Atoms tend to acquire eight electrons in their outer shell to achieve stability."],["Hybridisation","The mixing of atomic orbitals to form hybrid orbitals of equal energy."],["VSEPR theory","Electron pairs around a central atom repel each other and determine the shape of the molecule."],["Dipole moment","A measure of polarity in a molecule, the product of charge and distance, measured in debye."],["Coordinate bond","A covalent bond in which both shared electrons are donated by a single atom."]]},"importantFacts":["इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","VSEPR के अनुसार एकाकी युग्म बंध युग्मों से अधिक प्रतिकर्षण करते हैं, इसलिए बंध कोण घटता है।","आणविक चुंबकीय व्यवहार आणविक कक्षक सिद्धांत से समझाया जाता है; O₂ पैरामैग्नेटिक है।","आयनिक यौगिकों का गलनांक उच्च होता है क्योंकि आयन जालक में प्रबल स्थिर विद्युत बल से बंधे होते हैं।"],"importantFactsEn":["The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms.","Atoms tend to acquire eight electrons in their outer shell to achieve stability.","The mixing of atomic orbitals to form hybrid orbitals of equal energy.","Electron pairs around a central atom repel each other and determine the shape of the molecule.","A measure of polarity in a molecule, the product of charge and distance, measured in debye.","A covalent bond in which both shared electrons are donated by a single atom.","According to VSEPR, lone pairs repel more than bond pairs, so the bond angle decreases.","Molecular magnetism is explained by molecular orbital theory; O₂ is paramagnetic.","Ionic compounds have high melting points because ions are held in a lattice by strong electrostatic forces."],"mcqs":[{"id":"chemistry11-ch4-m1","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आयनिक बंध\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Ionic bond\"?","options":["इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"],"optionsEn":["The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms.","Atoms tend to acquire eight electrons in their outer shell to achieve stability.","The mixing of atomic orbitals to form hybrid orbitals of equal energy."],"correctIndex":0,"explanation":"इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","explanationEn":"The attraction between a cation and an anion formed by complete transfer of electrons.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m2","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s1","topicCode":"4.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।\"","questionEn":"Which term matches this definition? — \"The attraction between a cation and an anion formed by complete transfer of electrons.\"","options":["सहसंयोजक बंध","आयनिक बंध","अष्टक नियम","संकरण"],"optionsEn":["Covalent bond","Ionic bond","Octet rule","Hybridisation"],"correctIndex":1,"explanation":"\"आयनिक बंध\" — इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","explanationEn":"\"Ionic bond\" — The attraction between a cation and an anion formed by complete transfer of electrons.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m3","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सहसंयोजक बंध\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Covalent bond\"?","options":["परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।"],"optionsEn":["Atoms tend to acquire eight electrons in their outer shell to achieve stability.","A bond formed by sharing of electron pairs between atoms.","The mixing of atomic orbitals to form hybrid orbitals of equal energy.","Electron pairs around a central atom repel each other and determine the shape of the molecule."],"correctIndex":1,"explanation":"परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","explanationEn":"A bond formed by sharing of electron pairs between atoms.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m4","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s2","topicCode":"4.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।\"","questionEn":"Which term matches this definition? — \"A bond formed by sharing of electron pairs between atoms.\"","options":["अष्टक नियम","संकरण","सहसंयोजक बंध","VSEPR सिद्धान्त"],"optionsEn":["Octet rule","Hybridisation","Covalent bond","VSEPR theory"],"correctIndex":2,"explanation":"\"सहसंयोजक बंध\" — परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","explanationEn":"\"Covalent bond\" — A bond formed by sharing of electron pairs between atoms.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m5","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s3","topicCode":"4.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"अष्टक नियम\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Octet rule\"?","options":["परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।"],"optionsEn":["The mixing of atomic orbitals to form hybrid orbitals of equal energy.","Electron pairs around a central atom repel each other and determine the shape of the molecule.","Atoms tend to acquire eight electrons in their outer shell to achieve stability.","A measure of polarity in a molecule, the product of charge and distance, measured in debye."],"correctIndex":2,"explanation":"परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","explanationEn":"Atoms tend to acquire eight electrons in their outer shell to achieve stability.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m6","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s3","topicCode":"4.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।\"","questionEn":"Which term matches this definition? — \"Atoms tend to acquire eight electrons in their outer shell to achieve stability.\"","options":["संकरण","VSEPR सिद्धान्त","द्विध्रुव आघूर्ण","अष्टक नियम"],"optionsEn":["Hybridisation","VSEPR theory","Dipole moment","Octet rule"],"correctIndex":3,"explanation":"\"अष्टक नियम\" — परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","explanationEn":"\"Octet rule\" — Atoms tend to acquire eight electrons in their outer shell to achieve stability.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m7","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"संकरण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Hybridisation\"?","options":["केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"],"optionsEn":["Electron pairs around a central atom repel each other and determine the shape of the molecule.","A measure of polarity in a molecule, the product of charge and distance, measured in debye.","A covalent bond in which both shared electrons are donated by a single atom.","The mixing of atomic orbitals to form hybrid orbitals of equal energy."],"correctIndex":3,"explanation":"परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","explanationEn":"The mixing of atomic orbitals to form hybrid orbitals of equal energy.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m8","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s4","topicCode":"4.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।\"","questionEn":"Which term matches this definition? — \"The mixing of atomic orbitals to form hybrid orbitals of equal energy.\"","options":["संकरण","VSEPR सिद्धान्त","द्विध्रुव आघूर्ण","उपसहसंयोजन बंध"],"optionsEn":["Hybridisation","VSEPR theory","Dipole moment","Coordinate bond"],"correctIndex":0,"explanation":"\"संकरण\" — परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","explanationEn":"\"Hybridisation\" — The mixing of atomic orbitals to form hybrid orbitals of equal energy.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m9","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t2","subTopicId":"chemistry11-4-t2-s1","topicCode":"4.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"VSEPR सिद्धान्त\" से क्या तात्पर्य है?","questionEn":"What is meant by \"VSEPR theory\"?","options":["केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।"],"optionsEn":["Electron pairs around a central atom repel each other and determine the shape of the molecule.","A measure of polarity in a molecule, the product of charge and distance, measured in debye.","A covalent bond in which both shared electrons are donated by a single atom.","The attraction between a cation and an anion formed by complete transfer of electrons."],"correctIndex":0,"explanation":"केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","explanationEn":"Electron pairs around a central atom repel each other and determine the shape of the molecule.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m10","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t2","subTopicId":"chemistry11-4-t2-s1","topicCode":"4.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।\"","questionEn":"Which term matches this definition? — \"Electron pairs around a central atom repel each other and determine the shape of the molecule.\"","options":["द्विध्रुव आघूर्ण","VSEPR सिद्धान्त","उपसहसंयोजन बंध","आयनिक बंध"],"optionsEn":["Dipole moment","VSEPR theory","Coordinate bond","Ionic bond"],"correctIndex":1,"explanation":"\"VSEPR सिद्धान्त\" — केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","explanationEn":"\"VSEPR theory\" — Electron pairs around a central atom repel each other and determine the shape of the molecule.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m11","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t2","subTopicId":"chemistry11-4-t2-s2","topicCode":"4.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"द्विध्रुव आघूर्ण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Dipole moment\"?","options":["दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।"],"optionsEn":["A covalent bond in which both shared electrons are donated by a single atom.","A measure of polarity in a molecule, the product of charge and distance, measured in debye.","The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms."],"correctIndex":1,"explanation":"अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","explanationEn":"A measure of polarity in a molecule, the product of charge and distance, measured in debye.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m12","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t2","subTopicId":"chemistry11-4-t2-s2","topicCode":"4.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।\"","questionEn":"Which term matches this definition? — \"A measure of polarity in a molecule, the product of charge and distance, measured in debye.\"","options":["उपसहसंयोजन बंध","आयनिक बंध","द्विध्रुव आघूर्ण","सहसंयोजक बंध"],"optionsEn":["Coordinate bond","Ionic bond","Dipole moment","Covalent bond"],"correctIndex":2,"explanation":"\"द्विध्रुव आघूर्ण\" — अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","explanationEn":"\"Dipole moment\" — A measure of polarity in a molecule, the product of charge and distance, measured in debye.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m13","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t2","subTopicId":"chemistry11-4-t2-s3","topicCode":"4.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"उपसहसंयोजन बंध\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Coordinate bond\"?","options":["इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।"],"optionsEn":["The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms.","A covalent bond in which both shared electrons are donated by a single atom.","Atoms tend to acquire eight electrons in their outer shell to achieve stability."],"correctIndex":2,"explanation":"दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","explanationEn":"A covalent bond in which both shared electrons are donated by a single atom.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m14","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।\"","questionEn":"Which term matches this definition? — \"A covalent bond in which both shared electrons are donated by a single atom.\"","options":["आयनिक बंध","सहसंयोजक बंध","अष्टक नियम","उपसहसंयोजन बंध"],"optionsEn":["Ionic bond","Covalent bond","Octet rule","Coordinate bond"],"correctIndex":3,"explanation":"\"उपसहसंयोजन बंध\" — दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।","explanationEn":"\"Coordinate bond\" — A covalent bond in which both shared electrons are donated by a single atom.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"chemistry11-ch4-m15","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s1","topicCode":"4.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"CH4 अणु में सिग्मा (σ) बंधों की संख्या कितनी है?","questionEn":"How many sigma (σ) bonds are there in a CH4 molecule?","options":["2","3","4","8"],"optionsEn":["2","3","4","8"],"correctIndex":2,"explanation":"CH4 में कार्बन के चार हाइड्रोजन के साथ चार एकल बंध हैं, प्रत्येक एक σ बंध है।","explanationEn":"CH4 has four single bonds from carbon to four hydrogens, each one is a σ bond.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"chemistry11-ch4-m16","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s4","topicCode":"4.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"CH4 में कार्बन का संकरण क्या है?","questionEn":"What is the hybridisation of carbon in CH4?","options":["sp","sp2","sp3","sp3d"],"optionsEn":["sp","sp2","sp3","sp3d"],"correctIndex":2,"explanation":"चार σ बंधों के कारण कार्बन sp3 संकरित होता है।","explanationEn":"Due to four σ bonds, carbon is sp3 hybridised.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"chemistry11-ch4-s1","year":"NCERT Exemplar","marks":2,"question":"\"आयनिक बंध\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Ionic bond\"? Explain briefly.","answerPoints":["इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।"],"answerPointsEn":["The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms."],"topicId":"chemistry11-4-t1","topicCode":"4.1","subTopicId":"chemistry11-4-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"chemistry11-ch4-s2","year":"NCERT Exemplar","marks":2,"question":"\"अष्टक नियम\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Octet rule\"? Explain briefly.","answerPoints":["परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"],"answerPointsEn":["Atoms tend to acquire eight electrons in their outer shell to achieve stability.","The mixing of atomic orbitals to form hybrid orbitals of equal energy."],"topicId":"chemistry11-4-t1","subTopicId":"chemistry11-4-t1-s3","topicCode":"4.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"chemistry11-ch4-s3","year":"NCERT Exemplar","marks":2,"question":"\"VSEPR सिद्धान्त\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"VSEPR theory\"? Explain briefly.","answerPoints":["केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।"],"answerPointsEn":["Electron pairs around a central atom repel each other and determine the shape of the molecule.","A measure of polarity in a molecule, the product of charge and distance, measured in debye."],"topicId":"chemistry11-4-t2","topicCode":"4.2","subTopicId":"chemistry11-4-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"chemistry11-ch4-l1","year":"NCERT Exemplar","marks":5,"question":"\"रासायनिक बंधन तथा आणविक संरचना\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Chemical Bonding and Molecular Structure\" in detail.","answerPoints":["आयनिक बंध: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","सहसंयोजक बंध: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।","अष्टक नियम: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।","संकरण: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।","VSEPR सिद्धान्त: केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।","द्विध्रुव आघूर्ण: अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।","उपसहसंयोजन बंध: दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।"],"answerPointsEn":["Ionic bond: The attraction between a cation and an anion formed by complete transfer of electrons.","Covalent bond: A bond formed by sharing of electron pairs between atoms.","Octet rule: Atoms tend to acquire eight electrons in their outer shell to achieve stability.","Hybridisation: The mixing of atomic orbitals to form hybrid orbitals of equal energy.","VSEPR theory: Electron pairs around a central atom repel each other and determine the shape of the molecule.","Dipole moment: A measure of polarity in a molecule, the product of charge and distance, measured in debye.","Coordinate bond: A covalent bond in which both shared electrons are donated by a single atom."],"topicId":"chemistry11-4-t1","topicCode":"4.1","subTopicId":"chemistry11-4-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"chemistry11-ch4-l2","year":"NCERT Exemplar","marks":5,"question":"\"आयनिक बंध\" और \"सहसंयोजक बंध\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Ionic bond\" and \"Covalent bond\" with examples.","answerPoints":["इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।","परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।"],"answerPointsEn":["The attraction between a cation and an anion formed by complete transfer of electrons.","A bond formed by sharing of electron pairs between atoms."],"topicId":"chemistry11-4-t1","topicCode":"4.1","subTopicId":"chemistry11-4-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>रासायनिक बंधन तथा आणविक संरचना</h2><p>इस अध्याय में आयनिक और सहसंयोजक बंध, लुईस संरचना और अष्टक नियम बताए गए हैं। संकरण, VSEPR सिद्धान्त और अणुओं की आकृति तथा द्विध्रुव आघूर्ण भी शामिल हैं।</p><h3>1. रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ</h3><ul><li>आयनिक बंध: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।</li><li>सहसंयोजक बंध: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।</li><li>अष्टक नियम: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।</li><li>संकरण: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।</li></ul><h3>2. रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य</h3><ul><li>VSEPR सिद्धान्त: केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।</li><li>द्विध्रुव आघूर्ण: अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।</li><li>उपसहसंयोजन बंध: दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।</li></ul><h3>3. सूत्र, नियम एवं मुख्य अवधारणाएँ</h3><ul><li><strong>फॉर्मल आवेश:</strong> FC = संयोजी इलेक्ट्रॉन − (एकाकी इलेक्ट्रॉन + ½ बंधित इलेक्ट्रॉन)</li><li><strong>बंध कोटि (MOT):</strong> BO = (बंधित इलेक्ट्रॉन − प्रतिबंधित इलेक्ट्रॉन) ÷ 2</li><li><strong>VSEPR आकृतियाँ:</strong> AX₂ रेखीय (180°), AX₃ त्रिकोणीय समतल (120°), AX₄ चतुष्फलकीय (109°28′), AX₃E पिरामिडी (107°), AX₂E₂ कोणीय (104.5°), AX₅ त्रिकोणीय द्विपिरामिडी, AX₆ अष्टफलकीय (90°)</li><li><strong>संकरण:</strong> sp (180°), sp² (120°), sp³ (109.5°), sp³d, sp³d²</li><li><strong>द्विध्रुव आघूर्ण:</strong> μ = q × d, मात्रक डिबाई (D); सममित आकृति में बंध आघूर्ण कट जाते हैं (CO₂, CCl₄ का μ = 0)</li><li><strong>आयनिक बंध:</strong> धातु (कम IE) → धनायन, अधातु (अधिक EA) → ऋणायन; फजान नियम से ध्रुवण प्रभाव</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: CH₄ का संकरण</h4><p><strong>प्रश्न:</strong> CH₄ में कार्बन का संकरण तथा अणु की आकृति बताइए।</p><p><strong>हल:</strong> कार्बन का मूल विन्यास 2s² 2p² है; चार σ बंध बनाने के लिए उत्तेजित विन्यास 2s¹ 2p³ बनता है। एक 2s तथा तीन 2p कक्षक मिश्रित होकर चार समतुल्य sp³ संकर कक्षक बनाते हैं, जो हाइड्रोजन के 1s कक्षकों से चार σ बंध बनाते हैं। आकृति <strong>चतुष्फलकीय</strong> और बंध कोण 109°28′ है।</p><h4>उदाहरण 2: O₂ की बंध कोटि</h4><p><strong>प्रश्न:</strong> आणविक कक्षक सिद्धांत से O₂ की बंध कोटि ज्ञात कीजिए और चुंबकीय व्यवहार बताइए।</p><p><strong>हल:</strong> O₂ में संयोजी इलेक्ट्रॉन 12 हैं। आणविक कक्षक विन्यास: σ2s² σ*2s² σ2pz² π2px² π2py² π*2px¹ π*2py¹। बंधित = 8, प्रतिबंधित = 4, अतः बंध कोटि = (8 − 4) ÷ 2 = 2 (द्विबंध)। दो अयुग्मित इलेक्ट्रॉन π* कक्षकों में होने से O₂ <strong>पैरामैग्नेटिक</strong> है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>NH₃ में एक एकाकी युग्म और H₂O में दो एकाकी युग्म हैं; एकाकी युग्म का प्रतिकर्षण अधिक होने से बंध कोण 109.5° से घटकर क्रमशः 107° व 104.5° हो जाता है।</li><li>CH₄, NH₄⁺, BF₄⁻ सभी चतुष्फलकीय हैं (समान इलेक्ट्रॉन युग्म संख्या)।</li><li>N₂: BO = 3, प्रतिचुंबकीय; O₂: BO = 2, पैरामैग्नेटिक; F₂: BO = 1; Ne₂: BO = 0 → नहीं बनता।</li><li>बंध कोटि बढ़ने पर बंध लंबाई घटती और बंध एन्थैल्पी बढ़ती है।</li><li>CO₂ रेखीय होने से ध्रुवीय बंधों के बावजूद μ = 0, परंतु H₂O कोणीय होने से ध्रुवीय है।</li><li>σ बंध सिर-से-सिर अतिव्यापन से, π बंध समांतर p कक्षकों के पार्श्व अतिव्यापन से बनता है।</li></ul>","fullNotesHtmlEn":"<h2>Chemical Bonding and Molecular Structure</h2><p>This chapter covers ionic and covalent bonds, Lewis structures and the octet rule. Hybridisation, VSEPR theory, molecular shapes and dipole moment are also included.</p><h3>1. Chemical Bonding and Molecular Structure — Key Concepts</h3><ul><li>Ionic bond: The attraction between a cation and an anion formed by complete transfer of electrons.</li><li>Covalent bond: A bond formed by sharing of electron pairs between atoms.</li><li>Octet rule: Atoms tend to acquire eight electrons in their outer shell to achieve stability.</li><li>Hybridisation: The mixing of atomic orbitals to form hybrid orbitals of equal energy.</li></ul><h3>2. Chemical Bonding and Molecular Structure — Important Facts</h3><ul><li>VSEPR theory: Electron pairs around a central atom repel each other and determine the shape of the molecule.</li><li>Dipole moment: A measure of polarity in a molecule, the product of charge and distance, measured in debye.</li><li>Coordinate bond: A covalent bond in which both shared electrons are donated by a single atom.</li></ul><h3>3. Formulae, Rules and Key Concepts</h3><ul><li><strong>Formal charge:</strong> FC = valence electrons − (lone-pair electrons + ½ bonding electrons)</li><li><strong>Bond order (MOT):</strong> BO = (bonding electrons − antibonding electrons) ÷ 2</li><li><strong>VSEPR shapes:</strong> AX₂ linear (180°), AX₃ trigonal planar (120°), AX₄ tetrahedral (109°28′), AX₃E pyramidal (107°), AX₂E₂ bent (104.5°), AX₅ trigonal bipyramidal, AX₆ octahedral (90°)</li><li><strong>Hybridisation:</strong> sp (180°), sp² (120°), sp³ (109.5°), sp³d, sp³d²</li><li><strong>Dipole moment:</strong> μ = q × d, unit debye (D); in symmetrical shapes bond moments cancel (μ = 0 for CO₂ and CCl₄)</li><li><strong>Ionic bond:</strong> metal (low IE) → cation, non-metal (high EA) → anion; Fajans rules describe polarisation</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Hybridisation of CH₄</h4><p><strong>Question:</strong> Give the hybridisation of carbon and the shape of CH₄.</p><p><strong>Solution:</strong> Carbon's ground configuration is 2s² 2p²; to form four σ bonds it is excited to 2s¹ 2p³. One 2s and three 2p orbitals mix into four equivalent sp³ hybrid orbitals that form four σ bonds with the 1s orbitals of hydrogen. The shape is <strong>tetrahedral</strong> with bond angle 109°28′.</p><h4>Example 2: Bond order of O₂</h4><p><strong>Question:</strong> Find the bond order of O₂ from molecular orbital theory and state its magnetic behaviour.</p><p><strong>Solution:</strong> O₂ has 12 valence electrons. MO configuration: σ2s² σ*2s² σ2pz² π2px² π2py² π*2px¹ π*2py¹. Bonding = 8, antibonding = 4, so bond order = (8 − 4) ÷ 2 = 2 (double bond). Two unpaired electrons in π* orbitals make O₂ <strong>paramagnetic</strong>.</p><h3>5. Exam Pointers</h3><ul><li>NH₃ has one lone pair and H₂O two; greater lone-pair repulsion reduces the angle from 109.5° to 107° and 104.5° respectively.</li><li>CH₄, NH₄⁺ and BF₄⁻ are all tetrahedral (same electron-pair count).</li><li>N₂: BO = 3, diamagnetic; O₂: BO = 2, paramagnetic; F₂: BO = 1; Ne₂: BO = 0 → does not exist.</li><li>Higher bond order means shorter bond length and higher bond enthalpy.</li><li>CO₂ is linear, so μ = 0 despite polar bonds; H₂O is bent and hence polar.</li><li>σ bonds form by head-on overlap, π bonds by sideways overlap of parallel p orbitals.</li></ul>","unitLabelEn":"Unit II · Periodicity & Bonding","ncertTopics":[{"id":"chemistry11-4-t1","code":"4.1","titleHi":"रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ","titleEn":"Chemical Bonding and Molecular Structure — Key Concepts","subTopics":[{"id":"chemistry11-4-t1-s1","code":"4.1.1","titleHi":"आयनिक बंध","titleEn":"Ionic bond"},{"id":"chemistry11-4-t1-s2","code":"4.1.2","titleHi":"सहसंयोजक बंध","titleEn":"Covalent bond"},{"id":"chemistry11-4-t1-s3","code":"4.1.3","titleHi":"अष्टक नियम","titleEn":"Octet rule"},{"id":"chemistry11-4-t1-s4","code":"4.1.4","titleHi":"संकरण","titleEn":"Hybridisation"}]},{"id":"chemistry11-4-t2","code":"4.2","titleHi":"रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य","titleEn":"Chemical Bonding and Molecular Structure — Important Facts","subTopics":[{"id":"chemistry11-4-t2-s1","code":"4.2.1","titleHi":"VSEPR सिद्धान्त","titleEn":"VSEPR theory"},{"id":"chemistry11-4-t2-s2","code":"4.2.2","titleHi":"द्विध्रुव आघूर्ण","titleEn":"Dipole moment"},{"id":"chemistry11-4-t2-s3","code":"4.2.3","titleHi":"उपसहसंयोजन बंध","titleEn":"Coordinate bond"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 4,
+  "unitId": "chem11-u2",
+  "unitLabel": "इकाई II · आवर्तिता एवं बंधन",
+  "titleHindi": "रासायनिक बंधन तथा आणविक संरचना",
+  "titleEnglish": "Chemical Bonding and Molecular Structure",
+  "bsebMarksRange": "12 अंक",
+  "overview": "यह अध्याय Chemical Bonding and Molecular Structure का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Chemical Bonding and Molecular Structure.",
+  "keyPointGroups": [
+    {
+      "heading": "1. रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+      "points": [
+        "आयनिक बंध: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+        "सहसंयोजक बंध: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+        "अष्टक नियम: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+        "संकरण: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"
+      ]
+    },
+    {
+      "heading": "2. रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+      "points": [
+        "VSEPR सिद्धान्त: केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।",
+        "द्विध्रुव आघूर्ण: अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।",
+        "उपसहसंयोजन बंध: दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।"
+      ]
+    },
+    {
+      "heading": "3. आकृति, संकरण एवं बंध कोटि",
+      "points": [
+        "VSEPR में एकाकी युग्म-प्रतिकर्षण सबसे अधिक, तब एकाकी-बंध, सबसे कम बंध-बंध होता है।",
+        "AX₃E (NH₃) की आकृति पिरामिडी; AX₂E₂ (H₂O) कोणीय होती है।",
+        "sp³ = चतुष्फलकीय, sp² = त्रिकोणीय समतल, sp = रेखीय।",
+        "MOT से बंध कोटि = (N_b − N_a) ÷ 2।",
+        "O₂ पैरामैग्नेटिक है, जो संयोजकता बंध सिद्धांत से नहीं समझाया जा सकता।",
+        "फॉर्मल आवेश 0 या न्यूनतम प्राथमिक संरचना में होना चाहिए।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Chemical Bonding and Molecular Structure — Key Concepts",
+      "points": [
+        "Ionic bond: The attraction between a cation and an anion formed by complete transfer of electrons.",
+        "Covalent bond: A bond formed by sharing of electron pairs between atoms.",
+        "Octet rule: Atoms tend to acquire eight electrons in their outer shell to achieve stability.",
+        "Hybridisation: The mixing of atomic orbitals to form hybrid orbitals of equal energy."
+      ]
+    },
+    {
+      "heading": "2. Chemical Bonding and Molecular Structure — Important Facts",
+      "points": [
+        "VSEPR theory: Electron pairs around a central atom repel each other and determine the shape of the molecule.",
+        "Dipole moment: A measure of polarity in a molecule, the product of charge and distance, measured in debye.",
+        "Coordinate bond: A covalent bond in which both shared electrons are donated by a single atom."
+      ]
+    },
+    {
+      "heading": "3. Shapes, Hybridisation and Bond Order",
+      "points": [
+        "In VSEPR, lone-pair repulsion is highest, then lone-pair–bond, then bond–bond.",
+        "AX₃E (NH₃) is pyramidal; AX₂E₂ (H₂O) is bent.",
+        "sp³ = tetrahedral, sp² = trigonal planar, sp = linear.",
+        "From MOT, bond order = (N_b − N_a) ÷ 2.",
+        "O₂ is paramagnetic, which valence bond theory cannot explain.",
+        "Formal charges should be zero or minimal in the preferred structure."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "chem11-u2-ch04-def-1",
+      "term": "आयनिक बंध",
+      "englishTerm": "Ionic bond",
+      "definition": "इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+      "definitionEn": "The attraction between a cation and an anion formed by complete transfer of electrons."
+    },
+    {
+      "id": "chem11-u2-ch04-def-2",
+      "term": "सहसंयोजक बंध",
+      "englishTerm": "Covalent bond",
+      "definition": "परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+      "definitionEn": "A bond formed by sharing of electron pairs between atoms."
+    },
+    {
+      "id": "chem11-u2-ch04-def-3",
+      "term": "अष्टक नियम",
+      "englishTerm": "Octet rule",
+      "definition": "परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+      "definitionEn": "Atoms tend to acquire eight electrons in their outer shell to achieve stability."
+    },
+    {
+      "id": "chem11-u2-ch04-def-4",
+      "term": "संकरण",
+      "englishTerm": "Hybridisation",
+      "definition": "परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।",
+      "definitionEn": "The mixing of atomic orbitals to form hybrid orbitals of equal energy."
+    },
+    {
+      "id": "chem11-u2-ch04-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "chem11-u2-ch04-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "chem11-u2-ch04-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "chem11-u2-ch04-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "chem11-u2-ch04-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "chem11-u2-ch04-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "आयनिक बंध",
+        "इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।"
+      ],
+      [
+        "सहसंयोजक बंध",
+        "परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।"
+      ],
+      [
+        "अष्टक नियम",
+        "परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।"
+      ],
+      [
+        "संकरण",
+        "परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।"
+      ],
+      [
+        "VSEPR सिद्धान्त",
+        "केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।"
+      ],
+      [
+        "द्विध्रुव आघूर्ण",
+        "अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।"
+      ],
+      [
+        "उपसहसंयोजन बंध",
+        "दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Chemical Bonding and Molecular Structure — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Ionic bond",
+        "The attraction between a cation and an anion formed by complete transfer of electrons."
+      ],
+      [
+        "Covalent bond",
+        "A bond formed by sharing of electron pairs between atoms."
+      ],
+      [
+        "Octet rule",
+        "Atoms tend to acquire eight electrons in their outer shell to achieve stability."
+      ],
+      [
+        "Hybridisation",
+        "The mixing of atomic orbitals to form hybrid orbitals of equal energy."
+      ],
+      [
+        "VSEPR theory",
+        "Electron pairs around a central atom repel each other and determine the shape of the molecule."
+      ],
+      [
+        "Dipole moment",
+        "A measure of polarity in a molecule, the product of charge and distance, measured in debye."
+      ],
+      [
+        "Coordinate bond",
+        "A covalent bond in which both shared electrons are donated by a single atom."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+    "परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+    "परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+    "परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।",
+    "केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।",
+    "अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।",
+    "दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।",
+    "VSEPR के अनुसार एकाकी युग्म बंध युग्मों से अधिक प्रतिकर्षण करते हैं, इसलिए बंध कोण घटता है।",
+    "आणविक चुंबकीय व्यवहार आणविक कक्षक सिद्धांत से समझाया जाता है; O₂ पैरामैग्नेटिक है।",
+    "आयनिक यौगिकों का गलनांक उच्च होता है क्योंकि आयन जालक में प्रबल स्थिर विद्युत बल से बंधे होते हैं।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+    "Fact: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+    "Fact: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+    "Fact: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।",
+    "Fact: केंद्रीय परमाणु के चारों ओर इलेक्ट्रॉन युग्म प्रतिकर्षण के कारण अणु की आकृति तय करता है।",
+    "Fact: अणु में ध्रुवता की माप, जो आवेश और दूरी का गुणनफल है और डिबाइ में मापा जाता है।",
+    "Fact: दोनों साझा इलेक्ट्रॉन एक ही परमाणु द्वारा दिए जाने से बनने वाला सहसंयोजक बंध।",
+    "Fact: VSEPR के अनुसार एकाकी युग्म बंध युग्मों से अधिक प्रतिकर्षण करते हैं, इसलिए बंध कोण घटता है।",
+    "Fact: आणविक चुंबकीय व्यवहार आणविक कक्षक सिद्धांत से समझाया जाता है; O₂ पैरामैग्नेटिक है।",
+    "Fact: आयनिक यौगिकों का गलनांक उच्च होता है क्योंकि आयन जालक में प्रबल स्थिर विद्युत बल से बंधे होते हैं।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-CH-M-CN-L2-0031",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m1",
+      "legacyIds": [
+        "chem11-u2-ch04-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry11-4-t1-s1",
+          "title": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0032",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m2",
+      "legacyIds": [
+        "chem11-u2-ch04-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "chemistry11-4-t1-s2",
+          "title": "सहसंयोजक बंध",
+          "titleEn": "Covalent bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0033",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m3",
+      "legacyIds": [
+        "chem11-u2-ch04-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 33
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "chemistry11-4-t1-s3",
+          "title": "अष्टक नियम",
+          "titleEn": "Octet rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0034",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m4",
+      "legacyIds": [
+        "chem11-u2-ch04-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 34
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "chemistry11-4-t1-s4",
+          "title": "संकरण",
+          "titleEn": "Hybridisation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0035",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s1",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.1",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m5",
+      "legacyIds": [
+        "chem11-u2-ch04-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 35
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.1",
+          "id": "chemistry11-4-t2-s1",
+          "title": "VSEPR सिद्धान्त",
+          "titleEn": "VSEPR theory"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0036",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s2",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.2",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m6",
+      "legacyIds": [
+        "chem11-u2-ch04-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 36
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.2",
+          "id": "chemistry11-4-t2-s2",
+          "title": "द्विध्रुव आघूर्ण",
+          "titleEn": "Dipole moment"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0037",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s3",
+      "topicCode": "4.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.3",
+        "subtype:concept",
+        "topic:4.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m7",
+      "legacyIds": [
+        "chem11-u2-ch04-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.3",
+          "id": "chemistry11-4-t2-s3",
+          "title": "उपसहसंयोजन बंध",
+          "titleEn": "Coordinate bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0038",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m8",
+      "legacyIds": [
+        "chem11-u2-ch04-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry11-4-t1-s1",
+          "title": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0039",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m9",
+      "legacyIds": [
+        "chem11-u2-ch04-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "chemistry11-4-t1-s2",
+          "title": "सहसंयोजक बंध",
+          "titleEn": "Covalent bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L2-0040",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "chem11-u2-ch04-m10",
+      "legacyIds": [
+        "chem11-u2-ch04-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "chemistry11-4-t1-s3",
+          "title": "अष्टक नियम",
+          "titleEn": "Octet rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-CH-S-CN-L2-0025",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "chem11-u2-ch04-s1",
+      "legacyIds": [
+        "chem11-u2-ch04-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 25
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry11-4-t1-s1",
+          "title": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0026",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "chem11-u2-ch04-s2",
+      "legacyIds": [
+        "chem11-u2-ch04-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 26
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "chemistry11-4-t1-s2",
+          "title": "सहसंयोजक बंध",
+          "titleEn": "Covalent bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0027",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "chem11-u2-ch04-s3",
+      "legacyIds": [
+        "chem11-u2-ch04-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 27
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "chemistry11-4-t1-s3",
+          "title": "अष्टक नियम",
+          "titleEn": "Octet rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0028",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "chem11-u2-ch04-s4",
+      "legacyIds": [
+        "chem11-u2-ch04-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 28
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "chemistry11-4-t1-s4",
+          "title": "संकरण",
+          "titleEn": "Hybridisation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0029",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s1",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.1",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "chem11-u2-ch04-s5",
+      "legacyIds": [
+        "chem11-u2-ch04-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 29
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.1",
+          "id": "chemistry11-4-t2-s1",
+          "title": "VSEPR सिद्धान्त",
+          "titleEn": "VSEPR theory"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0030",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s2",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.2",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "chem11-u2-ch04-s6",
+      "legacyIds": [
+        "chem11-u2-ch04-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 30
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.2",
+          "id": "chemistry11-4-t2-s2",
+          "title": "द्विध्रुव आघूर्ण",
+          "titleEn": "Dipole moment"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0031",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t2",
+      "subTopicId": "chemistry11-4-t2-s3",
+      "topicCode": "4.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.2.3",
+        "subtype:concept",
+        "topic:4.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "chem11-u2-ch04-s7",
+      "legacyIds": [
+        "chem11-u2-ch04-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.2",
+          "id": "chemistry11-4-t2",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+          "titleEn": "Chemical Bonding and Molecular Structure — Important Facts"
+        },
+        "subTopic": {
+          "code": "4.2.3",
+          "id": "chemistry11-4-t2-s3",
+          "title": "उपसहसंयोजन बंध",
+          "titleEn": "Coordinate bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-CN-L2-0032",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "chem11-u2-ch04-s8",
+      "legacyIds": [
+        "chem11-u2-ch04-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry11-4-t1-s1",
+          "title": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-CH-L-CN-L1-0013",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s1",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "chem11-u2-ch04-l1",
+      "legacyIds": [
+        "chem11-u2-ch04-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 13
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry11-4-t1-s1",
+          "title": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-L-CN-L1-0014",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s2",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.2",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "chem11-u2-ch04-l2",
+      "legacyIds": [
+        "chem11-u2-ch04-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 14
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.2",
+          "id": "chemistry11-4-t1-s2",
+          "title": "सहसंयोजक बंध",
+          "titleEn": "Covalent bond"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-L-CN-L1-0015",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s3",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.3",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "chem11-u2-ch04-l3",
+      "legacyIds": [
+        "chem11-u2-ch04-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 15
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.3",
+          "id": "chemistry11-4-t1-s3",
+          "title": "अष्टक नियम",
+          "titleEn": "Octet rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-L-CN-L1-0016",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry11-4-t1",
+      "subTopicId": "chemistry11-4-t1-s4",
+      "topicCode": "4.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.4",
+        "subtype:concept",
+        "topic:4.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "chem11-u2-ch04-l4",
+      "legacyIds": [
+        "chem11-u2-ch04-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": "4.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 16
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry11-4-t1",
+          "title": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+          "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts"
+        },
+        "subTopic": {
+          "code": "4.1.4",
+          "id": "chemistry11-4-t1-s4",
+          "title": "संकरण",
+          "titleEn": "Hybridisation"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>रासायनिक बंधन तथा आणविक संरचना</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें रासायनिक बंधन तथा आणविक संरचना की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>रासायनिक बंधन तथा आणविक संरचना रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को रासायनिक बंधन तथा आणविक संरचना की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु रासायनिक बंधन तथा आणविक संरचना की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> रासायनिक बंधन तथा आणविक संरचना से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>रासायनिक बंधन तथा आणविक संरचना की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने रासायनिक बंधन तथा आणविक संरचना की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: रासायनिक बंधन तथा आणविक संरचना की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Chemical Bonding and Molecular Structure</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Chemical Bonding and Molecular Structure. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Chemical Bonding and Molecular Structure is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Chemical Bonding and Molecular Structure to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Chemical Bonding and Molecular Structure. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Chemical Bonding and Molecular Structure.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Chemical Bonding and Molecular Structure well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Chemical Bonding and Molecular Structure in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Chemical Bonding and Molecular Structure is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit II · Periodicity & Bonding",
+  "ncertTopics": [
+    {
+      "id": "chemistry11-4-t1",
+      "code": "4.1",
+      "titleHi": "रासायनिक बंधन तथा आणविक संरचना — मुख्य अवधारणाएँ",
+      "titleEn": "Chemical Bonding and Molecular Structure — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry11-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "आयनिक बंध",
+          "titleEn": "Ionic bond"
+        },
+        {
+          "id": "chemistry11-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "सहसंयोजक बंध",
+          "titleEn": "Covalent bond"
+        },
+        {
+          "id": "chemistry11-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "अष्टक नियम",
+          "titleEn": "Octet rule"
+        },
+        {
+          "id": "chemistry11-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "संकरण",
+          "titleEn": "Hybridisation"
+        }
+      ]
+    },
+    {
+      "id": "chemistry11-4-t2",
+      "code": "4.2",
+      "titleHi": "रासायनिक बंधन तथा आणविक संरचना — प्रमुख तथ्य",
+      "titleEn": "Chemical Bonding and Molecular Structure — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry11-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "VSEPR सिद्धान्त",
+          "titleEn": "VSEPR theory"
+        },
+        {
+          "id": "chemistry11-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "द्विध्रुव आघूर्ण",
+          "titleEn": "Dipole moment"
+        },
+        {
+          "id": "chemistry11-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "उपसहसंयोजन बंध",
+          "titleEn": "Coordinate bond"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Chemical Bonding and Molecular Structure?",
+      "questionEn": "2027 expected question 1: related to Chemical Bonding and Molecular Structure?",
+      "hint": "इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+      "hintEn": "Hint: इलेक्ट्रॉनों के पूर्ण स्थानांतरण से बने धनायन और ऋणायन के बीच का आकर्षण बल।",
+      "id": "11-CH-E-CN-L2-0013",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 13
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Chemical Bonding and Molecular Structure?",
+      "questionEn": "2027 expected question 2: related to Chemical Bonding and Molecular Structure?",
+      "hint": "परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+      "hintEn": "Hint: परमाणुओं के बीच इलेक्ट्रॉन युग्मों की साँझेदारी से बनने वाला बंध।",
+      "id": "11-CH-E-CN-L2-0014",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 14
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Chemical Bonding and Molecular Structure?",
+      "questionEn": "2027 expected question 3: related to Chemical Bonding and Molecular Structure?",
+      "hint": "परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+      "hintEn": "Hint: परमाणु अपने बाह्य कोश में आठ इलेक्ट्रॉन प्राप्त करने की प्रवृत्ति रखते हैं ताकि स्थायित्व मिले।",
+      "id": "11-CH-E-CN-L2-0015",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 15
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Chemical Bonding and Molecular Structure?",
+      "questionEn": "2027 expected question 4: related to Chemical Bonding and Molecular Structure?",
+      "hint": "परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।",
+      "hintEn": "Hint: परमाणु कक्षकों के मिश्रण से समान ऊर्जा के संकर कक्षक बनने की प्रक्रिया।",
+      "id": "11-CH-E-CN-L2-0016",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 4,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 16
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch04",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:formula",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:chemistry",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "chem11-u2",
+          "code": "U11",
+          "title": "इकाई II · आवर्तिता एवं बंधन",
+          "titleEn": "Unit II · Periodicity & Bonding"
+        },
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

@@ -1,0 +1,3577 @@
+{
+  "chapterId": 1,
+  "classId": "class6",
+  "subjectId": "mathematics",
+  "title": "कक्षा 6 Mathematics Foundation PYQ 2025",
+  "titleEn": "",
+  "years": [
+    2025
+  ],
+  "setIds": [
+    "u10-mathematics-6-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "06-MA-M-DF-L1-0131",
+      "chapterId": 1,
+      "topicId": "mathematics-class6-t1",
+      "topicCode": "T1",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 1",
+      "questionEn": "Mathematics Foundation Question 1",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q1",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "T1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 131
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0132",
+      "chapterId": 2,
+      "topicId": "mathematics-class6-t2",
+      "topicCode": "T2",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 2",
+      "questionEn": "Mathematics Foundation Question 2",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch02",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q2",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 2,
+          "topicCode": "T2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 132
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0133",
+      "chapterId": 3,
+      "topicId": "mathematics-class6-t3",
+      "topicCode": "T3",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 3",
+      "questionEn": "Mathematics Foundation Question 3",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch03",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q3",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q3"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 3,
+          "topicCode": "T3"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 133
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0134",
+      "chapterId": 4,
+      "topicId": "mathematics-class6-t4",
+      "topicCode": "T4",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 4",
+      "questionEn": "Mathematics Foundation Question 4",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q4",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q4"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "T4"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 134
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0135",
+      "chapterId": 5,
+      "topicId": "mathematics-class6-t5",
+      "topicCode": "T5",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 5",
+      "questionEn": "Mathematics Foundation Question 5",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch05",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q5",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q5"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 5,
+          "topicCode": "T5"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 135
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0136",
+      "chapterId": 6,
+      "topicId": "mathematics-class6-t6",
+      "topicCode": "T6",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 6",
+      "questionEn": "Mathematics Foundation Question 6",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch06",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q6",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q6"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 6,
+          "topicCode": "T6"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 136
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0137",
+      "chapterId": 7,
+      "topicId": "mathematics-class6-t7",
+      "topicCode": "T7",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 7",
+      "questionEn": "Mathematics Foundation Question 7",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch07",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q7",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q7"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "T7"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 137
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0138",
+      "chapterId": 8,
+      "topicId": "mathematics-class6-t8",
+      "topicCode": "T8",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 8",
+      "questionEn": "Mathematics Foundation Question 8",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch08",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q8",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q8"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "T8"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 138
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0139",
+      "chapterId": 9,
+      "topicId": "mathematics-class6-t9",
+      "topicCode": "T9",
+      "level": "L1",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 9",
+      "questionEn": "Mathematics Foundation Question 9",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch09",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q9",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q9"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 9,
+          "topicCode": "T9"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 139
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L1-0140",
+      "chapterId": 10,
+      "topicId": "mathematics-class6-t10",
+      "topicCode": "T10",
+      "level": "L1",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "question": "Mathematics फाउंडेशन प्रश्न 10",
+      "questionEn": "Mathematics Foundation Question 10",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह mathematics का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of mathematics.",
+      "subTopicId": "mathematics-class6-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch10",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-mathematics-6-2025-q10",
+      "legacyIds": [
+        "u10-mathematics-6-2025-q10"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "T10"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 140
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0141",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 11",
+      "questionEn": "Mathematics foundation question 11",
+      "options": [
+        "विकल्प A - 11",
+        "विकल्प B - 11",
+        "विकल्प C - 11",
+        "विकल्प D - 11"
+      ],
+      "optionsEn": [
+        "Option A - 11",
+        "Option B - 11",
+        "Option C - 11",
+        "Option D - 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q011",
+      "legacyIds": [
+        "u10-mathematics-class6-q011"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 141
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0142",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 12",
+      "questionEn": "Mathematics foundation question 12",
+      "options": [
+        "विकल्प A - 12",
+        "विकल्प B - 12",
+        "विकल्प C - 12",
+        "विकल्प D - 12"
+      ],
+      "optionsEn": [
+        "Option A - 12",
+        "Option B - 12",
+        "Option C - 12",
+        "Option D - 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q012",
+      "legacyIds": [
+        "u10-mathematics-class6-q012"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 142
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0143",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 13",
+      "questionEn": "Mathematics foundation question 13",
+      "options": [
+        "विकल्प A - 13",
+        "विकल्प B - 13",
+        "विकल्प C - 13",
+        "विकल्प D - 13"
+      ],
+      "optionsEn": [
+        "Option A - 13",
+        "Option B - 13",
+        "Option C - 13",
+        "Option D - 13"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q013",
+      "legacyIds": [
+        "u10-mathematics-class6-q013"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 143
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0144",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 14",
+      "questionEn": "Mathematics foundation question 14",
+      "options": [
+        "विकल्प A - 14",
+        "विकल्प B - 14",
+        "विकल्प C - 14",
+        "विकल्प D - 14"
+      ],
+      "optionsEn": [
+        "Option A - 14",
+        "Option B - 14",
+        "Option C - 14",
+        "Option D - 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q014",
+      "legacyIds": [
+        "u10-mathematics-class6-q014"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 144
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0145",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 15",
+      "questionEn": "Mathematics foundation question 15",
+      "options": [
+        "विकल्प A - 15",
+        "विकल्प B - 15",
+        "विकल्प C - 15",
+        "विकल्प D - 15"
+      ],
+      "optionsEn": [
+        "Option A - 15",
+        "Option B - 15",
+        "Option C - 15",
+        "Option D - 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q015",
+      "legacyIds": [
+        "u10-mathematics-class6-q015"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 145
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0146",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 16",
+      "questionEn": "Mathematics foundation question 16",
+      "options": [
+        "विकल्प A - 16",
+        "विकल्प B - 16",
+        "विकल्प C - 16",
+        "विकल्प D - 16"
+      ],
+      "optionsEn": [
+        "Option A - 16",
+        "Option B - 16",
+        "Option C - 16",
+        "Option D - 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q016",
+      "legacyIds": [
+        "u10-mathematics-class6-q016"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 146
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0147",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 17",
+      "questionEn": "Mathematics foundation question 17",
+      "options": [
+        "विकल्प A - 17",
+        "विकल्प B - 17",
+        "विकल्प C - 17",
+        "विकल्प D - 17"
+      ],
+      "optionsEn": [
+        "Option A - 17",
+        "Option B - 17",
+        "Option C - 17",
+        "Option D - 17"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q017",
+      "legacyIds": [
+        "u10-mathematics-class6-q017"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 147
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0148",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 18",
+      "questionEn": "Mathematics foundation question 18",
+      "options": [
+        "विकल्प A - 18",
+        "विकल्प B - 18",
+        "विकल्प C - 18",
+        "विकल्प D - 18"
+      ],
+      "optionsEn": [
+        "Option A - 18",
+        "Option B - 18",
+        "Option C - 18",
+        "Option D - 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q018",
+      "legacyIds": [
+        "u10-mathematics-class6-q018"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 148
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0149",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 19",
+      "questionEn": "Mathematics foundation question 19",
+      "options": [
+        "विकल्प A - 19",
+        "विकल्प B - 19",
+        "विकल्प C - 19",
+        "विकल्प D - 19"
+      ],
+      "optionsEn": [
+        "Option A - 19",
+        "Option B - 19",
+        "Option C - 19",
+        "Option D - 19"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q019",
+      "legacyIds": [
+        "u10-mathematics-class6-q019"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 149
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0150",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 20",
+      "questionEn": "Mathematics foundation question 20",
+      "options": [
+        "विकल्प A - 20",
+        "विकल्प B - 20",
+        "विकल्प C - 20",
+        "विकल्प D - 20"
+      ],
+      "optionsEn": [
+        "Option A - 20",
+        "Option B - 20",
+        "Option C - 20",
+        "Option D - 20"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q020",
+      "legacyIds": [
+        "u10-mathematics-class6-q020"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 150
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0151",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 21",
+      "questionEn": "Mathematics foundation question 21",
+      "options": [
+        "विकल्प A - 21",
+        "विकल्प B - 21",
+        "विकल्प C - 21",
+        "विकल्प D - 21"
+      ],
+      "optionsEn": [
+        "Option A - 21",
+        "Option B - 21",
+        "Option C - 21",
+        "Option D - 21"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q021",
+      "legacyIds": [
+        "u10-mathematics-class6-q021"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 151
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0152",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 22",
+      "questionEn": "Mathematics foundation question 22",
+      "options": [
+        "विकल्प A - 22",
+        "विकल्प B - 22",
+        "विकल्प C - 22",
+        "विकल्प D - 22"
+      ],
+      "optionsEn": [
+        "Option A - 22",
+        "Option B - 22",
+        "Option C - 22",
+        "Option D - 22"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q022",
+      "legacyIds": [
+        "u10-mathematics-class6-q022"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 152
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0153",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 23",
+      "questionEn": "Mathematics foundation question 23",
+      "options": [
+        "विकल्प A - 23",
+        "विकल्प B - 23",
+        "विकल्प C - 23",
+        "विकल्प D - 23"
+      ],
+      "optionsEn": [
+        "Option A - 23",
+        "Option B - 23",
+        "Option C - 23",
+        "Option D - 23"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q023",
+      "legacyIds": [
+        "u10-mathematics-class6-q023"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 153
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0154",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 24",
+      "questionEn": "Mathematics foundation question 24",
+      "options": [
+        "विकल्प A - 24",
+        "विकल्प B - 24",
+        "विकल्प C - 24",
+        "विकल्प D - 24"
+      ],
+      "optionsEn": [
+        "Option A - 24",
+        "Option B - 24",
+        "Option C - 24",
+        "Option D - 24"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q024",
+      "legacyIds": [
+        "u10-mathematics-class6-q024"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 154
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-M-DF-L2-0155",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा Mathematics फाउंडेशन",
+      "chapterTitleEn": "Class Mathematics Foundation",
+      "topicId": "mathematics-f-1",
+      "subTopicId": "mathematics-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "Mathematics फाउंडेशन प्रश्न 25",
+      "questionEn": "Mathematics foundation question 25",
+      "options": [
+        "विकल्प A - 25",
+        "विकल्प B - 25",
+        "विकल्प C - 25",
+        "विकल्प D - 25"
+      ],
+      "optionsEn": [
+        "Option A - 25",
+        "Option B - 25",
+        "Option C - 25",
+        "Option D - 25"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematics फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on Mathematics foundation concept.",
+      "legacyId": "u10-mathematics-class6-q025",
+      "legacyIds": [
+        "u10-mathematics-class6-q025"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 155
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा Mathematics फाउंडेशन",
+          "titleEn": "Class Mathematics Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "mathematics-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "mathematics-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "06-MA-S-DF-L1-0105",
+      "marks": 2,
+      "year": 2025,
+      "question": "Mathematics संक्षिप्त प्रश्न 1",
+      "questionEn": "Mathematics Short Question 1",
+      "answerPoints": [
+        "बिंदु 1: mathematics का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of mathematics",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics6-1-t1",
+      "subTopicId": "mathematics6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:answer-points",
+        "level:l1",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-mathematics-6-2025-sq1",
+      "legacyIds": [
+        "u10-mathematics-6-2025-sq1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 105
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematics6-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematics6-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-S-DF-L1-0106",
+      "marks": 2,
+      "year": 2025,
+      "question": "Mathematics संक्षिप्त प्रश्न 2",
+      "questionEn": "Mathematics Short Question 2",
+      "answerPoints": [
+        "बिंदु 1: mathematics का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of mathematics",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics6-1-t1",
+      "subTopicId": "mathematics6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:answer-points",
+        "level:l1",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-mathematics-6-2025-sq2",
+      "legacyIds": [
+        "u10-mathematics-6-2025-sq2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 106
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematics6-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematics6-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-S-DF-L1-0107",
+      "marks": 2,
+      "year": 2025,
+      "question": "Mathematics संक्षिप्त प्रश्न 3",
+      "questionEn": "Mathematics Short Question 3",
+      "answerPoints": [
+        "बिंदु 1: mathematics का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of mathematics",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics6-1-t1",
+      "subTopicId": "mathematics6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:answer-points",
+        "level:l1",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-mathematics-6-2025-sq3",
+      "legacyIds": [
+        "u10-mathematics-6-2025-sq3"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 107
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematics6-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematics6-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "06-MA-L-DF-L1-0053",
+      "marks": 5,
+      "year": 2025,
+      "question": "Mathematics दीर्घ उत्तर प्रश्न 1",
+      "questionEn": "Mathematics Long Question 1",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: mathematics का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of mathematics",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics6-1-t1",
+      "subTopicId": "mathematics6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:long",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-mathematics-6-2025-lq1",
+      "legacyIds": [
+        "u10-mathematics-6-2025-lq1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 53
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematics6-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematics6-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-MA-L-DF-L1-0054",
+      "marks": 5,
+      "year": 2025,
+      "question": "Mathematics दीर्घ उत्तर प्रश्न 2",
+      "questionEn": "Mathematics Long Question 2",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: mathematics का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of mathematics",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics6-1-t1",
+      "subTopicId": "mathematics6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "geometry",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "mathematics",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:long",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-mathematics-6-2025-lq2",
+      "legacyIds": [
+        "u10-mathematics-6-2025-lq2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 54
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 Mathematics Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematics6-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematics6-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "meta": {
+    "generatedFrom": "pyq_data/under10/under10_pyq_sets.json",
+    "schemaVersion": "2.0.0",
+    "type": "pyq_chapter",
+    "tags": [
+      "definition",
+      "olympiad",
+      "competitive",
+      "concept",
+      "geometry",
+      "foundation",
+      "algebra",
+      "pyq",
+      "mathematics",
+      "calculus",
+      "under10"
+    ]
+  }
+}

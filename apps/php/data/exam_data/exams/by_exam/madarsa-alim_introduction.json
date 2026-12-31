@@ -1,0 +1,68 @@
+{
+  "packId": "madarsa-alim_introduction",
+  "title": "Bihar Madarsa Board — Alim Exam (Class 12 Equivalent)",
+  "titleHi": "बिहार मदरसा बोर्ड — आलिम परीक्षा (कक्षा 12 समतुल्य)",
+  "description": "Class 12 equivalent — Quran, Hadith, Fiqh, History, Seerah, Arabic, Urdu, Aqeedah, Akhlaq, GK.",
+  "descriptionHi": "कक्षा 12 समतुल्य — कुरान, हदीस, फिक्ह, इतिहास, सीरत, अरबी, उर्दू, आकिदा, अखलाक, सामान्य ज्ञान।",
+  "examId": "madarsa-alim",
+  "targetClasses": [
+    12
+  ],
+  "tier": "board",
+  "examDate": "2027-03-25",
+  "totalMarks": 150,
+  "durationMinutes": 180,
+  "subjects": [
+    "quran",
+    "hadith",
+    "fiqh",
+    "history",
+    "seerah",
+    "arabic",
+    "urdu",
+    "aqeedah",
+    "akhlaq",
+    "gk"
+  ],
+  "totalNotes": 80,
+  "totalPyqSets": 10,
+  "totalTestSets": 10,
+  "totalRevisionSheets": 10,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "180 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation before advancing"
+  ],
+  "tags": [
+    "hadith",
+    "board",
+    "competitive",
+    "quran",
+    "arabic",
+    "mcq",
+    "islamic",
+    "concept",
+    "pyq",
+    "definition",
+    "fiqh"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

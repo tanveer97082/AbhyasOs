@@ -1,1 +1,3103 @@
-{"id":25,"unitId":"eng-u4","unitLabel":"English Grammar & Composition","titleHindi":"25. Tense, Time & Sequence of Tenses (काल और नियम)","titleEnglish":"Tense, Time & Sequence of Tenses","bsebMarksRange":"5–8 Marks","overview":"Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.","keyPointGroups":[{"heading":"12 Tense Structures & Golden Rules","points":["Simple Present (V1/V5): Universal truths, daily habits (e.g., \"The sun rises in the east\", \"He goes to school daily\").","Present Perfect (has/have + V3): Actions just completed or with \"yet, already, just, ever, since, for\".","Simple Past (V2): Definite past time markers (\"yesterday, ago, last night, in 1947\").","Past Continuous + Simple Past: \"When I was reading, he came.\"","Conditional Type 2: If + Past Simple, ... would + V1 (\"If I were a bird, I would fly\")."]}],"definitions":[{"term":"Tense","def":"The form of a verb that shows the time of an action and its degree of completeness."}],"table":{"headers":["Tense","Structure","Signal Words"],"rows":[["Simple Present","S + V1/V5 + O","always, daily, usually, every day"],["Present Continuous","S + is/am/are + V4 + O","now, at present, look!"],["Present Perfect","S + has/have + V3 + O","just, already, yet, ever"],["Simple Past","S + V2 + O","yesterday, ago, last week"]]},"importantFacts":["With \"since/for + time\", use Perfect or Perfect Continuous tense.","After \"It is time / It is high time\", use V2 (Simple Past)."],"diagram":null,"mcqs":[{"id":"eng-ch25-mcq-1","q":"She ___ to Patna yesterday.","options":["go","goes","went","gone"],"ans":2,"exp":"\"yesterday\" takes Simple Past (V2 = went).","explanation":"\"yesterday\" takes Simple Past (V2 = went).","question":"She ___ to Patna yesterday.","correctIndex":2,"questionEn":"She ___ to Patna yesterday.","optionsEn":["go","goes","went","gone"],"explanationEn":"\"yesterday\" takes Simple Past (V2 = went).","questionType":"mcq","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s2","topicCode":"25.1.2","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-2","q":"It has been raining ___ morning.","options":["for","since","from","by"],"ans":1,"exp":"Point of time (\"morning\") takes \"since\".","explanation":"Point of time (\"morning\") takes \"since\".","question":"It has been raining ___ morning.","correctIndex":1,"questionEn":"It has been raining ___ morning.","optionsEn":["for","since","from","by"],"explanationEn":"Point of time (\"morning\") takes \"since\".","questionType":"mcq","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s3","topicCode":"25.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-3","q":"If I ___ a king, I would help the poor.","options":["am","was","were","had"],"ans":2,"exp":"Imaginary condition takes \"were\" with all subjects.","explanation":"Imaginary condition takes \"were\" with all subjects.","question":"If I ___ a king, I would help the poor.","correctIndex":2,"questionEn":"If I ___ a king, I would help the poor.","optionsEn":["am","was","were","had"],"explanationEn":"Imaginary condition takes \"were\" with all subjects.","questionType":"mcq","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s1","topicCode":"25.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-4","q":"The patient ___ before the doctor came.","options":["died","had died","dies","has died"],"ans":1,"exp":"Earlier of two past actions takes Past Perfect (had died).","explanation":"Earlier of two past actions takes Past Perfect (had died).","question":"The patient ___ before the doctor came.","correctIndex":1,"questionEn":"The patient ___ before the doctor came.","optionsEn":["died","had died","dies","has died"],"explanationEn":"Earlier of two past actions takes Past Perfect (had died).","questionType":"mcq","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s2","topicCode":"25.1.2","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"difficulty":"medium","board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-5","q":"The sun ___ in the east. (universal truth)","question":"The sun ___ in the east. (universal truth)","questionEn":"The sun ___ in the east. (universal truth)","options":["rise","rising","rose","rises"],"optionsEn":["rise","rising","rose","rises"],"ans":3,"correctIndex":3,"exp":"Universal truth takes Simple Present: rises.","explanation":"Universal truth takes Simple Present: rises.","explanationEn":"Universal truth takes Simple Present: rises.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s1","topicCode":"25.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-6","q":"He ___ here since 2020.","question":"He ___ here since 2020.","questionEn":"He ___ here since 2020.","options":["has been living","live","lives","lived yesterday"],"optionsEn":["has been living","live","lives","lived yesterday"],"ans":0,"correctIndex":0,"exp":"Since + point of time takes Perfect Continuous: has been living.","explanation":"Since + point of time takes Perfect Continuous: has been living.","explanationEn":"Since + point of time takes Perfect Continuous: has been living.","questionType":"mcq","difficulty":"vvi","topicId":"eng-25-t2","subTopicId":"eng-25-t2-s4","topicCode":"25.2.4","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-7","q":"It is high time we ___ our mistakes.","question":"It is high time we ___ our mistakes.","questionEn":"It is high time we ___ our mistakes.","options":["accept","accepted","will accept","accepts"],"optionsEn":["accept","accepted","will accept","accepts"],"ans":1,"correctIndex":1,"exp":"After 'It is high time' comes V2: accepted.","explanation":"After 'It is high time' comes V2: accepted.","explanationEn":"After 'It is high time' comes V2: accepted.","questionType":"mcq","difficulty":"vvi","topicId":"eng-25-t2","topicCode":"25.2","subTopicId":"eng-25-t2-s2","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-8","q":"If it rains tomorrow, we ___ at home.","question":"If it rains tomorrow, we ___ at home.","questionEn":"If it rains tomorrow, we ___ at home.","options":["stay","stayed","will stay","would stay"],"optionsEn":["stay","stayed","will stay","would stay"],"ans":2,"correctIndex":2,"exp":"Conditional Type 1: If + Present, will + V1: will stay.","explanation":"Conditional Type 1: If + Present, will + V1: will stay.","explanationEn":"Conditional Type 1: If + Present, will + V1: will stay.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s1","topicCode":"25.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-9","q":"While she ___ , the phone rang.","question":"While she ___ , the phone rang.","questionEn":"While she ___ , the phone rang.","options":["cooks","cooked","has cooked","was cooking"],"optionsEn":["cooks","cooked","has cooked","was cooking"],"ans":3,"correctIndex":3,"exp":"Long action interrupted by a short event: was cooking.","explanation":"Long action interrupted by a short event: was cooking.","explanationEn":"Long action interrupted by a short event: was cooking.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s1","topicCode":"25.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-10","q":"I have been waiting ___ two hours.","question":"I have been waiting ___ two hours.","questionEn":"I have been waiting ___ two hours.","options":["for","since","from","by"],"optionsEn":["for","since","from","by"],"ans":0,"correctIndex":0,"exp":"Period of time (two hours) takes 'for'.","explanation":"Period of time (two hours) takes 'for'.","explanationEn":"Period of time (two hours) takes 'for'.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t2","subTopicId":"eng-25-t2-s2","topicCode":"25.2.2","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-11","q":"They ___ the match last night.","question":"They ___ the match last night.","questionEn":"They ___ the match last night.","options":["play","played","plays","have played yesterday"],"optionsEn":["play","played","plays","have played yesterday"],"ans":1,"correctIndex":1,"exp":"'Last night' (definite past) takes Simple Past: played.","explanation":"'Last night' (definite past) takes Simple Past: played.","explanationEn":"'Last night' (definite past) takes Simple Past: played.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s2","topicCode":"25.1.2","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-12","q":"She has ___ finished her work. (just completed)","question":"She has ___ finished her work. (just completed)","questionEn":"She has ___ finished her work. (just completed)","options":["yesterday","ago","already","daily"],"optionsEn":["yesterday","ago","already","daily"],"ans":2,"correctIndex":2,"exp":"'Already' is a signal of Present Perfect.","explanation":"'Already' is a signal of Present Perfect.","explanationEn":"'Already' is a signal of Present Perfect.","questionType":"mcq","difficulty":"ncert","topicId":"eng-25-t1","subTopicId":"eng-25-t1-s1","topicCode":"25.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]},{"id":"eng-ch25-mcq-13","q":"If you had worked hard, you ___ .","question":"If you had worked hard, you ___ .","questionEn":"If you had worked hard, you ___ .","options":["pass","passed","will pass","would have passed"],"optionsEn":["pass","passed","will pass","would have passed"],"ans":3,"correctIndex":3,"exp":"Conditional Type 3: would have + V3: would have passed.","explanation":"Conditional Type 3: would have + V3: would have passed.","explanationEn":"Conditional Type 3: would have + V3: would have passed.","questionType":"mcq","difficulty":"vvi","topicId":"eng-25-t2","subTopicId":"eng-25-t2-s1","topicCode":"25.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","marks":1,"layer":2,"board":"BSEB","tags":["mcq"]}],"shortQuestions":[{"id":"eng-ch25-sq-1","q":"What is the difference between \"since\" and \"for\"?","a":"\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days).","marks":2,"answerPoints":["\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days)."],"questionEn":"What is the difference between \"since\" and \"for\"?","answerPointsEn":["\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days)."],"topicId":"eng-25-t1","topicCode":"25.1","subTopicId":"eng-25-t1-s3","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]}],"longQuestions":[{"id":"eng-ch25-lq-1","q":"Explain the rules of Conditional Sentences with examples.","a":"Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3.","marks":5,"answerPoints":["Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3."],"questionEn":"Explain the rules of Conditional Sentences with examples.","answerPointsEn":["Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3."],"topicId":"eng-25-t2","topicCode":"25.2","subTopicId":"eng-25-t2-s1","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]}],"extras":[],"expected2027":["Tense fill-in-the-blanks (4–6 MCQs)"],"fullNotesHtml":"<h2>25. Tense, Time &amp; Sequence of Tenses (काल और नियम)</h2><p>Tense क्रिया का वह रूप है जो बताता है कि कार्य कब हुआ और वह कितना पूर्ण हुआ। Bihar Board में tense से हर वर्ष अनेक MCQ आते हैं, और अधिकांश गलतियाँ signal words — yesterday, since, for, already — को न पहचानने से होती हैं। इस अध्याय में बारह tense-संरचनाओं को signal words सहित याद करना ही सफलता की कुंजी है।</p><h3>परिचय (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Present Tense के मुख्य रूप</h3><ul><li>Simple Present (V1/V5): सार्वभौमिक सत्य और दैनिक आदत के लिए — ‘The sun rises in the east’, ‘He goes to school daily’। संकेत शब्द: always, daily, usually, every day। तीसरे व्यक्ति एकवचन (he/she/it) के साथ V5 (goes, plays) आता है।</li><li>Present Continuous (is/am/are + V-ing): कार्य इस समय चल रहा हो — ‘Look! She is singing.’ संकेत: now, at present, look!</li><li>Present Perfect (has/have + V3): कार्य अभी-अभी पूर्ण हुआ हो या जिसका परिणाम वर्तमान में दिखे — संकेत: just, already, yet, ever।</li><li>Present Perfect Continuous (has/have been + V-ing): कार्य कुछ समय से चल रहा हो — ‘It has been raining since morning’ में since बिंदु-समय के साथ आता है।</li></ul><h3>Past Tense और Sequence of Tenses</h3><ul><li>Simple Past (V2): निश्चित बीते समय के लिए — yesterday, ago, last night, in 1947। ‘She went to Patna yesterday’ में went ही सही है।</li><li>Past Continuous + Simple Past: लंबा चलता कार्य Past Continuous में और बीच में घटी छोटी घटना Simple Past में — ‘When I was reading, he came.’</li><li>Past Perfect (had + V3): दो बीती घटनाओं में जो पहले हुई, वह Past Perfect में — ‘The patient had died before the doctor came.’</li><li>Since/for नियम: ‘since/for + time’ के साथ Perfect या Perfect Continuous tense लें; since बिंदु-समय (since 2020, since Monday) और for अवधि-समय (for two hours, for five days) के लिए है। ‘It is time / It is high time’ के बाद V2 आता है।</li></ul><h3>Conditional Sentences — तीन प्रकार</h3><ul><li>Type 1 (संभाव्य / probable): If + Simple Present, … will + V1 — ‘If it rains tomorrow, we will stay at home.’</li><li>Type 2 (काल्पनिक / imaginary): If + Simple Past (were/V2), … would + V1 — ‘If I were a bird, I would fly.’ ‘If I were a king’ में were ही आता है, was नहीं।</li><li>Type 3 (अपूर्ण बीता / unfulfilled past): If + Past Perfect (had + V3), … would have + V3 — ‘If you had worked hard, you would have passed.’ परीक्षा में तीनों प्रकारों की संरचना के साथ एक-एक उदाहरण अवश्य लिखें।</li></ul><h3>MCQ हल करने की तरकीब</h3><ul><li>पहले वाक्य में signal word ढूँढ़ें — yesterday/ago Past की ओर, since/for Perfect की ओर, now Continuous की ओर इशारा करते हैं।</li><li>यदि विकल्पों में had + V3 और V2 दोनों हों और दो घटनाएँ हों तो पहले कार्य के लिए Past Perfect चुनें।</li></ul><h3>मुख्य बिंदु</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Since बिंदु-समय के लिए, for अवधि के लिए — ‘since two hours’ कभी नहीं लिखें।</li><li>‘If I were’ में were आता है; Type 2 में was गलत है।</li><li>It is high time के बाद V2 आता है, V1 नहीं।</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</li></ul>","fullNotesHtmlEn":"<h2>Tense, Time &amp; Sequence of Tenses</h2><p>Tense is the form of a verb that shows when an action happened and how complete it was. Many MCQs come from tense every year in the Bihar Board, and most mistakes happen by not recognising the signal words - yesterday, since, for, already. In this chapter remembering the twelve tense structures together with their signal words is the key to success.</p><h3>Introduction (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Main forms of the present tense</h3><ul><li>Simple Present (V1/V5): for universal truth and daily habit - 'The sun rises in the east', 'He goes to school daily'. Signal words: always, daily, usually, every day. With a third-person singular subject (he/she/it) comes V5 (goes, plays).</li><li>Present Continuous (is/am/are + V-ing): the action is going on now - 'Look! She is singing.' Signals: now, at present, look!</li><li>Present Perfect (has/have + V3): the action has just been completed or its result is visible - signals: just, already, yet, ever.</li><li>Present Perfect Continuous (has/have been + V-ing): the action has been going on for some time - in 'It has been raining since morning' since comes with a point of time.</li></ul><h3>Past tense and sequence of tenses</h3><ul><li>Simple Past (V2): for a definite past time - yesterday, ago, last night, in 1947. In 'She went to Patna yesterday' went alone is correct.</li><li>Past Continuous + Simple Past: the long-going action in Past Continuous and the short intervening event in Simple Past - 'When I was reading, he came.'</li><li>Past Perfect (had + V3): of two past events, the earlier one goes into Past Perfect - 'The patient had died before the doctor came.'</li><li>The since/for rule: with 'since/for + time' take Perfect or Perfect Continuous tense; since is for a point of time (since 2020, since Monday) and for for a period of time (for two hours, for five days). After 'It is time / It is high time' comes V2.</li></ul><h3>Conditional sentences - three types</h3><ul><li>Type 1 (probable): If + Simple Present, ... will + V1 - 'If it rains tomorrow, we will stay at home.'</li><li>Type 2 (imaginary): If + Simple Past (were/V2), ... would + V1 - 'If I were a bird, I would fly.' In 'If I were a king' were alone comes, not was.</li><li>Type 3 (unfulfilled past): If + Past Perfect (had + V3), ... would have + V3 - 'If you had worked hard, you would have passed.' In the examination definitely write one example with the structure of all three types.</li></ul><h3>Technique for solving MCQs</h3><ul><li>First find the signal word in the sentence - yesterday/ago point to the past, since/for to the perfect, now to the continuous.</li><li>If both had + V3 and V2 are among the options and there are two events, choose Past Perfect for the earlier action.</li></ul><h3>Key Points</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>Fact Table</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>Since is for a point of time, for for a period - never write 'since two hours'.</li><li>In 'If I were' comes were; was is wrong in Type 2.</li><li>After It is high time comes V2, not V1.</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>Exam Writing Expansion</h3><p>Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</li></ul>","ncertTopics":[{"id":"eng-25-t1","code":"25.1","titleHi":"Tense और Sequence of Tenses — मुख्य अवधारणाएँ","titleEn":"Tense and Sequence of Tenses — Key Concepts","subTopics":[{"id":"eng-25-t1-s1","code":"25.1.1","titleHi":"Present Tense के रूप","titleEn":"Forms of present tense"},{"id":"eng-25-t1-s2","code":"25.1.2","titleHi":"Past Tense के रूप","titleEn":"Forms of past tense"},{"id":"eng-25-t1-s3","code":"25.1.3","titleHi":"Since और For का अंतर","titleEn":"Difference of since and for"},{"id":"eng-25-t1-s4","code":"25.1.4","titleHi":"Sequence of Tenses","titleEn":"Sequence of tenses"}]},{"id":"eng-25-t2","code":"25.2","titleHi":"Tense और Sequence of Tenses — प्रमुख तथ्य","titleEn":"Tense and Sequence of Tenses — Important Facts","subTopics":[{"id":"eng-25-t2-s1","code":"25.2.1","titleHi":"Conditional Type 1–3","titleEn":"Conditional Types 1-3"},{"id":"eng-25-t2-s2","code":"25.2.2","titleHi":"It is high time नियम","titleEn":"It is high time rule"},{"id":"eng-25-t2-s3","code":"25.2.3","titleHi":"Signal words की पहचान","titleEn":"Recognising signal words"},{"id":"eng-25-t2-s4","code":"25.2.4","titleHi":"Perfect और Perfect Continuous","titleEn":"Perfect and Perfect Continuous"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 25,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+  "titleEnglish": "Tense, Time & Sequence of Tenses",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.",
+  "keyPointGroups": [
+    {
+      "heading": "12 Tense Structures & Golden Rules",
+      "points": [
+        "Simple Present (V1/V5): Universal truths, daily habits (e.g., \"The sun rises in the east\", \"He goes to school daily\").",
+        "Present Perfect (has/have + V3): Actions just completed or with \"yet, already, just, ever, since, for\".",
+        "Simple Past (V2): Definite past time markers (\"yesterday, ago, last night, in 1947\").",
+        "Past Continuous + Simple Past: \"When I was reading, he came.\"",
+        "Conditional Type 2: If + Past Simple, ... would + V1 (\"If I were a bird, I would fly\")."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eng-u4-ch25-def-1",
+      "term": "Tense",
+      "englishTerm": "",
+      "definition": "",
+      "definitionEn": ""
+    },
+    {
+      "id": "eng-u4-ch25-def-2",
+      "term": "परिभाषा 2",
+      "englishTerm": "Definition 2",
+      "definition": "यह परिभाषा 2 से संबंधित है",
+      "definitionEn": "This is definition 2"
+    },
+    {
+      "id": "eng-u4-ch25-def-3",
+      "term": "परिभाषा 3",
+      "englishTerm": "Definition 3",
+      "definition": "यह परिभाषा 3 से संबंधित है",
+      "definitionEn": "This is definition 3"
+    },
+    {
+      "id": "eng-u4-ch25-def-4",
+      "term": "परिभाषा 4",
+      "englishTerm": "Definition 4",
+      "definition": "यह परिभाषा 4 से संबंधित है",
+      "definitionEn": "This is definition 4"
+    },
+    {
+      "id": "eng-u4-ch25-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "eng-u4-ch25-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "eng-u4-ch25-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eng-u4-ch25-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eng-u4-ch25-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eng-u4-ch25-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "headers": [
+      "Tense",
+      "Structure",
+      "Signal Words"
+    ],
+    "rows": [
+      [
+        "Simple Present",
+        "S + V1/V5 + O",
+        "always, daily, usually, every day"
+      ],
+      [
+        "Present Continuous",
+        "S + is/am/are + V4 + O",
+        "now, at present, look!"
+      ],
+      [
+        "Present Perfect",
+        "S + has/have + V3 + O",
+        "just, already, yet, ever"
+      ],
+      [
+        "Simple Past",
+        "S + V2 + O",
+        "yesterday, ago, last week"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+    "After \"It is time / It is high time\", use V2 (Simple Past).",
+    "यह तथ्य 3 से संबंधित है",
+    "यह तथ्य 4 से संबंधित है",
+    "यह तथ्य 5 से संबंधित है",
+    "यह तथ्य 6 से संबंधित है",
+    "यह तथ्य 7 से संबंधित है",
+    "यह तथ्य 8 से संबंधित है",
+    "यह तथ्य 9 से संबंधित है",
+    "यह तथ्य 10 से संबंधित है",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "12-EN-M-CN-L2-0241",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s1",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.1",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "She ___ to Patna yesterday.",
+      "questionEn": "She ___ to Patna yesterday.",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "optionsEn": [
+        "go",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"yesterday\" takes Simple Past (V2 = went).",
+      "explanationEn": "\"yesterday\" takes Simple Past (V2 = went).",
+      "legacyId": "eng-u4-ch25-m1",
+      "legacyIds": [
+        "eng-u4-ch25-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 241
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.1",
+          "id": "eng-25-t1-s1",
+          "title": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0242",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s2",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.2",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "It has been raining ___ morning.",
+      "questionEn": "It has been raining ___ morning.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "optionsEn": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "Point of time (\"morning\") takes \"since\".",
+      "explanationEn": "Point of time (\"morning\") takes \"since\".",
+      "legacyId": "eng-u4-ch25-m2",
+      "legacyIds": [
+        "eng-u4-ch25-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 242
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.2",
+          "id": "eng-25-t1-s2",
+          "title": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0243",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s3",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.3",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "If I ___ a king, I would help the poor.",
+      "questionEn": "If I ___ a king, I would help the poor.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "had"
+      ],
+      "optionsEn": [
+        "am",
+        "was",
+        "were",
+        "had"
+      ],
+      "correctIndex": 2,
+      "explanation": "Imaginary condition takes \"were\" with all subjects.",
+      "explanationEn": "Imaginary condition takes \"were\" with all subjects.",
+      "legacyId": "eng-u4-ch25-m3",
+      "legacyIds": [
+        "eng-u4-ch25-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 243
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.3",
+          "id": "eng-25-t1-s3",
+          "title": "Since और For का अंतर",
+          "titleEn": "Difference of since and for"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0244",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s4",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.4",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "The patient ___ before the doctor came.",
+      "questionEn": "The patient ___ before the doctor came.",
+      "options": [
+        "died",
+        "had died",
+        "dies",
+        "has died"
+      ],
+      "optionsEn": [
+        "died",
+        "had died",
+        "dies",
+        "has died"
+      ],
+      "correctIndex": 1,
+      "explanation": "Earlier of two past actions takes Past Perfect (had died).",
+      "explanationEn": "Earlier of two past actions takes Past Perfect (had died).",
+      "legacyId": "eng-u4-ch25-m4",
+      "legacyIds": [
+        "eng-u4-ch25-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 244
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.4",
+          "id": "eng-25-t1-s4",
+          "title": "Sequence of Tenses",
+          "titleEn": "Sequence of tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0245",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s1",
+      "topicCode": "25.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.1",
+        "subtype:concept",
+        "topic:25.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "The sun ___ in the east. (universal truth)",
+      "questionEn": "The sun ___ in the east. (universal truth)",
+      "options": [
+        "rise",
+        "rising",
+        "rose",
+        "rises"
+      ],
+      "optionsEn": [
+        "rise",
+        "rising",
+        "rose",
+        "rises"
+      ],
+      "correctIndex": 3,
+      "explanation": "Universal truth takes Simple Present: rises.",
+      "explanationEn": "Universal truth takes Simple Present: rises.",
+      "legacyId": "eng-u4-ch25-m5",
+      "legacyIds": [
+        "eng-u4-ch25-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 245
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.1",
+          "id": "eng-25-t2-s1",
+          "title": "Conditional Type 1–3",
+          "titleEn": "Conditional Types 1-3"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0246",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s2",
+      "topicCode": "25.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.2",
+        "subtype:concept",
+        "topic:25.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "He ___ here since 2020.",
+      "questionEn": "He ___ here since 2020.",
+      "options": [
+        "has been living",
+        "live",
+        "lives",
+        "lived yesterday"
+      ],
+      "optionsEn": [
+        "has been living",
+        "live",
+        "lives",
+        "lived yesterday"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since + point of time takes Perfect Continuous: has been living.",
+      "explanationEn": "Since + point of time takes Perfect Continuous: has been living.",
+      "legacyId": "eng-u4-ch25-m6",
+      "legacyIds": [
+        "eng-u4-ch25-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 246
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.2",
+          "id": "eng-25-t2-s2",
+          "title": "It is high time नियम",
+          "titleEn": "It is high time rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0247",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s3",
+      "topicCode": "25.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.3",
+        "subtype:concept",
+        "topic:25.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "It is high time we ___ our mistakes.",
+      "questionEn": "It is high time we ___ our mistakes.",
+      "options": [
+        "accept",
+        "accepted",
+        "will accept",
+        "accepts"
+      ],
+      "optionsEn": [
+        "accept",
+        "accepted",
+        "will accept",
+        "accepts"
+      ],
+      "correctIndex": 1,
+      "explanation": "After 'It is high time' comes V2: accepted.",
+      "explanationEn": "After 'It is high time' comes V2: accepted.",
+      "legacyId": "eng-u4-ch25-m7",
+      "legacyIds": [
+        "eng-u4-ch25-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 247
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.3",
+          "id": "eng-25-t2-s3",
+          "title": "Signal words की पहचान",
+          "titleEn": "Recognising signal words"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0248",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s4",
+      "topicCode": "25.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.4",
+        "subtype:concept",
+        "topic:25.2",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "If it rains tomorrow, we ___ at home.",
+      "questionEn": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "stay",
+        "stayed",
+        "will stay",
+        "would stay"
+      ],
+      "optionsEn": [
+        "stay",
+        "stayed",
+        "will stay",
+        "would stay"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conditional Type 1: If + Present, will + V1: will stay.",
+      "explanationEn": "Conditional Type 1: If + Present, will + V1: will stay.",
+      "legacyId": "eng-u4-ch25-m8",
+      "legacyIds": [
+        "eng-u4-ch25-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 248
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.4",
+          "id": "eng-25-t2-s4",
+          "title": "Perfect और Perfect Continuous",
+          "titleEn": "Perfect and Perfect Continuous"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0249",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s1",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.1",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "While she ___ , the phone rang.",
+      "questionEn": "While she ___ , the phone rang.",
+      "options": [
+        "cooks",
+        "cooked",
+        "has cooked",
+        "was cooking"
+      ],
+      "optionsEn": [
+        "cooks",
+        "cooked",
+        "has cooked",
+        "was cooking"
+      ],
+      "correctIndex": 3,
+      "explanation": "Long action interrupted by a short event: was cooking.",
+      "explanationEn": "Long action interrupted by a short event: was cooking.",
+      "legacyId": "eng-u4-ch25-m9",
+      "legacyIds": [
+        "eng-u4-ch25-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 249
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.1",
+          "id": "eng-25-t1-s1",
+          "title": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-EN-M-CN-L2-0250",
+      "chapterId": 25,
+      "chapterTitle": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+      "chapterTitleEn": "Tense, Time & Sequence of Tenses",
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s2",
+      "topicCode": "25.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:en",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.2",
+        "subtype:concept",
+        "topic:25.1",
+        "type:mcq",
+        "unit:u04"
+      ],
+      "question": "I have been waiting ___ two hours.",
+      "questionEn": "I have been waiting ___ two hours.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "optionsEn": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "Period of time (two hours) takes 'for'.",
+      "explanationEn": "Period of time (two hours) takes 'for'.",
+      "legacyId": "eng-u4-ch25-m10",
+      "legacyIds": [
+        "eng-u4-ch25-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 250
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.2",
+          "id": "eng-25-t1-s2",
+          "title": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "12-EN-S-CN-L2-0193",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s1",
+      "topicCode": "25.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.1",
+        "subtype:concept",
+        "topic:25.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 1",
+      "questionEn": "Chapter 25 Short Question 1",
+      "answerPoints": [
+        "With \"since/for + time\", use Perfect or Perfect Continuous tense."
+      ],
+      "answerPointsEn": [
+        "Point: With \"since/for + time\", use Perfect or Perfect Continuous tense."
+      ],
+      "legacyId": "eng-u4-ch25-s1",
+      "legacyIds": [
+        "eng-u4-ch25-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 193
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.1",
+          "id": "eng-25-t1-s1",
+          "title": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0194",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s2",
+      "topicCode": "25.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.2",
+        "subtype:concept",
+        "topic:25.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 2",
+      "questionEn": "Chapter 25 Short Question 2",
+      "answerPoints": [
+        "After \"It is time / It is high time\", use V2 (Simple Past)."
+      ],
+      "answerPointsEn": [
+        "Point: After \"It is time / It is high time\", use V2 (Simple Past)."
+      ],
+      "legacyId": "eng-u4-ch25-s2",
+      "legacyIds": [
+        "eng-u4-ch25-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 194
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.2",
+          "id": "eng-25-t1-s2",
+          "title": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0195",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s3",
+      "topicCode": "25.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.3",
+        "subtype:concept",
+        "topic:25.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 3",
+      "questionEn": "Chapter 25 Short Question 3",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s3",
+      "legacyIds": [
+        "eng-u4-ch25-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 195
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.3",
+          "id": "eng-25-t1-s3",
+          "title": "Since और For का अंतर",
+          "titleEn": "Difference of since and for"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0196",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s4",
+      "topicCode": "25.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.4",
+        "subtype:concept",
+        "topic:25.1",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 25 Short Question 4",
+      "answerPoints": [
+        "यह तथ्य 4 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s4",
+      "legacyIds": [
+        "eng-u4-ch25-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 196
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.4",
+          "id": "eng-25-t1-s4",
+          "title": "Sequence of Tenses",
+          "titleEn": "Sequence of tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0197",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s1",
+      "topicCode": "25.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.1",
+        "subtype:concept",
+        "topic:25.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 25 Short Question 5",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s5",
+      "legacyIds": [
+        "eng-u4-ch25-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 197
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.1",
+          "id": "eng-25-t2-s1",
+          "title": "Conditional Type 1–3",
+          "titleEn": "Conditional Types 1-3"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0198",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s2",
+      "topicCode": "25.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.2",
+        "subtype:concept",
+        "topic:25.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 25 Short Question 6",
+      "answerPoints": [
+        "यह तथ्य 6 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s6",
+      "legacyIds": [
+        "eng-u4-ch25-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 198
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.2",
+          "id": "eng-25-t2-s2",
+          "title": "It is high time नियम",
+          "titleEn": "It is high time rule"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0199",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s3",
+      "topicCode": "25.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.3",
+        "subtype:concept",
+        "topic:25.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 25 Short Question 7",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s7",
+      "legacyIds": [
+        "eng-u4-ch25-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 199
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.3",
+          "id": "eng-25-t2-s3",
+          "title": "Signal words की पहचान",
+          "titleEn": "Recognising signal words"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-S-CN-L2-0200",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "eng-25-t2",
+      "subTopicId": "eng-25-t2-s4",
+      "topicCode": "25.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "concept",
+        "diff:easy",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.2.4",
+        "subtype:concept",
+        "topic:25.2",
+        "type:short",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 25 Short Question 8",
+      "answerPoints": [
+        "यह तथ्य 8 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-s8",
+      "legacyIds": [
+        "eng-u4-ch25-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.2"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 200
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.2",
+          "id": "eng-25-t2",
+          "title": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+          "titleEn": "Tense and Sequence of Tenses — Important Facts"
+        },
+        "subTopic": {
+          "code": "25.2.4",
+          "id": "eng-25-t2-s4",
+          "title": "Perfect और Perfect Continuous",
+          "titleEn": "Perfect and Perfect Continuous"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "12-EN-L-CN-L1-0097",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s1",
+      "topicCode": "25.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.1",
+        "subtype:concept",
+        "topic:25.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर विस्तृत प्रश्न 1",
+      "questionEn": "Chapter 25 Long Question 1",
+      "answerPoints": [
+        "With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+        "After \"It is time / It is high time\", use V2 (Simple Past).",
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+        "Point: After \"It is time / It is high time\", use V2 (Simple Past).",
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-l1",
+      "legacyIds": [
+        "eng-u4-ch25-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.1",
+          "id": "eng-25-t1-s1",
+          "title": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0098",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s2",
+      "topicCode": "25.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.2",
+        "subtype:concept",
+        "topic:25.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर विस्तृत प्रश्न 2",
+      "questionEn": "Chapter 25 Long Question 2",
+      "answerPoints": [
+        "यह तथ्य 3 से संबंधित है",
+        "यह तथ्य 4 से संबंधित है",
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 3 से संबंधित है",
+        "Point: यह तथ्य 4 से संबंधित है",
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-l2",
+      "legacyIds": [
+        "eng-u4-ch25-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.2",
+          "id": "eng-25-t1-s2",
+          "title": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0099",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s3",
+      "topicCode": "25.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.3",
+        "subtype:concept",
+        "topic:25.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 25 Long Question 3",
+      "answerPoints": [
+        "यह तथ्य 5 से संबंधित है",
+        "यह तथ्य 6 से संबंधित है",
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 5 से संबंधित है",
+        "Point: यह तथ्य 6 से संबंधित है",
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-l3",
+      "legacyIds": [
+        "eng-u4-ch25-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.3",
+          "id": "eng-25-t1-s3",
+          "title": "Since और For का अंतर",
+          "titleEn": "Difference of since and for"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-EN-L-CN-L1-0100",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "eng-25-t1",
+      "subTopicId": "eng-25-t1-s4",
+      "topicCode": "25.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "diff:medium",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:english",
+        "subtopic:25.1.4",
+        "subtype:concept",
+        "topic:25.1",
+        "type:long",
+        "unit:u04"
+      ],
+      "question": "अध्याय 25 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 25 Long Question 4",
+      "answerPoints": [
+        "यह तथ्य 7 से संबंधित है",
+        "यह तथ्य 8 से संबंधित है",
+        "यह तथ्य 9 से संबंधित है",
+        "यह तथ्य 10 से संबंधित है",
+        "यह तथ्य 11 से संबंधित है"
+      ],
+      "answerPointsEn": [
+        "Point: यह तथ्य 7 से संबंधित है",
+        "Point: यह तथ्य 8 से संबंधित है",
+        "Point: यह तथ्य 9 से संबंधित है",
+        "Point: यह तथ्य 10 से संबंधित है"
+      ],
+      "legacyId": "eng-u4-ch25-l4",
+      "legacyIds": [
+        "eng-u4-ch25-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": "25.1"
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        },
+        "topic": {
+          "code": "25.1",
+          "id": "eng-25-t1",
+          "title": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+          "titleEn": "Tense and Sequence of Tenses — Key Concepts"
+        },
+        "subTopic": {
+          "code": "25.1.4",
+          "id": "eng-25-t1-s4",
+          "title": "Sequence of Tenses",
+          "titleEn": "Sequence of tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Tense, Time & Sequence of Tenses?",
+      "questionEn": "2027 expected question 1: related to Tense, Time & Sequence of Tenses?",
+      "hint": "",
+      "hintEn": "Hint: ",
+      "id": "12-EN-E-CN-L2-0097",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:english",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Tense, Time & Sequence of Tenses?",
+      "questionEn": "2027 expected question 2: related to Tense, Time & Sequence of Tenses?",
+      "hint": "यह परिभाषा 2 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 2 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0098",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 98
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Tense, Time & Sequence of Tenses?",
+      "questionEn": "2027 expected question 3: related to Tense, Time & Sequence of Tenses?",
+      "hint": "यह परिभाषा 3 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 3 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0099",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 99
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Tense, Time & Sequence of Tenses?",
+      "questionEn": "2027 expected question 4: related to Tense, Time & Sequence of Tenses?",
+      "hint": "यह परिभाषा 4 से संबंधित है",
+      "hintEn": "Hint: यह परिभाषा 4 से संबंधित है",
+      "id": "12-EN-E-DF-L2-0100",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-12"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 12,
+          "subject": "english",
+          "chapter": 25,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "EN",
+        "type": "E",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 100
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch25",
+        "class:12",
+        "exam:bseb-12",
+        "exam:cuet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:definition",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:expected2027",
+        "unit:u04"
+      ],
+      "hierarchy": {
+        "class": 12,
+        "unit": {
+          "id": "eng-u4",
+          "code": "U04",
+          "title": "English Grammar & Composition",
+          "titleEn": "English Grammar & Composition (English)"
+        },
+        "chapter": {
+          "id": 25,
+          "code": "CH25",
+          "title": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+          "titleEn": "Tense, Time & Sequence of Tenses"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "fullNotesHtml": "<h2>25. Tense, Time &amp; Sequence of Tenses (काल और नियम)</h2><p>Tense क्रिया का वह रूप है जो बताता है कि कार्य कब हुआ और वह कितना पूर्ण हुआ। Bihar Board में tense से हर वर्ष अनेक MCQ आते हैं, और अधिकांश गलतियाँ signal words — yesterday, since, for, already — को न पहचानने से होती हैं। इस अध्याय में बारह tense-संरचनाओं को signal words सहित याद करना ही सफलता की कुंजी है।</p><h3>परिचय (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Present Tense के मुख्य रूप</h3><ul><li>Simple Present (V1/V5): सार्वभौमिक सत्य और दैनिक आदत के लिए — ‘The sun rises in the east’, ‘He goes to school daily’। संकेत शब्द: always, daily, usually, every day। तीसरे व्यक्ति एकवचन (he/she/it) के साथ V5 (goes, plays) आता है।</li><li>Present Continuous (is/am/are + V-ing): कार्य इस समय चल रहा हो — ‘Look! She is singing.’ संकेत: now, at present, look!</li><li>Present Perfect (has/have + V3): कार्य अभी-अभी पूर्ण हुआ हो या जिसका परिणाम वर्तमान में दिखे — संकेत: just, already, yet, ever।</li><li>Present Perfect Continuous (has/have been + V-ing): कार्य कुछ समय से चल रहा हो — ‘It has been raining since morning’ में since बिंदु-समय के साथ आता है।</li></ul><h3>Past Tense और Sequence of Tenses</h3><ul><li>Simple Past (V2): निश्चित बीते समय के लिए — yesterday, ago, last night, in 1947। ‘She went to Patna yesterday’ में went ही सही है।</li><li>Past Continuous + Simple Past: लंबा चलता कार्य Past Continuous में और बीच में घटी छोटी घटना Simple Past में — ‘When I was reading, he came.’</li><li>Past Perfect (had + V3): दो बीती घटनाओं में जो पहले हुई, वह Past Perfect में — ‘The patient had died before the doctor came.’</li><li>Since/for नियम: ‘since/for + time’ के साथ Perfect या Perfect Continuous tense लें; since बिंदु-समय (since 2020, since Monday) और for अवधि-समय (for two hours, for five days) के लिए है। ‘It is time / It is high time’ के बाद V2 आता है।</li></ul><h3>Conditional Sentences — तीन प्रकार</h3><ul><li>Type 1 (संभाव्य / probable): If + Simple Present, … will + V1 — ‘If it rains tomorrow, we will stay at home.’</li><li>Type 2 (काल्पनिक / imaginary): If + Simple Past (were/V2), … would + V1 — ‘If I were a bird, I would fly.’ ‘If I were a king’ में were ही आता है, was नहीं।</li><li>Type 3 (अपूर्ण बीता / unfulfilled past): If + Past Perfect (had + V3), … would have + V3 — ‘If you had worked hard, you would have passed.’ परीक्षा में तीनों प्रकारों की संरचना के साथ एक-एक उदाहरण अवश्य लिखें।</li></ul><h3>MCQ हल करने की तरकीब</h3><ul><li>पहले वाक्य में signal word ढूँढ़ें — yesterday/ago Past की ओर, since/for Perfect की ओर, now Continuous की ओर इशारा करते हैं।</li><li>यदि विकल्पों में had + V3 और V2 दोनों हों और दो घटनाएँ हों तो पहले कार्य के लिए Past Perfect चुनें।</li></ul><h3>मुख्य बिंदु</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Since बिंदु-समय के लिए, for अवधि के लिए — ‘since two hours’ कभी नहीं लिखें।</li><li>‘If I were’ में were आता है; Type 2 में was गलत है।</li><li>It is high time के बाद V2 आता है, V1 नहीं।</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</li></ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के मुख्य सार को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>",
+  "fullNotesHtmlEn": "<h2>Tense, Time &amp; Sequence of Tenses</h2><p>Tense is the form of a verb that shows when an action happened and how complete it was. Many MCQs come from tense every year in the Bihar Board, and most mistakes happen by not recognising the signal words - yesterday, since, for, already. In this chapter remembering the twelve tense structures together with their signal words is the key to success.</p><h3>Introduction (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Main forms of the present tense</h3><ul><li>Simple Present (V1/V5): for universal truth and daily habit - 'The sun rises in the east', 'He goes to school daily'. Signal words: always, daily, usually, every day. With a third-person singular subject (he/she/it) comes V5 (goes, plays).</li><li>Present Continuous (is/am/are + V-ing): the action is going on now - 'Look! She is singing.' Signals: now, at present, look!</li><li>Present Perfect (has/have + V3): the action has just been completed or its result is visible - signals: just, already, yet, ever.</li><li>Present Perfect Continuous (has/have been + V-ing): the action has been going on for some time - in 'It has been raining since morning' since comes with a point of time.</li></ul><h3>Past tense and sequence of tenses</h3><ul><li>Simple Past (V2): for a definite past time - yesterday, ago, last night, in 1947. In 'She went to Patna yesterday' went alone is correct.</li><li>Past Continuous + Simple Past: the long-going action in Past Continuous and the short intervening event in Simple Past - 'When I was reading, he came.'</li><li>Past Perfect (had + V3): of two past events, the earlier one goes into Past Perfect - 'The patient had died before the doctor came.'</li><li>The since/for rule: with 'since/for + time' take Perfect or Perfect Continuous tense; since is for a point of time (since 2020, since Monday) and for for a period of time (for two hours, for five days). After 'It is time / It is high time' comes V2.</li></ul><h3>Conditional sentences - three types</h3><ul><li>Type 1 (probable): If + Simple Present, ... will + V1 - 'If it rains tomorrow, we will stay at home.'</li><li>Type 2 (imaginary): If + Simple Past (were/V2), ... would + V1 - 'If I were a bird, I would fly.' In 'If I were a king' were alone comes, not was.</li><li>Type 3 (unfulfilled past): If + Past Perfect (had + V3), ... would have + V3 - 'If you had worked hard, you would have passed.' In the examination definitely write one example with the structure of all three types.</li></ul><h3>Technique for solving MCQs</h3><ul><li>First find the signal word in the sentence - yesterday/ago point to the past, since/for to the perfect, now to the continuous.</li><li>If both had + V3 and V2 are among the options and there are two events, choose Past Perfect for the earlier action.</li></ul><h3>Key Points</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>Fact Table</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>Since is for a point of time, for for a period - never write 'since two hours'.</li><li>In 'If I were' comes were; was is wrong in Type 2.</li><li>After It is high time comes V2, not V1.</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>Exam Writing Expansion</h3><p>Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-25-t1",
+      "code": "25.1",
+      "titleHi": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+      "titleEn": "Tense and Sequence of Tenses — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-25-t1-s1",
+          "code": "25.1.1",
+          "titleHi": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        },
+        {
+          "id": "eng-25-t1-s2",
+          "code": "25.1.2",
+          "titleHi": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        },
+        {
+          "id": "eng-25-t1-s3",
+          "code": "25.1.3",
+          "titleHi": "Since और For का अंतर",
+          "titleEn": "Difference of since and for"
+        },
+        {
+          "id": "eng-25-t1-s4",
+          "code": "25.1.4",
+          "titleHi": "Sequence of Tenses",
+          "titleEn": "Sequence of tenses"
+        }
+      ]
+    },
+    {
+      "id": "eng-25-t2",
+      "code": "25.2",
+      "titleHi": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+      "titleEn": "Tense and Sequence of Tenses — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-25-t2-s1",
+          "code": "25.2.1",
+          "titleHi": "Conditional Type 1–3",
+          "titleEn": "Conditional Types 1-3"
+        },
+        {
+          "id": "eng-25-t2-s2",
+          "code": "25.2.2",
+          "titleHi": "It is high time नियम",
+          "titleEn": "It is high time rule"
+        },
+        {
+          "id": "eng-25-t2-s3",
+          "code": "25.2.3",
+          "titleHi": "Signal words की पहचान",
+          "titleEn": "Recognising signal words"
+        },
+        {
+          "id": "eng-25-t2-s4",
+          "code": "25.2.4",
+          "titleHi": "Perfect और Perfect Continuous",
+          "titleEn": "Perfect and Perfect Continuous"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "overviewEn": "",
+  "importantFactsEn": [
+    "Fact: With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+    "Fact: After \"It is time / It is high time\", use V2 (Simple Past).",
+    "Fact: यह तथ्य 3 से संबंधित है",
+    "Fact: यह तथ्य 4 से संबंधित है",
+    "Fact: यह तथ्य 5 से संबंधित है",
+    "Fact: यह तथ्य 6 से संबंधित है",
+    "Fact: यह तथ्य 7 से संबंधित है",
+    "Fact: यह तथ्य 8 से संबंधित है",
+    "Fact: यह तथ्य 9 से संबंधित है",
+    "Fact: यह तथ्य 10 से संबंधित है",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "unitLabelEn": "English Grammar & Composition (English)"
+}

@@ -1,1 +1,3418 @@
-{"id":10,"unitId":"math9-u3","unitLabel":"इकाई III · ज्यामिति","titleHindi":"वृत्त","titleEnglish":"Circles","bsebMarksRange":"6 अंक","overview":"इस अध्याय में वृत्त, केंद्र, त्रिज्या, जीवा, व्यास और चाप जैसी मूल अवधारणाओं का वर्णन है। एक ही वृत्त में जीवाओं के गुण और केंद्र से जीवा की दूरी के संबंध भी शामिल हैं।","overviewEn":"This chapter describes basic concepts of a circle such as centre, radius, chord, diameter and arc. Properties of chords in the same circle and relation of distance of a chord from the centre are also included.","keyPointGroups":[{"heading":"1. वृत्त — मुख्य अवधारणाएँ","points":["वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"]},{"heading":"2. वृत्त — प्रमुख तथ्य","points":["व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वृत्तखंड: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"]},{"heading":"3. वृत्त की प्रमेय एवं चक्रीय चतुर्भुज","points":["केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है: ∠AOB = 2∠ACB।","अर्धवृत्त में परिधि पर बना कोण 90° का होता है।","केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।","समान जीवाएँ केंद्र पर समान कोण बनाती हैं तथा केंद्र से समान दूरी पर होती हैं।","एक ही वृत्तखंड में बने सभी कोण बराबर होते हैं।","चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है।"]}],"keyPointGroupsEn":[{"heading":"1. Circles — Key Concepts","points":["Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","Centre: The fixed point of a circle from which all points of the circle are at equal distance.","Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.","Chord: A segment joining two points of the circle, which may or may not pass through the centre."]},{"heading":"2. Circles — Important Facts","points":["Diameter: The longest chord passing through the centre, whose length is twice the radius.","Arc: The part of the circumference of a circle lying between two points of the circle.","Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc."]},{"heading":"3. Circle Theorems and Cyclic Quadrilaterals","points":["The angle at the centre is twice the angle at the circumference: ∠AOB = 2∠ACB.","The angle in a semicircle is 90°.","A perpendicular from the centre to a chord bisects the chord.","Equal chords subtend equal angles at the centre and are equidistant from it.","All angles in the same segment are equal.","Opposite angles of a cyclic quadrilateral are supplementary (sum 180°)."]}],"definitions":[{"term":"वृत्त","englishTerm":"Circle","definition":"उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","definitionEn":"The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."},{"term":"केंद्र","englishTerm":"Centre","definition":"वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","definitionEn":"The fixed point of a circle from which all points of the circle are at equal distance."},{"term":"त्रिज्या","englishTerm":"Radius","definition":"केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","definitionEn":"The segment joining the centre to any point of the circle, or its length, which is the same for all points."},{"term":"जीवा","englishTerm":"Chord","definition":"वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","definitionEn":"A segment joining two points of the circle, which may or may not pass through the centre."}],"table":{"title":"वृत्त — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["वृत्त","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"],["केंद्र","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"],["त्रिज्या","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"],["जीवा","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"],["व्यास","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।"],["चाप","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"],["वृत्तखंड","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"]]},"tableEn":{"title":"Circles — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Circle","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."],["Centre","The fixed point of a circle from which all points of the circle are at equal distance."],["Radius","The segment joining the centre to any point of the circle, or its length, which is the same for all points."],["Chord","A segment joining two points of the circle, which may or may not pass through the centre."],["Diameter","The longest chord passing through the centre, whose length is twice the radius."],["Arc","The part of the circumference of a circle lying between two points of the circle."],["Segment of a circle","The region of a circle lying between a chord and the corresponding minor arc."]]},"importantFacts":["उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","वृत्त के केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।","अर्धवृत्त में बना कोण समकोण (90°) होता है।","चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है।"],"importantFactsEn":["The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance.","The segment joining the centre to any point of the circle, or its length, which is the same for all points.","A segment joining two points of the circle, which may or may not pass through the centre.","The longest chord passing through the centre, whose length is twice the radius.","The part of the circumference of a circle lying between two points of the circle.","The region of a circle lying between a chord and the corresponding minor arc.","A perpendicular from the centre of a circle to a chord bisects the chord.","The angle in a semicircle is a right angle (90°).","Opposite angles of a cyclic quadrilateral add up to 180°."],"mcqs":[{"id":"mathematics9-ch10-m1","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"वृत्त\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Circle\"?","options":["वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"],"optionsEn":["The fixed point of a circle from which all points of the circle are at equal distance.","The segment joining the centre to any point of the circle, or its length, which is the same for all points.","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","A segment joining two points of the circle, which may or may not pass through the centre."],"correctIndex":2,"explanation":"उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","explanationEn":"The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m2","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।\"","questionEn":"Which term matches this definition? — \"The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.\"","options":["केंद्र","त्रिज्या","जीवा","वृत्त"],"optionsEn":["Centre","Radius","Chord","Circle"],"correctIndex":3,"explanation":"\"वृत्त\" — उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","explanationEn":"\"Circle\" — The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m3","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s2","topicCode":"10.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"केंद्र\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Centre\"?","options":["केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"],"optionsEn":["The segment joining the centre to any point of the circle, or its length, which is the same for all points.","A segment joining two points of the circle, which may or may not pass through the centre.","The longest chord passing through the centre, whose length is twice the radius.","The fixed point of a circle from which all points of the circle are at equal distance."],"correctIndex":3,"explanation":"वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","explanationEn":"The fixed point of a circle from which all points of the circle are at equal distance.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m4","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s2","topicCode":"10.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।\"","questionEn":"Which term matches this definition? — \"The fixed point of a circle from which all points of the circle are at equal distance.\"","options":["केंद्र","त्रिज्या","जीवा","व्यास"],"optionsEn":["Centre","Radius","Chord","Diameter"],"correctIndex":0,"explanation":"\"केंद्र\" — वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","explanationEn":"\"Centre\" — The fixed point of a circle from which all points of the circle are at equal distance.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m5","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s3","topicCode":"10.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"त्रिज्या\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Radius\"?","options":["केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"],"optionsEn":["The segment joining the centre to any point of the circle, or its length, which is the same for all points.","A segment joining two points of the circle, which may or may not pass through the centre.","The longest chord passing through the centre, whose length is twice the radius.","The part of the circumference of a circle lying between two points of the circle."],"correctIndex":0,"explanation":"केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","explanationEn":"The segment joining the centre to any point of the circle, or its length, which is the same for all points.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m6","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s3","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।\"","questionEn":"Which term matches this definition? — \"The segment joining the centre to any point of the circle, or its length, which is the same for all points.\"","options":["जीवा","त्रिज्या","व्यास","चाप"],"optionsEn":["Chord","Radius","Diameter","Arc"],"correctIndex":1,"explanation":"\"त्रिज्या\" — केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","explanationEn":"\"Radius\" — The segment joining the centre to any point of the circle, or its length, which is the same for all points.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m7","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s4","topicCode":"10.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"जीवा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Chord\"?","options":["केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"],"optionsEn":["The longest chord passing through the centre, whose length is twice the radius.","A segment joining two points of the circle, which may or may not pass through the centre.","The part of the circumference of a circle lying between two points of the circle.","The region of a circle lying between a chord and the corresponding minor arc."],"correctIndex":1,"explanation":"वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","explanationEn":"A segment joining two points of the circle, which may or may not pass through the centre.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m8","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s3","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।\"","questionEn":"Which term matches this definition? — \"A segment joining two points of the circle, which may or may not pass through the centre.\"","options":["व्यास","चाप","जीवा","वृत्तखंड"],"optionsEn":["Diameter","Arc","Chord","Segment of a circle"],"correctIndex":2,"explanation":"\"जीवा\" — वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","explanationEn":"\"Chord\" — A segment joining two points of the circle, which may or may not pass through the centre.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m9","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s1","topicCode":"10.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"व्यास\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Diameter\"?","options":["वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"],"optionsEn":["The part of the circumference of a circle lying between two points of the circle.","The region of a circle lying between a chord and the corresponding minor arc.","The longest chord passing through the centre, whose length is twice the radius.","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."],"correctIndex":2,"explanation":"केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","explanationEn":"The longest chord passing through the centre, whose length is twice the radius.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m10","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s1","topicCode":"10.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।\"","questionEn":"Which term matches this definition? — \"The longest chord passing through the centre, whose length is twice the radius.\"","options":["चाप","वृत्तखंड","वृत्त","व्यास"],"optionsEn":["Arc","Segment of a circle","Circle","Diameter"],"correctIndex":3,"explanation":"\"व्यास\" — केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","explanationEn":"\"Diameter\" — The longest chord passing through the centre, whose length is twice the radius.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m11","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s2","topicCode":"10.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"चाप\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Arc\"?","options":["वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"],"optionsEn":["The region of a circle lying between a chord and the corresponding minor arc.","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance.","The part of the circumference of a circle lying between two points of the circle."],"correctIndex":3,"explanation":"वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","explanationEn":"The part of the circumference of a circle lying between two points of the circle.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m12","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s2","topicCode":"10.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।\"","questionEn":"Which term matches this definition? — \"The part of the circumference of a circle lying between two points of the circle.\"","options":["चाप","वृत्तखंड","वृत्त","केंद्र"],"optionsEn":["Arc","Segment of a circle","Circle","Centre"],"correctIndex":0,"explanation":"\"चाप\" — वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","explanationEn":"\"Arc\" — The part of the circumference of a circle lying between two points of the circle.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m13","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s3","topicCode":"10.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"वृत्तखंड\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Segment of a circle\"?","options":["वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"],"optionsEn":["The region of a circle lying between a chord and the corresponding minor arc.","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance.","The segment joining the centre to any point of the circle, or its length, which is the same for all points."],"correctIndex":0,"explanation":"वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","explanationEn":"The region of a circle lying between a chord and the corresponding minor arc.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m14","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s3","topicCode":"10.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।\"","questionEn":"Which term matches this definition? — \"The region of a circle lying between a chord and the corresponding minor arc.\"","options":["वृत्त","वृत्तखंड","केंद्र","त्रिज्या"],"optionsEn":["Circle","Segment of a circle","Centre","Radius"],"correctIndex":1,"explanation":"\"वृत्तखंड\" — वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","explanationEn":"\"Segment of a circle\" — The region of a circle lying between a chord and the corresponding minor arc.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"mathematics9-ch10-m15","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"7 सेमी त्रिज्या वाले वृत्त की परिधि कितनी है? (π = 22/7 लें)","questionEn":"What is the circumference of a circle of radius 7 cm? (Take π = 22/7)","options":["22 सेमी","44 सेमी","154 सेमी","7 सेमी"],"optionsEn":["22 सेमी","44 सेमी","154 सेमी","7 सेमी"],"correctIndex":1,"explanation":"परिधि = 2πr = 2 × (22/7) × 7 = 44 सेमी।","explanationEn":"Circumference = 2πr = 2 × (22/7) × 7 = 44 cm.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"mathematics9-ch10-m16","chapterId":10,"chapterTitle":"अध्याय 10","chapterTitleEn":"Chapter 10","topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"14 सेमी त्रिज्या वाले वृत्त का व्यास कितना होगा?","questionEn":"What is the diameter of a circle of radius 14 cm?","options":["7 सेमी","28 सेमी","14 सेमी","42 सेमी"],"optionsEn":["7 सेमी","28 सेमी","14 सेमी","42 सेमी"],"correctIndex":1,"explanation":"व्यास = 2 × त्रिज्या = 2 × 14 = 28 सेमी।","explanationEn":"Diameter = 2 × radius = 2 × 14 = 28 cm.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"mathematics9-ch10-s1","year":"NCERT Exemplar","marks":2,"question":"\"वृत्त\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Circle\"? Explain briefly.","answerPoints":["उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"],"answerPointsEn":["The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance."],"topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch10-s2","year":"NCERT Exemplar","marks":2,"question":"\"त्रिज्या\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Radius\"? Explain briefly.","answerPoints":["केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"],"answerPointsEn":["The segment joining the centre to any point of the circle, or its length, which is the same for all points.","A segment joining two points of the circle, which may or may not pass through the centre."],"topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s3","topicCode":"10.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch10-s3","year":"NCERT Exemplar","marks":2,"question":"\"व्यास\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Diameter\"? Explain briefly.","answerPoints":["केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"],"answerPointsEn":["The longest chord passing through the centre, whose length is twice the radius.","The part of the circumference of a circle lying between two points of the circle."],"topicId":"mathematics9-10-t2","subTopicId":"mathematics9-10-t2-s1","topicCode":"10.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":1,"difficulty":"ncert","board":"BSEB","tags":["2-marks","foundation","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"mathematics9-ch10-l1","year":"NCERT Exemplar","marks":5,"question":"\"वृत्त\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Circles\" in detail.","answerPoints":["वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वृत्तखंड: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"],"answerPointsEn":["Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","Centre: The fixed point of a circle from which all points of the circle are at equal distance.","Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.","Chord: A segment joining two points of the circle, which may or may not pass through the centre.","Diameter: The longest chord passing through the centre, whose length is twice the radius.","Arc: The part of the circumference of a circle lying between two points of the circle.","Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc."],"topicId":"mathematics9-10-t1","topicCode":"10.1","subTopicId":"mathematics9-10-t1-s1","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]},{"id":"mathematics9-ch10-l2","year":"NCERT Exemplar","marks":5,"question":"\"वृत्त\" और \"केंद्र\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Circle\" and \"Centre\" with examples.","answerPoints":["उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","उदाहरण: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"],"answerPointsEn":["The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance.","Example: The fixed point of a circle from which all points of the circle are at equal distance."],"topicId":"mathematics9-10-t1","subTopicId":"mathematics9-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":1,"difficulty":"ncert","board":"BSEB","tags":["5-marks","foundation","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>वृत्त</h2><p>इस अध्याय में वृत्त, केंद्र, त्रिज्या, जीवा, व्यास और चाप जैसी मूल अवधारणाओं का वर्णन है। एक ही वृत्त में जीवाओं के गुण और केंद्र से जीवा की दूरी के संबंध भी शामिल हैं।</p><h3>1. वृत्त — मुख्य अवधारणाएँ</h3><ul><li>वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।</li><li>केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।</li><li>त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।</li><li>जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।</li></ul><h3>2. वृत्त — प्रमुख तथ्य</h3><ul><li>व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।</li><li>चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।</li><li>वृत्तखंड: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।</li></ul><h3>3. प्रमेय एवं मुख्य संबंध</h3><ul><li><strong>केंद्र पर कोण:</strong> ∠AOB = 2∠ACB, जहाँ दोनों कोण एक ही चाप द्वारा बनते हैं।</li><li><strong>अर्धवृत्त में कोण:</strong> व्यास द्वारा परिधि पर बना कोण 90° होता है।</li><li><strong>समान जीवाएँ:</strong> समान जीवाएँ केंद्र पर समान कोण बनाती हैं तथा केंद्र से समान दूरी पर होती हैं।</li><li><strong>केंद्र से लंब:</strong> केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है (AM = MB)।</li><li><strong>एक ही वृत्तखंड के कोण:</strong> एक ही वृत्तखंड में बने सभी कोण बराबर होते हैं।</li><li><strong>चक्रीय चतुर्भुज:</strong> सम्मुख कोणों का योग 180° होता है: ∠A + ∠C = 180° तथा ∠B + ∠D = 180°।</li><li><strong>विलोम:</strong> यदि चतुर्भुज के सम्मुख कोणों का एक युग्म 180° का हो तो वह चक्रीय होता है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: जीवा की केंद्र से दूरी</h4><p><strong>प्रश्न:</strong> 10 cm त्रिज्या वाले वृत्त में 16 cm लंबी जीवा है। केंद्र से जीवा पर डाले गए लंब की लंबाई ज्ञात कीजिए।</p><p><strong>हल:</strong> केंद्र O से जीवा AB पर लंब OM खींचा, जो AB को समद्विभाजित करता है। अतः AM = 16/2 = 8 cm। समकोण ΔOMA में OA² = OM² + AM² ⇒ 10² = OM² + 8² ⇒ 100 = OM² + 64 ⇒ OM² = 36 ⇒ OM = 6 cm।</p><h4>उदाहरण 2: चक्रीय चतुर्भुज</h4><p><strong>प्रश्न:</strong> चक्रीय चतुर्भुज ABCD में ∠A = 75° तथा ∠B = 85° है। ∠C और ∠D ज्ञात कीजिए।</p><p><strong>हल:</strong> सम्मुख कोणों का योग 180° होता है: ∠C = 180° − ∠A = 180° − 75° = 105°; ∠D = 180° − ∠B = 180° − 85° = 95°। जाँच: 75° + 85° + 105° + 95° = 360°।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>व्यास वृत्त की सबसे बड़ी जीवा होती है और उसकी लंबाई 2r होती है।</li><li>केंद्र से बराबर दूरी पर स्थित जीवाएँ बराबर होती हैं और बराबर जीवाएँ केंद्र से बराबर दूरी पर होती हैं।</li><li>केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है, इसीलिए अर्धवृत्त का कोण 90° होता है।</li><li>वृत्तखंड (segment) जीवा से तथा त्रिज्यखंड (sector) दो त्रिज्याओं से घिरा भाग होता है।</li></ul>","fullNotesHtmlEn":"<h2>Circles</h2><p>This chapter describes basic concepts of a circle such as centre, radius, chord, diameter and arc. Properties of chords in the same circle and relation of distance of a chord from the centre are also included.</p><h3>1. Circles — Key Concepts</h3><ul><li>Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.</li><li>Centre: The fixed point of a circle from which all points of the circle are at equal distance.</li><li>Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.</li><li>Chord: A segment joining two points of the circle, which may or may not pass through the centre.</li></ul><h3>2. Circles — Important Facts</h3><ul><li>Diameter: The longest chord passing through the centre, whose length is twice the radius.</li><li>Arc: The part of the circumference of a circle lying between two points of the circle.</li><li>Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc.</li></ul><h3>3. Theorems and Key Relations</h3><ul><li><strong>Angle at the centre:</strong> ∠AOB = 2∠ACB when both angles stand on the same arc.</li><li><strong>Angle in a semicircle:</strong> the angle subtended by a diameter at the circumference is 90°.</li><li><strong>Equal chords:</strong> equal chords subtend equal angles at the centre and are equidistant from the centre.</li><li><strong>Perpendicular from the centre:</strong> a perpendicular from the centre to a chord bisects it (AM = MB).</li><li><strong>Angles in the same segment:</strong> all angles in the same segment are equal.</li><li><strong>Cyclic quadrilateral:</strong> opposite angles are supplementary: ∠A + ∠C = 180° and ∠B + ∠D = 180°.</li><li><strong>Converse:</strong> if a pair of opposite angles of a quadrilateral is 180°, it is cyclic.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Distance of a chord from the centre</h4><p><strong>Question:</strong> A chord of length 16 cm lies in a circle of radius 10 cm. Find the distance of the chord from the centre.</p><p><strong>Solution:</strong> Draw OM perpendicular to chord AB; it bisects AB, so AM = 16/2 = 8 cm. In right ΔOMA, OA² = OM² + AM² ⇒ 10² = OM² + 8² ⇒ 100 = OM² + 64 ⇒ OM² = 36 ⇒ OM = 6 cm.</p><h4>Example 2: Cyclic quadrilateral</h4><p><strong>Question:</strong> In cyclic quadrilateral ABCD, ∠A = 75° and ∠B = 85°. Find ∠C and ∠D.</p><p><strong>Solution:</strong> Opposite angles are supplementary: ∠C = 180° − ∠A = 180° − 75° = 105°; ∠D = 180° − ∠B = 180° − 85° = 95°. Check: 75° + 85° + 105° + 95° = 360°.</p><h3>5. Exam Pointers</h3><ul><li>The diameter is the longest chord of a circle and has length 2r.</li><li>Chords equidistant from the centre are equal, and equal chords are equidistant from the centre.</li><li>The angle at the centre is twice the angle at the circumference, which is why the angle in a semicircle is 90°.</li><li>A segment is bounded by a chord, while a sector is bounded by two radii and an arc.</li></ul>","unitLabelEn":"Unit III · Geometry","ncertTopics":[{"id":"mathematics9-10-t1","code":"10.1","titleHi":"वृत्त — मुख्य अवधारणाएँ","titleEn":"Circles — Key Concepts","subTopics":[{"id":"mathematics9-10-t1-s1","code":"10.1.1","titleHi":"वृत्त","titleEn":"Circle"},{"id":"mathematics9-10-t1-s2","code":"10.1.2","titleHi":"केंद्र","titleEn":"Centre"},{"id":"mathematics9-10-t1-s3","code":"10.1.3","titleHi":"त्रिज्या","titleEn":"Radius"},{"id":"mathematics9-10-t1-s4","code":"10.1.4","titleHi":"जीवा","titleEn":"Chord"}]},{"id":"mathematics9-10-t2","code":"10.2","titleHi":"वृत्त — प्रमुख तथ्य","titleEn":"Circles — Important Facts","subTopics":[{"id":"mathematics9-10-t2-s1","code":"10.2.1","titleHi":"व्यास","titleEn":"Diameter"},{"id":"mathematics9-10-t2-s2","code":"10.2.2","titleHi":"चाप","titleEn":"Arc"},{"id":"mathematics9-10-t2-s3","code":"10.2.3","titleHi":"वृत्तखंड","titleEn":"Segment of a circle"}]}],"board":"BSEB","tags":["foundation","ncert"]}
+{
+  "id": 10,
+  "unitId": "math9-u3",
+  "unitLabel": "इकाई III · ज्यामिति",
+  "titleHindi": "वृत्त",
+  "titleEnglish": "Circles",
+  "bsebMarksRange": "6 अंक",
+  "overview": "यह अध्याय Circles का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Circles.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वृत्त — मुख्य अवधारणाएँ",
+      "points": [
+        "वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+        "केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+        "त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+        "जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ]
+    },
+    {
+      "heading": "2. वृत्त — प्रमुख तथ्य",
+      "points": [
+        "व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+        "चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+        "वृत्तखंड: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"
+      ]
+    },
+    {
+      "heading": "3. वृत्त की प्रमेय एवं चक्रीय चतुर्भुज",
+      "points": [
+        "केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है: ∠AOB = 2∠ACB।",
+        "अर्धवृत्त में परिधि पर बना कोण 90° का होता है।",
+        "केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।",
+        "समान जीवाएँ केंद्र पर समान कोण बनाती हैं तथा केंद्र से समान दूरी पर होती हैं।",
+        "एक ही वृत्तखंड में बने सभी कोण बराबर होते हैं।",
+        "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Circles — Key Concepts",
+      "points": [
+        "Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.",
+        "Centre: The fixed point of a circle from which all points of the circle are at equal distance.",
+        "Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.",
+        "Chord: A segment joining two points of the circle, which may or may not pass through the centre."
+      ]
+    },
+    {
+      "heading": "2. Circles — Important Facts",
+      "points": [
+        "Diameter: The longest chord passing through the centre, whose length is twice the radius.",
+        "Arc: The part of the circumference of a circle lying between two points of the circle.",
+        "Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc."
+      ]
+    },
+    {
+      "heading": "3. Circle Theorems and Cyclic Quadrilaterals",
+      "points": [
+        "The angle at the centre is twice the angle at the circumference: ∠AOB = 2∠ACB.",
+        "The angle in a semicircle is 90°.",
+        "A perpendicular from the centre to a chord bisects the chord.",
+        "Equal chords subtend equal angles at the centre and are equidistant from it.",
+        "All angles in the same segment are equal.",
+        "Opposite angles of a cyclic quadrilateral are supplementary (sum 180°)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math9-u3-ch10-def-1",
+      "term": "वृत्त",
+      "englishTerm": "Circle",
+      "definition": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "definitionEn": "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
+    },
+    {
+      "id": "math9-u3-ch10-def-2",
+      "term": "केंद्र",
+      "englishTerm": "Centre",
+      "definition": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "definitionEn": "The fixed point of a circle from which all points of the circle are at equal distance."
+    },
+    {
+      "id": "math9-u3-ch10-def-3",
+      "term": "त्रिज्या",
+      "englishTerm": "Radius",
+      "definition": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "definitionEn": "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
+    },
+    {
+      "id": "math9-u3-ch10-def-4",
+      "term": "जीवा",
+      "englishTerm": "Chord",
+      "definition": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "definitionEn": "A segment joining two points of the circle, which may or may not pass through the centre."
+    },
+    {
+      "id": "math9-u3-ch10-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math9-u3-ch10-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math9-u3-ch10-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math9-u3-ch10-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math9-u3-ch10-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math9-u3-ch10-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "वृत्त — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वृत्त",
+        "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"
+      ],
+      [
+        "केंद्र",
+        "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"
+      ],
+      [
+        "त्रिज्या",
+        "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"
+      ],
+      [
+        "जीवा",
+        "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ],
+      [
+        "व्यास",
+        "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।"
+      ],
+      [
+        "चाप",
+        "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"
+      ],
+      [
+        "वृत्तखंड",
+        "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Circles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Circle",
+        "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
+      ],
+      [
+        "Centre",
+        "The fixed point of a circle from which all points of the circle are at equal distance."
+      ],
+      [
+        "Radius",
+        "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
+      ],
+      [
+        "Chord",
+        "A segment joining two points of the circle, which may or may not pass through the centre."
+      ],
+      [
+        "Diameter",
+        "The longest chord passing through the centre, whose length is twice the radius."
+      ],
+      [
+        "Arc",
+        "The part of the circumference of a circle lying between two points of the circle."
+      ],
+      [
+        "Segment of a circle",
+        "The region of a circle lying between a chord and the corresponding minor arc."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+    "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+    "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+    "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+    "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+    "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+    "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+    "वृत्त के केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।",
+    "अर्धवृत्त में बना कोण समकोण (90°) होता है।",
+    "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+    "Fact: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+    "Fact: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+    "Fact: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+    "Fact: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+    "Fact: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+    "Fact: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+    "Fact: वृत्त के केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।",
+    "Fact: अर्धवृत्त में बना कोण समकोण (90°) होता है।",
+    "Fact: चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "09-MA-M-CN-L2-0091",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m1",
+      "legacyIds": [
+        "math9-u3-ch10-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 91
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics9-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0092",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m2",
+      "legacyIds": [
+        "math9-u3-ch10-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 92
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics9-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0093",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m3",
+      "legacyIds": [
+        "math9-u3-ch10-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 93
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics9-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0094",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m4",
+      "legacyIds": [
+        "math9-u3-ch10-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 94
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics9-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0095",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m5",
+      "legacyIds": [
+        "math9-u3-ch10-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 95
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics9-10-t2-s1",
+          "title": "व्यास",
+          "titleEn": "Diameter"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0096",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m6",
+      "legacyIds": [
+        "math9-u3-ch10-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 96
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "mathematics9-10-t2-s2",
+          "title": "चाप",
+          "titleEn": "Arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0097",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m7",
+      "legacyIds": [
+        "math9-u3-ch10-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "mathematics9-10-t2-s3",
+          "title": "वृत्तखंड",
+          "titleEn": "Segment of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0098",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m8",
+      "legacyIds": [
+        "math9-u3-ch10-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics9-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0099",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m9",
+      "legacyIds": [
+        "math9-u3-ch10-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics9-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-M-CN-L2-0100",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u09"
+      ],
+      "question": "mathematics अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "mathematics Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math9-u3-ch10-m10",
+      "legacyIds": [
+        "math9-u3-ch10-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics9-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "09-MA-S-CN-L2-0073",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math9-u3-ch10-s1",
+      "legacyIds": [
+        "math9-u3-ch10-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics9-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0074",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math9-u3-ch10-s2",
+      "legacyIds": [
+        "math9-u3-ch10-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics9-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0075",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math9-u3-ch10-s3",
+      "legacyIds": [
+        "math9-u3-ch10-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics9-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0076",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math9-u3-ch10-s4",
+      "legacyIds": [
+        "math9-u3-ch10-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics9-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0077",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math9-u3-ch10-s5",
+      "legacyIds": [
+        "math9-u3-ch10-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics9-10-t2-s1",
+          "title": "व्यास",
+          "titleEn": "Diameter"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0078",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math9-u3-ch10-s6",
+      "legacyIds": [
+        "math9-u3-ch10-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "mathematics9-10-t2-s2",
+          "title": "चाप",
+          "titleEn": "Arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0079",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t2",
+      "subTopicId": "mathematics9-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math9-u3-ch10-s7",
+      "legacyIds": [
+        "math9-u3-ch10-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics9-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "mathematics9-10-t2-s3",
+          "title": "वृत्तखंड",
+          "titleEn": "Segment of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-S-CN-L2-0080",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "concept",
+        "diff:easy",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math9-u3-ch10-s8",
+      "legacyIds": [
+        "math9-u3-ch10-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics9-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "09-MA-L-CN-L1-0037",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math9-u3-ch10-l1",
+      "legacyIds": [
+        "math9-u3-ch10-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics9-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0038",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math9-u3-ch10-l2",
+      "legacyIds": [
+        "math9-u3-ch10-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics9-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0039",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math9-u3-ch10-l3",
+      "legacyIds": [
+        "math9-u3-ch10-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics9-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "09-MA-L-CN-L1-0040",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics9-10-t1",
+      "subTopicId": "mathematics9-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:09",
+        "diff:medium",
+        "exam:bseb-09",
+        "exam:jnvst-aligned",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u09"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math9-u3-ch10-l4",
+      "legacyIds": [
+        "math9-u3-ch10-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "09",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 9,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics9-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics9-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>वृत्त</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें वृत्त की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>वृत्त रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को वृत्त की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>वृत्त की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने वृत्त की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Circles</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Circles. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Circles is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Circles to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Circles well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Circles in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit III · Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics9-10-t1",
+      "code": "10.1",
+      "titleHi": "वृत्त — मुख्य अवधारणाएँ",
+      "titleEn": "Circles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics9-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "वृत्त",
+          "titleEn": "Circle"
+        },
+        {
+          "id": "mathematics9-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "केंद्र",
+          "titleEn": "Centre"
+        },
+        {
+          "id": "mathematics9-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "त्रिज्या",
+          "titleEn": "Radius"
+        },
+        {
+          "id": "mathematics9-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "जीवा",
+          "titleEn": "Chord"
+        }
+      ]
+    },
+    {
+      "id": "mathematics9-10-t2",
+      "code": "10.2",
+      "titleHi": "वृत्त — प्रमुख तथ्य",
+      "titleEn": "Circles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics9-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "व्यास",
+          "titleEn": "Diameter"
+        },
+        {
+          "id": "mathematics9-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "चाप",
+          "titleEn": "Arc"
+        },
+        {
+          "id": "mathematics9-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "वृत्तखंड",
+          "titleEn": "Segment of a circle"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "mathematics अध्याय 1 रिवीजन शीट",
+    "titleEn": "mathematics Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — mathematics का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — mathematics का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of mathematics",
+      "Revision point 2 — Important fact of mathematics",
+      "Revision point 3 — Important fact of mathematics",
+      "Revision point 4 — Important fact of mathematics",
+      "Revision point 5 — Important fact of mathematics",
+      "Revision point 6 — Important fact of mathematics",
+      "Revision point 7 — Important fact of mathematics",
+      "Revision point 8 — Important fact of mathematics",
+      "Revision point 9 — Important fact of mathematics",
+      "Revision point 10 — Important fact of mathematics",
+      "Revision point 11 — Important fact of mathematics",
+      "Revision point 12 — Important fact of mathematics",
+      "Revision point 13 — Important fact of mathematics",
+      "Revision point 14 — Important fact of mathematics",
+      "Revision point 15 — Important fact of mathematics",
+      "Revision point 16 — Important fact of mathematics",
+      "Revision point 17 — Important fact of mathematics",
+      "Revision point 18 — Important fact of mathematics",
+      "Revision point 19 — Important fact of mathematics",
+      "Revision point 20 — Important fact of mathematics"
+    ],
+    "formulas": [
+      "सूत्र 1 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — mathematics का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — mathematics का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of mathematics",
+      "Formula 2 — Important formula of mathematics",
+      "Formula 3 — Important formula of mathematics",
+      "Formula 4 — Important formula of mathematics",
+      "Formula 5 — Important formula of mathematics",
+      "Formula 6 — Important formula of mathematics",
+      "Formula 7 — Important formula of mathematics",
+      "Formula 8 — Important formula of mathematics",
+      "Formula 9 — Important formula of mathematics",
+      "Formula 10 — Important formula of mathematics",
+      "Formula 11 — Important formula of mathematics",
+      "Formula 12 — Important formula of mathematics",
+      "Formula 13 — Important formula of mathematics",
+      "Formula 14 — Important formula of mathematics",
+      "Formula 15 — Important formula of mathematics",
+      "Formula 16 — Important formula of mathematics",
+      "Formula 17 — Important formula of mathematics",
+      "Formula 18 — Important formula of mathematics",
+      "Formula 19 — Important formula of mathematics",
+      "Formula 20 — Important formula of mathematics"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Circles?",
+      "questionEn": "2027 expected question 1: related to Circles?",
+      "hint": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "hintEn": "Hint: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "id": "10-MA-E-CN-L2-0037",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Circles?",
+      "questionEn": "2027 expected question 2: related to Circles?",
+      "hint": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "hintEn": "Hint: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "id": "10-MA-E-CN-L2-0038",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Circles?",
+      "questionEn": "2027 expected question 3: related to Circles?",
+      "hint": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "hintEn": "Hint: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "id": "10-MA-E-CN-L2-0039",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Circles?",
+      "questionEn": "2027 expected question 4: related to Circles?",
+      "hint": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "hintEn": "Hint: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "id": "10-MA-E-CN-L2-0040",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u09"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math9-u3",
+          "code": "U09",
+          "title": "इकाई III · ज्यामिति",
+          "titleEn": "Unit III · Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

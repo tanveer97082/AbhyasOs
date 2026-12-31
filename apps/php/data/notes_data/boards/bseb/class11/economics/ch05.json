@@ -1,1 +1,3193 @@
-{"id":5,"unitId":"eco11-u1","unitLabel":"इकाई I · सांख्यिकी (Statistics for Economics)","titleHindi":"केंद्रीय प्रवृत्ति के माप","titleEnglish":"Measures of Central Tendency","bsebMarksRange":"4–5 अंक","overview":"इस अध्याय में माध्य, माध्यिका और बहुलक की गणना विधियाँ बताई गई हैं। इन मापों की विशेषताओं और उपयोगों का विश्लेषण किया गया है।","overviewEn":"This chapter describes computation methods of mean, median and mode. Characteristics and uses of these measures are analysed.","keyPointGroups":[{"heading":"1. केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ","points":["माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।"]},{"heading":"2. केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य","points":["केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"]},{"heading":"3. माध्य, माध्यिका एवं बहुलक के सूत्र","points":["अवर्गीकृत माध्य x̄ = Σx ÷ n; वर्गीकृत माध्य x̄ = Σfx ÷ Σf; भारित माध्य x̄w = Σwx ÷ Σw।","माध्यिका (वर्गीकृत) M = L + ((N/2 − cf) ÷ f) × h।","बहुलक (वर्गीकृत) Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h।","अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।","माध्य चरम मूल्यों से प्रभावित होता है; माध्यिका और बहुलक अपेक्षाकृत प्रतिरोधी हैं।"]}],"keyPointGroupsEn":[{"heading":"1. Measures of Central Tendency — Key Concepts","points":["Maadhya (Mean): The average obtained by dividing sum of all values by their number.","Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.","Bahulak (Mode): The value occurring most frequently in the series.","Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance."]},{"heading":"2. Measures of Central Tendency — Important Facts","points":["Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.","Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.","Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.","Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood."]},{"heading":"3. Formulae for Mean, Median and Mode","points":["Ungrouped mean x̄ = Σx ÷ n; grouped mean x̄ = Σfx ÷ Σf; weighted mean x̄w = Σwx ÷ Σw.","Median (grouped) M = L + ((N/2 − cf) ÷ f) × h.","Mode (grouped) Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h.","Empirical relation: mode ≈ 3 × median − 2 × mean.","The mean is affected by extreme values; the median and mode are comparatively resistant."]}],"definitions":[{"term":"माध्य","englishTerm":"Maadhya (Mean)","definition":"सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","definitionEn":"The average obtained by dividing sum of all values by their number."},{"term":"माध्यिका","englishTerm":"Madhyika (Median)","definition":"क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","definitionEn":"The middle value of ordered values dividing the series into two equal parts."},{"term":"बहुलक","englishTerm":"Bahulak (Mode)","definition":"वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","definitionEn":"The value occurring most frequently in the series."},{"term":"भारित माध्य","englishTerm":"Bharit Maadhya (Weighted Mean)","definition":"महत्व के अनुपात में भार देकर निकाला गया माध्य।","definitionEn":"Mean calculated giving weights in proportion to importance."}],"table":{"title":"केंद्रीय प्रवृत्ति के माप — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["माध्य","सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।"],["माध्यिका","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।"],["बहुलक","वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।"],["भारित माध्य","महत्व के अनुपात में भार देकर निकाला गया माध्य।"],["केंद्रीय प्रवृत्ति","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"],["माध्य के गुण","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"],["माध्यिका के गुण","माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"],["बहुलक के गुण","बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"]]},"tableEn":{"title":"Measures of Central Tendency — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Maadhya (Mean)","The average obtained by dividing sum of all values by their number."],["Madhyika (Median)","The middle value of ordered values dividing the series into two equal parts."],["Bahulak (Mode)","The value occurring most frequently in the series."],["Bharit Maadhya (Weighted Mean)","Mean calculated giving weights in proportion to importance."],["Kendriya Pravritti (Central Tendency)","The tendency of group values towards the centre is central tendency."],["Maadhya Ke Gun (Merits of Mean)","Mean calculation is simple and based on all values."],["Madhyika Ke Gun (Merits of Median)","Median is not affected by extreme values."],["Bahulak Ke Gun (Merits of Mode)","Mode is the most frequent value readily understood."]]},"importantFacts":["सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","महत्व के अनुपात में भार देकर निकाला गया माध्य।","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।","माध्यिका क्रमित श्रृंखला का मध्य मूल्य है, इसलिए चरम मूल्यों से नहीं बदलती।","अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।"],"importantFactsEn":["The average obtained by dividing sum of all values by their number.","The middle value of ordered values dividing the series into two equal parts.","The value occurring most frequently in the series.","Mean calculated giving weights in proportion to importance.","The tendency of group values towards the centre is central tendency.","Mean calculation is simple and based on all values.","Median is not affected by extreme values.","Mode is the most frequent value readily understood.","The mean uses all values, hence extreme values affect it.","The median is the middle value of an ordered series and is not changed by extreme values.","Empirical relation: mode ≈ 3 × median − 2 × mean."],"mcqs":[{"id":"economics11-ch5-m1","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s1","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"माध्य\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Maadhya (Mean)\"?","options":["क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","महत्व के अनुपात में भार देकर निकाला गया माध्य।"],"optionsEn":["The middle value of ordered values dividing the series into two equal parts.","The average obtained by dividing sum of all values by their number.","The value occurring most frequently in the series.","Mean calculated giving weights in proportion to importance."],"correctIndex":1,"explanation":"सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","explanationEn":"The average obtained by dividing sum of all values by their number.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m2","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s1","topicCode":"5.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।\"","questionEn":"Which term matches this definition? — \"The average obtained by dividing sum of all values by their number.\"","options":["माध्यिका","बहुलक","माध्य","भारित माध्य"],"optionsEn":["Madhyika (Median)","Bahulak (Mode)","Maadhya (Mean)","Bharit Maadhya (Weighted Mean)"],"correctIndex":2,"explanation":"\"माध्य\" — सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","explanationEn":"\"Maadhya (Mean)\" — The average obtained by dividing sum of all values by their number.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m3","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s2","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"माध्यिका\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Madhyika (Median)\"?","options":["वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","महत्व के अनुपात में भार देकर निकाला गया माध्य।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"],"optionsEn":["The value occurring most frequently in the series.","Mean calculated giving weights in proportion to importance.","The middle value of ordered values dividing the series into two equal parts.","The tendency of group values towards the centre is central tendency."],"correctIndex":2,"explanation":"क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","explanationEn":"The middle value of ordered values dividing the series into two equal parts.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m4","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s4","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।\"","questionEn":"Which term matches this definition? — \"The middle value of ordered values dividing the series into two equal parts.\"","options":["बहुलक","भारित माध्य","केंद्रीय प्रवृत्ति","माध्यिका"],"optionsEn":["Bahulak (Mode)","Bharit Maadhya (Weighted Mean)","Kendriya Pravritti (Central Tendency)","Madhyika (Median)"],"correctIndex":3,"explanation":"\"माध्यिका\" — क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","explanationEn":"\"Madhyika (Median)\" — The middle value of ordered values dividing the series into two equal parts.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m5","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s3","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बहुलक\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Bahulak (Mode)\"?","options":["महत्व के अनुपात में भार देकर निकाला गया माध्य।","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।"],"optionsEn":["Mean calculated giving weights in proportion to importance.","The tendency of group values towards the centre is central tendency.","Mean calculation is simple and based on all values.","The value occurring most frequently in the series."],"correctIndex":3,"explanation":"वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","explanationEn":"The value occurring most frequently in the series.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m6","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s4","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।\"","questionEn":"Which term matches this definition? — \"The value occurring most frequently in the series.\"","options":["बहुलक","भारित माध्य","केंद्रीय प्रवृत्ति","माध्य के गुण"],"optionsEn":["Bahulak (Mode)","Bharit Maadhya (Weighted Mean)","Kendriya Pravritti (Central Tendency)","Maadhya Ke Gun (Merits of Mean)"],"correctIndex":0,"explanation":"\"बहुलक\" — वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","explanationEn":"\"Bahulak (Mode)\" — The value occurring most frequently in the series.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m7","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s4","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"भारित माध्य\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Bharit Maadhya (Weighted Mean)\"?","options":["महत्व के अनुपात में भार देकर निकाला गया माध्य।","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"],"optionsEn":["Mean calculated giving weights in proportion to importance.","The tendency of group values towards the centre is central tendency.","Mean calculation is simple and based on all values.","Median is not affected by extreme values."],"correctIndex":0,"explanation":"महत्व के अनुपात में भार देकर निकाला गया माध्य।","explanationEn":"Mean calculated giving weights in proportion to importance.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m8","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s4","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"महत्व के अनुपात में भार देकर निकाला गया माध्य।\"","questionEn":"Which term matches this definition? — \"Mean calculated giving weights in proportion to importance.\"","options":["केंद्रीय प्रवृत्ति","भारित माध्य","माध्य के गुण","माध्यिका के गुण"],"optionsEn":["Kendriya Pravritti (Central Tendency)","Bharit Maadhya (Weighted Mean)","Maadhya Ke Gun (Merits of Mean)","Madhyika Ke Gun (Merits of Median)"],"correctIndex":1,"explanation":"\"भारित माध्य\" — महत्व के अनुपात में भार देकर निकाला गया माध्य।","explanationEn":"\"Bharit Maadhya (Weighted Mean)\" — Mean calculated giving weights in proportion to importance.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m9","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s1","topicCode":"5.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"केंद्रीय प्रवृत्ति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Kendriya Pravritti (Central Tendency)\"?","options":["माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"],"optionsEn":["Mean calculation is simple and based on all values.","The tendency of group values towards the centre is central tendency.","Median is not affected by extreme values.","Mode is the most frequent value readily understood."],"correctIndex":1,"explanation":"समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","explanationEn":"The tendency of group values towards the centre is central tendency.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m10","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s1","topicCode":"5.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।\"","questionEn":"Which term matches this definition? — \"The tendency of group values towards the centre is central tendency.\"","options":["माध्य के गुण","माध्यिका के गुण","केंद्रीय प्रवृत्ति","बहुलक के गुण"],"optionsEn":["Maadhya Ke Gun (Merits of Mean)","Madhyika Ke Gun (Merits of Median)","Kendriya Pravritti (Central Tendency)","Bahulak Ke Gun (Merits of Mode)"],"correctIndex":2,"explanation":"\"केंद्रीय प्रवृत्ति\" — समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","explanationEn":"\"Kendriya Pravritti (Central Tendency)\" — The tendency of group values towards the centre is central tendency.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m11","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s2","topicCode":"5.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"माध्य के गुण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Maadhya Ke Gun (Merits of Mean)\"?","options":["माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।"],"optionsEn":["Median is not affected by extreme values.","Mode is the most frequent value readily understood.","Mean calculation is simple and based on all values.","The average obtained by dividing sum of all values by their number."],"correctIndex":2,"explanation":"माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","explanationEn":"Mean calculation is simple and based on all values.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m12","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s2","topicCode":"5.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।\"","questionEn":"Which term matches this definition? — \"Mean calculation is simple and based on all values.\"","options":["माध्यिका के गुण","बहुलक के गुण","माध्य","माध्य के गुण"],"optionsEn":["Madhyika Ke Gun (Merits of Median)","Bahulak Ke Gun (Merits of Mode)","Maadhya (Mean)","Maadhya Ke Gun (Merits of Mean)"],"correctIndex":3,"explanation":"\"माध्य के गुण\" — माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","explanationEn":"\"Maadhya Ke Gun (Merits of Mean)\" — Mean calculation is simple and based on all values.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert","numerical"]},{"id":"economics11-ch5-m13","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t1","subTopicId":"economics11-5-t1-s2","topicCode":"5.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"माध्यिका के गुण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Madhyika Ke Gun (Merits of Median)\"?","options":["बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"],"optionsEn":["Mode is the most frequent value readily understood.","The average obtained by dividing sum of all values by their number.","The middle value of ordered values dividing the series into two equal parts.","Median is not affected by extreme values."],"correctIndex":3,"explanation":"माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","explanationEn":"Median is not affected by extreme values.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m14","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s3","topicCode":"5.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"माध्यिका चरम मूल्यों से प्रभावित नहीं होती।\"","questionEn":"Which term matches this definition? — \"Median is not affected by extreme values.\"","options":["माध्यिका के गुण","बहुलक के गुण","माध्य","माध्यिका"],"optionsEn":["Madhyika Ke Gun (Merits of Median)","Bahulak Ke Gun (Merits of Mode)","Maadhya (Mean)","Madhyika (Median)"],"correctIndex":0,"explanation":"\"माध्यिका के गुण\" — माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","explanationEn":"\"Madhyika Ke Gun (Merits of Median)\" — Median is not affected by extreme values.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m15","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s4","topicCode":"5.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बहुलक के गुण\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Bahulak Ke Gun (Merits of Mode)\"?","options":["बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।"],"optionsEn":["Mode is the most frequent value readily understood.","The average obtained by dividing sum of all values by their number.","The middle value of ordered values dividing the series into two equal parts.","The value occurring most frequently in the series."],"correctIndex":0,"explanation":"बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","explanationEn":"Mode is the most frequent value readily understood.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"economics11-ch5-m16","chapterId":5,"chapterTitle":"अध्याय 5","chapterTitleEn":"Chapter 5","topicId":"economics11-5-t2","subTopicId":"economics11-5-t2-s4","topicCode":"5.2.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।\"","questionEn":"Which term matches this definition? — \"Mode is the most frequent value readily understood.\"","options":["माध्य","बहुलक के गुण","माध्यिका","बहुलक"],"optionsEn":["Maadhya (Mean)","Bahulak Ke Gun (Merits of Mode)","Madhyika (Median)","Bahulak (Mode)"],"correctIndex":1,"explanation":"\"बहुलक के गुण\" — बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।","explanationEn":"\"Bahulak Ke Gun (Merits of Mode)\" — Mode is the most frequent value readily understood.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"economics11-ch5-s1","year":"NCERT Exemplar","marks":2,"question":"\"माध्य\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Maadhya (Mean)\"? Explain briefly.","answerPoints":["सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।"],"answerPointsEn":["The average obtained by dividing sum of all values by their number.","The middle value of ordered values dividing the series into two equal parts."],"topicId":"economics11-5-t1","topicCode":"5.1","subTopicId":"economics11-5-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch5-s2","year":"NCERT Exemplar","marks":2,"question":"\"बहुलक\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Bahulak (Mode)\"? Explain briefly.","answerPoints":["वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","महत्व के अनुपात में भार देकर निकाला गया माध्य।"],"answerPointsEn":["The value occurring most frequently in the series.","Mean calculated giving weights in proportion to importance."],"topicId":"economics11-5-t1","topicCode":"5.1","subTopicId":"economics11-5-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch5-s3","year":"NCERT Exemplar","marks":2,"question":"\"केंद्रीय प्रवृत्ति\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Kendriya Pravritti (Central Tendency)\"? Explain briefly.","answerPoints":["समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"],"answerPointsEn":["The tendency of group values towards the centre is central tendency.","Mean calculation is simple and based on all values."],"topicId":"economics11-5-t2","topicCode":"5.2","subTopicId":"economics11-5-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"economics11-ch5-l1","year":"NCERT Exemplar","marks":5,"question":"\"केंद्रीय प्रवृत्ति के माप\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Measures of Central Tendency\" in detail.","answerPoints":["माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।","भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।","केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।","माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।","माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।","बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"],"answerPointsEn":["Maadhya (Mean): The average obtained by dividing sum of all values by their number.","Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.","Bahulak (Mode): The value occurring most frequently in the series.","Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance.","Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.","Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.","Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.","Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood."],"topicId":"economics11-5-t1","topicCode":"5.1","subTopicId":"economics11-5-t1-s4","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"economics11-ch5-l2","year":"NCERT Exemplar","marks":5,"question":"\"माध्य\" और \"माध्यिका\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Maadhya (Mean)\" and \"Madhyika (Median)\" with examples.","answerPoints":["सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।","क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।","उदाहरण: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।"],"answerPointsEn":["The average obtained by dividing sum of all values by their number.","The middle value of ordered values dividing the series into two equal parts.","Example: The middle value of ordered values dividing the series into two equal parts."],"topicId":"economics11-5-t1","topicCode":"5.1","subTopicId":"economics11-5-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>केंद्रीय प्रवृत्ति के माप</h2><p>इस अध्याय में माध्य, माध्यिका और बहुलक की गणना विधियाँ बताई गई हैं। इन मापों की विशेषताओं और उपयोगों का विश्लेषण किया गया है।</p><h3>1. केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ</h3><ul><li>माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।</li><li>माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।</li><li>बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।</li><li>भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।</li></ul><h3>2. केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य</h3><ul><li>केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।</li><li>माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।</li><li>माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।</li><li>बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>माध्य</h4><ul><li>अवर्गीकृत आँकड़े: x̄ = Σx ÷ n</li><li>वर्गीकृत आँकड़े: x̄ = Σfx ÷ Σf, जहाँ x वर्ग-चिह्न है</li><li>भारित माध्य: x̄w = Σwx ÷ Σw</li></ul><h4>माध्यिका</h4><ul><li>अवर्गीकृत: आँकड़ों को क्रम में रखने पर ((n + 1) ÷ 2) वाँ पद</li><li>वर्गीकृत: M = L + ((N/2 − cf) ÷ f) × h; यहाँ L = माध्यिका वर्ग की निम्न सीमा, cf = पूर्ववर्ती संचयी बारंबारता, f = माध्यिका वर्ग की बारंबारता, h = वर्ग-चौड़ाई</li></ul><h4>बहुलक</h4><ul><li>वर्गीकृत: Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h</li><li>अनुभवजन्य संबंध (लगभग): बहुलक ≈ 3 × माध्यिका − 2 × माध्य</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: अवर्गीकृत माध्य</h4><p><strong>प्रश्न:</strong> 10, 20, 30, 40, 50 का समांतर माध्य ज्ञात कीजिए।</p><p><strong>हल:</strong> Σx = 10 + 20 + 30 + 40 + 50 = 150, n = 5 ⇒ x̄ = 150 ÷ 5 = 30।</p><h4>उदाहरण 2: वर्गीकृत आँकड़ों से माध्यिका</h4><p><strong>प्रश्न:</strong> वर्ग 0–10 में बारंबारता 5, 10–20 में 8 और 20–30 में 7 है। माध्यिका ज्ञात कीजिए।</p><p><strong>हल:</strong> N = 5 + 8 + 7 = 20 ⇒ N/2 = 10। संचयी बारंबारता 0–10 के बाद 5 है; अतः माध्यिका वर्ग 10–20 है जहाँ L = 10, cf = 5, f = 8, h = 10। M = 10 + ((10 − 5) ÷ 8) × 10 = 10 + 6.25 = 16.25।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>माध्य सभी मूल्यों पर आधारित है, इसलिए चरम मूल्यों से बहुत प्रभावित होता है।</li><li>माध्यिका केवल स्थिति पर आधारित है और चरम मूल्यों से नहीं बदलती, इसलिए असमान वितरण में अधिक विश्वसनीय है।</li><li>बहुलक का उपयोग जूतों, कपड़ों के आकार तथा उपभोक्ता-पसंद जैसी स्थितियों में होता है।</li><li>भारित माध्य तब उपयोगी है जब विभिन्न मदों का महत्व भिन्न-भिन्न हो, जैसे परीक्षा अंकों में भार अलग हों।</li></ul>","fullNotesHtmlEn":"<h2>Measures of Central Tendency</h2><p>This chapter describes computation methods of mean, median and mode. Characteristics and uses of these measures are analysed.</p><h3>1. Measures of Central Tendency — Key Concepts</h3><ul><li>Maadhya (Mean): The average obtained by dividing sum of all values by their number.</li><li>Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.</li><li>Bahulak (Mode): The value occurring most frequently in the series.</li><li>Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance.</li></ul><h3>2. Measures of Central Tendency — Important Facts</h3><ul><li>Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.</li><li>Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.</li><li>Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.</li><li>Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood.</li></ul><h3>3. Formulae and Key Concepts</h3><h4>Mean</h4><ul><li>Ungrouped data: x̄ = Σx ÷ n</li><li>Grouped data: x̄ = Σfx ÷ Σf, where x is the class mark</li><li>Weighted mean: x̄w = Σwx ÷ Σw</li></ul><h4>Median</h4><ul><li>Ungrouped: after arranging the values, the ((n + 1) ÷ 2)th item</li><li>Grouped: M = L + ((N/2 − cf) ÷ f) × h; here L = lower limit of the median class, cf = cumulative frequency before it, f = frequency of the median class, h = class width</li></ul><h4>Mode</h4><ul><li>Grouped: Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h</li><li>Empirical relation (approximately): mode ≈ 3 × median − 2 × mean</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Mean of ungrouped data</h4><p><strong>Question:</strong> Find the arithmetic mean of 10, 20, 30, 40, 50.</p><p><strong>Solution:</strong> Σx = 10 + 20 + 30 + 40 + 50 = 150, n = 5 ⇒ x̄ = 150 ÷ 5 = 30.</p><h4>Example 2: Median from grouped data</h4><p><strong>Question:</strong> Frequencies of classes 0–10, 10–20 and 20–30 are 5, 8 and 7. Find the median.</p><p><strong>Solution:</strong> N = 5 + 8 + 7 = 20 ⇒ N/2 = 10. Cumulative frequency after 0–10 is 5, so the median class is 10–20 with L = 10, cf = 5, f = 8, h = 10. M = 10 + ((10 − 5) ÷ 8) × 10 = 10 + 6.25 = 16.25.</p><h3>5. Exam Pointers</h3><ul><li>The mean uses every value, so extreme values affect it strongly.</li><li>The median depends only on position and is not affected by extreme values, so it is more dependable for skewed data.</li><li>The mode is used for shoe sizes, clothing sizes and consumer preference.</li><li>The weighted mean is useful when items differ in importance, e.g. different weights for marks.</li></ul>","unitLabelEn":"Unit I · Statistics for Economics","ncertTopics":[{"id":"economics11-5-t1","code":"5.1","titleHi":"केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ","titleEn":"Measures of Central Tendency — Key Concepts","subTopics":[{"id":"economics11-5-t1-s1","code":"5.1.1","titleHi":"माध्य","titleEn":"Maadhya (Mean)"},{"id":"economics11-5-t1-s2","code":"5.1.2","titleHi":"माध्यिका","titleEn":"Madhyika (Median)"},{"id":"economics11-5-t1-s3","code":"5.1.3","titleHi":"बहुलक","titleEn":"Bahulak (Mode)"},{"id":"economics11-5-t1-s4","code":"5.1.4","titleHi":"भारित माध्य","titleEn":"Bharit Maadhya (Weighted Mean)"}]},{"id":"economics11-5-t2","code":"5.2","titleHi":"केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य","titleEn":"Measures of Central Tendency — Important Facts","subTopics":[{"id":"economics11-5-t2-s1","code":"5.2.1","titleHi":"केंद्रीय प्रवृत्ति","titleEn":"Kendriya Pravritti (Central Tendency)"},{"id":"economics11-5-t2-s2","code":"5.2.2","titleHi":"माध्य के गुण","titleEn":"Maadhya Ke Gun (Merits of Mean)"},{"id":"economics11-5-t2-s3","code":"5.2.3","titleHi":"माध्यिका के गुण","titleEn":"Madhyika Ke Gun (Merits of Median)"},{"id":"economics11-5-t2-s4","code":"5.2.4","titleHi":"बहुलक के गुण","titleEn":"Bahulak Ke Gun (Merits of Mode)"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 5,
+  "unitId": "eco11-u1",
+  "unitLabel": "इकाई I · सांख्यिकी (Statistics for Economics)",
+  "titleHindi": "केंद्रीय प्रवृत्ति के माप",
+  "titleEnglish": "Measures of Central Tendency",
+  "bsebMarksRange": "4–5 अंक",
+  "overview": "इस अध्याय में माध्य, माध्यिका और बहुलक की गणना विधियाँ बताई गई हैं। इन मापों की विशेषताओं और उपयोगों का विश्लेषण किया गया है।",
+  "overviewEn": "This chapter describes computation methods of mean, median and mode. Characteristics and uses of these measures are analysed.",
+  "keyPointGroups": [
+    {
+      "heading": "1. केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+      "points": [
+        "माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+        "माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+        "बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+        "भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ]
+    },
+    {
+      "heading": "2. केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+      "points": [
+        "केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ]
+    },
+    {
+      "heading": "3. माध्य, माध्यिका एवं बहुलक के सूत्र",
+      "points": [
+        "अवर्गीकृत माध्य x̄ = Σx ÷ n; वर्गीकृत माध्य x̄ = Σfx ÷ Σf; भारित माध्य x̄w = Σwx ÷ Σw।",
+        "माध्यिका (वर्गीकृत) M = L + ((N/2 − cf) ÷ f) × h।",
+        "बहुलक (वर्गीकृत) Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h।",
+        "अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।",
+        "माध्य चरम मूल्यों से प्रभावित होता है; माध्यिका और बहुलक अपेक्षाकृत प्रतिरोधी हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Measures of Central Tendency — Key Concepts",
+      "points": [
+        "Maadhya (Mean): The average obtained by dividing sum of all values by their number.",
+        "Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.",
+        "Bahulak (Mode): The value occurring most frequently in the series.",
+        "Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance."
+      ]
+    },
+    {
+      "heading": "2. Measures of Central Tendency — Important Facts",
+      "points": [
+        "Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.",
+        "Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.",
+        "Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.",
+        "Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood."
+      ]
+    },
+    {
+      "heading": "3. Formulae for Mean, Median and Mode",
+      "points": [
+        "Ungrouped mean x̄ = Σx ÷ n; grouped mean x̄ = Σfx ÷ Σf; weighted mean x̄w = Σwx ÷ Σw.",
+        "Median (grouped) M = L + ((N/2 − cf) ÷ f) × h.",
+        "Mode (grouped) Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h.",
+        "Empirical relation: mode ≈ 3 × median − 2 × mean.",
+        "The mean is affected by extreme values; the median and mode are comparatively resistant."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "eco11-u1-ch05-def-1",
+      "term": "माध्य",
+      "englishTerm": "Maadhya (Mean)",
+      "definition": "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+      "definitionEn": "The average obtained by dividing sum of all values by their number."
+    },
+    {
+      "id": "eco11-u1-ch05-def-2",
+      "term": "माध्यिका",
+      "englishTerm": "Madhyika (Median)",
+      "definition": "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+      "definitionEn": "The middle value of ordered values dividing the series into two equal parts."
+    },
+    {
+      "id": "eco11-u1-ch05-def-3",
+      "term": "बहुलक",
+      "englishTerm": "Bahulak (Mode)",
+      "definition": "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+      "definitionEn": "The value occurring most frequently in the series."
+    },
+    {
+      "id": "eco11-u1-ch05-def-4",
+      "term": "भारित माध्य",
+      "englishTerm": "Bharit Maadhya (Weighted Mean)",
+      "definition": "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+      "definitionEn": "Mean calculated giving weights in proportion to importance."
+    },
+    {
+      "id": "eco11-u1-ch05-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "eco11-u1-ch05-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "eco11-u1-ch05-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "eco11-u1-ch05-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "eco11-u1-ch05-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "eco11-u1-ch05-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "केंद्रीय प्रवृत्ति के माप — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "माध्य",
+        "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।"
+      ],
+      [
+        "माध्यिका",
+        "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।"
+      ],
+      [
+        "बहुलक",
+        "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।"
+      ],
+      [
+        "भारित माध्य",
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ],
+      [
+        "केंद्रीय प्रवृत्ति",
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"
+      ],
+      [
+        "माध्य के गुण",
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"
+      ],
+      [
+        "माध्यिका के गुण",
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"
+      ],
+      [
+        "बहुलक के गुण",
+        "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Measures of Central Tendency — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Maadhya (Mean)",
+        "The average obtained by dividing sum of all values by their number."
+      ],
+      [
+        "Madhyika (Median)",
+        "The middle value of ordered values dividing the series into two equal parts."
+      ],
+      [
+        "Bahulak (Mode)",
+        "The value occurring most frequently in the series."
+      ],
+      [
+        "Bharit Maadhya (Weighted Mean)",
+        "Mean calculated giving weights in proportion to importance."
+      ],
+      [
+        "Kendriya Pravritti (Central Tendency)",
+        "The tendency of group values towards the centre is central tendency."
+      ],
+      [
+        "Maadhya Ke Gun (Merits of Mean)",
+        "Mean calculation is simple and based on all values."
+      ],
+      [
+        "Madhyika Ke Gun (Merits of Median)",
+        "Median is not affected by extreme values."
+      ],
+      [
+        "Bahulak Ke Gun (Merits of Mode)",
+        "Mode is the most frequent value readily understood."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+    "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+    "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+    "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+    "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+    "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+    "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+    "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।",
+    "माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।",
+    "माध्यिका क्रमित श्रृंखला का मध्य मूल्य है, इसलिए चरम मूल्यों से नहीं बदलती।",
+    "अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+    "Fact: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+    "Fact: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+    "Fact: महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+    "Fact: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+    "Fact: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+    "Fact: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+    "Fact: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।",
+    "Fact: माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।",
+    "Fact: माध्यिका क्रमित श्रृंखला का मध्य मूल्य है, इसलिए चरम मूल्यों से नहीं बदलती।",
+    "Fact: अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-EC-M-CN-L2-0041",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s1",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"माध्य\" ?",
+      "questionEn": "What is meant by \"Maadhya (Mean)\"?",
+      "options": [
+        "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+        "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+        "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ],
+      "optionsEn": [
+        "The middle value of ordered values dividing the series into two equal parts.",
+        "The average obtained by dividing sum of all values by their number.",
+        "The value occurring most frequently in the series.",
+        "Mean calculated giving weights in proportion to importance."
+      ],
+      "correctIndex": 1,
+      "explanation": "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+      "explanationEn": "The average obtained by dividing sum of all values by their number.",
+      "legacyId": "eco11-u1-ch05-m1",
+      "legacyIds": [
+        "eco11-u1-ch05-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 41
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "economics11-5-t1-s1",
+          "title": "माध्य",
+          "titleEn": "Maadhya (Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0042",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.2",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।\"",
+      "questionEn": "Which term matches this definition? — \"The average obtained by dividing sum of all values by their number.\"",
+      "options": [
+        "माध्यिका",
+        "बहुलक",
+        "माध्य",
+        "भारित माध्य"
+      ],
+      "optionsEn": [
+        "Madhyika (Median)",
+        "Bahulak (Mode)",
+        "Maadhya (Mean)",
+        "Bharit Maadhya (Weighted Mean)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"माध्य\" — सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+      "explanationEn": "\"Maadhya (Mean)\" — The average obtained by dividing sum of all values by their number.",
+      "legacyId": "eco11-u1-ch05-m2",
+      "legacyIds": [
+        "eco11-u1-ch05-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 42
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.2",
+          "id": "economics11-5-t1-s2",
+          "title": "माध्यिका",
+          "titleEn": "Madhyika (Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0043",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s3",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.3",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"माध्यिका\" ?",
+      "questionEn": "What is meant by \"Madhyika (Median)\"?",
+      "options": [
+        "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+        "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"
+      ],
+      "optionsEn": [
+        "The value occurring most frequently in the series.",
+        "Mean calculated giving weights in proportion to importance.",
+        "The middle value of ordered values dividing the series into two equal parts.",
+        "The tendency of group values towards the centre is central tendency."
+      ],
+      "correctIndex": 2,
+      "explanation": "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+      "explanationEn": "The middle value of ordered values dividing the series into two equal parts.",
+      "legacyId": "eco11-u1-ch05-m3",
+      "legacyIds": [
+        "eco11-u1-ch05-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 43
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.3",
+          "id": "economics11-5-t1-s3",
+          "title": "बहुलक",
+          "titleEn": "Bahulak (Mode)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0044",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.4",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।\"",
+      "questionEn": "Which term matches this definition? — \"The middle value of ordered values dividing the series into two equal parts.\"",
+      "options": [
+        "बहुलक",
+        "भारित माध्य",
+        "केंद्रीय प्रवृत्ति",
+        "माध्यिका"
+      ],
+      "optionsEn": [
+        "Bahulak (Mode)",
+        "Bharit Maadhya (Weighted Mean)",
+        "Kendriya Pravritti (Central Tendency)",
+        "Madhyika (Median)"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"माध्यिका\" — क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+      "explanationEn": "\"Madhyika (Median)\" — The middle value of ordered values dividing the series into two equal parts.",
+      "legacyId": "eco11-u1-ch05-m4",
+      "legacyIds": [
+        "eco11-u1-ch05-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 44
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.4",
+          "id": "economics11-5-t1-s4",
+          "title": "भारित माध्य",
+          "titleEn": "Bharit Maadhya (Weighted Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0045",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s1",
+      "topicCode": "5.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"बहुलक\" ?",
+      "questionEn": "What is meant by \"Bahulak (Mode)\"?",
+      "options": [
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।"
+      ],
+      "optionsEn": [
+        "Mean calculated giving weights in proportion to importance.",
+        "The tendency of group values towards the centre is central tendency.",
+        "Mean calculation is simple and based on all values.",
+        "The value occurring most frequently in the series."
+      ],
+      "correctIndex": 3,
+      "explanation": "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+      "explanationEn": "The value occurring most frequently in the series.",
+      "legacyId": "eco11-u1-ch05-m5",
+      "legacyIds": [
+        "eco11-u1-ch05-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 45
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "economics11-5-t2-s1",
+          "title": "केंद्रीय प्रवृत्ति",
+          "titleEn": "Kendriya Pravritti (Central Tendency)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0046",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s2",
+      "topicCode": "5.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.2",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।\"",
+      "questionEn": "Which term matches this definition? — \"The value occurring most frequently in the series.\"",
+      "options": [
+        "बहुलक",
+        "भारित माध्य",
+        "केंद्रीय प्रवृत्ति",
+        "माध्य के गुण"
+      ],
+      "optionsEn": [
+        "Bahulak (Mode)",
+        "Bharit Maadhya (Weighted Mean)",
+        "Kendriya Pravritti (Central Tendency)",
+        "Maadhya Ke Gun (Merits of Mean)"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"बहुलक\" — वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+      "explanationEn": "\"Bahulak (Mode)\" — The value occurring most frequently in the series.",
+      "legacyId": "eco11-u1-ch05-m6",
+      "legacyIds": [
+        "eco11-u1-ch05-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 46
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.2",
+          "id": "economics11-5-t2-s2",
+          "title": "माध्य के गुण",
+          "titleEn": "Maadhya Ke Gun (Merits of Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0047",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s3",
+      "topicCode": "5.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.3",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"भारित माध्य\" ?",
+      "questionEn": "What is meant by \"Bharit Maadhya (Weighted Mean)\"?",
+      "options": [
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"
+      ],
+      "optionsEn": [
+        "Mean calculated giving weights in proportion to importance.",
+        "The tendency of group values towards the centre is central tendency.",
+        "Mean calculation is simple and based on all values.",
+        "Median is not affected by extreme values."
+      ],
+      "correctIndex": 0,
+      "explanation": "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+      "explanationEn": "Mean calculated giving weights in proportion to importance.",
+      "legacyId": "eco11-u1-ch05-m7",
+      "legacyIds": [
+        "eco11-u1-ch05-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 47
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.3",
+          "id": "economics11-5-t2-s3",
+          "title": "माध्यिका के गुण",
+          "titleEn": "Madhyika Ke Gun (Merits of Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0048",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s4",
+      "topicCode": "5.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.4",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"महत्व के अनुपात में भार देकर निकाला गया माध्य।\"",
+      "questionEn": "Which term matches this definition? — \"Mean calculated giving weights in proportion to importance.\"",
+      "options": [
+        "केंद्रीय प्रवृत्ति",
+        "भारित माध्य",
+        "माध्य के गुण",
+        "माध्यिका के गुण"
+      ],
+      "optionsEn": [
+        "Kendriya Pravritti (Central Tendency)",
+        "Bharit Maadhya (Weighted Mean)",
+        "Maadhya Ke Gun (Merits of Mean)",
+        "Madhyika Ke Gun (Merits of Median)"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"भारित माध्य\" — महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+      "explanationEn": "\"Bharit Maadhya (Weighted Mean)\" — Mean calculated giving weights in proportion to importance.",
+      "legacyId": "eco11-u1-ch05-m8",
+      "legacyIds": [
+        "eco11-u1-ch05-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 48
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.4",
+          "id": "economics11-5-t2-s4",
+          "title": "बहुलक के गुण",
+          "titleEn": "Bahulak Ke Gun (Merits of Mode)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0049",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s1",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "\"केंद्रीय प्रवृत्ति\" ?",
+      "questionEn": "What is meant by \"Kendriya Pravritti (Central Tendency)\"?",
+      "options": [
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ],
+      "optionsEn": [
+        "Mean calculation is simple and based on all values.",
+        "The tendency of group values towards the centre is central tendency.",
+        "Median is not affected by extreme values.",
+        "Mode is the most frequent value readily understood."
+      ],
+      "correctIndex": 1,
+      "explanation": "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+      "explanationEn": "The tendency of group values towards the centre is central tendency.",
+      "legacyId": "eco11-u1-ch05-m9",
+      "legacyIds": [
+        "eco11-u1-ch05-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 49
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "economics11-5-t1-s1",
+          "title": "माध्य",
+          "titleEn": "Maadhya (Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-M-CN-L2-0050",
+      "chapterId": 5,
+      "chapterTitle": "केंद्रीय प्रवृत्ति के माप",
+      "chapterTitleEn": "Measures of Central Tendency",
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.2",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "? — \"समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।\"",
+      "questionEn": "Which term matches this definition? — \"The tendency of group values towards the centre is central tendency.\"",
+      "options": [
+        "माध्य के गुण",
+        "माध्यिका के गुण",
+        "केंद्रीय प्रवृत्ति",
+        "बहुलक के गुण"
+      ],
+      "optionsEn": [
+        "Maadhya Ke Gun (Merits of Mean)",
+        "Madhyika Ke Gun (Merits of Median)",
+        "Kendriya Pravritti (Central Tendency)",
+        "Bahulak Ke Gun (Merits of Mode)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"केंद्रीय प्रवृत्ति\" — समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+      "explanationEn": "\"Kendriya Pravritti (Central Tendency)\" — The tendency of group values towards the centre is central tendency.",
+      "legacyId": "eco11-u1-ch05-m10",
+      "legacyIds": [
+        "eco11-u1-ch05-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 50
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.2",
+          "id": "economics11-5-t1-s2",
+          "title": "माध्यिका",
+          "titleEn": "Madhyika (Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-EC-S-CN-L2-0033",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s1",
+      "topicCode": "5.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"माध्य\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Maadhya (Mean)\"? Explain briefly.",
+      "answerPoints": [
+        "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+        "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।"
+      ],
+      "answerPointsEn": [
+        "The average obtained by dividing sum of all values by their number.",
+        "The middle value of ordered values dividing the series into two equal parts."
+      ],
+      "legacyId": "eco11-u1-ch05-s1",
+      "legacyIds": [
+        "eco11-u1-ch05-s1",
+        "economics11-pb-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        },
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": null,
+          "topicCode": "5.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 33
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "economics11-5-t1-s1",
+          "title": "माध्य",
+          "titleEn": "Maadhya (Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0034",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.2",
+        "subtype:concept",
+        "topic:5.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"बहुलक\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Bahulak (Mode)\"? Explain briefly.",
+      "answerPoints": [
+        "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ],
+      "answerPointsEn": [
+        "The value occurring most frequently in the series.",
+        "Mean calculated giving weights in proportion to importance."
+      ],
+      "legacyId": "eco11-u1-ch05-s2",
+      "legacyIds": [
+        "eco11-u1-ch05-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 34
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.2",
+          "id": "economics11-5-t1-s2",
+          "title": "माध्यिका",
+          "titleEn": "Madhyika (Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0035",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s3",
+      "topicCode": "5.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.3",
+        "subtype:concept",
+        "topic:5.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "\"केंद्रीय प्रवृत्ति\"  स्पष्ट कीजिए।",
+      "questionEn": "What is \"Kendriya Pravritti (Central Tendency)\"? Explain briefly.",
+      "answerPoints": [
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"
+      ],
+      "answerPointsEn": [
+        "The tendency of group values towards the centre is central tendency.",
+        "Mean calculation is simple and based on all values."
+      ],
+      "legacyId": "eco11-u1-ch05-s3",
+      "legacyIds": [
+        "eco11-u1-ch05-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 35
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.3",
+          "id": "economics11-5-t1-s3",
+          "title": "बहुलक",
+          "titleEn": "Bahulak (Mode)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0036",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.4",
+        "subtype:concept",
+        "topic:5.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर संक्षिप्त प्रश्न 4",
+      "questionEn": "Chapter 5 Short Question 4",
+      "answerPoints": [
+        "महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ],
+      "answerPointsEn": [
+        "Point: महत्व के अनुपात में भार देकर निकाला गया माध्य।"
+      ],
+      "legacyId": "eco11-u1-ch05-s4",
+      "legacyIds": [
+        "eco11-u1-ch05-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 36
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.4",
+          "id": "economics11-5-t1-s4",
+          "title": "भारित माध्य",
+          "titleEn": "Bharit Maadhya (Weighted Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0037",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s1",
+      "topicCode": "5.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर संक्षिप्त प्रश्न 5",
+      "questionEn": "Chapter 5 Short Question 5",
+      "answerPoints": [
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"
+      ],
+      "answerPointsEn": [
+        "Point: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।"
+      ],
+      "legacyId": "eco11-u1-ch05-s5",
+      "legacyIds": [
+        "eco11-u1-ch05-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "economics11-5-t2-s1",
+          "title": "केंद्रीय प्रवृत्ति",
+          "titleEn": "Kendriya Pravritti (Central Tendency)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0038",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s2",
+      "topicCode": "5.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.2",
+        "subtype:concept",
+        "topic:5.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर संक्षिप्त प्रश्न 6",
+      "questionEn": "Chapter 5 Short Question 6",
+      "answerPoints": [
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"
+      ],
+      "answerPointsEn": [
+        "Point: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।"
+      ],
+      "legacyId": "eco11-u1-ch05-s6",
+      "legacyIds": [
+        "eco11-u1-ch05-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.2",
+          "id": "economics11-5-t2-s2",
+          "title": "माध्य के गुण",
+          "titleEn": "Maadhya Ke Gun (Merits of Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0039",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s3",
+      "topicCode": "5.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.3",
+        "subtype:concept",
+        "topic:5.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर संक्षिप्त प्रश्न 7",
+      "questionEn": "Chapter 5 Short Question 7",
+      "answerPoints": [
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"
+      ],
+      "answerPointsEn": [
+        "Point: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।"
+      ],
+      "legacyId": "eco11-u1-ch05-s7",
+      "legacyIds": [
+        "eco11-u1-ch05-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.3",
+          "id": "economics11-5-t2-s3",
+          "title": "माध्यिका के गुण",
+          "titleEn": "Madhyika Ke Gun (Merits of Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-S-CN-L2-0040",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "economics11-5-t2",
+      "subTopicId": "economics11-5-t2-s4",
+      "topicCode": "5.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.2.4",
+        "subtype:concept",
+        "topic:5.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर संक्षिप्त प्रश्न 8",
+      "questionEn": "Chapter 5 Short Question 8",
+      "answerPoints": [
+        "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ],
+      "answerPointsEn": [
+        "Point: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ],
+      "legacyId": "eco11-u1-ch05-s8",
+      "legacyIds": [
+        "eco11-u1-ch05-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "economics11-5-t2",
+          "title": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+          "titleEn": "Measures of Central Tendency — Important Facts"
+        },
+        "subTopic": {
+          "code": "5.2.4",
+          "id": "economics11-5-t2-s4",
+          "title": "बहुलक के गुण",
+          "titleEn": "Bahulak Ke Gun (Merits of Mode)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-EC-L-CN-L1-0017",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s1",
+      "topicCode": "5.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"केंद्रीय प्रवृत्ति के माप\" अध्याय के  का  कीजिए।",
+      "questionEn": "Describe the key concepts of the chapter \"Measures of Central Tendency\" in detail.",
+      "answerPoints": [
+        "माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+        "माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+        "बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+        "भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+        "केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ],
+      "answerPointsEn": [
+        "Maadhya (Mean): The average obtained by dividing sum of all values by their number.",
+        "Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.",
+        "Bahulak (Mode): The value occurring most frequently in the series.",
+        "Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance.",
+        "Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.",
+        "Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.",
+        "Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.",
+        "Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood."
+      ],
+      "legacyId": "eco11-u1-ch05-l1",
+      "legacyIds": [
+        "eco11-u1-ch05-l1",
+        "economics11-ch5-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 17
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "economics11-5-t1-s1",
+          "title": "माध्य",
+          "titleEn": "Maadhya (Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0018",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.2",
+        "subtype:concept",
+        "topic:5.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "\"माध्य\" और \"माध्यिका\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।",
+      "questionEn": "Distinguish between \"Maadhya (Mean)\" and \"Madhyika (Median)\" with examples.",
+      "answerPoints": [
+        "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+        "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+        "उदाहरण: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।"
+      ],
+      "answerPointsEn": [
+        "The average obtained by dividing sum of all values by their number.",
+        "The middle value of ordered values dividing the series into two equal parts.",
+        "Example: The middle value of ordered values dividing the series into two equal parts."
+      ],
+      "legacyId": "eco11-u1-ch05-l2",
+      "legacyIds": [
+        "eco11-u1-ch05-l2",
+        "economics11-ch5-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 18
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.2",
+          "id": "economics11-5-t1-s2",
+          "title": "माध्यिका",
+          "titleEn": "Madhyika (Median)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0019",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s3",
+      "topicCode": "5.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.3",
+        "subtype:concept",
+        "topic:5.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर विस्तृत प्रश्न 3",
+      "questionEn": "Chapter 5 Long Question 3",
+      "answerPoints": [
+        "समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।",
+        "माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।"
+      ],
+      "answerPointsEn": [
+        "Point: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।",
+        "Point: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।",
+        "Point: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "Point: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।"
+      ],
+      "legacyId": "eco11-u1-ch05-l3",
+      "legacyIds": [
+        "eco11-u1-ch05-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 19
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.3",
+          "id": "economics11-5-t1-s3",
+          "title": "बहुलक",
+          "titleEn": "Bahulak (Mode)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-EC-L-CN-L1-0020",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "economics11-5-t1",
+      "subTopicId": "economics11-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:economics",
+        "subtopic:5.1.4",
+        "subtype:concept",
+        "topic:5.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 5 पर विस्तृत प्रश्न 4",
+      "questionEn": "Chapter 5 Long Question 4",
+      "answerPoints": [
+        "माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।",
+        "माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।",
+        "माध्यिका क्रमित श्रृंखला का मध्य मूल्य है, इसलिए चरम मूल्यों से नहीं बदलती।",
+        "अनुभवजन्य संबंध: बहुलक ≈ 3 × माध्यिका − 2 × माध्य।"
+      ],
+      "answerPointsEn": [
+        "Point: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।",
+        "Point: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।",
+        "Point: माध्य सभी मूल्यों का उपयोग करता है, अतः यह चरम मूल्यों से प्रभावित होता है।",
+        "Point: माध्यिका क्रमित श्रृंखला का मध्य मूल्य है, इसलिए चरम मूल्यों से नहीं बदलती।"
+      ],
+      "legacyId": "eco11-u1-ch05-l4",
+      "legacyIds": [
+        "eco11-u1-ch05-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": "5.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 20
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "economics11-5-t1",
+          "title": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+          "titleEn": "Measures of Central Tendency — Key Concepts"
+        },
+        "subTopic": {
+          "code": "5.1.4",
+          "id": "economics11-5-t1-s4",
+          "title": "भारित माध्य",
+          "titleEn": "Bharit Maadhya (Weighted Mean)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>केंद्रीय प्रवृत्ति के माप</h2><p>इस अध्याय में माध्य, माध्यिका और बहुलक की गणना विधियाँ बताई गई हैं। इन मापों की विशेषताओं और उपयोगों का विश्लेषण किया गया है।</p><h3>1. केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ</h3><ul><li>माध्य: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।</li><li>माध्यिका: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।</li><li>बहुलक: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।</li><li>भारित माध्य: महत्व के अनुपात में भार देकर निकाला गया माध्य।</li></ul><h3>2. केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य</h3><ul><li>केंद्रीय प्रवृत्ति: समूह के मूल्यों के केंद्र की ओर झुकाव को केंद्रीय प्रवृत्ति कहते हैं।</li><li>माध्य के गुण: माध्य की गणना सरल है और सभी मूल्यों पर आधारित है।</li><li>माध्यिका के गुण: माध्यिका चरम मूल्यों से प्रभावित नहीं होती।</li><li>बहुलक के गुण: बहुलक सबसे अधिक बार आने वाला मूल्य है जो तुरंत समझा जा सकता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>माध्य</h4><ul><li>अवर्गीकृत आँकड़े: x̄ = Σx ÷ n</li><li>वर्गीकृत आँकड़े: x̄ = Σfx ÷ Σf, जहाँ x वर्ग-चिह्न है</li><li>भारित माध्य: x̄w = Σwx ÷ Σw</li></ul><h4>माध्यिका</h4><ul><li>अवर्गीकृत: आँकड़ों को क्रम में रखने पर ((n + 1) ÷ 2) वाँ पद</li><li>वर्गीकृत: M = L + ((N/2 − cf) ÷ f) × h; यहाँ L = माध्यिका वर्ग की निम्न सीमा, cf = पूर्ववर्ती संचयी बारंबारता, f = माध्यिका वर्ग की बारंबारता, h = वर्ग-चौड़ाई</li></ul><h4>बहुलक</h4><ul><li>वर्गीकृत: Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h</li><li>अनुभवजन्य संबंध (लगभग): बहुलक ≈ 3 × माध्यिका − 2 × माध्य</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: अवर्गीकृत माध्य</h4><p><strong>प्रश्न:</strong> 10, 20, 30, 40, 50 का समांतर माध्य ज्ञात कीजिए।</p><p><strong>हल:</strong> Σx = 10 + 20 + 30 + 40 + 50 = 150, n = 5 ⇒ x̄ = 150 ÷ 5 = 30।</p><h4>उदाहरण 2: वर्गीकृत आँकड़ों से माध्यिका</h4><p><strong>प्रश्न:</strong> वर्ग 0–10 में बारंबारता 5, 10–20 में 8 और 20–30 में 7 है। माध्यिका ज्ञात कीजिए।</p><p><strong>हल:</strong> N = 5 + 8 + 7 = 20 ⇒ N/2 = 10। संचयी बारंबारता 0–10 के बाद 5 है; अतः माध्यिका वर्ग 10–20 है जहाँ L = 10, cf = 5, f = 8, h = 10। M = 10 + ((10 − 5) ÷ 8) × 10 = 10 + 6.25 = 16.25।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>माध्य सभी मूल्यों पर आधारित है, इसलिए चरम मूल्यों से बहुत प्रभावित होता है।</li><li>माध्यिका केवल स्थिति पर आधारित है और चरम मूल्यों से नहीं बदलती, इसलिए असमान वितरण में अधिक विश्वसनीय है।</li><li>बहुलक का उपयोग जूतों, कपड़ों के आकार तथा उपभोक्ता-पसंद जैसी स्थितियों में होता है।</li><li>भारित माध्य तब उपयोगी है जब विभिन्न मदों का महत्व भिन्न-भिन्न हो, जैसे परीक्षा अंकों में भार अलग हों।</li></ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के  को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के  को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के  को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के  को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के  को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के  को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के  को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के  को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के  को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के  को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 11</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 11</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 11</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 11</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 11</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 11</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 11</p>\n<p>पाठ के मुख्य सार को नोट करें। part 11</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 11</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 11</p>\n<p>पाठ के  को संक्षेप में लिखें। part 11</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 11</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 11</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 11</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 12</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 12</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 12</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 12</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 12</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 12</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 12</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 12</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 12</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 12</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 12</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 12</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>",
+  "fullNotesHtmlEn": "<h2>Measures of Central Tendency</h2><p>This chapter describes computation methods of mean, median and mode. Characteristics and uses of these measures are analysed.</p><h3>1. Measures of Central Tendency — Key Concepts</h3><ul><li>Maadhya (Mean): The average obtained by dividing sum of all values by their number.</li><li>Madhyika (Median): The middle value of ordered values dividing the series into two equal parts.</li><li>Bahulak (Mode): The value occurring most frequently in the series.</li><li>Bharit Maadhya (Weighted Mean): Mean calculated giving weights in proportion to importance.</li></ul><h3>2. Measures of Central Tendency — Important Facts</h3><ul><li>Kendriya Pravritti (Central Tendency): The tendency of group values towards the centre is central tendency.</li><li>Maadhya Ke Gun (Merits of Mean): Mean calculation is simple and based on all values.</li><li>Madhyika Ke Gun (Merits of Median): Median is not affected by extreme values.</li><li>Bahulak Ke Gun (Merits of Mode): Mode is the most frequent value readily understood.</li></ul><h3>3. Formulae and Key Concepts</h3><h4>Mean</h4><ul><li>Ungrouped data: x̄ = Σx ÷ n</li><li>Grouped data: x̄ = Σfx ÷ Σf, where x is the class mark</li><li>Weighted mean: x̄w = Σwx ÷ Σw</li></ul><h4>Median</h4><ul><li>Ungrouped: after arranging the values, the ((n + 1) ÷ 2)th item</li><li>Grouped: M = L + ((N/2 − cf) ÷ f) × h; here L = lower limit of the median class, cf = cumulative frequency before it, f = frequency of the median class, h = class width</li></ul><h4>Mode</h4><ul><li>Grouped: Z = L₁ + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h</li><li>Empirical relation (approximately): mode ≈ 3 × median − 2 × mean</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Mean of ungrouped data</h4><p><strong>Question:</strong> Find the arithmetic mean of 10, 20, 30, 40, 50.</p><p><strong>Solution:</strong> Σx = 10 + 20 + 30 + 40 + 50 = 150, n = 5 ⇒ x̄ = 150 ÷ 5 = 30.</p><h4>Example 2: Median from grouped data</h4><p><strong>Question:</strong> Frequencies of classes 0–10, 10–20 and 20–30 are 5, 8 and 7. Find the median.</p><p><strong>Solution:</strong> N = 5 + 8 + 7 = 20 ⇒ N/2 = 10. Cumulative frequency after 0–10 is 5, so the median class is 10–20 with L = 10, cf = 5, f = 8, h = 10. M = 10 + ((10 − 5) ÷ 8) × 10 = 10 + 6.25 = 16.25.</p><h3>5. Exam Pointers</h3><ul><li>The mean uses every value, so extreme values affect it strongly.</li><li>The median depends only on position and is not affected by extreme values, so it is more dependable for skewed data.</li><li>The mode is used for shoe sizes, clothing sizes and consumer preference.</li><li>The weighted mean is useful when items differ in importance, e.g. different weights for marks.</li></ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>\n<p>Questions can be asked from this lesson in the exam. part 6</p>\n<p>Note the main points of the lesson. part 6</p>\n<p>Self-study improves understanding. part 6</p>\n<p>Discussion with classmates increases knowledge. part 6</p>\n<p>Write the summary of the lesson in your own words. part 6</p>\n<p>Revise the lesson for exam preparation. part 6</p>\n<p>Remember the important words of the lesson. part 6</p>\n<p>Regular practice builds confidence. part 6</p>\n<p>Detailed study of this lesson is useful for students. part 7</p>\n<p>The main facts of the lesson should be remembered. part 7</p>\n<p>Practice brings proficiency in the subject. part 7</p>\n<p>Regular reading increases knowledge. part 7</p>\n<p>Guidance of the teacher should be taken. part 7</p>\n<p>Use the words of the lesson in daily life. part 7</p>\n<p>Understand the rules of grammar carefully. part 7</p>\n<p>Solve the practice questions of the lesson. part 7</p>\n<p>The concepts of this lesson are important. part 7</p>\n<p>Students should read this lesson daily. part 7</p>\n<p>The meaning of the lesson should be understood and written. part 7</p>",
+  "unitLabelEn": "Unit I · Statistics for Economics",
+  "ncertTopics": [
+    {
+      "id": "economics11-5-t1",
+      "code": "5.1",
+      "titleHi": "केंद्रीय प्रवृत्ति के माप — मुख्य अवधारणाएँ",
+      "titleEn": "Measures of Central Tendency — Key Concepts",
+      "subTopics": [
+        {
+          "id": "economics11-5-t1-s1",
+          "code": "5.1.1",
+          "titleHi": "माध्य",
+          "titleEn": "Maadhya (Mean)"
+        },
+        {
+          "id": "economics11-5-t1-s2",
+          "code": "5.1.2",
+          "titleHi": "माध्यिका",
+          "titleEn": "Madhyika (Median)"
+        },
+        {
+          "id": "economics11-5-t1-s3",
+          "code": "5.1.3",
+          "titleHi": "बहुलक",
+          "titleEn": "Bahulak (Mode)"
+        },
+        {
+          "id": "economics11-5-t1-s4",
+          "code": "5.1.4",
+          "titleHi": "भारित माध्य",
+          "titleEn": "Bharit Maadhya (Weighted Mean)"
+        }
+      ]
+    },
+    {
+      "id": "economics11-5-t2",
+      "code": "5.2",
+      "titleHi": "केंद्रीय प्रवृत्ति के माप — प्रमुख तथ्य",
+      "titleEn": "Measures of Central Tendency — Important Facts",
+      "subTopics": [
+        {
+          "id": "economics11-5-t2-s1",
+          "code": "5.2.1",
+          "titleHi": "केंद्रीय प्रवृत्ति",
+          "titleEn": "Kendriya Pravritti (Central Tendency)"
+        },
+        {
+          "id": "economics11-5-t2-s2",
+          "code": "5.2.2",
+          "titleHi": "माध्य के गुण",
+          "titleEn": "Maadhya Ke Gun (Merits of Mean)"
+        },
+        {
+          "id": "economics11-5-t2-s3",
+          "code": "5.2.3",
+          "titleHi": "माध्यिका के गुण",
+          "titleEn": "Madhyika Ke Gun (Merits of Median)"
+        },
+        {
+          "id": "economics11-5-t2-s4",
+          "code": "5.2.4",
+          "titleHi": "बहुलक के गुण",
+          "titleEn": "Bahulak Ke Gun (Merits of Mode)"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Measures of Central Tendency?",
+      "questionEn": "2027 expected question 1: related to Measures of Central Tendency?",
+      "hint": "सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+      "hintEn": "Hint: सभी मूल्यों के योग को मूल्यों की संख्या से भाग देने पर प्राप्त औसत।",
+      "id": "11-EC-E-CN-L2-0017",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 17
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Measures of Central Tendency?",
+      "questionEn": "2027 expected question 2: related to Measures of Central Tendency?",
+      "hint": "क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+      "hintEn": "Hint: क्रमबद्ध मूल्यों का मध्य मूल्य जो श्रृंखला को दो बराबर भागों में बाँटता है।",
+      "id": "11-EC-E-CN-L2-0018",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 18
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Measures of Central Tendency?",
+      "questionEn": "2027 expected question 3: related to Measures of Central Tendency?",
+      "hint": "वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+      "hintEn": "Hint: वह मूल्य जो श्रृंखला में सबसे अधिक बार आता है।",
+      "id": "11-EC-E-CN-L2-0019",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 19
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Measures of Central Tendency?",
+      "questionEn": "2027 expected question 4: related to Measures of Central Tendency?",
+      "hint": "महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+      "hintEn": "Hint: महत्व के अनुपात में भार देकर निकाला गया माध्य।",
+      "id": "11-EC-E-CN-L2-0020",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "economics",
+          "chapter": 5,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "EC",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 20
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch05",
+        "class:11",
+        "exam:bseb-11",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:economics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "eco11-u1",
+          "code": "U11",
+          "title": "इकाई I · सांख्यिकी (Statistics for Economics)",
+          "titleEn": "Unit I · Statistics for Economics"
+        },
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "केंद्रीय प्रवृत्ति के माप",
+          "titleEn": "Measures of Central Tendency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

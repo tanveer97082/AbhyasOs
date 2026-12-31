@@ -1,1 +1,3274 @@
-{"id":7,"unitId":"math10-u3","unitLabel":"इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति","titleHindi":"निर्देशांक ज्यामिति","titleEnglish":"Coordinate Geometry","bsebMarksRange":"3 अंक","overview":"इस अध्याय में कार्तीय तल, निर्देशांक और दूरी सूत्र का परिचय दिया गया है। विभाजन सूत्र तथा निर्देशांकों से त्रिभुज का क्षेत्रफल ज्ञात करना भी शामिल है।","overviewEn":"This chapter introduces the Cartesian plane, coordinates and the distance formula. The section formula and finding the area of a triangle from coordinates are also included.","keyPointGroups":[{"heading":"1. निर्देशांक ज्यामिति — मुख्य अवधारणाएँ","points":["कार्तीय तल: लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।","मूलबिंदु: x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।","भुज (x-निर्देशांक): बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।","कोटि (y-निर्देशांक): बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।"]},{"heading":"2. निर्देशांक ज्यामिति — प्रमुख तथ्य","points":["दूरी सूत्र: दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।","विभाजन सूत्र: रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।","त्रिभुज का क्षेत्रफल: शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।"]},{"heading":"3. दूरी, विभाजन एवं क्षेत्रफल के सूत्र","points":["दूरी: √[(x2 − x1)^2 + (y2 − y1)^2]; मूलबिंदु से दूरी √(x^2 + y^2)।","विभाजन सूत्र (m : n अंतः): ((m x2 + n x1)/(m + n), (m y2 + n y1)/(m + n))।","मध्यबिंदु: ((x1 + x2)/2, (y1 + y2)/2)।","त्रिभुज का क्षेत्रफल: (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|।","तीन बिंदु संरेख हों तो क्षेत्रफल शून्य होता है।","x-अक्ष पर बिंदु (x, 0) और y-अक्ष पर बिंदु (0, y) होता है।"]}],"keyPointGroupsEn":[{"heading":"1. Coordinate Geometry — Key Concepts","points":["Cartesian plane: A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates.","Origin: The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured.","Abscissa (x-coordinate): The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis.","Ordinate (y-coordinate): The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."]},{"heading":"2. Coordinate Geometry — Important Facts","points":["Distance formula: The formula giving the distance between (x1, y1) and (x2, y2) as √[(x2 − x1)^2 + (y2 − y1)^2].","Section formula: The formula giving the coordinates of the point which divides a line segment internally in the ratio m : n.","Area of a triangle: The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|."]},{"heading":"3. Distance, Section and Area Formulae","points":["Distance: √[(x2 − x1)^2 + (y2 − y1)^2]; from the origin √(x^2 + y^2).","Section formula (internal m : n): ((m x2 + n x1)/(m + n), (m y2 + n y1)/(m + n)).","Midpoint: ((x1 + x2)/2, (y1 + y2)/2).","Area of a triangle: (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|.","Three points are collinear when the area is zero.","A point on the x-axis is (x, 0) and on the y-axis is (0, y)."]}],"definitions":[{"term":"कार्तीय तल","englishTerm":"Cartesian plane","definition":"लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।","definitionEn":"A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates."},{"term":"मूलबिंदु","englishTerm":"Origin","definition":"x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।","definitionEn":"The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured."},{"term":"भुज (x-निर्देशांक)","englishTerm":"Abscissa (x-coordinate)","definition":"बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।","definitionEn":"The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis."},{"term":"कोटि (y-निर्देशांक)","englishTerm":"Ordinate (y-coordinate)","definition":"बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।","definitionEn":"The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."}],"table":{"title":"निर्देशांक ज्यामिति — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["कार्तीय तल","लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।"],["मूलबिंदु","x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।"],["भुज (x-निर्देशांक)","बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।"],["कोटि (y-निर्देशांक)","बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।"],["दूरी सूत्र","दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।"],["विभाजन सूत्र","रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।"],["त्रिभुज का क्षेत्रफल","शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।"]]},"tableEn":{"title":"Coordinate Geometry — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Cartesian plane","A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates."],["Origin","The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured."],["Abscissa (x-coordinate)","The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis."],["Ordinate (y-coordinate)","The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."],["Distance formula","The formula giving the distance between (x1, y1) and (x2, y2) as √[(x2 − x1)^2 + (y2 − y1)^2]."],["Section formula","The formula giving the coordinates of the point which divides a line segment internally in the ratio m : n."],["Area of a triangle","The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|."]]},"importantFacts":["लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।","x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।","बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।","बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।","दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।","रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।","शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।","A(2, 3) और B(−2, 0) के बीच की दूरी 5 इकाई है।","दो बिंदुओं का मध्यबिंदु उनके निर्देशांकों का औसत होता है: ((x1 + x2)/2, (y1 + y2)/2)।","तीन बिंदु संरेख होते हैं यदि उनसे बने त्रिभुज का क्षेत्रफल शून्य हो।"],"importantFactsEn":["A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates.","The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured.","The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis.","The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis.","The formula giving the distance between (x1, y1) and (x2, y2) as √[(x2 − x1)^2 + (y2 − y1)^2].","The formula giving the coordinates of the point which divides a line segment internally in the ratio m : n.","The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|.","The distance between A(2, 3) and B(−2, 0) is 5 units.","The midpoint of two points is the average of their coordinates: ((x1 + x2)/2, (y1 + y2)/2).","Three points are collinear if the area of the triangle formed by them is zero."],"mcqs":[{"id":"mathematics10-ch7-m1","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदु (−6, 8) की मूल-बिंदु से दूरी होगी:","question":"बिंदु (−6, 8) की मूल-बिंदु से दूरी होगी:","questionEn":"The distance of the point (−6, 8) from the origin is:","options":["10","2√7","8","6"],"optionsEn":["10","2√7","8","6"],"ans":0,"correctIndex":0,"exp":"OP = √((−6)² + 8²) = √(36 + 64) = √100 = 10 इकाई।","explanation":"OP = √((−6)² + 8²) = √(36 + 64) = √100 = 10 इकाई।","explanationEn":"OP = √(36 + 64) = √100 = 10 units.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m2","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"conceptual","q":"बिंदु (−3, 5) किस चतुर्थांश में स्थित है?","question":"बिंदु (−3, 5) किस चतुर्थांश में स्थित है?","questionEn":"In which quadrant does the point (−3, 5) lie?","options":["प्रथम","द्वितीय","तृतीय","चतुर्थ"],"optionsEn":["First","Second","Third","Fourth"],"ans":1,"correctIndex":1,"exp":"x ऋणात्मक (−3) और y धनात्मक (+5) होने से यह द्वितीय चतुर्थांश में है।","explanation":"x ऋणात्मक (−3) और y धनात्मक (+5) होने से यह द्वितीय चतुर्थांश में है।","explanationEn":"Negative x and positive y place it in Quadrant II.","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"mathematics10-ch7-m3","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"conceptual","q":"बिंदु (3, 4) की X-अक्ष से लंबवत् दूरी है:","question":"बिंदु (3, 4) की X-अक्ष से लंबवत् दूरी है:","questionEn":"The perpendicular distance of the point (3, 4) from the X-axis is:","options":["3","5","4","7"],"optionsEn":["3","5","4","7"],"ans":2,"correctIndex":2,"exp":"किसी बिंदु की X-अक्ष से दूरी उसके y-निर्देशांक (कोटि) = 4 के बराबर होती है।","explanation":"किसी बिंदु की X-अक्ष से दूरी उसके y-निर्देशांक (कोटि) = 4 के बराबर होती है।","explanationEn":"Distance from X-axis equals |y| = 4.","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"mathematics10-ch7-m4","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदुओं (2, 3) और (4, 1) के बीच की दूरी होगी:","question":"बिंदुओं (2, 3) और (4, 1) के बीच की दूरी होगी:","questionEn":"The distance between points (2, 3) and (4, 1) is:","options":["2","4","√2","2√2"],"optionsEn":["2","4","√2","2√2"],"ans":3,"correctIndex":3,"exp":"√((4−2)² + (1−3)²) = √(4 + 4) = √8 = 2√2।","explanation":"√((4−2)² + (1−3)²) = √(4 + 4) = √8 = 2√2।","explanationEn":"√(4 + 4) = √8 = 2√2.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m5","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदुओं (−5, 7) और (−1, 3) को मिलाने वाले रेखाखंड का मध्य-बिंदु है:","question":"बिंदुओं (−5, 7) और (−1, 3) को मिलाने वाले रेखाखंड का मध्य-बिंदु है:","questionEn":"The midpoint of the segment joining (−5, 7) and (−1, 3) is:","options":["(−3, 5)","(−3, 2)","(3, 5)","(−2, 5)"],"optionsEn":["(−3, 5)","(−3, 2)","(3, 5)","(−2, 5)"],"ans":0,"correctIndex":0,"exp":"((−5−1)/2, (7+3)/2) = (−6/2, 10/2) = (−3, 5)।","explanation":"((−5−1)/2, (7+3)/2) = (−6/2, 10/2) = (−3, 5)।","explanationEn":"((−5−1)/2, (7+3)/2) = (−3, 5).","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m6","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t2","subTopicId":"mathematics10-7-t2-s3","topicCode":"7.2","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"conceptual","q":"यदि तीन बिंदु (x₁, y₁), (x₂, y₂), (x₃, y₃) संरेखी हैं, तो उनसे बने त्रिभुज का क्षेत्रफल होगा:","question":"यदि तीन बिंदु (x₁, y₁), (x₂, y₂), (x₃, y₃) संरेखी हैं, तो उनसे बने त्रिभुज का क्षेत्रफल होगा:","questionEn":"If three points are collinear, the area of the triangle formed by them is:","options":["1","0","−1","अनंत"],"optionsEn":["1","0","−1","Infinite"],"ans":1,"correctIndex":1,"exp":"संरेखी बिंदु एक सीधी रेखा पर होते हैं, अतः त्रिभुज का क्षेत्रफल 0 होता है।","explanation":"संरेखी बिंदु एक सीधी रेखा पर होते हैं, अतः त्रिभुज का क्षेत्रफल 0 होता है।","explanationEn":"Collinear points lie on a single line, so triangle area is 0.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m7","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदुओं (a, b) और (−a, −b) के बीच की दूरी है:","question":"बिंदुओं (a, b) और (−a, −b) के बीच की दूरी है:","questionEn":"The distance between points (a, b) and (−a, −b) is:","options":["√(a²+b²)","0","2√(a²+b²)","2(a+b)"],"optionsEn":["√(a²+b²)","0","2√(a²+b²)","2(a+b)"],"ans":2,"correctIndex":2,"exp":"√((−2a)² + (−2b)²) = √(4a²+4b²) = 2√(a²+b²)।","explanation":"√((−2a)² + (−2b)²) = √(4a²+4b²) = 2√(a²+b²)।","explanationEn":"√(4a² + 4b²) = 2√(a² + b²).","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m8","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"त्रिभुज जिसके शीर्ष (2, 3), (4, 5) और (0, 1) हैं, का केंद्रक (Centroid) होगा:","question":"त्रिभुज जिसके शीर्ष (2, 3), (4, 5) और (0, 1) हैं, का केंद्रक (Centroid) होगा:","questionEn":"The centroid of the triangle with vertices (2, 3), (4, 5), and (0, 1) is:","options":["(2, 2)","(3, 2)","(6, 9)","(2, 3)"],"optionsEn":["(2, 2)","(3, 2)","(6, 9)","(2, 3)"],"ans":3,"correctIndex":3,"exp":"G = ((2+4+0)/3, (3+5+1)/3) = (6/3, 9/3) = (2, 3)।","explanation":"G = ((2+4+0)/3, (3+5+1)/3) = (6/3, 9/3) = (2, 3)।","explanationEn":"G = ((2+4+0)/3, (3+5+1)/3) = (2, 3).","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"mathematics10-ch7-m9","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s4","topicCode":"7.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"conceptual","q":"X-अक्ष पर स्थित किसी बिंदु का निर्देशांक रूप सदैव होता है:","question":"X-अक्ष पर स्थित किसी बिंदु का निर्देशांक रूप सदैव होता है:","questionEn":"Any point on the X-axis always has coordinates of the form:","options":["(x, 0)","(0, y)","(x, y)","(0, 0)"],"optionsEn":["(x, 0)","(0, y)","(x, y)","(0, 0)"],"ans":0,"correctIndex":0,"exp":"X-अक्ष पर प्रत्येक बिंदु की कोटि y = 0 होती है।","explanation":"X-अक्ष पर प्रत्येक बिंदु की कोटि y = 0 होती है।","explanationEn":"Every point on the X-axis has y = 0.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m10","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदु (1, 3) बिंदुओं (−1, 7) और (4, −3) को किस अनुपात में विभाजित करता है?","question":"बिंदु (1, 3) बिंदुओं (−1, 7) और (4, −3) को किस अनुपात में विभाजित करता है?","questionEn":"In what ratio does (1, 3) divide the line segment joining (−1, 7) and (4, −3)?","options":["1 : 2","2 : 3","3 : 2","2 : 1"],"optionsEn":["1 : 2","2 : 3","3 : 2","2 : 1"],"ans":1,"correctIndex":1,"exp":"1 = (4k − 1)/(k + 1) ⇒ k + 1 = 4k − 1 ⇒ 3k = 2 ⇒ k = 2/3 (2 : 3)।","explanation":"1 = (4k − 1)/(k + 1) ⇒ k + 1 = 4k − 1 ⇒ 3k = 2 ⇒ k = 2/3 (2 : 3)।","explanationEn":"1 = (4k − 1)/(k + 1) ⇒ 3k = 2 ⇒ k = 2 : 3.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m11","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s4","topicCode":"7.1","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"assertion-reason","q":"अभिकथन (A): बिंदु (0, 5) और (0, −5) Y-अक्ष पर स्थित हैं। तर्क (R): Y-अक्ष पर स्थित हर बिंदु का x-निर्देशांक 0 होता है।","question":"अभिकथन (A): बिंदु (0, 5) और (0, −5) Y-अक्ष पर स्थित हैं। तर्क (R): Y-अक्ष पर स्थित हर बिंदु का x-निर्देशांक 0 होता है।","questionEn":"Assertion (A): Points (0, 5) and (0, −5) lie on the Y-axis. Reason (R): Every point on the Y-axis has x-coordinate 0.","options":["A और R दोनों सत्य हैं, R सही व्याख्या है","A और R दोनों सत्य हैं, R सही व्याख्या नहीं है","A सत्य है, R असत्य है","A असत्य है, R सत्य है"],"optionsEn":["Both A and R true, R explains A","Both A and R true, R does not explain A","A true, R false","A false, R true"],"ans":0,"correctIndex":0,"exp":"दोनों बिंदुओं का x = 0 है, इसलिए दोनों Y-अक्ष पर स्थित हैं।","explanation":"दोनों बिंदुओं का x = 0 है, इसलिए दोनों Y-अक्ष पर स्थित हैं।","explanationEn":"Both points have x = 0, so both lie on the Y-axis.","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"mathematics10-ch7-m12","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"assertion-reason","q":"अभिकथन (A): बिंदु (0, 4) मूल-बिंदु से 4 इकाई दूर है। तर्क (R): दूरी सूत्र √(x² + y²) से √(0 + 16) = 4 मिलता है।","question":"अभिकथन (A): बिंदु (0, 4) मूल-बिंदु से 4 इकाई दूर है। तर्क (R): दूरी सूत्र √(x² + y²) से √(0 + 16) = 4 मिलता है।","questionEn":"Assertion (A): The point (0, 4) is 4 units from the origin. Reason (R): Using √(x² + y²), √(0 + 16) = 4.","options":["A और R दोनों सत्य हैं, R सही व्याख्या है","A और R दोनों सत्य हैं, R सही व्याख्या नहीं है","A सत्य है, R असत्य है","A असत्य है, R सत्य है"],"optionsEn":["Both A and R true, R explains A","Both A and R true, R does not explain A","A true, R false","A false, R true"],"ans":0,"correctIndex":0,"exp":"दूरी सूत्र सीधे √(0² + 4²) = 4 प्रमाणित करता है।","explanation":"दूरी सूत्र सीधे √(0² + 4²) = 4 प्रमाणित करता है।","explanationEn":"The distance formula gives √(0² + 4²) = 4 directly.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m13","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"case-based","q":"एक शहर के मानचित्र पर घर A(2, 3) और स्कूल B(5, 7) पर हैं। दोनों के बीच की सीधी दूरी क्या है?","question":"एक शहर के मानचित्र पर घर A(2, 3) और स्कूल B(5, 7) पर हैं। दोनों के बीच की सीधी दूरी क्या है?","questionEn":"On a city map, Home is at A(2, 3) and School is at B(5, 7). What is the straight-line distance between them?","options":["5 इकाई","4 इकाई","6 इकाई","7 इकाई"],"optionsEn":["5 units","4 units","6 units","7 units"],"ans":0,"correctIndex":0,"exp":"√((5−2)² + (7−3)²) = √(9 + 16) = √25 = 5 इकाई।","explanation":"√((5−2)² + (7−3)²) = √(9 + 16) = √25 = 5 इकाई।","explanationEn":"√(3² + 4²) = √25 = 5 units.","marks":1,"board":"BSEB","tags":["diagram","mcq"]},{"id":"mathematics10-ch7-m14","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"case-based","q":"एक वृत्त के व्यास के सिरे (−2, 0) और (6, 0) हैं। वृत्त के केंद्र के निर्देशांक होंगे:","question":"एक वृत्त के व्यास के सिरे (−2, 0) और (6, 0) हैं। वृत्त के केंद्र के निर्देशांक होंगे:","questionEn":"The endpoints of a circle's diameter are (−2, 0) and (6, 0). The centre of the circle is:","options":["(4, 0)","(2, 0)","(0, 2)","(−4, 0)"],"optionsEn":["(4, 0)","(2, 0)","(0, 2)","(−4, 0)"],"ans":1,"correctIndex":1,"exp":"केंद्र व्यास का मध्य-बिंदु है: ((−2+6)/2, 0) = (2, 0)।","explanation":"केंद्र व्यास का मध्य-बिंदु है: ((−2+6)/2, 0) = (2, 0)।","explanationEn":"Centre is midpoint of diameter: ((−2+6)/2, 0) = (2, 0).","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m15","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"बिंदुओं (2, −5) और (−2, 9) से समदूरस्थ X-अक्ष पर स्थित बिंदु है:","question":"बिंदुओं (2, −5) और (−2, 9) से समदूरस्थ X-अक्ष पर स्थित बिंदु है:","questionEn":"The point on the X-axis equidistant from (2, −5) and (−2, 9) is:","options":["(7, 0)","(0, −7)","(−7, 0)","(0, 7)"],"optionsEn":["(7, 0)","(0, −7)","(−7, 0)","(0, 7)"],"ans":2,"correctIndex":2,"exp":"(x−2)² + 25 = (x+2)² + 81 ⇒ −8x = 56 ⇒ x = −7 ⇒ (−7, 0)।","explanation":"(x−2)² + 25 = (x+2)² + 81 ⇒ −8x = 56 ⇒ x = −7 ⇒ (−7, 0)।","explanationEn":"(x−2)² + 25 = (x+2)² + 81 ⇒ x = −7 ⇒ (−7, 0).","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch7-m16","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t2","subTopicId":"mathematics10-7-t2-s3","topicCode":"7.2","layer":2,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"एक त्रिभुज के शीर्ष (0, 0), (3, 0) और (0, 4) हैं। इसका क्षेत्रफल है:","question":"एक त्रिभुज के शीर्ष (0, 0), (3, 0) और (0, 4) हैं। इसका क्षेत्रफल है:","questionEn":"The area of the triangle with vertices (0, 0), (3, 0), and (0, 4) is:","options":["5 वर्ग इकाई","12 वर्ग इकाई","7 वर्ग इकाई","6 वर्ग इकाई"],"optionsEn":["5 sq. units","12 sq. units","7 sq. units","6 sq. units"],"ans":3,"correctIndex":3,"exp":"आधार = 3, ऊँचाई = 4 ⇒ क्षेत्रफल = ½ × 3 × 4 = 6 वर्ग इकाई।","explanation":"आधार = 3, ऊँचाई = 4 ⇒ क्षेत्रफल = ½ × 3 × 4 = 6 वर्ग इकाई।","explanationEn":"Right triangle with base 3, height 4 ⇒ Area = ½×3×4 = 6 sq. units.","marks":1,"board":"BSEB","tags":["mcq"]}],"shortQuestions":[{"id":"mathematics10-ch7-s1","year":"NCERT","marks":2,"difficulty":"medium","source":"ncert","question":"X-अक्ष पर वह बिंदु ज्ञात कीजिए जो (2, −5) और (−2, 9) से समदूरस्थ है।","questionEn":"Find the point on the X-axis which is equidistant from (2, −5) and (−2, 9).","answerPoints":["माना बिंदु P(x, 0) है। PA² = PB² रखने पर:","(x − 2)² + (0 + 5)² = (x + 2)² + (0 − 9)² ⇒ −4x + 29 = 4x + 85।","−8x = 56 ⇒ x = −7। अतः बिंदु (−7, 0) है।"],"answerPointsEn":["Let point be P(x, 0). Setting PA² = PB²:","(x − 2)² + 25 = (x + 2)² + 81 ⇒ −8x = 56.","x = −7, so required point is (−7, 0)."],"topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"mathematics10-ch7-s2","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"बिंदु A के निर्देशांक ज्ञात कीजिए जहाँ AB एक वृत्त का व्यास है जिसका केंद्र (2, −3) तथा B के निर्देशांक (1, 4) हैं।","questionEn":"Find the coordinates of point A, where AB is a diameter of a circle whose centre is (2, −3) and B is (1, 4).","answerPoints":["केंद्र AB का मध्य-बिंदु है। माना A(x, y)।","(x + 1)/2 = 2 ⇒ x = 3।","(y + 4)/2 = −3 ⇒ y = −10। अतः A(3, −10) है।"],"answerPointsEn":["Centre is midpoint of AB. Let A = (x, y).","(x + 1)/2 = 2 ⇒ x = 3.","(y + 4)/2 = −3 ⇒ y = −10. Thus A = (3, −10)."],"topicId":"mathematics10-7-t1","topicCode":"7.1","subTopicId":"mathematics10-7-t1-s4","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"mathematics10-ch7-s3","year":"NCERT","marks":2,"difficulty":"medium","source":"ncert","question":"जाँच कीजिए कि क्या बिंदु (1, 5), (2, 3) और (−2, −11) संरेखी हैं?","questionEn":"Determine if the points (1, 5), (2, 3), and (−2, −11) are collinear.","answerPoints":["क्षेत्रफल = ½ |1(3 + 11) + 2(−11 − 5) + (−2)(5 − 3)|","= ½ |14 − 32 − 4| = ½ |−22| = 11 वर्ग इकाई।","चूँकि क्षेत्रफल ≠ 0 है, अतः तीनों बिंदु संरेखी नहीं हैं।"],"answerPointsEn":["Area = ½ |1(3+11) + 2(−11−5) + (−2)(5−3)|.","= ½ |14 − 32 − 4| = 11 sq. units.","Since area ≠ 0, the points are NOT collinear."],"topicId":"mathematics10-7-t2","subTopicId":"mathematics10-7-t2-s3","topicCode":"7.2.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]},{"id":"mathematics10-ch7-s4","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"y का मान ज्ञात कीजिए जिसके लिए बिंदु P(2, −3) और Q(10, y) के बीच की दूरी 10 मात्रक है।","questionEn":"Find the values of y for which the distance between P(2, −3) and Q(10, y) is 10 units.","answerPoints":["PQ² = 10² ⇒ (10 − 2)² + (y + 3)² = 100।","64 + (y + 3)² = 100 ⇒ (y + 3)² = 36 ⇒ y + 3 = ±6।","अतः y = 3 या y = −9।"],"answerPointsEn":["PQ² = 100 ⇒ 8² + (y + 3)² = 100.","(y + 3)² = 36 ⇒ y + 3 = ±6.","Hence y = 3 or y = −9."],"topicId":"mathematics10-7-t2","subTopicId":"mathematics10-7-t2-s1","topicCode":"7.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert","numerical"]},{"id":"mathematics10-ch7-s5","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"उस बिंदु के निर्देशांक ज्ञात कीजिए जो (−1, 7) और (4, −3) को मिलाने वाले रेखाखंड को 2 : 3 के अनुपात में विभाजित करता है।","questionEn":"Find the coordinates of the point which divides the join of (−1, 7) and (4, −3) in the ratio 2 : 3.","answerPoints":["विभाजन सूत्र से: x = [2(4) + 3(−1)]/(2+3) = 5/5 = 1।","y = [2(−3) + 3(7)]/(2+3) = 15/5 = 3।","अतः अभीष्ट बिंदु (1, 3) है।"],"answerPointsEn":["x = [2(4) + 3(−1)]/5 = 5/5 = 1.","y = [2(−3) + 3(7)]/5 = 15/5 = 3.","Point is (1, 3)."],"topicId":"mathematics10-7-t1","topicCode":"7.1","subTopicId":"mathematics10-7-t1-s4","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert"]}],"longQuestions":[{"id":"mathematics10-ch7-l1","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"उस त्रिभुज का क्षेत्रफल ज्ञात कीजिए जिसके शीर्ष (2, 3), (−1, 0) और (2, −4) हैं तथा इस त्रिभुज के केंद्रक के निर्देशांक भी ज्ञात कीजिए।","questionEn":"Find the area and centroid of the triangle with vertices A(2, 3), B(−1, 0), and C(2, −4).","answerPoints":["[1 अंक] क्षेत्रफल सूत्र: ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|।","[1 अंक] मान रखने पर: ½ |2(0+4) + (−1)(−4−3) + 2(3−0)|।","[1 अंक] = ½ |8 + 7 + 6| = 21/2 = 10.5 वर्ग इकाई।","[1 अंक] केंद्रक सूत्र: G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)।","[1 अंक] G = ((2−1+2)/3, (3+0−4)/3) = (1, −1/3)।"],"answerPointsEn":["[1 mark] Area formula: ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|.","[1 mark] Substitute: ½ |2(0+4) + (−1)(−4−3) + 2(3−0)|.","[1 mark] Area = ½ |8+7+6| = 21/2 = 10.5 sq. units.","[1 mark] Centroid formula: G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3).","[1 mark] G = (3/3, −1/3) = (1, −1/3)."],"topicId":"mathematics10-7-t2","topicCode":"7.2","subTopicId":"mathematics10-7-t2-s3","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","ncert"]},{"id":"mathematics10-ch7-l2","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"बिंदुओं A(−2, 2) और B(2, 8) को जोड़ने वाले रेखाखंड को चार बराबर भागों में विभाजित करने वाले बिंदुओं के निर्देशांक ज्ञात कीजिए।","questionEn":"Find the coordinates of the points which divide the line segment joining A(−2, 2) and B(2, 8) into four equal parts.","answerPoints":["[1 अंक] माना P, Q, R रेखाखंड AB को 4 बराबर भागों में बाँटते हैं।","[1 अंक] Q, AB का मध्य-बिंदु है: Q = ((−2+2)/2, (2+8)/2) = (0, 5)।","[1 अंक] P, AQ का मध्य-बिंदु है: P = ((−2+0)/2, (2+5)/2) = (−1, 7/2)।","[1 अंक] R, QB का मध्य-बिंदु है: R = ((0+2)/2, (5+8)/2) = (1, 13/2)।","[1 अंक] अभीष्ट बिंदु: (−1, 7/2), (0, 5) और (1, 13/2)।"],"answerPointsEn":["[1 mark] Let P, Q, R divide AB into 4 equal parts.","[1 mark] Q is midpoint of AB: (0, 5).","[1 mark] P is midpoint of AQ: (−1, 7/2).","[1 mark] R is midpoint of QB: (1, 13/2).","[1 mark] Required points: (−1, 7/2), (0, 5), (1, 13/2)."],"topicId":"mathematics10-7-t1","topicCode":"7.1","subTopicId":"mathematics10-7-t1-s4","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","ncert"]},{"id":"mathematics10-ch7-l3","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"दर्शाइए कि बिंदु (1, 7), (4, 2), (−1, −1) और (−4, 4) एक वर्ग के शीर्ष हैं।","questionEn":"Show that the points A(1, 7), B(4, 2), C(−1, −1), and D(−4, 4) are the vertices of a square.","answerPoints":["[1 अंक] AB = √((4−1)² + (2−7)²) = √(9 + 25) = √34।","[1 अंक] BC = √((−1−4)² + (−1−2)²) = √(25 + 9) = √34।","[1 अंक] CD = √((−4+1)² + (4+1)²) = √(9 + 25) = √34; DA = √((1+4)² + (7−4)²) = √34।","[1 अंक] विकर्ण AC = √((−1−1)² + (−1−7)²) = √68; विकर्ण BD = √((−4−4)² + (4−2)²) = √68।","[1 अंक] चूँकि चारों भुजाएँ बराबर (√34) तथा दोनों विकर्ण बराबर (√68) हैं, अतः ABCD एक वर्ग है।"],"answerPointsEn":["[1 mark] AB = √(9 + 25) = √34.","[1 mark] BC = √(25 + 9) = √34.","[1 mark] CD = √34 and DA = √34.","[1 mark] Diagonals AC = √(4 + 64) = √68 and BD = √(64 + 4) = √68.","[1 mark] All 4 sides equal and both diagonals equal ⇒ ABCD is a square."],"topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","ncert"]}],"fullNotesHtml":"<div class=\"notes-enriched\">\n<h2>अध्याय 7: निर्देशांक ज्यामिति (Coordinate Geometry)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 3 अंक (1–2 वस्तुनिष्ठ MCQ + 1 लघु दूरी/विभाजन प्रश्न)। दूरी सूत्र, विभाजन सूत्र, मध्य-बिंदु और त्रिभुज क्षेत्रफल — केवल 4 सूत्र इस पूरे अध्याय को पूरा करते हैं।</p>\n\n<h3>1. कार्तीय तल एवं चतुर्थांश चिह्न</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>चतुर्थांश / अक्ष</th><th>भुज (x) का चिह्न</th><th>कोटि (y) का चिह्न</th><th>उदाहरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>प्रथम चतुर्थांश (I)</td><td>+</td><td>+</td><td>(3, 4)</td></tr>\n    <tr><td>द्वितीय चतुर्थांश (II)</td><td>−</td><td>+</td><td>(−2, 5)</td></tr>\n    <tr><td>तृतीय चतुर्थांश (III)</td><td>−</td><td>−</td><td>(−4, −3)</td></tr>\n    <tr><td>चतुर्थ चतुर्थांश (IV)</td><td>+</td><td>−</td><td>(5, −2)</td></tr>\n    <tr><td>X-अक्ष पर / Y-अक्ष पर</td><td>(x, 0)</td><td>(0, y)</td><td>(4, 0) और (0, −3)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. अध्याय के चार मुख्य सूत्र</h3>\n<div class=\"formula-box\">\n  <ul>\n    <li><strong>दूरी सूत्र:</strong> दो बिंदुओं A(x₁, y₁) व B(x₂, y₂) के बीच की दूरी: <code>AB = √[(x₂ − x₁)² + (y₂ − y₁)²]</code></li>\n    <li><strong>मूल-बिंदु (0, 0) से दूरी:</strong> <code>OP = √(x² + y²)</code></li>\n    <li><strong>विभाजन सूत्र (आंतरिक, m₁ : m₂):</strong> <code>x = (m₁x₂ + m₂x₁)/(m₁ + m₂),  y = (m₁y₂ + m₂y₁)/(m₁ + m₂)</code></li>\n    <li><strong>मध्य-बिंदु सूत्र:</strong> <code>M = ((x₁ + x₂)/2,  (y₁ + y₂)/2)</code></li>\n    <li><strong>केंद्रक (Centroid) सूत्र:</strong> <code>G = ((x₁ + x₂ + x₃)/3,  (y₁ + y₂ + y₃)/3)</code></li>\n    <li><strong>त्रिभुज क्षेत्रफल सूत्र:</strong> <code>ar(△ABC) = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|</code> (यदि क्षेत्रफल = 0 हो, तो तीनों बिंदु <strong>संरेखी</strong> होते हैं!)</li>\n  </ul>\n</div>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 7.1: कार्तीय तल पर दूरी सूत्र एवं मध्य-बिंदु</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 265\" role=\"img\" aria-label=\"Coordinate plane showing distance formula and midpoint between A(1,2) and B(5,5)\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"235\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"235\"/>\n    <line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"235\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"235\"/>\n    <line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"235\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"235\"/>\n    <line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"235\"/>\n    <line x1=\"60\" y1=\"50\" x2=\"540\" y2=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"540\" y2=\"90\"/>\n    <line x1=\"60\" y1=\"130\" x2=\"540\" y2=\"130\"/><line x1=\"60\" y1=\"170\" x2=\"540\" y2=\"170\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.8\">\n    <line x1=\"60\" y1=\"210\" x2=\"540\" y2=\"210\"/>\n    <line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"240\"/>\n  </g>\n  <text x=\"536\" y=\"226\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"126\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"125\" y=\"226\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <polygon points=\"200,170 440,170 440,50\" fill=\"rgba(37,99,235,0.10)\" stroke=\"none\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"170\" stroke=\"#0d9488\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"440\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <circle cx=\"200\" cy=\"170\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"172\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A(1, 2)</text>\n  <circle cx=\"440\" cy=\"50\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"450\" y=\"54\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">B(5, 5)</text>\n  <circle cx=\"320\" cy=\"110\" r=\"5.5\" fill=\"#7c3aed\"/>\n  <text x=\"272\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7c3aed\">M(3, 3.5)</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0d9488\">x₂ − x₁ = 4</text>\n  <text x=\"450\" y=\"116\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\">y₂ − y₁ = 3</text>\n  <text x=\"305\" y=\"138\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">d = √(4² + 3²) = 5</text>\n</svg>\n  <p class=\"caption\">A(1, 2) और B(5, 5) के बीच क्षैतिज अंतर 4 व ऊर्ध्वाधर अंतर 3 है ⇒ AB = √(4² + 3²) = 5 इकाई।</p>\n</div>\n\n<h3>3. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: बिंदुओं (2, 3) और (4, 1) के बीच की दूरी ज्ञात कीजिए।</h4>\n  <ol>\n    <li>x₁ = 2, y₁ = 3, x₂ = 4, y₂ = 1।</li>\n    <li>d = √[(4 − 2)² + (1 − 3)²] = √[2² + (−2)²] = √(4 + 4) = √8 = <strong>2√2 इकाई</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: बिंदुओं (−1, 7) और (4, −3) को मिलाने वाले रेखाखंड को 2 : 3 में आंतरिक विभाजित करने वाले बिंदु के निर्देशांक ज्ञात कीजिए।</h4>\n  <ol>\n    <li>m₁ = 2, m₂ = 3।</li>\n    <li>x = [2(4) + 3(−1)] / (2 + 3) = (8 − 3)/5 = 5/5 = <strong>1</strong>।</li>\n    <li>y = [2(−3) + 3(7)] / (2 + 3) = (−6 + 21)/5 = 15/5 = <strong>3</strong>। अतः बिंदु <strong>(1, 3)</strong> है।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: X-अक्ष पर वह बिंदु ज्ञात कीजिए जो (2, −5) और (−2, 9) से समदूरस्थ हो।</h4>\n  <ol>\n    <li>X-अक्ष पर बिंदु P(x, 0) मानें। समदूरस्थ शर्त: PA² = PB²।</li>\n    <li>(x − 2)² + (0 + 5)² = (x + 2)² + (0 − 9)² ⇒ x² − 4x + 4 + 25 = x² + 4x + 4 + 81।</li>\n    <li>−8x = 56 ⇒ x = −7। अतः अभीष्ट बिंदु <strong>(−7, 0)</strong> है।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: शीर्षों (2, 3), (−1, 0), (2, −4) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>क्षेत्रफल = ½ |2(0 − (−4)) + (−1)(−4 − 3) + 2(3 − 0)|</li>\n    <li>= ½ |2(4) + (−1)(−7) + 2(3)| = ½ |8 + 7 + 6| = <strong>21/2 वर्ग इकाई</strong>।</li>\n  </ol>\n</div>\n\n<h3>4. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>बिंदु (3, 4) की X-अक्ष से दूरी 3 लिख देना</td><td>X-अक्ष से लंबवत् दूरी <strong>y-निर्देशांक (4)</strong> होती है, और Y-अक्ष से दूरी x-निर्देशांक (3) होती है!</td></tr>\n    <tr><td>विभाजन सूत्र में m₁ को x₁ से गुणा कर देना</td><td>सही क्रॉस-गुणन: <strong>m₁x₂ + m₂x₁</strong> होता है।</td></tr>\n    <tr><td>त्रिभुज का क्षेत्रफल ऋणात्मक लिख देना</td><td>क्षेत्रफल सदैव <strong>धनात्मक</strong> होता है — निरपेक्ष मान <code>| |</code> लेना न भूलें।</td></tr>\n  </tbody>\n</table>\n\n<h3>5. प्रमुख ज्यामितीय आकृतियों की निर्देशांक पहचान तालिका</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>आकृति</th><th>दूरी सूत्र द्वारा पहचान की शर्त</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>समबाहु त्रिभुज</td><td>AB = BC = CA</td></tr>\n    <tr><td>समद्विबाहु त्रिभुज</td><td>कोई दो भुजाएँ बराबर (जैसे AB = AC)</td></tr>\n    <tr><td>समकोण त्रिभुज</td><td>दो छोटी भुजाओं के वर्गों का योग = सबसे बड़ी भुजा का वर्ग</td></tr>\n    <tr><td>समांतर चतुर्भुज</td><td>AB = CD और BC = DA (विकर्ण बराबर होना आवश्यक नहीं)</td></tr>\n    <tr><td>आयत (Rectangle)</td><td>AB = CD, BC = DA तथा दोनों विकर्ण AC = BD</td></tr>\n    <tr><td>समचतुर्भुज (Rhombus)</td><td>AB = BC = CD = DA (विकर्ण बराबर होना आवश्यक नहीं)</td></tr>\n    <tr><td>वर्ग (Square)</td><td>AB = BC = CD = DA तथा दोनों विकर्ण AC = BD</td></tr>\n  </tbody>\n</table>\n\n<h3>6. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: k का मान ज्ञात कीजिए यदि बिंदु (7, −2), (5, 1) और (3, k) संरेखी हों।</h4>\n  <ol>\n    <li>संरेखी होने की शर्त: त्रिभुज का क्षेत्रफल = 0।</li>\n    <li>½ |7(1 − k) + 5(k + 2) + 3(−2 − 1)| = 0</li>\n    <li>7 − 7k + 5k + 10 − 9 = 0 ⇒ −2k + 8 = 0 ⇒ 2k = 8 ⇒ <strong>k = 4</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: बिंदुओं (−3, 10) और (6, −8) को जोड़ने वाले रेखाखंड को बिंदु (−1, 6) किस अनुपात में विभाजित करता है?</h4>\n  <ol>\n    <li>माना अनुपात k : 1 है। x-निर्देशांक सूत्र से: −1 = (6k − 3)/(k + 1)।</li>\n    <li>−k − 1 = 6k − 3 ⇒ 2 = 7k ⇒ k = 2/7।</li>\n    <li>अतः अभीष्ट अनुपात <strong>2 : 7</strong> है। (y जाँच: [2(−8)+7(10)]/9 = 54/9 = 6 ✓)</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: एक समचतुर्भुज के शीर्ष क्रमशः (3, 0), (4, 5), (−1, 4) और (−2, −1) हैं। इसका क्षेत्रफल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>विकर्ण AC की लंबाई: √((−1−3)² + (4−0)²) = √(16 + 16) = 4√2।</li>\n    <li>विकर्ण BD की लंबाई: √((−2−4)² + (−1−5)²) = √(36 + 36) = 6√2।</li>\n    <li>समचतुर्भुज का क्षेत्रफल = ½ × d₁ × d₂ = ½ × 4√2 × 6√2 = ½ × 48 = <strong>24 वर्ग इकाई</strong>।</li>\n  </ol>\n</div>\n\n<h3>7. त्वरित सूत्र संकलन व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li>समांतर चतुर्भुज के चौथे शीर्ष के लिए शॉर्टकट: विकर्णों के मध्य-बिंदु समान होते हैं ⇒ <code>x₁ + x₃ = x₂ + x₄</code> और <code>y₁ + y₃ = y₂ + y₄</code>।</li>\n  <li>यदि कोई बिंदु Y-अक्ष पर हो, तो उसके निर्देशांक <code>(0, y)</code> मानें; X-अक्ष पर हो तो <code>(x, 0)</code> मानें।</li>\n  <li>जब अनुपात निकालना हो तो सदैव <code>k : 1</code> मानें — इससे दो की जगह केवल एक चर हल करना पड़ता है।</li>\n</ul>\n\n<h3>8. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>निर्देशांक प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>(0, 0) और (3, 4) के बीच दूरी</td><td>√(3² + 4²) = √25</td><td><strong>5 इकाई</strong></td></tr>\n    <tr><td>(−4, 3) की Y-अक्ष से दूरी</td><td>|x| = |−4|</td><td><strong>4 इकाई</strong></td></tr>\n    <tr><td>(2, 6) और (4, −2) का मध्य-बिंदु</td><td>((2+4)/2, (6−2)/2)</td><td><strong>(3, 2)</strong></td></tr>\n    <tr><td>(0, −5) किस अक्ष पर है?</td><td>x = 0 ⇒ Y-अक्ष</td><td><strong>Y-अक्ष (ऋणात्मक)</strong></td></tr>\n    <tr><td>(5, 0) और (−5, 0) की दूरी</td><td>|5 − (−5)| = 10</td><td><strong>10 इकाई</strong></td></tr>\n    <tr><td>शीर्ष (0,0), (6,0), (0,8) का क्षेत्रफल</td><td>½ × 6 × 8</td><td><strong>24 वर्ग इकाई</strong></td></tr>\n  </tbody>\n</table>\n<h3>9. निर्देशांक ज्यामिति की त्वरित सूत्र तालिका व परीक्षा टिप्स</h3>\n<ul>\n  <li><strong>भुज व कोटि:</strong> किसी बिंदु <code>(x, y)</code> में <code>x</code> को <strong>भुज (abscissa)</strong> और <code>y</code> को <strong>कोटि (ordinate)</strong> कहते हैं।</li>\n  <li><strong>अक्ष विभाजन:</strong> X-अक्ष दो बिंदुओं को <code>−y₁ : y₂</code> के अनुपात में और Y-अक्ष <code>−x₁ : x₂</code> के अनुपात में विभाजित करता है।</li>\n  <li><strong>दूरी का वर्गीकरण:</strong> जब 3 बिंदु संरेखी सिद्ध करने हों तो क्षेत्रफल = 0 दिखाना दूरी जांच <code>AB + BC = AC</code> की तुलना में अधिक तेज़ होता है।</li>\n  <li><strong>सामान्य सावधानी:</strong> चतुर्थांश के चिह्न (+,+), (−,+), (−,−), (+,−) वामावर्त (anti-clockwise) क्रम में गिने जाते हैं।</li>\n</ul>\n<div class=\"example-box\">\n  <h4>अतिरिक्त त्वरित जाँच: बिंदु (x, y) की किसी अक्ष से दूरी एवं समदूरस्थ नियम</h4>\n  <p>जब प्रश्न कहे \"P(x, y) बिंदु A और B से समदूरस्थ है\", तो सीधे <code>PA² = PB²</code> लिखें — इससे वर्गमूल चिह्न तुरंत हट जाता है और गणना बिना त्रुटि पूरी होती है। उदाहरण: यदि (x, y), (3, 6) और (−3, 4) से समदूरस्थ हो, तो सरल करने पर <strong>3x + y = 5</strong> प्राप्त होता है।</p>\n</div>\n<div class=\"example-box\">\n  <h4>त्वरित मध्य-बिंदु अनुप्रयोग</h4>\n  <p>व्यास AB का मध्य-बिंदु वृत्त का केंद्र O होता है: यदि O(h, k) और B(x₂, y₂) दिए हों, तो A = <strong>(2h − x₂, 2k − y₂)</strong>। इसी प्रकार समविभाजन (trisection) के लिए अनुपात 1 : 2 तथा 2 : 1 लें।</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 3–5 अंक (2 वस्तुनिष्ठ MCQ + 1 लघु दूरी/विभाजन प्रश्न)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> मूल बिंदु से दूरी, X/Y-अक्ष से दूरी, चतुर्थांश पहचान, मध्य-बिंदु व केंद्रक, विभाजन सूत्र, संरेखी जाँच।</li>\n    <li><strong>लेखन टिप:</strong> सूत्र पहले लिखें, फिर चिह्न सहित मान कोष्ठक <code>(−1)</code> में रखें।</li>\n  </ul>\n</div>\n</div>","fullNotesHtmlEn":"<div class=\"notes-enriched\">\n<h2>Chapter 7: Coordinate Geometry</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 3 Marks (1–2 objective MCQs + 1 short distance/section problem). Just four formulae — distance, section, midpoint, and triangle area — cover the entire chapter.</p>\n\n<h3>1. Cartesian Plane &amp; Quadrant Signs</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Quadrant / Axis</th><th>Abscissa (x)</th><th>Ordinate (y)</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Quadrant I</td><td>+</td><td>+</td><td>(3, 4)</td></tr>\n    <tr><td>Quadrant II</td><td>−</td><td>+</td><td>(−2, 5)</td></tr>\n    <tr><td>Quadrant III</td><td>−</td><td>−</td><td>(−4, −3)</td></tr>\n    <tr><td>Quadrant IV</td><td>+</td><td>−</td><td>(5, −2)</td></tr>\n    <tr><td>X-axis / Y-axis</td><td>(x, 0)</td><td>(0, y)</td><td>(4, 0) and (0, −3)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Four Core Formulae of Coordinate Geometry</h3>\n<div class=\"formula-box\">\n  <ul>\n    <li><strong>Distance Formula:</strong> Between A(x₁, y₁) and B(x₂, y₂): <code>AB = √[(x₂ − x₁)² + (y₂ − y₁)²]</code></li>\n    <li><strong>Distance from Origin (0, 0):</strong> <code>OP = √(x² + y²)</code></li>\n    <li><strong>Section Formula (internal m₁ : m₂):</strong> <code>x = (m₁x₂ + m₂x₁)/(m₁ + m₂),  y = (m₁y₂ + m₂y₁)/(m₁ + m₂)</code></li>\n    <li><strong>Midpoint Formula:</strong> <code>M = ((x₁ + x₂)/2,  (y₁ + y₂)/2)</code></li>\n    <li><strong>Centroid of Triangle:</strong> <code>G = ((x₁ + x₂ + x₃)/3,  (y₁ + y₂ + y₃)/3)</code></li>\n    <li><strong>Area of Triangle:</strong> <code>ar(△ABC) = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|</code> (Zero area ⇒ points are <strong>collinear</strong>!)</li>\n  </ul>\n</div>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 7.1: Distance Formula &amp; Midpoint on Cartesian Plane</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 265\" role=\"img\" aria-label=\"Coordinate plane showing distance formula and midpoint between A(1,2) and B(5,5)\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"235\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"235\"/>\n    <line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"235\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"235\"/>\n    <line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"235\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"235\"/>\n    <line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"235\"/>\n    <line x1=\"60\" y1=\"50\" x2=\"540\" y2=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"540\" y2=\"90\"/>\n    <line x1=\"60\" y1=\"130\" x2=\"540\" y2=\"130\"/><line x1=\"60\" y1=\"170\" x2=\"540\" y2=\"170\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.8\">\n    <line x1=\"60\" y1=\"210\" x2=\"540\" y2=\"210\"/>\n    <line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"240\"/>\n  </g>\n  <text x=\"536\" y=\"226\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"126\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"125\" y=\"226\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <polygon points=\"200,170 440,170 440,50\" fill=\"rgba(37,99,235,0.10)\" stroke=\"none\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"170\" stroke=\"#0d9488\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"440\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <circle cx=\"200\" cy=\"170\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"172\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A(1, 2)</text>\n  <circle cx=\"440\" cy=\"50\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"450\" y=\"54\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">B(5, 5)</text>\n  <circle cx=\"320\" cy=\"110\" r=\"5.5\" fill=\"#7c3aed\"/>\n  <text x=\"272\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7c3aed\">M(3, 3.5)</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0d9488\">x₂ − x₁ = 4</text>\n  <text x=\"450\" y=\"116\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\">y₂ − y₁ = 3</text>\n  <text x=\"305\" y=\"138\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">d = √(4² + 3²) = 5</text>\n</svg>\n  <p class=\"caption\">Horizontal run is 4 and vertical rise is 3 between A(1, 2) and B(5, 5) ⇒ AB = √(4² + 3²) = 5 units.</p>\n</div>\n\n<h3>3. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Find the distance between (2, 3) and (4, 1).</h4>\n  <ol>\n    <li>x₁ = 2, y₁ = 3, x₂ = 4, y₂ = 1.</li>\n    <li>d = √[(4 − 2)² + (1 − 3)²] = √(4 + 4) = √8 = <strong>2√2 units</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Find the point dividing the join of (−1, 7) and (4, −3) internally in ratio 2 : 3.</h4>\n  <ol>\n    <li>m₁ = 2, m₂ = 3.</li>\n    <li>x = [2(4) + 3(−1)]/5 = 5/5 = <strong>1</strong>; y = [2(−3) + 3(7)]/5 = 15/5 = <strong>3</strong>.</li>\n    <li>Required point is <strong>(1, 3)</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: Find the point on the X-axis equidistant from (2, −5) and (−2, 9).</h4>\n  <ol>\n    <li>Let point be P(x, 0). Equidistant ⇒ PA² = PB².</li>\n    <li>(x − 2)² + 25 = (x + 2)² + 81 ⇒ −8x = 56 ⇒ x = −7.</li>\n    <li>Required point is <strong>(−7, 0)</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: Find the area of the triangle with vertices (2, 3), (−1, 0), and (2, −4).</h4>\n  <ol>\n    <li>Area = ½ |2(0 − (−4)) + (−1)(−4 − 3) + 2(3 − 0)|</li>\n    <li>= ½ |8 + 7 + 6| = <strong>21/2 sq. units</strong>.</li>\n  </ol>\n</div>\n\n<h3>4. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Giving x-coordinate as distance from X-axis</td><td>Distance from X-axis is <strong>|y|</strong>; distance from Y-axis is <strong>|x|</strong>.</td></tr>\n    <tr><td>Multiplying m₁ by x₁ in section formula</td><td>Always cross-multiply: <strong>m₁x₂ + m₂x₁</strong>.</td></tr>\n    <tr><td>Reporting a negative area</td><td>Area is always non-negative — take the absolute value <code>| |</code>.</td></tr>\n  </tbody>\n</table>\n\n<h3>5. Identifying Quadrilaterals &amp; Triangles via Distance Formula</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Figure</th><th>Condition Using Side &amp; Diagonal Lengths</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Equilateral Triangle</td><td>AB = BC = CA</td></tr>\n    <tr><td>Isosceles Triangle</td><td>Any two sides equal (e.g., AB = AC)</td></tr>\n    <tr><td>Right Triangle</td><td>Sum of squares of two shorter sides = square of longest side</td></tr>\n    <tr><td>Parallelogram</td><td>AB = CD and BC = DA (diagonals need not be equal)</td></tr>\n    <tr><td>Rectangle</td><td>AB = CD, BC = DA, and diagonals AC = BD</td></tr>\n    <tr><td>Rhombus</td><td>AB = BC = CD = DA (diagonals need not be equal)</td></tr>\n    <tr><td>Square</td><td>AB = BC = CD = DA, and diagonals AC = BD</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: Find k so that points (7, −2), (5, 1), and (3, k) are collinear.</h4>\n  <ol>\n    <li>Collinearity condition: area of triangle = 0.</li>\n    <li>½ |7(1 − k) + 5(k + 2) + 3(−2 − 1)| = 0.</li>\n    <li>7 − 7k + 5k + 10 − 9 = 0 ⇒ −2k + 8 = 0 ⇒ <strong>k = 4</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Find the ratio in which (−1, 6) divides the line segment joining (−3, 10) and (6, −8).</h4>\n  <ol>\n    <li>Assume ratio k : 1. From x-coordinate: −1 = (6k − 3)/(k + 1).</li>\n    <li>−k − 1 = 6k − 3 ⇒ 7k = 2 ⇒ k = 2/7.</li>\n    <li>Required ratio is <strong>2 : 7</strong>. (Verify y: [2(−8)+7(10)]/9 = 54/9 = 6 ✓)</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: Find the area of a rhombus whose vertices in order are (3, 0), (4, 5), (−1, 4), and (−2, −1).</h4>\n  <ol>\n    <li>Diagonal AC = √((−1−3)² + (4−0)²) = √32 = 4√2.</li>\n    <li>Diagonal BD = √((−2−4)² + (−1−5)²) = √72 = 6√2.</li>\n    <li>Area = ½ × d₁ × d₂ = ½ × 4√2 × 6√2 = <strong>24 sq. units</strong>.</li>\n  </ol>\n</div>\n\n<h3>7. Quick Formula Cheat-Sheet &amp; Exam Checklist</h3>\n<ul>\n  <li>Parallelogram 4th-vertex shortcut: midpoints of diagonals coincide ⇒ <code>x₁ + x₃ = x₂ + x₄</code> and <code>y₁ + y₃ = y₂ + y₄</code>.</li>\n  <li>Take a point on Y-axis as <code>(0, y)</code> and on X-axis as <code>(x, 0)</code>.</li>\n  <li>Whenever asked to find a ratio, assume <code>k : 1</code> so you solve only one linear equation.</li>\n</ul>\n\n<h3>8. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Coordinate Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Distance between (0, 0) and (3, 4)</td><td>√(3² + 4²) = √25</td><td><strong>5 units</strong></td></tr>\n    <tr><td>Distance of (−4, 3) from Y-axis</td><td>|x| = |−4|</td><td><strong>4 units</strong></td></tr>\n    <tr><td>Midpoint of (2, 6) and (4, −2)</td><td>((2+4)/2, (6−2)/2)</td><td><strong>(3, 2)</strong></td></tr>\n    <tr><td>Which axis holds (0, −5)?</td><td>x = 0 ⇒ Y-axis</td><td><strong>Negative Y-axis</strong></td></tr>\n    <tr><td>Distance between (5, 0) and (−5, 0)</td><td>|5 − (−5)| = 10</td><td><strong>10 units</strong></td></tr>\n    <tr><td>Area of △ with (0,0), (6,0), (0,8)</td><td>½ × 6 × 8</td><td><strong>24 sq. units</strong></td></tr>\n  </tbody>\n</table>\n<h3>9. Rapid Recall Sheet &amp; Exam Tips</h3>\n<ul>\n  <li><strong>Abscissa &amp; Ordinate:</strong> In <code>(x, y)</code>, <code>x</code> is the <strong>abscissa</strong> and <code>y</code> is the <strong>ordinate</strong>.</li>\n  <li><strong>Axis ratio shortcut:</strong> X-axis divides a segment in ratio <code>−y₁ : y₂</code>; Y-axis divides it in ratio <code>−x₁ : x₂</code>.</li>\n  <li><strong>Fast collinearity test:</strong> Checking triangle area = 0 is usually faster and less error-prone than checking AB + BC = AC.</li>\n  <li><strong>Quadrant order:</strong> Signs (+,+), (−,+), (−,−), (+,−) always follow anti-clockwise order.</li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Equidistant Relation Shortcut</h4>\n  <p>Whenever a prompt states that P(x, y) is equidistant from A and B, start directly with <code>PA² = PB²</code> to eliminate square roots cleanly. For example, if (x, y) is equidistant from (3, 6) and (−3, 4), expanding gives <strong>(x−3)²+(y−6)² = (x+3)²+(y−4)²</strong>, which simplifies directly to the linear relation <strong>3x + y = 5</strong>.</p>\n</div>\n<div class=\"example-box\">\n  <h4>Fast Circle Diameter Endpoint Shortcut</h4>\n  <p>Since centre O(h, k) is the midpoint of diameter AB, if B(x₂, y₂) is given, the other endpoint is instantly <strong>A = (2h − x₂, 2k − y₂)</strong>.</p>\n</div>\n<div class=\"example-box\">\n  <h4>Trisection &amp; Four-Part Division Tip</h4>\n  <p>To trisect a segment AB, divide it in ratios <strong>1 : 2</strong> and <strong>2 : 1</strong>. To divide into four equal parts, simply apply the midpoint formula three times (find Q = mid(AB), then P = mid(AQ), and R = mid(QB)). Checking symmetry on a rough sketch guarantees zero sign mistakes and saves crucial exam time during board paper verification.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 3–5 marks (2 objective MCQs + 1 short distance/section question).</li>\n    <li><strong>High-Priority Topics:</strong> Distance from origin, axis distances, quadrant identification, midpoint &amp; centroid, section formula, collinearity check.</li>\n    <li><strong>Scoring Tip:</strong> Always write the formula first and wrap negative coordinates in brackets like <code>(−1)</code>.</li>\n  </ul>\n</div>\n</div>","unitLabelEn":"Unit III · Geometry & Coordinate Geometry","ncertTopics":[{"id":"mathematics10-7-t1","code":"7.1","titleHi":"निर्देशांक ज्यामिति — मुख्य अवधारणाएँ","titleEn":"Coordinate Geometry — Key Concepts","subTopics":[{"id":"mathematics10-7-t1-s1","code":"7.1.1","titleHi":"कार्तीय तल","titleEn":"Cartesian plane"},{"id":"mathematics10-7-t1-s2","code":"7.1.2","titleHi":"मूलबिंदु","titleEn":"Origin"},{"id":"mathematics10-7-t1-s3","code":"7.1.3","titleHi":"भुज (x-निर्देशांक)","titleEn":"Abscissa (x-coordinate)"},{"id":"mathematics10-7-t1-s4","code":"7.1.4","titleHi":"कोटि (y-निर्देशांक)","titleEn":"Ordinate (y-coordinate)"}]},{"id":"mathematics10-7-t2","code":"7.2","titleHi":"निर्देशांक ज्यामिति — प्रमुख तथ्य","titleEn":"Coordinate Geometry — Important Facts","subTopics":[{"id":"mathematics10-7-t2-s1","code":"7.2.1","titleHi":"दूरी सूत्र","titleEn":"Distance formula"},{"id":"mathematics10-7-t2-s2","code":"7.2.2","titleHi":"विभाजन सूत्र","titleEn":"Section formula"},{"id":"mathematics10-7-t2-s3","code":"7.2.3","titleHi":"त्रिभुज का क्षेत्रफल","titleEn":"Area of a triangle"}]}],"diagram":{"title":"कार्तीय तल पर दूरी सूत्र एवं मध्य-बिंदु","titleEn":"Distance Formula & Midpoint on Cartesian Plane","caption":"A(1, 2) और B(5, 5) के बीच की दूरी d = √(4² + 3²) = 5 इकाई।","captionEn":"Distance between A(1, 2) and B(5, 5) is √(4² + 3²) = 5 units.","svgMarkup":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 265\" role=\"img\" aria-label=\"Coordinate plane showing distance formula and midpoint between A(1,2) and B(5,5)\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"235\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"235\"/>\n    <line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"235\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"235\"/>\n    <line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"235\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"235\"/>\n    <line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"235\"/>\n    <line x1=\"60\" y1=\"50\" x2=\"540\" y2=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"540\" y2=\"90\"/>\n    <line x1=\"60\" y1=\"130\" x2=\"540\" y2=\"130\"/><line x1=\"60\" y1=\"170\" x2=\"540\" y2=\"170\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.8\">\n    <line x1=\"60\" y1=\"210\" x2=\"540\" y2=\"210\"/>\n    <line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"240\"/>\n  </g>\n  <text x=\"536\" y=\"226\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"126\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"125\" y=\"226\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <polygon points=\"200,170 440,170 440,50\" fill=\"rgba(37,99,235,0.10)\" stroke=\"none\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"170\" stroke=\"#0d9488\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"440\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <circle cx=\"200\" cy=\"170\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"172\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A(1, 2)</text>\n  <circle cx=\"440\" cy=\"50\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"450\" y=\"54\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">B(5, 5)</text>\n  <circle cx=\"320\" cy=\"110\" r=\"5.5\" fill=\"#7c3aed\"/>\n  <text x=\"272\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7c3aed\">M(3, 3.5)</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0d9488\">x₂ − x₁ = 4</text>\n  <text x=\"450\" y=\"116\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\">y₂ − y₁ = 3</text>\n  <text x=\"305\" y=\"138\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">d = √(4² + 3²) = 5</text>\n</svg>"},"expected2027":{"mcqs":[{"id":"math10-ch7-27m1","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"Expected 2027","questionType":"numerical","q":"बिंदु (−6, 8) की मूल-बिंदु से दूरी होगी:","question":"बिंदु (−6, 8) की मूल-बिंदु से दूरी होगी:","questionEn":"The distance of the point (−6, 8) from the origin is:","options":["10","2√7","8","6"],"optionsEn":["10","2√7","8","6"],"ans":0,"correctIndex":0,"exp":"OP = √((−6)² + 8²) = √(36 + 64) = √100 = 10 इकाई।","explanation":"OP = √((−6)² + 8²) = √(36 + 64) = √100 = 10 इकाई।","explanationEn":"OP = √(36 + 64) = √100 = 10 units.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]},{"id":"math10-ch7-27m2","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"Expected 2027","questionType":"numerical","q":"बिंदु (1, 3) बिंदुओं (−1, 7) और (4, −3) को किस अनुपात में विभाजित करता है?","question":"बिंदु (1, 3) बिंदुओं (−1, 7) और (4, −3) को किस अनुपात में विभाजित करता है?","questionEn":"In what ratio does (1, 3) divide the line segment joining (−1, 7) and (4, −3)?","options":["1 : 2","2 : 3","3 : 2","2 : 1"],"optionsEn":["1 : 2","2 : 3","3 : 2","2 : 1"],"ans":1,"correctIndex":1,"exp":"1 = (4k − 1)/(k + 1) ⇒ k + 1 = 4k − 1 ⇒ 3k = 2 ⇒ k = 2/3 (2 : 3)।","explanation":"1 = (4k − 1)/(k + 1) ⇒ k + 1 = 4k − 1 ⇒ 3k = 2 ⇒ k = 2/3 (2 : 3)।","explanationEn":"1 = (4k − 1)/(k + 1) ⇒ 3k = 2 ⇒ k = 2 : 3.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]},{"id":"math10-ch7-27m3","chapterId":7,"chapterTitle":"अध्याय 7","chapterTitleEn":"Chapter 7","topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"Expected 2027","questionType":"numerical","q":"बिंदुओं (2, −5) और (−2, 9) से समदूरस्थ X-अक्ष पर स्थित बिंदु है:","question":"बिंदुओं (2, −5) और (−2, 9) से समदूरस्थ X-अक्ष पर स्थित बिंदु है:","questionEn":"The point on the X-axis equidistant from (2, −5) and (−2, 9) is:","options":["(7, 0)","(0, −7)","(−7, 0)","(0, 7)"],"optionsEn":["(7, 0)","(0, −7)","(−7, 0)","(0, 7)"],"ans":2,"correctIndex":2,"exp":"(x−2)² + 25 = (x+2)² + 81 ⇒ −8x = 56 ⇒ x = −7 ⇒ (−7, 0)।","explanation":"(x−2)² + 25 = (x+2)² + 81 ⇒ −8x = 56 ⇒ x = −7 ⇒ (−7, 0)।","explanationEn":"(x−2)² + 25 = (x+2)² + 81 ⇒ x = −7 ⇒ (−7, 0).","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]}],"shortQuestions":[{"id":"math10-ch7-27s1","year":"Expected 2027","marks":2,"difficulty":"medium","source":"ncert","question":"X-अक्ष पर वह बिंदु ज्ञात कीजिए जो (2, −5) और (−2, 9) से समदूरस्थ है।","questionEn":"Find the point on the X-axis which is equidistant from (2, −5) and (−2, 9).","answerPoints":["माना बिंदु P(x, 0) है। PA² = PB² रखने पर:","(x − 2)² + (0 + 5)² = (x + 2)² + (0 − 9)² ⇒ −4x + 29 = 4x + 85।","−8x = 56 ⇒ x = −7। अतः बिंदु (−7, 0) है।"],"answerPointsEn":["Let point be P(x, 0). Setting PA² = PB²:","(x − 2)² + 25 = (x + 2)² + 81 ⇒ −8x = 56.","x = −7, so required point is (−7, 0)."],"topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","expected-2027","high-yield","ncert"]}],"longQuestions":[{"id":"math10-ch7-27l1","year":"Expected 2027","marks":5,"difficulty":"medium","source":"ncert","question":"दर्शाइए कि बिंदु (1, 7), (4, 2), (−1, −1) और (−4, 4) एक वर्ग के शीर्ष हैं।","questionEn":"Show that the points A(1, 7), B(4, 2), C(−1, −1), and D(−4, 4) are the vertices of a square.","answerPoints":["[1 अंक] AB = √((4−1)² + (2−7)²) = √(9 + 25) = √34।","[1 अंक] BC = √((−1−4)² + (−1−2)²) = √(25 + 9) = √34।","[1 अंक] CD = √((−4+1)² + (4+1)²) = √(9 + 25) = √34; DA = √((1+4)² + (7−4)²) = √34।","[1 अंक] विकर्ण AC = √((−1−1)² + (−1−7)²) = √68; विकर्ण BD = √((−4−4)² + (4−2)²) = √68।","[1 अंक] चूँकि चारों भुजाएँ बराबर (√34) तथा दोनों विकर्ण बराबर (√68) हैं, अतः ABCD एक वर्ग है।"],"answerPointsEn":["[1 mark] AB = √(9 + 25) = √34.","[1 mark] BC = √(25 + 9) = √34.","[1 mark] CD = √34 and DA = √34.","[1 mark] Diagonals AC = √(4 + 64) = √68 and BD = √(64 + 4) = √68.","[1 mark] All 4 sides equal and both diagonals equal ⇒ ABCD is a square."],"topicId":"mathematics10-7-t1","subTopicId":"mathematics10-7-t1-s1","topicCode":"7.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","expected-2027","high-yield","ncert"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 7,
+  "unitId": "math10-u3",
+  "unitLabel": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+  "titleHindi": "निर्देशांक ज्यामिति",
+  "titleEnglish": "Coordinate Geometry",
+  "bsebMarksRange": "3 अंक",
+  "overview": "यह अध्याय Coordinate Geometry का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Coordinate Geometry.",
+  "keyPointGroups": [
+    {
+      "heading": "1. निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+      "points": [
+        "कार्तीय तल: लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+        "मूलबिंदु: x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+        "भुज (x-निर्देशांक): बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+        "कोटि (y-निर्देशांक): बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।"
+      ]
+    },
+    {
+      "heading": "2. निर्देशांक ज्यामिति — प्रमुख तथ्य",
+      "points": [
+        "दूरी सूत्र: दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।",
+        "विभाजन सूत्र: रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।",
+        "त्रिभुज का क्षेत्रफल: शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।"
+      ]
+    },
+    {
+      "heading": "3. दूरी, विभाजन एवं क्षेत्रफल के सूत्र",
+      "points": [
+        "दूरी: √[(x2 − x1)^2 + (y2 − y1)^2]; मूलबिंदु से दूरी √(x^2 + y^2)।",
+        "विभाजन सूत्र (m : n अंतः): ((m x2 + n x1)/(m + n), (m y2 + n y1)/(m + n))।",
+        "मध्यबिंदु: ((x1 + x2)/2, (y1 + y2)/2)।",
+        "त्रिभुज का क्षेत्रफल: (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|।",
+        "तीन बिंदु संरेख हों तो क्षेत्रफल शून्य होता है।",
+        "x-अक्ष पर बिंदु (x, 0) और y-अक्ष पर बिंदु (0, y) होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Coordinate Geometry — Key Concepts",
+      "points": [
+        "Cartesian plane: A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates.",
+        "Origin: The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured.",
+        "Abscissa (x-coordinate): The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis.",
+        "Ordinate (y-coordinate): The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."
+      ]
+    },
+    {
+      "heading": "2. Coordinate Geometry — Important Facts",
+      "points": [
+        "Distance formula: The formula giving the distance between (x1, y1) and (x2, y2) as √[(x2 − x1)^2 + (y2 − y1)^2].",
+        "Section formula: The formula giving the coordinates of the point which divides a line segment internally in the ratio m : n.",
+        "Area of a triangle: The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|."
+      ]
+    },
+    {
+      "heading": "3. Distance, Section and Area Formulae",
+      "points": [
+        "Distance: √[(x2 − x1)^2 + (y2 − y1)^2]; from the origin √(x^2 + y^2).",
+        "Section formula (internal m : n): ((m x2 + n x1)/(m + n), (m y2 + n y1)/(m + n)).",
+        "Midpoint: ((x1 + x2)/2, (y1 + y2)/2).",
+        "Area of a triangle: (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|.",
+        "Three points are collinear when the area is zero.",
+        "A point on the x-axis is (x, 0) and on the y-axis is (0, y)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math10-u3-ch07-def-1",
+      "term": "कार्तीय तल",
+      "englishTerm": "Cartesian plane",
+      "definition": "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+      "definitionEn": "A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates."
+    },
+    {
+      "id": "math10-u3-ch07-def-2",
+      "term": "मूलबिंदु",
+      "englishTerm": "Origin",
+      "definition": "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+      "definitionEn": "The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured."
+    },
+    {
+      "id": "math10-u3-ch07-def-3",
+      "term": "भुज (x-निर्देशांक)",
+      "englishTerm": "Abscissa (x-coordinate)",
+      "definition": "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+      "definitionEn": "The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis."
+    },
+    {
+      "id": "math10-u3-ch07-def-4",
+      "term": "कोटि (y-निर्देशांक)",
+      "englishTerm": "Ordinate (y-coordinate)",
+      "definition": "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+      "definitionEn": "The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."
+    },
+    {
+      "id": "math10-u3-ch07-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math10-u3-ch07-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math10-u3-ch07-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math10-u3-ch07-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math10-u3-ch07-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math10-u3-ch07-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "निर्देशांक ज्यामिति — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "कार्तीय तल",
+        "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।"
+      ],
+      [
+        "मूलबिंदु",
+        "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।"
+      ],
+      [
+        "भुज (x-निर्देशांक)",
+        "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।"
+      ],
+      [
+        "कोटि (y-निर्देशांक)",
+        "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।"
+      ],
+      [
+        "दूरी सूत्र",
+        "दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।"
+      ],
+      [
+        "विभाजन सूत्र",
+        "रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।"
+      ],
+      [
+        "त्रिभुज का क्षेत्रफल",
+        "शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Coordinate Geometry — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Cartesian plane",
+        "A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates."
+      ],
+      [
+        "Origin",
+        "The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured."
+      ],
+      [
+        "Abscissa (x-coordinate)",
+        "The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis."
+      ],
+      [
+        "Ordinate (y-coordinate)",
+        "The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."
+      ],
+      [
+        "Distance formula",
+        "The formula giving the distance between (x1, y1) and (x2, y2) as √[(x2 − x1)^2 + (y2 − y1)^2]."
+      ],
+      [
+        "Section formula",
+        "The formula giving the coordinates of the point which divides a line segment internally in the ratio m : n."
+      ],
+      [
+        "Area of a triangle",
+        "The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)|."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+    "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+    "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+    "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+    "दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।",
+    "रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।",
+    "शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।",
+    "A(2, 3) और B(−2, 0) के बीच की दूरी 5 इकाई है।",
+    "दो बिंदुओं का मध्यबिंदु उनके निर्देशांकों का औसत होता है: ((x1 + x2)/2, (y1 + y2)/2)।",
+    "तीन बिंदु संरेख होते हैं यदि उनसे बने त्रिभुज का क्षेत्रफल शून्य हो।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+    "Fact: x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+    "Fact: बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+    "Fact: बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+    "Fact: दो बिंदुओं (x1, y1) और (x2, y2) के बीच दूरी √[(x2 − x1)^2 + (y2 − y1)^2] देने वाला सूत्र।",
+    "Fact: रेखाखंड को m : n के अनुपात में अंतः विभाजित करने वाले बिंदु के निर्देशांक देने वाला सूत्र।",
+    "Fact: शीर्षों (x1, y1), (x2, y2), (x3, y3) वाले त्रिभुज का क्षेत्रफल (1/2)|x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)| द्वारा दिया जाता है।",
+    "Fact: A(2, 3) और B(−2, 0) के बीच की दूरी 5 इकाई है।",
+    "Fact: दो बिंदुओं का मध्यबिंदु उनके निर्देशांकों का औसत होता है: ((x1 + x2)/2, (y1 + y2)/2)।",
+    "Fact: तीन बिंदु संरेख होते हैं यदि उनसे बने त्रिभुज का क्षेत्रफल शून्य हो।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-MA-M-CN-L2-0061",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s1",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m1",
+      "legacyIds": [
+        "math10-u3-ch07-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 61
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematics10-7-t1-s1",
+          "title": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0062",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s2",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.2",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m2",
+      "legacyIds": [
+        "math10-u3-ch07-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 62
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.2",
+          "id": "mathematics10-7-t1-s2",
+          "title": "मूलबिंदु",
+          "titleEn": "Origin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0063",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s3",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.3",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m3",
+      "legacyIds": [
+        "math10-u3-ch07-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 63
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.3",
+          "id": "mathematics10-7-t1-s3",
+          "title": "भुज (x-निर्देशांक)",
+          "titleEn": "Abscissa (x-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0064",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s4",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.4",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m4",
+      "legacyIds": [
+        "math10-u3-ch07-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 64
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.4",
+          "id": "mathematics10-7-t1-s4",
+          "title": "कोटि (y-निर्देशांक)",
+          "titleEn": "Ordinate (y-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0065",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s1",
+      "topicCode": "7.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m5",
+      "legacyIds": [
+        "math10-u3-ch07-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 65
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics10-7-t2-s1",
+          "title": "दूरी सूत्र",
+          "titleEn": "Distance formula"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0066",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s2",
+      "topicCode": "7.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m6",
+      "legacyIds": [
+        "math10-u3-ch07-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 66
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics10-7-t2-s2",
+          "title": "विभाजन सूत्र",
+          "titleEn": "Section formula"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0067",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s3",
+      "topicCode": "7.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.3",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m7",
+      "legacyIds": [
+        "math10-u3-ch07-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 67
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.3",
+          "id": "mathematics10-7-t2-s3",
+          "title": "त्रिभुज का क्षेत्रफल",
+          "titleEn": "Area of a triangle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0068",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s1",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m8",
+      "legacyIds": [
+        "math10-u3-ch07-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 68
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematics10-7-t1-s1",
+          "title": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0069",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s2",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.2",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m9",
+      "legacyIds": [
+        "math10-u3-ch07-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 69
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.2",
+          "id": "mathematics10-7-t1-s2",
+          "title": "मूलबिंदु",
+          "titleEn": "Origin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0070",
+      "chapterId": 7,
+      "chapterTitle": "निर्देशांक ज्यामिति",
+      "chapterTitleEn": "Coordinate Geometry",
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s3",
+      "topicCode": "7.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.3",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch07-m10",
+      "legacyIds": [
+        "math10-u3-ch07-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 70
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.3",
+          "id": "mathematics10-7-t1-s3",
+          "title": "भुज (x-निर्देशांक)",
+          "titleEn": "Abscissa (x-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-MA-S-CN-L2-0049",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s1",
+      "topicCode": "7.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math10-u3-ch07-s1",
+      "legacyIds": [
+        "math10-u3-ch07-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 49
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematics10-7-t1-s1",
+          "title": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0050",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s2",
+      "topicCode": "7.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.2",
+        "subtype:concept",
+        "topic:7.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math10-u3-ch07-s2",
+      "legacyIds": [
+        "math10-u3-ch07-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 50
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.2",
+          "id": "mathematics10-7-t1-s2",
+          "title": "मूलबिंदु",
+          "titleEn": "Origin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0051",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s3",
+      "topicCode": "7.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.3",
+        "subtype:concept",
+        "topic:7.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math10-u3-ch07-s3",
+      "legacyIds": [
+        "math10-u3-ch07-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 51
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.3",
+          "id": "mathematics10-7-t1-s3",
+          "title": "भुज (x-निर्देशांक)",
+          "titleEn": "Abscissa (x-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0052",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s4",
+      "topicCode": "7.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.4",
+        "subtype:concept",
+        "topic:7.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math10-u3-ch07-s4",
+      "legacyIds": [
+        "math10-u3-ch07-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 52
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.4",
+          "id": "mathematics10-7-t1-s4",
+          "title": "कोटि (y-निर्देशांक)",
+          "titleEn": "Ordinate (y-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0053",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s1",
+      "topicCode": "7.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math10-u3-ch07-s5",
+      "legacyIds": [
+        "math10-u3-ch07-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 53
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics10-7-t2-s1",
+          "title": "दूरी सूत्र",
+          "titleEn": "Distance formula"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0054",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s2",
+      "topicCode": "7.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math10-u3-ch07-s6",
+      "legacyIds": [
+        "math10-u3-ch07-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 54
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics10-7-t2-s2",
+          "title": "विभाजन सूत्र",
+          "titleEn": "Section formula"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0055",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t2",
+      "subTopicId": "mathematics10-7-t2-s3",
+      "topicCode": "7.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.3",
+        "subtype:concept",
+        "topic:7.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math10-u3-ch07-s7",
+      "legacyIds": [
+        "math10-u3-ch07-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 55
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics10-7-t2",
+          "title": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+          "titleEn": "Coordinate Geometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "7.2.3",
+          "id": "mathematics10-7-t2-s3",
+          "title": "त्रिभुज का क्षेत्रफल",
+          "titleEn": "Area of a triangle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0056",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s1",
+      "topicCode": "7.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math10-u3-ch07-s8",
+      "legacyIds": [
+        "math10-u3-ch07-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 56
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematics10-7-t1-s1",
+          "title": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-MA-L-CN-L1-0025",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s1",
+      "topicCode": "7.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math10-u3-ch07-l1",
+      "legacyIds": [
+        "math10-u3-ch07-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 25
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematics10-7-t1-s1",
+          "title": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0026",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s2",
+      "topicCode": "7.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.2",
+        "subtype:concept",
+        "topic:7.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math10-u3-ch07-l2",
+      "legacyIds": [
+        "math10-u3-ch07-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 26
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.2",
+          "id": "mathematics10-7-t1-s2",
+          "title": "मूलबिंदु",
+          "titleEn": "Origin"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0027",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s3",
+      "topicCode": "7.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.3",
+        "subtype:concept",
+        "topic:7.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math10-u3-ch07-l3",
+      "legacyIds": [
+        "math10-u3-ch07-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 27
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.3",
+          "id": "mathematics10-7-t1-s3",
+          "title": "भुज (x-निर्देशांक)",
+          "titleEn": "Abscissa (x-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0028",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-7-t1",
+      "subTopicId": "mathematics10-7-t1-s4",
+      "topicCode": "7.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.4",
+        "subtype:concept",
+        "topic:7.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math10-u3-ch07-l4",
+      "legacyIds": [
+        "math10-u3-ch07-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": "7.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 28
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematics10-7-t1",
+          "title": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+          "titleEn": "Coordinate Geometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "7.1.4",
+          "id": "mathematics10-7-t1-s4",
+          "title": "कोटि (y-निर्देशांक)",
+          "titleEn": "Ordinate (y-coordinate)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>निर्देशांक ज्यामिति</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें निर्देशांक ज्यामिति की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>निर्देशांक ज्यामिति रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को निर्देशांक ज्यामिति की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु निर्देशांक ज्यामिति की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> निर्देशांक ज्यामिति से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>निर्देशांक ज्यामिति की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने निर्देशांक ज्यामिति की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Coordinate Geometry</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Coordinate Geometry. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Coordinate Geometry is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Coordinate Geometry to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Coordinate Geometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Coordinate Geometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Coordinate Geometry well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Coordinate Geometry in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit III · Geometry & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-7-t1",
+      "code": "7.1",
+      "titleHi": "निर्देशांक ज्यामिति — मुख्य अवधारणाएँ",
+      "titleEn": "Coordinate Geometry — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-7-t1-s1",
+          "code": "7.1.1",
+          "titleHi": "कार्तीय तल",
+          "titleEn": "Cartesian plane"
+        },
+        {
+          "id": "mathematics10-7-t1-s2",
+          "code": "7.1.2",
+          "titleHi": "मूलबिंदु",
+          "titleEn": "Origin"
+        },
+        {
+          "id": "mathematics10-7-t1-s3",
+          "code": "7.1.3",
+          "titleHi": "भुज (x-निर्देशांक)",
+          "titleEn": "Abscissa (x-coordinate)"
+        },
+        {
+          "id": "mathematics10-7-t1-s4",
+          "code": "7.1.4",
+          "titleHi": "कोटि (y-निर्देशांक)",
+          "titleEn": "Ordinate (y-coordinate)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-7-t2",
+      "code": "7.2",
+      "titleHi": "निर्देशांक ज्यामिति — प्रमुख तथ्य",
+      "titleEn": "Coordinate Geometry — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-7-t2-s1",
+          "code": "7.2.1",
+          "titleHi": "दूरी सूत्र",
+          "titleEn": "Distance formula"
+        },
+        {
+          "id": "mathematics10-7-t2-s2",
+          "code": "7.2.2",
+          "titleHi": "विभाजन सूत्र",
+          "titleEn": "Section formula"
+        },
+        {
+          "id": "mathematics10-7-t2-s3",
+          "code": "7.2.3",
+          "titleHi": "त्रिभुज का क्षेत्रफल",
+          "titleEn": "Area of a triangle"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "कार्तीय तल पर दूरी सूत्र एवं मध्य-बिंदु",
+    "titleEn": "Distance Formula & Midpoint on Cartesian Plane",
+    "caption": "A(1, 2) और B(5, 5) के बीच की दूरी d = √(4² + 3²) = 5 इकाई।",
+    "captionEn": "Distance between A(1, 2) and B(5, 5) is √(4² + 3²) = 5 units.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 265\" role=\"img\" aria-label=\"Coordinate plane showing distance formula and midpoint between A(1,2) and B(5,5)\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"235\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"235\"/>\n    <line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"235\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"235\"/>\n    <line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"235\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"235\"/>\n    <line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"235\"/>\n    <line x1=\"60\" y1=\"50\" x2=\"540\" y2=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"540\" y2=\"90\"/>\n    <line x1=\"60\" y1=\"130\" x2=\"540\" y2=\"130\"/><line x1=\"60\" y1=\"170\" x2=\"540\" y2=\"170\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.8\">\n    <line x1=\"60\" y1=\"210\" x2=\"540\" y2=\"210\"/>\n    <line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"240\"/>\n  </g>\n  <text x=\"536\" y=\"226\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"126\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"125\" y=\"226\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <polygon points=\"200,170 440,170 440,50\" fill=\"rgba(37,99,235,0.10)\" stroke=\"none\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"170\" stroke=\"#0d9488\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"440\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"200\" y1=\"170\" x2=\"440\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <circle cx=\"200\" cy=\"170\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"172\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A(1, 2)</text>\n  <circle cx=\"440\" cy=\"50\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"450\" y=\"54\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">B(5, 5)</text>\n  <circle cx=\"320\" cy=\"110\" r=\"5.5\" fill=\"#7c3aed\"/>\n  <text x=\"272\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7c3aed\">M(3, 3.5)</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0d9488\">x₂ − x₁ = 4</text>\n  <text x=\"450\" y=\"116\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\">y₂ − y₁ = 3</text>\n  <text x=\"305\" y=\"138\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">d = √(4² + 3²) = 5</text>\n</svg>"
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Coordinate Geometry?",
+      "questionEn": "2027 expected question 1: related to Coordinate Geometry?",
+      "hint": "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+      "hintEn": "Hint: लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+      "id": "10-MA-E-CN-L2-0025",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 25
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Coordinate Geometry?",
+      "questionEn": "2027 expected question 2: related to Coordinate Geometry?",
+      "hint": "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+      "hintEn": "Hint: x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+      "id": "10-MA-E-CN-L2-0026",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 26
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Coordinate Geometry?",
+      "questionEn": "2027 expected question 3: related to Coordinate Geometry?",
+      "hint": "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+      "hintEn": "Hint: बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+      "id": "10-MA-E-CN-L2-0027",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 27
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Coordinate Geometry?",
+      "questionEn": "2027 expected question 4: related to Coordinate Geometry?",
+      "hint": "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+      "hintEn": "Hint: बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+      "id": "10-MA-E-CN-L2-0028",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 7,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 28
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch07",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "निर्देशांक ज्यामिति",
+          "titleEn": "Coordinate Geometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

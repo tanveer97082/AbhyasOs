@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-30T19:30:38.929933+00:00",
+  "generatedAt": "2026-12-31T15:56:31.539988+00:00",
   "updatedAt": "2026-12-31",
   "source": "exam_data/exams/competitive_exams.json",
-  "sourceBytes": 19052383,
-  "totalSplitBytes": 12220410,
+  "sourceBytes": 22046215,
+  "totalSplitBytes": 14154694,
   "examCount": 26,
   "exams": [
     {
@@ -53,7 +53,7 @@
         "testSets": 5,
         "revisionSheets": 5
       },
-      "bytes": 364018,
+      "bytes": 484960,
       "file": "by_exam/amu.json"
     },
     {
@@ -77,7 +77,7 @@
         "testSets": 5,
         "revisionSheets": 5
       },
-      "bytes": 366954,
+      "bytes": 487896,
       "file": "by_exam/amu-class9.json"
     },
     {
@@ -101,7 +101,7 @@
         "testSets": 5,
         "revisionSheets": 5
       },
-      "bytes": 363052,
+      "bytes": 483994,
       "file": "by_exam/jmi.json"
     },
     {
@@ -125,7 +125,7 @@
         "testSets": 5,
         "revisionSheets": 5
       },
-      "bytes": 368504,
+      "bytes": 489446,
       "file": "by_exam/jmi-class9.json"
     },
     {
@@ -304,7 +304,7 @@
         "testSets": 8,
         "revisionSheets": 8
       },
-      "bytes": 562238,
+      "bytes": 763526,
       "file": "by_exam/islamic.json"
     },
     {
@@ -451,7 +451,7 @@
         "testSets": 7,
         "revisionSheets": 7
       },
-      "bytes": 511486,
+      "bytes": 676388,
       "file": "by_exam/amu-class11.json"
     },
     {
@@ -475,7 +475,7 @@
         "testSets": 6,
         "revisionSheets": 6
       },
-      "bytes": 448132,
+      "bytes": 593446,
       "file": "by_exam/jmi-class11.json"
     },
     {
@@ -502,7 +502,7 @@
         "testSets": 6,
         "revisionSheets": 6
       },
-      "bytes": 382323,
+      "bytes": 513295,
       "file": "by_exam/madarsa-munshi.json"
     },
     {
@@ -526,7 +526,7 @@
         "testSets": 10,
         "revisionSheets": 10
       },
-      "bytes": 663098,
+      "bytes": 896442,
       "file": "by_exam/madarsa-maulvi.json"
     },
     {
@@ -550,7 +550,7 @@
         "testSets": 10,
         "revisionSheets": 10
       },
-      "bytes": 730511,
+      "bytes": 1009201,
       "file": "by_exam/madarsa-alim.json"
     },
     {
@@ -576,7 +576,7 @@
         "testSets": 9,
         "revisionSheets": 9
       },
-      "bytes": 728668,
+      "bytes": 1024674,
       "file": "by_exam/madarsa-kamil.json"
     },
     {

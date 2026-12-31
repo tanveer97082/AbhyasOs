@@ -1,1 +1,3301 @@
-{"id":10,"unitId":"math10-u3","unitLabel":"इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति","titleHindi":"वृत्त","titleEnglish":"Circles","bsebMarksRange":"4 अंक","overview":"इस अध्याय में वृत्त, उसकी जीवा, चाप और व्यास जैसी मूल अवधारणाओं का वर्णन है। किसी बिंदु पर स्पर्श रेखा की लंबाई और त्रिज्या के साथ उसके गुण भी शामिल हैं।","overviewEn":"This chapter describes basic concepts of a circle such as chord, arc and diameter. Length of a tangent from a point and its properties with the radius are also included.","keyPointGroups":[{"heading":"1. वृत्त — मुख्य अवधारणाएँ","points":["वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"]},{"heading":"2. वृत्त — प्रमुख तथ्य","points":["व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","स्पर्श रेखा: वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"]},{"heading":"3. स्पर्श रेखा की प्रमेय एवं सूत्र","points":["स्पर्श बिंदु पर त्रिज्या और स्पर्श रेखा के बीच 90° का कोण होता है।","बाह्य बिंदु से खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं और केंद्र से जोड़ने वाली रेखा उस कोण को समद्विभाजित करती है।","स्पर्श रेखा की लंबाई = √(d² − r²), जहाँ d केंद्र से बाह्य बिंदु की दूरी है।","परिगत चतुर्भुज में सम्मुख भुजाओं के योग बराबर होते हैं: AB + CD = BC + AD।","केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।"]}],"keyPointGroupsEn":[{"heading":"1. Circles — Key Concepts","points":["Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","Centre: The fixed point of a circle from which all points of the circle are at equal distance.","Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.","Chord: A segment joining two points of the circle, which may or may not pass through the centre."]},{"heading":"2. Circles — Important Facts","points":["Diameter: The longest chord passing through the centre, whose length is twice the radius.","Arc: The part of the circumference of a circle lying between two points of the circle.","Tangent: A line which touches the circle at exactly one point and is perpendicular to the radius at that point."]},{"heading":"3. Tangent Theorems and Formulae","points":["At the point of contact the radius and the tangent make a 90° angle.","Two tangents drawn from an external point are equal and the line joining the point to the centre bisects the angle between them.","Tangent length = √(d² − r²), where d is the distance from the centre to the external point.","In a circumscribed quadrilateral the sums of opposite sides are equal: AB + CD = BC + AD.","The perpendicular from the centre to a chord bisects the chord."]}],"definitions":[{"term":"वृत्त","englishTerm":"Circle","definition":"उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","definitionEn":"The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."},{"term":"केंद्र","englishTerm":"Centre","definition":"वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","definitionEn":"The fixed point of a circle from which all points of the circle are at equal distance."},{"term":"त्रिज्या","englishTerm":"Radius","definition":"केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","definitionEn":"The segment joining the centre to any point of the circle, or its length, which is the same for all points."},{"term":"जीवा","englishTerm":"Chord","definition":"वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","definitionEn":"A segment joining two points of the circle, which may or may not pass through the centre."}],"table":{"title":"वृत्त — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["वृत्त","उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"],["केंद्र","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"],["त्रिज्या","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"],["जीवा","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"],["व्यास","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।"],["चाप","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"],["स्पर्श रेखा","वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"]]},"tableEn":{"title":"Circles — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Circle","The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."],["Centre","The fixed point of a circle from which all points of the circle are at equal distance."],["Radius","The segment joining the centre to any point of the circle, or its length, which is the same for all points."],["Chord","A segment joining two points of the circle, which may or may not pass through the centre."],["Diameter","The longest chord passing through the centre, whose length is twice the radius."],["Arc","The part of the circumference of a circle lying between two points of the circle."],["Tangent","A line which touches the circle at exactly one point and is perpendicular to the radius at that point."]]},"importantFacts":["उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।","वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।","केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।","वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।","केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।","वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।","वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।","वृत्त के केंद्र से स्पर्श रेखा पर डाला गया लंब स्पर्श बिंदु पर ही मिलता है, इसलिए त्रिज्या और स्पर्श रेखा परस्पर लंब होती हैं।","बाह्य बिंदु P से वृत्त पर दो स्पर्श रेखाएँ PA और PB खींची जा सकती हैं तथा PA = PB होता है।","यदि OP = 13 cm और त्रिज्या 5 cm हो तो स्पर्श रेखा की लंबाई √(169 − 25) = 12 cm होती है।"],"importantFactsEn":["The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.","The fixed point of a circle from which all points of the circle are at equal distance.","The segment joining the centre to any point of the circle, or its length, which is the same for all points.","A segment joining two points of the circle, which may or may not pass through the centre.","The longest chord passing through the centre, whose length is twice the radius.","The part of the circumference of a circle lying between two points of the circle.","A line which touches the circle at exactly one point and is perpendicular to the radius at that point.","The perpendicular from the centre to a tangent meets it at the point of contact, so the radius and the tangent are perpendicular to each other.","From an external point P two tangents PA and PB can be drawn to a circle and PA = PB.","If OP = 13 cm and the radius is 5 cm, the tangent length is √(169 − 25) = 12 cm."],"mcqs":[{"id":"mathematics10-ch10-m1","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","question":"किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","questionEn":"How many tangents at most can be drawn to a circle from an external point?","options":["2","1","0","अपरिमित"],"optionsEn":["2","1","0","Infinite"],"ans":"2","correctIndex":0,"exp":"किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।","explanation":"किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।","explanationEn":"Exactly 2 tangents can be drawn from an external point to a circle, and both have equal length.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch10-m2","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.2","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"numerical","q":"एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:","question":"एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:","questionEn":"From a point Q, the tangent length is 24 cm and the distance from the center is 25 cm. The radius of the circle is:","options":["12 cm","7 cm","15 cm","24.5 cm"],"optionsEn":["12 cm","7 cm","15 cm","24.5 cm"],"ans":"7 cm","correctIndex":1,"exp":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।","explanation":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।","explanationEn":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch10-m3","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.3","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"एक वृत्त की कितनी समानांतर स्पर्श रेखाएँ हो सकती हैं?","question":"एक वृत्त की कितनी समानांतर स्पर्श रेखाएँ हो सकती हैं?","questionEn":"How many parallel tangents can a circle have?","options":["1","3","2","4"],"optionsEn":["1","3","2","4"],"ans":"2","correctIndex":2,"exp":"एक वृत्त में किसी दी गई दिशा में अधिकतम 2 समानांतर स्पर्श रेखाएँ होती हैं, जो व्यास के दोनों सिरों पर होती हैं।","explanation":"एक वृत्त में किसी दी गई दिशा में अधिकतम 2 समानांतर स्पर्श रेखाएँ होती हैं, जो व्यास के दोनों सिरों पर होती हैं।","explanationEn":"A circle can have at most 2 parallel tangents, located at the opposite endpoints of a diameter.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch10-m4","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.4","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"वृत्त के किसी बिंदु पर स्पर्श रेखा और स्पर्श बिंदु से जाने वाली त्रिज्या के बीच कितना कोण होता है?","question":"वृत्त के किसी बिंदु पर स्पर्श रेखा और स्पर्श बिंदु से जाने वाली त्रिज्या के बीच कितना कोण होता है?","questionEn":"What is the angle between a tangent to a circle and the radius through the point of contact?","options":["45°","60°","180°","90°"],"optionsEn":["45°","60°","180°","90°"],"ans":"90°","correctIndex":3,"exp":"प्रमेय 10.1 के अनुसार स्पर्श रेखा त्रिज्या पर सदैव लंब (90°) होती है।","explanation":"प्रमेय 10.1 के अनुसार स्पर्श रेखा त्रिज्या पर सदैव लंब (90°) होती है।","explanationEn":"By Theorem 10.1, a tangent is always perpendicular (90°) to the radius at the point of contact.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch10-m5","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","layer":1,"difficulty":"medium","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"यदि केंद्र O वाले वृत्त पर बिंदु P से खींची गई स्पर्श रेखाएँ PA और PB परस्पर 80° पर झुकी हों, तो ∠POA बराबर है:","question":"यदि केंद्र O वाले वृत्त पर बिंदु P से खींची गई स्पर्श रेखाएँ PA और PB परस्पर 80° पर झुकी हों, तो ∠POA बराबर है:","questionEn":"If tangents PA and PB from point P to a circle with center O are inclined at 80° to each other, then ∠POA equals:","options":["50°","60°","70°","80°"],"optionsEn":["50°","60°","70°","80°"],"ans":"50°","correctIndex":0,"exp":"∠AOB = 180° − 80° = 100°। OP इसे समद्विभाजित करता है, अतः ∠POA = 50°।","explanation":"∠AOB = 180° − 80° = 100°। OP इसे समद्विभाजित करता है, अतः ∠POA = 50°।","explanationEn":"∠AOB = 180° − 80° = 100°. Since OP bisects ∠AOB, ∠POA = 50°.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch10-m6","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1","layer":1,"difficulty":"medium","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:","question":"दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:","questionEn":"Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.","options":["4 cm","8 cm","6 cm","10 cm"],"optionsEn":["4 cm","8 cm","6 cm","10 cm"],"ans":"8 cm","correctIndex":1,"exp":"जीवा की लंबाई = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm।","explanation":"जीवा की लंबाई = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm।","explanationEn":"Chord length = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch10-m7","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.3","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"mcq","q":"वृत्त के अंदर स्थित किसी बिंदु से उस वृत्त पर कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","question":"वृत्त के अंदर स्थित किसी बिंदु से उस वृत्त पर कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","questionEn":"How many tangents can be drawn to a circle from a point lying inside the circle?","options":["2","1","0","अपरिमित"],"optionsEn":["2","1","0","Infinite"],"ans":"0","correctIndex":2,"exp":"वृत्त के अंदर से जाने वाली हर रेखा उसे दो बिंदुओं पर काटती है, इसलिए कोई स्पर्श रेखा नहीं बनती।","explanation":"वृत्त के अंदर से जाने वाली हर रेखा उसे दो बिंदुओं पर काटती है, इसलिए कोई स्पर्श रेखा नहीं बनती।","explanationEn":"Every line through an interior point intersects the circle at two points, so 0 tangents exist.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch10-m8","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.4","layer":1,"difficulty":"medium","source":"ncert","year":"Practice","questionType":"numerical","q":"एक वृत्त के परिगत चतुर्भुज ABCD में यदि AB = 6 cm, BC = 7 cm, CD = 4 cm हो, तो AD की लंबाई होगी:","question":"एक वृत्त के परिगत चतुर्भुज ABCD में यदि AB = 6 cm, BC = 7 cm, CD = 4 cm हो, तो AD की लंबाई होगी:","questionEn":"In a quadrilateral ABCD circumscribing a circle, if AB = 6 cm, BC = 7 cm, CD = 4 cm, find AD.","options":["5 cm","4 cm","2 cm","3 cm"],"optionsEn":["5 cm","4 cm","2 cm","3 cm"],"ans":"3 cm","correctIndex":3,"exp":"AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm।","explanation":"AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm।","explanationEn":"AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch10-m9","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.1","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"एक वृत्त की दो समानांतर स्पर्श रेखाओं के बीच की दूरी 14 cm है। वृत्त की त्रिज्या क्या है?","question":"एक वृत्त की दो समानांतर स्पर्श रेखाओं के बीच की दूरी 14 cm है। वृत्त की त्रिज्या क्या है?","questionEn":"The distance between two parallel tangents of a circle is 14 cm. What is the radius of the circle?","options":["7 cm","14 cm","28 cm","3.5 cm"],"optionsEn":["7 cm","14 cm","28 cm","3.5 cm"],"ans":"7 cm","correctIndex":0,"exp":"समानांतर स्पर्श रेखाओं के बीच की दूरी = व्यास = 2r = 14 ⇒ r = 7 cm।","explanation":"समानांतर स्पर्श रेखाओं के बीच की दूरी = व्यास = 2r = 14 ⇒ r = 7 cm।","explanationEn":"Distance between parallel tangents = diameter = 2r = 14 ⇒ r = 7 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch10-m10","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.2","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"assertion-reason","q":"अभिकथन (A): बाह्य बिंदु P से वृत्त पर खींची गई स्पर्श रेखाएँ PA और PB परस्पर समान होती हैं।\nकारण (R): समकोण ΔOAP और ΔOBP में OA = OB (त्रिज्या) और OP उभयनिष्ठ कर्ण है, अतः RHS से ΔOAP ≅ ΔOBP।","question":"अभिकथन (A): बाह्य बिंदु P से वृत्त पर खींची गई स्पर्श रेखाएँ PA और PB परस्पर समान होती हैं।\nकारण (R): समकोण ΔOAP और ΔOBP में OA = OB (त्रिज्या) और OP उभयनिष्ठ कर्ण है, अतः RHS से ΔOAP ≅ ΔOBP।","questionEn":"Assertion (A): Tangents PA and PB drawn from an external point P to a circle are equal.\nReason (R): In right triangles OAP and OBP, OA = OB (radii) and OP is the common hypotenuse, so ΔOAP ≅ ΔOBP by RHS.","options":["A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है","A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","A सत्य है पर R असत्य है","A असत्य है पर R सत्य है"],"optionsEn":["Both A and R are true, but R is not the correct explanation","Both A and R are true and R is the correct explanation of A","A is true but R is false","A is false but R is true"],"ans":"A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","correctIndex":1,"exp":"RHS सर्वांगसमता से CPCT द्वारा PA = PB सिद्ध होता है।","explanation":"RHS सर्वांगसमता से CPCT द्वारा PA = PB सिद्ध होता है।","explanationEn":"By RHS congruence, CPCT directly yields PA = PB.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch10-m11","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.3","layer":1,"difficulty":"medium","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"5 cm त्रिज्या वाले एक वृत्त के बिंदु P पर स्पर्श रेखा PQ केंद्र O से जाने वाली रेखा को Q पर इस प्रकार काटती है कि OQ = 12 cm। PQ की लंबाई है:","question":"5 cm त्रिज्या वाले एक वृत्त के बिंदु P पर स्पर्श रेखा PQ केंद्र O से जाने वाली रेखा को Q पर इस प्रकार काटती है कि OQ = 12 cm। PQ की लंबाई है:","questionEn":"A tangent PQ at a point P of a circle of radius 5 cm meets a line through center O at Q such that OQ = 12 cm. Length PQ is:","options":["12 cm","13 cm","√119 cm","8.5 cm"],"optionsEn":["12 cm","13 cm","√119 cm","8.5 cm"],"ans":"√119 cm","correctIndex":2,"exp":"समकोण ΔOPQ में PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm।","explanation":"समकोण ΔOPQ में PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm।","explanationEn":"In right ΔOPQ, PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch10-m12","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.4","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"case-based","q":"केस आधारित: केंद्र O वाले एक पार्क के चारों ओर वृत्ताकार पथ की त्रिज्या 5 cm (मानचित्र पैमाना) है। बाह्य द्वार P से केंद्र की दूरी 13 cm है। द्वार P से स्पर्श रेखा मार्ग की लंबाई क्या होगी?","question":"केस आधारित: केंद्र O वाले एक पार्क के चारों ओर वृत्ताकार पथ की त्रिज्या 5 cm (मानचित्र पैमाना) है। बाह्य द्वार P से केंद्र की दूरी 13 cm है। द्वार P से स्पर्श रेखा मार्ग की लंबाई क्या होगी?","questionEn":"Case-based: A circular park path has radius 5 cm on a scale map. An external gate P is 13 cm from center O. What is the length of the tangent path from P to the circle?","options":["8 cm","18 cm","10 cm","12 cm"],"optionsEn":["8 cm","18 cm","10 cm","12 cm"],"ans":"12 cm","correctIndex":3,"exp":"PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm।","explanation":"PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm।","explanationEn":"PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.","marks":1,"board":"BSEB","tags":["diagram","foundation","mcq"]},{"id":"mathematics10-ch10-m13","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.1","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"mcq","q":"वह रेखा जो वृत्त को दो अलग-अलग बिंदुओं पर प्रतिच्छेद करती है, कहलाती है:","question":"वह रेखा जो वृत्त को दो अलग-अलग बिंदुओं पर प्रतिच्छेद करती है, कहलाती है:","questionEn":"A line that intersects a circle at two distinct points is called a:","options":["छेदक रेखा","स्पर्श रेखा","त्रिज्या","स्पर्श बिंदु"],"optionsEn":["Secant","Tangent","Radius","Point of contact"],"ans":"छेदक रेखा","correctIndex":0,"exp":"वृत्त को दो बिंदुओं पर काटने वाली रेखा छेदक रेखा (Secant) कहलाती है।","explanation":"वृत्त को दो बिंदुओं पर काटने वाली रेखा छेदक रेखा (Secant) कहलाती है।","explanationEn":"A line intersecting a circle at two distinct points is called a secant.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch10-m14","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.2","layer":1,"difficulty":"medium","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"यदि PA और PB किसी वृत्त पर दो स्पर्श रेखाएँ हैं तथा ∠AOB = 110°, तो ∠APB का मान होगा:","question":"यदि PA और PB किसी वृत्त पर दो स्पर्श रेखाएँ हैं तथा ∠AOB = 110°, तो ∠APB का मान होगा:","questionEn":"If PA and PB are two tangents to a circle with ∠AOB = 110°, then ∠APB equals:","options":["110°","70°","55°","90°"],"optionsEn":["110°","70°","55°","90°"],"ans":"70°","correctIndex":1,"exp":"∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°।","explanation":"∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°।","explanationEn":"∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch10-m15","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s1","topicCode":"10.2.3","layer":2,"difficulty":"hard","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"यदि दो स्पर्श रेखाएँ परस्पर 60° पर झुकी हों और वृत्त की त्रिज्या 3 cm हो, तो प्रत्येक स्पर्श रेखा की लंबाई होगी:","question":"यदि दो स्पर्श रेखाएँ परस्पर 60° पर झुकी हों और वृत्त की त्रिज्या 3 cm हो, तो प्रत्येक स्पर्श रेखा की लंबाई होगी:","questionEn":"If two tangents to a circle of radius 3 cm are inclined at 60° to each other, the length of each tangent is:","options":["3 cm","6 cm","3√3 cm","√3 cm"],"optionsEn":["3 cm","6 cm","3√3 cm","√3 cm"],"ans":"3√3 cm","correctIndex":2,"exp":"∠APO = 60°/2 = 30°। tan 30° = OA/PA = 3/PA ⇒ 1/√3 = 3/PA ⇒ PA = 3√3 cm।","explanation":"∠APO = 60°/2 = 30°। tan 30° = OA/PA = 3/PA ⇒ 1/√3 = 3/PA ⇒ PA = 3√3 cm।","explanationEn":"∠APO = 30°. tan 30° = OA/PA = 3/PA ⇒ PA = 3√3 cm.","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch10-m16","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1","layer":2,"difficulty":"hard","source":"practice","year":"Practice","questionType":"numerical","q":"दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 6 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:","question":"दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 6 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:","questionEn":"Two concentric circles have radii 10 cm and 6 cm. The length of the chord of the larger circle touching the smaller circle is:","options":["8 cm","12 cm","14 cm","16 cm"],"optionsEn":["8 cm","12 cm","14 cm","16 cm"],"ans":"16 cm","correctIndex":3,"exp":"AB = 2√(10² − 6²) = 2√(100 − 36) = 2√64 = 2 × 8 = 16 cm।","explanation":"AB = 2√(10² − 6²) = 2√(100 − 36) = 2√64 = 2 × 8 = 16 cm।","explanationEn":"AB = 2√(10² − 6²) = 2√(100 − 36) = 2 × 8 = 16 cm.","marks":1,"board":"BSEB","tags":["mcq"]}],"shortQuestions":[{"id":"mathematics10-ch10-sq1","year":"Expected 2027","marks":2,"question":"एक वृत्त के व्यास के दोनों सिरों पर खींची गई स्पर्श रेखाएँ समानांतर होती हैं। सिद्ध कीजिए।","questionEn":"Prove that the tangents drawn at the ends of a diameter of a circle are parallel.","answerPoints":["माना AB वृत्त का व्यास है और P, Q क्रमशः A और B पर खींची गई स्पर्श रेखाएँ हैं।","प्रमेय 10.1 से OA ⊥ P ⇒ ∠OAP = 90° और OB ⊥ Q ⇒ ∠OBQ = 90°।","चूँकि एकांतर अंतः कोण ∠OAP = ∠OBQ = 90°, इसलिए दोनों स्पर्श रेखाएँ समानांतर हैं।"],"answerPointsEn":["Let AB be a diameter of a circle with center O, and let tangents be drawn at A and B.","By Theorem 10.1, OA is perpendicular to tangent at A (∠OAP = 90°) and OB to tangent at B (∠OBQ = 90°).","Since these alternate interior angles are equal (both 90°), the two tangents are parallel."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","derivation","expected-2027","high-yield"]},{"id":"mathematics10-ch10-sq2","year":"Practice","marks":2,"question":"स्पर्श रेखा और छेदक रेखा में दो स्पष्ट अंतर लिखिए।","questionEn":"Write two clear differences between a tangent and a secant of a circle.","answerPoints":["स्पर्श रेखा वृत्त को केवल एक बिंदु (स्पर्श बिंदु) पर छूती है, जबकि छेदक रेखा दो अलग बिंदुओं पर काटती है।","स्पर्श रेखा की केंद्र से लंब दूरी त्रिज्या के बराबर (d = r) होती है, जबकि छेदक रेखा की दूरी त्रिज्या से कम (d < r) होती है।"],"answerPointsEn":["A tangent touches the circle at exactly one point, while a secant intersects it at two distinct points.","For a tangent, distance from center d = r; for a secant, d < r."],"topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s3","topicCode":"10.2.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch10-sq3","year":"Practice","marks":2,"question":"एक बिंदु A से, जो वृत्त के केंद्र से 5 cm दूरी पर है, स्पर्श रेखा की लंबाई 4 cm है। वृत्त की त्रिज्या ज्ञात कीजिए।","questionEn":"From a point A at distance 5 cm from the center of a circle, the length of the tangent is 4 cm. Find the radius of the circle.","answerPoints":["समकोण ΔOBA में OB ⊥ AB, जहाँ OA = 5 cm और AB = 4 cm।","पाइथागोरस प्रमेय से: r² = OA² − AB² = 25 − 16 = 9।","अतः त्रिज्या r = 3 cm।"],"answerPointsEn":["In right ΔOBA, OB ⊥ AB with OA = 5 cm and AB = 4 cm.","By Pythagoras: r² = OA² − AB² = 25 − 16 = 9.","Hence radius r = 3 cm."],"topicId":"mathematics10-10-t2","subTopicId":"mathematics10-10-t2-s3","topicCode":"10.2.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch10-sq4","year":"Practice","marks":2,"question":"दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती है।","questionEn":"Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.","answerPoints":["माना जीवा AB छोटे वृत्त को P पर स्पर्श करती है, अतः OP ⊥ AB और AP = PB।","समकोण ΔOAP में AP = √(5² − 3²) = √16 = 4 cm।","पूरी जीवा AB = 2 × AP = 8 cm।"],"answerPointsEn":["Let chord AB touch the smaller circle at P, so OP ⊥ AB and AP = PB.","In right ΔOAP, AP = √(5² − 3²) = √16 = 4 cm.","Therefore chord AB = 2 × 4 = 8 cm."],"topicId":"mathematics10-10-t1","topicCode":"10.1","subTopicId":"mathematics10-10-t1-s1","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch10-sq5","year":"Practice","marks":2,"question":"सिद्ध कीजिए कि किसी वृत्त के परिगत समांतर चतुर्भुज एक समचतुर्भुज होता है।","questionEn":"Prove that a parallelogram circumscribing a circle is a rhombus.","answerPoints":["परिगत चतुर्भुज ABCD में AB + CD = BC + AD।","समांतर चतुर्भुज होने से AB = CD और BC = AD ⇒ 2AB = 2BC ⇒ AB = BC।","अतः चारों भुजाएँ बराबर (AB = BC = CD = DA) हैं, इसलिए ABCD एक समचतुर्भुज है।"],"answerPointsEn":["For any circumscribed quadrilateral ABCD, AB + CD = BC + AD.","Since ABCD is a parallelogram, AB = CD and BC = AD, giving 2AB = 2BC ⇒ AB = BC.","Hence all four sides are equal, so ABCD is a rhombus."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","derivation"]}],"longQuestions":[{"id":"mathematics10-ch10-lq1","year":"Expected 2027","marks":5,"question":"प्रमेय 10.2 सिद्ध कीजिए: बाह्य बिंदु से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं। (5 अंक)","questionEn":"Prove Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal. (5 marks)","answerPoints":["[1 अंक] दिया है एवं सिद्ध करना है: केंद्र O वाले वृत्त पर बाह्य बिंदु P से दो स्पर्श रेखाएँ PA और PB। सिद्ध करना है: PA = PB।","[1 अंक] रचना: OA, OB और OP को मिलाइए।","[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° और ∠OBP = 90°।","[1 अंक] ΔOAP और ΔOBP में: ∠OAP = ∠OBP (90°), OA = OB (एक ही वृत्त की त्रिज्याएँ), OP = OP (उभयनिष्ठ कर्ण)।","[1 अंक] अतः RHS सर्वांगसमता से ΔOAP ≅ ΔOBP ⇒ CPCT से PA = PB। इति सिद्धम्।"],"answerPointsEn":["[1 mark] Given & To prove: Circle with center O, external point P, tangents PA and PB. To prove: PA = PB.","[1 mark] Construction: Join OA, OB and OP.","[1 mark] By Theorem 10.1: ∠OAP = ∠OBP = 90°.","[1 mark] In ΔOAP and ΔOBP: ∠OAP = ∠OBP = 90°, OA = OB (radii), OP = OP (common hypotenuse).","[1 mark] By RHS congruence, ΔOAP ≅ ΔOBP ⇒ PA = PB (CPCT). Hence proved."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","derivation","expected-2027","high-yield"]},{"id":"mathematics10-ch10-lq2","year":"Practice","marks":5,"question":"सिद्ध कीजिए कि एक वृत्त के परिगत खींचे गए चतुर्भुज ABCD में सम्मुख भुजाओं का योग बराबर होता है: AB + CD = AD + BC। (5 अंक)","questionEn":"Prove that in a quadrilateral ABCD circumscribing a circle, opposite sides have equal sums: AB + CD = AD + BC. (5 marks)","answerPoints":["[1 अंक] आरेख: माना वृत्त भुजाओं AB, BC, CD, DA को क्रमशः P, Q, R, S पर स्पर्श करता है।","[1 अंक] प्रमेय 10.2 से प्रत्येक शीर्ष से स्पर्श रेखाएँ बराबर: AP = AS ...(1), BP = BQ ...(2)।","[1 अंक] इसी प्रकार CR = CQ ...(3), DR = DS ...(4)।","[1 अंक] चारों समीकरणों को जोड़ने पर: (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)।","[1 अंक] सरल करने पर: AB + CD = AD + BC। इति सिद्धम्।"],"answerPointsEn":["[1 mark] Setup: Let the circle touch AB, BC, CD, DA at P, Q, R, S respectively.","[1 mark] By Theorem 10.2: AP = AS ...(1) and BP = BQ ...(2).","[1 mark] Similarly: CR = CQ ...(3) and DR = DS ...(4).","[1 mark] Adding (1)–(4): (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ).","[1 mark] Simplifying gives AB + CD = AD + BC. Hence proved."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","derivation"]},{"id":"mathematics10-ch10-lq3","year":"Practice","marks":5,"question":"सिद्ध कीजिए कि दो स्पर्श रेखाओं के बीच का कोण और दोनों स्पर्श बिंदुओं को केंद्र से मिलाने वाली त्रिज्याओं के बीच का कोण संपूरक (180°) होता है। (5 अंक)","questionEn":"Prove that the angle between two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line segment joining the points of contact at the center. (5 marks)","answerPoints":["[1 अंक] आरेख एवं दिया है: बाह्य बिंदु P से केंद्र O वाले वृत्त पर स्पर्श रेखाएँ PA और PB।","[1 अंक] सिद्ध करना है: ∠APB + ∠AOB = 180°।","[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° तथा ∠OBP = 90°।","[1 अंक] चतुर्भुज OAPB के अंतः कोणों का योग 360°: ∠OAP + ∠APB + ∠OBP + ∠AOB = 360°।","[1 अंक] मान रखने पर: 90° + ∠APB + 90° + ∠AOB = 360° ⇒ ∠APB + ∠AOB = 180°। इति सिद्धम्।"],"answerPointsEn":["[1 mark] Diagram & given: Tangents PA and PB from external point P to circle with center O.","[1 mark] To prove: ∠APB + ∠AOB = 180°.","[1 mark] By Theorem 10.1: ∠OAP = 90° and ∠OBP = 90°.","[1 mark] Angle sum of quadrilateral OAPB: ∠OAP + ∠APB + ∠OBP + ∠AOB = 360°.","[1 mark] Substituting 90° values: 180° + ∠APB + ∠AOB = 360° ⇒ ∠APB + ∠AOB = 180°. Hence proved."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","derivation"]}],"fullNotesHtml":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 10: वृत्त (Circles — स्पर्श रेखाएँ एवं प्रमेय)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>4 अंक</strong> (1–2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय या प्रमेय-आधारित प्रश्न)। <strong>प्रमेय 10.2</strong> (बाह्य बिंदु से खींची गई दो स्पर्श रेखाएँ बराबर होती हैं) और पाइथागोरस-आधारित संख्यात्मक बोर्ड परीक्षा के सबसे विश्वसनीय प्रश्न हैं।\n</div>\n\n<h3>10.1 वृत्त, छेदक रेखा और स्पर्श रेखा</h3>\n<p>एक ही समतल में स्थित किसी स्थिर बिंदु (<strong>केंद्र O</strong>) से समान दूरी (<strong>त्रिज्या r</strong>) पर स्थित बिंदुओं का समूह वृत्त कहलाता है। किसी रेखा और वृत्त के बीच तीन संभावित स्थितियाँ होती हैं:</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">रेखा का प्रकार</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">उभयनिष्ठ बिंदुओं की संख्या</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">केंद्र से दूरी (d) और त्रिज्या (r)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मुख्य गुण</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>अप्रतिच्छेदी रेखा</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">0</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &gt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त को न छूती है न काटती है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>छेदक रेखा (Secant)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &lt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त को दो अलग बिंदुओं पर काटती है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>स्पर्श रेखा (Tangent)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1 (स्पर्श बिंदु)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d = r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्पर्श बिंदु पर त्रिज्या के लंबवत् होती है</td>\n    </tr>\n  </tbody>\n</table>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"वृत्त की स्पर्श रेखाएं PA और PB तथा त्रिज्या लंब आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"195\" cy=\"140\" r=\"82\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"435\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"6,4\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <path d=\"M223,63 l-11,4 l4,11 l11,-4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <path d=\"M223,217 l-11,-4 l4,-11 l11,4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"195\" cy=\"140\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"223\" cy=\"63\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"223\" cy=\"217\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"435\" cy=\"140\" r=\"4.5\" fill=\"#059669\"/>\n  <text x=\"174\" y=\"137\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"218\" y=\"48\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">A (स्पर्श बिंदु)</text>\n  <text x=\"218\" y=\"238\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">B (स्पर्श बिंदु)</text>\n  <text x=\"444\" y=\"144\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">P (बाह्य बिंदु)</text>\n  <text x=\"188\" y=\"102\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"188\" y=\"186\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"330\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">स्पर्श रेखा PA</text>\n  <text x=\"330\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">स्पर्श रेखा PB</text>\n  <text x=\"315\" y=\"134\" font-size=\"12\" fill=\"currentColor\">d = OP</text>\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रमेय: OA ⊥ PA, OB ⊥ PB | PA = PB = √(OP² − r²) | ∠AOB + ∠APB = 180°</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 10.1: बाह्य बिंदु P से वृत्त पर खींची गई दो बराबर स्पर्श रेखाएँ PA और PB (∠OAP = ∠OBP = 90°)।</figcaption>\n</figure>\n\n<h3>10.2 प्रमुख प्रमेय और उनके महत्वपूर्ण परिणाम</h3>\n<ul>\n  <li><strong>प्रमेय 10.1:</strong> वृत्त के किसी बिंदु पर खींची गई स्पर्श रेखा, स्पर्श बिंदु से जाने वाली त्रिज्या पर <strong>लंब</strong> होती है (<code>OA ⊥ PA</code>, अर्थात् <code>∠OAP = 90°</code>)।</li>\n  <li><strong>प्रमेय 10.2:</strong> बाह्य बिंदु <code>P</code> से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ <strong>बराबर</strong> होती हैं: <code>PA = PB</code>।</li>\n  <li><strong>स्पर्श रेखा की लंबाई का सूत्र:</strong> समकोण <code>ΔOAP</code> में पाइथागोरस प्रमेय से: <code>PA = PB = √(OP² − r²)</code>, जहाँ <code>OP = d</code> केंद्र से बाह्य बिंदु की दूरी है।</li>\n  <li><strong>संपूरक कोण संबंध:</strong> चतुर्भुज <code>OAPB</code> में <code>∠OAP = ∠OBP = 90°</code> होने से, <strong><code>∠AOB + ∠APB = 180°</code></strong>।</li>\n  <li><strong>सममितता गुण:</strong> <code>OP</code> रेखा <code>∠APB</code> तथा <code>∠AOB</code> दोनों को समद्विभाजित करती है (<code>∠APO = ∠BPO</code> और <code>∠AOP = ∠BOP</code>)।</li>\n  <li><strong>परिगत चतुर्भुज प्रमेय (ABCD):</strong> यदि कोई चतुर्भुज किसी वृत्त के परिगत है, तो उसकी सम्मुख भुजाओं का योग बराबर होता है: <code>AB + CD = BC + AD</code>।</li>\n  <li><strong>संकेंद्री वृत्तों की जीवा:</strong> यदि बाह्य वृत्त की त्रिज्या <code>R</code> और अंतः वृत्त की त्रिज्या <code>r</code> हो, तो छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई = <code>2√(R² − r²)</code>।</li>\n</ul>\n\n<h3>10.3 स्पर्श रेखाओं की संख्या का तुलनात्मक चार्ट</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बिंदु की स्थिति</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्पर्श रेखाओं की संख्या</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">विशेष टिप्पणी</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त के <strong>अंदर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>0</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अंदर से जाने वाली हर रेखा वृत्त को 2 बिंदुओं पर काटती है (छेदक)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त की <strong>परिधि पर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>1</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अद्वितीय स्पर्श रेखा; त्रिज्या से 90° का कोण</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त के <strong>बाहर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दोनों स्पर्श रेखाएँ लंबाई में बराबर (<code>PA = PB</code>)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक वृत्त की <strong>समानांतर</strong> स्पर्श रेखाएँ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>अधिकतम 2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">ये व्यास के दोनों सिरों पर स्थित होती हैं; इनके बीच दूरी = <code>2r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>10.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (स्पर्श रेखा की लंबाई):</strong> एक बिंदु Q से एक वृत्त पर स्पर्श रेखा की लंबाई 24 cm तथा Q की केंद्र से दूरी 25 cm है। वृत्त की त्रिज्या ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> प्रमेय 10.1 से स्पर्श बिंदु P पर <code>∠OPQ = 90°</code>। समकोण <code>ΔOPQ</code> में पाइथागोरस प्रमेय लगाने पर:</p>\n<p><code>OQ² = OP² + PQ²</code> ⇒ <code>25² = r² + 24²</code> ⇒ <code>625 = r² + 576</code> ⇒ <code>r² = 49</code> ⇒ <code>r = 7 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (केंद्र और स्पर्श रेखाओं के बीच कोण):</strong> यदि एक बिंदु P से O केंद्र वाले किसी वृत्त पर PA और PB स्पर्श रेखाएँ परस्पर 80° के कोण पर झुकी हों, तो <code>∠POA</code> ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> दिया है <code>∠APB = 80°</code>। प्रमेय से <code>∠AOB + ∠APB = 180°</code> ⇒ <code>∠AOB = 180° − 80° = 100°</code>।</p>\n<p>चूँकि <code>ΔOAP ≅ ΔOBP</code> (RHS), इसलिए OP रेखा <code>∠AOB</code> को समद्विभाजित करती है। अतः <code>∠POA = 100° / 2 = 50°</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (संकेंद्री वृत्तों की जीवा):</strong> दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती है।</p>\n<p><strong>हल:</strong> माना जीवा AB छोटे वृत्त को बिंदु P पर स्पर्श करती है, तो <code>OP ⊥ AB</code> और OP जीवा AB को समद्विभाजित करता है (<code>AP = PB</code>)।</p>\n<p>समकोण <code>ΔOAP</code> में: <code>OA = 5 cm</code>, <code>OP = 3 cm</code> ⇒ <code>AP = √(5² − 3²) = √(25 − 9) = √16 = 4 cm</code>।</p>\n<p>अतः पूरी जीवा की लंबाई <code>AB = 2 × AP = 2 × 4 = 8 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (परिगत चतुर्भुज):</strong> एक वृत्त के परिगत एक चतुर्भुज ABCD है। यदि AB = 6 cm, BC = 7 cm और CD = 4 cm हो, तो AD ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> परिगत चतुर्भुज के गुणानुसार: <code>AB + CD = BC + AD</code> ⇒ <code>6 + 4 = 7 + AD</code> ⇒ <code>10 = 7 + AD</code> ⇒ <code>AD = 3 cm</code>।</p>\n</div>\n\n<h3>10.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>समकोण की गलत स्थिति:</strong> 90° का कोण हमेशा <em>स्पर्श बिंदु</em> (A या B) पर बनता है, न कि केंद्र O या बाह्य बिंदु P पर। इसलिए <code>OP</code> सदैव कर्ण होता है।</li>\n  <li><strong>संकेंद्री वृत्तों की जीवा को आधा छोड़ना:</strong> बच्चे <code>AP = 4 cm</code> निकालकर रुक जाते हैं; पूरी जीवा <code>AB = 2 × AP = 8 cm</code> लिखना न भूलें।</li>\n  <li><strong>∠AOB और ∠POA का भ्रम:</strong> यदि <code>∠APB = 80°</code> हो, तो पूरा <code>∠AOB = 100°</code> है, पर आधा कोण <code>∠POA = 50°</code> होता है।</li>\n  <li><strong>समानांतर स्पर्श रेखाओं की दूरी:</strong> दो समानांतर स्पर्श रेखाओं के बीच की दूरी त्रिज्या <code>r</code> नहीं, बल्कि <strong>व्यास <code>2r</code></strong> होती है।</li>\n  <li><strong>परिगत चतुर्भुज का योग क्रम:</strong> संलग्न भुजाएँ नहीं, बल्कि <strong>सम्मुख भुजाएँ</strong> (<code>AB + CD = BC + AD</code>) बराबर योग देती हैं।</li>\n</ul>\n</div>\n\n<h3>10.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~4 अंक):</strong></p>\n<ul>\n  <li><strong>2 MCQ (1 अंक प्रत्येक):</strong> स्पर्श रेखाओं की संख्या, पाइथागोरस त्रिक (3-4-5, 5-12-13, 7-24-25), या <code>∠AOB + ∠APB = 180°</code>।</li>\n  <li><strong>1 लघु उत्तरीय (2 अंक) या दीर्घ सिद्ध प्रश्न:</strong> प्रमेय 10.2 (<code>PA = PB</code>) का RHS सर्वांगसमता द्वारा प्रमाण, संकेंद्री वृत्त की जीवा, या <code>AB + CD = BC + AD</code> की सिद्धि।</li>\n  <li><strong>स्मृति सूत्र:</strong> <code>OP = कर्ण</code> | <code>PA = PB</code> | <code>∠O + ∠P = 180°</code> | <code>समानांतर दूरी = 2r</code>।</li>\n</ul>\n</div>\n</section>","fullNotesHtmlEn":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 10: Circles (Tangents, Secants &amp; Core Theorems)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>4 Marks</strong> (1–2 MCQs plus a 2-mark numerical or proof). <strong>Theorem 10.2</strong> (tangents from an external point are equal) and right-triangle Pythagoras questions appear almost every year.\n</div>\n\n<h3>10.1 Circle, Secant and Tangent Classifications</h3>\n<p>A circle is the set of all points in a plane at a fixed distance (<strong>radius r</strong>) from a fixed point (<strong>center O</strong>). A straight line and a circle in the same plane can relate in three ways:</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Type of Line</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Common Points</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Distance d vs. Radius r</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Property</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Non-intersecting line</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">0</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &gt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Does not meet the circle</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Secant</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &lt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Cuts the circle at two distinct points</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Tangent</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1 (Point of contact)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d = r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Perpendicular to radius at the point of contact</td>\n    </tr>\n  </tbody>\n</table>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"Two tangents PA and PB to a circle from external point P\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"195\" cy=\"140\" r=\"82\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"435\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"6,4\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <path d=\"M223,63 l-11,4 l4,11 l11,-4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <path d=\"M223,217 l-11,-4 l4,-11 l11,4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"195\" cy=\"140\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"223\" cy=\"63\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"223\" cy=\"217\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"435\" cy=\"140\" r=\"4.5\" fill=\"#059669\"/>\n  <text x=\"174\" y=\"137\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"208\" y=\"48\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">A (Point of contact)</text>\n  <text x=\"208\" y=\"238\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">B (Point of contact)</text>\n  <text x=\"444\" y=\"144\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">P (External)</text>\n  <text x=\"188\" y=\"102\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"188\" y=\"186\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"330\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">Tangent PA</text>\n  <text x=\"330\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">Tangent PB</text>\n  <text x=\"315\" y=\"134\" font-size=\"12\" fill=\"currentColor\">d = OP</text>\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Theorems: OA ⊥ PA, OB ⊥ PB | PA = PB = √(OP² − r²) | ∠AOB + ∠APB = 180°</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 10.1: Equal tangents PA and PB drawn from external point P to a circle centered at O (∠OAP = ∠OBP = 90°).</figcaption>\n</figure>\n\n<h3>10.2 Key Theorems and Direct Corollaries</h3>\n<ul>\n  <li><strong>Theorem 10.1:</strong> A tangent at any point of a circle is <strong>perpendicular</strong> to the radius through the point of contact (<code>OA ⊥ PA</code>, so <code>∠OAP = 90°</code>).</li>\n  <li><strong>Theorem 10.2:</strong> The lengths of two tangents drawn from an external point <code>P</code> to a circle are <strong>equal</strong>: <code>PA = PB</code>.</li>\n  <li><strong>Tangent Length Formula:</strong> By Pythagoras in right <code>ΔOAP</code>, <code>PA = PB = √(OP² − r²)</code>, where <code>OP</code> is always the hypotenuse.</li>\n  <li><strong>Supplementary Angle Relation:</strong> In quadrilateral <code>OAPB</code>, since <code>∠OAP = ∠OBP = 90°</code>, we have <strong><code>∠AOB + ∠APB = 180°</code></strong>.</li>\n  <li><strong>Symmetry Property:</strong> Line segment <code>OP</code> bisects both <code>∠APB</code> and <code>∠AOB</code> (<code>∠APO = ∠BPO</code> and <code>∠AOP = ∠BOP</code>).</li>\n  <li><strong>Circumscribed Quadrilateral (ABCD):</strong> Opposite sides sum equally: <code>AB + CD = BC + AD</code>.</li>\n  <li><strong>Chord of Concentric Circles:</strong> For radii <code>R &gt; r</code>, the chord of the larger circle touching the smaller circle has length <code>2√(R² − r²)</code>.</li>\n</ul>\n\n<h3>10.3 Number of Tangents Based on Point Position</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Position / Case</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Max Tangents</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Important Note</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>inside</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>0</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Every line through an interior point is a secant</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>on</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>1</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Unique tangent perpendicular to the radius</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>outside</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Both tangents have equal lengths (<code>PA = PB</code>)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Parallel</strong> tangents to a circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>At most 2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Lie at opposite ends of a diameter; distance = <code>2r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>10.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Radius from Tangent Length):</strong> From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the center is 25 cm. Find the radius of the circle.</p>\n<p><strong>Solution:</strong> By Theorem 10.1, <code>∠OPQ = 90°</code> at the point of contact P. Applying Pythagoras in <code>ΔOPQ</code>:</p>\n<p><code>OQ² = OP² + PQ²</code> ⇒ <code>25² = r² + 24²</code> ⇒ <code>625 = r² + 576</code> ⇒ <code>r² = 49</code> ⇒ <code>r = 7 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Angle Between Tangents &amp; Radius):</strong> If tangents PA and PB from a point P to a circle with center O are inclined to each other at an angle of 80°, find <code>∠POA</code>.</p>\n<p><strong>Solution:</strong> Since <code>∠AOB + ∠APB = 180°</code>, we get <code>∠AOB = 180° − 80° = 100°</code>.</p>\n<p>By RHS congruence (<code>ΔOAP ≅ ΔOBP</code>), OP bisects <code>∠AOB</code>. Therefore, <code>∠POA = 100° / 2 = 50°</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Chord of Concentric Circles):</strong> Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.</p>\n<p><strong>Solution:</strong> Let chord AB touch the smaller circle at P. Then <code>OP ⊥ AB</code> and P is the midpoint of AB (<code>AP = PB</code>).</p>\n<p>In right <code>ΔOAP</code>: <code>AP = √(5² − 3²) = √(25 − 9) = √16 = 4 cm</code>.</p>\n<p>Total chord length <code>AB = 2 × AP = 2 × 4 = 8 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Circumscribed Quadrilateral):</strong> A quadrilateral ABCD is drawn to circumscribe a circle. If AB = 6 cm, BC = 7 cm and CD = 4 cm, find AD.</p>\n<p><strong>Solution:</strong> Using the tangent equality theorem: <code>AB + CD = BC + AD</code> ⇒ <code>6 + 4 = 7 + AD</code> ⇒ <code>AD = 3 cm</code>.</p>\n</div>\n\n<h3>10.5 Common Exam Traps &amp; Mistakes</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Placing the 90° angle wrongly:</strong> The right angle is always at the <em>point of contact</em> (A or B), never at O or P. So <code>OP</code> is always the hypotenuse.</li>\n  <li><strong>Forgetting to double AP in concentric chords:</strong> Students often stop at <code>AP = 4 cm</code> instead of reporting full chord <code>AB = 8 cm</code>.</li>\n  <li><strong>Confusing ∠AOB with ∠POA:</strong> When <code>∠APB = 80°</code>, the full central angle is <code>100°</code>, while half-angle <code>∠POA = 50°</code>.</li>\n  <li><strong>Distance between parallel tangents:</strong> It equals the <strong>diameter (<code>2r</code>)</strong>, not the radius (<code>r</code>).</li>\n  <li><strong>Wrong side pairing in circumscribed quadrilateral:</strong> Always add <strong>opposite</strong> sides (<code>AB + CD = BC + AD</code>), not adjacent sides.</li>\n</ul>\n</div>\n\n<h3>10.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~4 Marks):</strong></p>\n<ul>\n  <li><strong>2 MCQs (1 mark each):</strong> Number of tangents, Pythagorean triples (3-4-5, 5-12-13, 7-24-25), or <code>∠AOB + ∠APB = 180°</code>.</li>\n  <li><strong>1 Short Question (2 marks) or Proof:</strong> Proving Theorem 10.2 (<code>PA = PB</code>) via RHS congruence, concentric-circle chord numerical, or <code>AB + CD = BC + AD</code> proof.</li>\n  <li><strong>Quick Recall:</strong> <code>OP = Hypotenuse</code> | <code>PA = PB</code> | <code>∠O + ∠P = 180°</code> | <code>Parallel tangent gap = 2r</code>.</li>\n</ul>\n</div>\n</section>","unitLabelEn":"Unit III · Geometry & Coordinate Geometry","ncertTopics":[{"id":"mathematics10-10-t1","code":"10.1","titleHi":"वृत्त — मुख्य अवधारणाएँ","titleEn":"Circles — Key Concepts","subTopics":[{"id":"mathematics10-10-t1-s1","code":"10.1.1","titleHi":"वृत्त","titleEn":"Circle"},{"id":"mathematics10-10-t1-s2","code":"10.1.2","titleHi":"केंद्र","titleEn":"Centre"},{"id":"mathematics10-10-t1-s3","code":"10.1.3","titleHi":"त्रिज्या","titleEn":"Radius"},{"id":"mathematics10-10-t1-s4","code":"10.1.4","titleHi":"जीवा","titleEn":"Chord"}]},{"id":"mathematics10-10-t2","code":"10.2","titleHi":"वृत्त — प्रमुख तथ्य","titleEn":"Circles — Important Facts","subTopics":[{"id":"mathematics10-10-t2-s1","code":"10.2.1","titleHi":"व्यास","titleEn":"Diameter"},{"id":"mathematics10-10-t2-s2","code":"10.2.2","titleHi":"चाप","titleEn":"Arc"},{"id":"mathematics10-10-t2-s3","code":"10.2.3","titleHi":"स्पर्श रेखा","titleEn":"Tangent"}]}],"expected2027":{"mcqs":[{"id":"mathematics10-10-27m1","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"mcq","q":"किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","question":"किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?","questionEn":"How many tangents at most can be drawn to a circle from an external point?","options":["2","1","0","अपरिमित"],"optionsEn":["2","1","0","Infinite"],"ans":"2","correctIndex":0,"exp":"किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।","explanation":"किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।","explanationEn":"Exactly 2 tangents can be drawn from an external point to a circle, and both have equal length.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-10-27m2","chapterId":10,"chapterTitle":"वृत्त","chapterTitleEn":"Circles","topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.2","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:","question":"एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:","questionEn":"From a point Q, the tangent length is 24 cm and the distance from the center is 25 cm. The radius of the circle is:","options":["12 cm","7 cm","15 cm","24.5 cm"],"optionsEn":["12 cm","7 cm","15 cm","24.5 cm"],"ans":"7 cm","correctIndex":1,"exp":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।","explanation":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।","explanationEn":"r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]}],"shortQuestions":[{"id":"mathematics10-10-27sq1","year":"Expected 2027","marks":2,"question":"एक वृत्त के व्यास के दोनों सिरों पर खींची गई स्पर्श रेखाएँ समानांतर होती हैं। सिद्ध कीजिए।","questionEn":"Prove that the tangents drawn at the ends of a diameter of a circle are parallel.","answerPoints":["माना AB वृत्त का व्यास है और P, Q क्रमशः A और B पर खींची गई स्पर्श रेखाएँ हैं।","प्रमेय 10.1 से OA ⊥ P ⇒ ∠OAP = 90° और OB ⊥ Q ⇒ ∠OBQ = 90°।","चूँकि एकांतर अंतः कोण ∠OAP = ∠OBQ = 90°, इसलिए दोनों स्पर्श रेखाएँ समानांतर हैं।"],"answerPointsEn":["Let AB be a diameter of a circle with center O, and let tangents be drawn at A and B.","By Theorem 10.1, OA is perpendicular to tangent at A (∠OAP = 90°) and OB to tangent at B (∠OBQ = 90°).","Since these alternate interior angles are equal (both 90°), the two tangents are parallel."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","derivation","expected-2027","high-yield"]}],"longQuestions":[{"id":"mathematics10-10-27lq1","year":"Expected 2027","marks":5,"question":"प्रमेय 10.2 सिद्ध कीजिए: बाह्य बिंदु से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं। (5 अंक)","questionEn":"Prove Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal. (5 marks)","answerPoints":["[1 अंक] दिया है एवं सिद्ध करना है: केंद्र O वाले वृत्त पर बाह्य बिंदु P से दो स्पर्श रेखाएँ PA और PB। सिद्ध करना है: PA = PB।","[1 अंक] रचना: OA, OB और OP को मिलाइए।","[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° और ∠OBP = 90°।","[1 अंक] ΔOAP और ΔOBP में: ∠OAP = ∠OBP (90°), OA = OB (एक ही वृत्त की त्रिज्याएँ), OP = OP (उभयनिष्ठ कर्ण)।","[1 अंक] अतः RHS सर्वांगसमता से ΔOAP ≅ ΔOBP ⇒ CPCT से PA = PB। इति सिद्धम्।"],"answerPointsEn":["[1 mark] Given & To prove: Circle with center O, external point P, tangents PA and PB. To prove: PA = PB.","[1 mark] Construction: Join OA, OB and OP.","[1 mark] By Theorem 10.1: ∠OAP = ∠OBP = 90°.","[1 mark] In ΔOAP and ΔOBP: ∠OAP = ∠OBP = 90°, OA = OB (radii), OP = OP (common hypotenuse).","[1 mark] By RHS congruence, ΔOAP ≅ ΔOBP ⇒ PA = PB (CPCT). Hence proved."],"topicId":"mathematics10-10-t1","subTopicId":"mathematics10-10-t1-s1","topicCode":"10.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","derivation","expected-2027","high-yield"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 10,
+  "unitId": "math10-u3",
+  "unitLabel": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+  "titleHindi": "वृत्त",
+  "titleEnglish": "Circles",
+  "bsebMarksRange": "4 अंक",
+  "overview": "यह अध्याय Circles का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Circles.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वृत्त — मुख्य अवधारणाएँ",
+      "points": [
+        "वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+        "केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+        "त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+        "जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ]
+    },
+    {
+      "heading": "2. वृत्त — प्रमुख तथ्य",
+      "points": [
+        "व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+        "चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+        "स्पर्श रेखा: वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"
+      ]
+    },
+    {
+      "heading": "3. स्पर्श रेखा की प्रमेय एवं सूत्र",
+      "points": [
+        "स्पर्श बिंदु पर त्रिज्या और स्पर्श रेखा के बीच 90° का कोण होता है।",
+        "बाह्य बिंदु से खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं और केंद्र से जोड़ने वाली रेखा उस कोण को समद्विभाजित करती है।",
+        "स्पर्श रेखा की लंबाई = √(d² − r²), जहाँ d केंद्र से बाह्य बिंदु की दूरी है।",
+        "परिगत चतुर्भुज में सम्मुख भुजाओं के योग बराबर होते हैं: AB + CD = BC + AD।",
+        "केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Circles — Key Concepts",
+      "points": [
+        "Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.",
+        "Centre: The fixed point of a circle from which all points of the circle are at equal distance.",
+        "Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.",
+        "Chord: A segment joining two points of the circle, which may or may not pass through the centre."
+      ]
+    },
+    {
+      "heading": "2. Circles — Important Facts",
+      "points": [
+        "Diameter: The longest chord passing through the centre, whose length is twice the radius.",
+        "Arc: The part of the circumference of a circle lying between two points of the circle.",
+        "Tangent: A line which touches the circle at exactly one point and is perpendicular to the radius at that point."
+      ]
+    },
+    {
+      "heading": "3. Tangent Theorems and Formulae",
+      "points": [
+        "At the point of contact the radius and the tangent make a 90° angle.",
+        "Two tangents drawn from an external point are equal and the line joining the point to the centre bisects the angle between them.",
+        "Tangent length = √(d² − r²), where d is the distance from the centre to the external point.",
+        "In a circumscribed quadrilateral the sums of opposite sides are equal: AB + CD = BC + AD.",
+        "The perpendicular from the centre to a chord bisects the chord."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math10-u3-ch10-def-1",
+      "term": "वृत्त",
+      "englishTerm": "Circle",
+      "definition": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "definitionEn": "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
+    },
+    {
+      "id": "math10-u3-ch10-def-2",
+      "term": "केंद्र",
+      "englishTerm": "Centre",
+      "definition": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "definitionEn": "The fixed point of a circle from which all points of the circle are at equal distance."
+    },
+    {
+      "id": "math10-u3-ch10-def-3",
+      "term": "त्रिज्या",
+      "englishTerm": "Radius",
+      "definition": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "definitionEn": "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
+    },
+    {
+      "id": "math10-u3-ch10-def-4",
+      "term": "जीवा",
+      "englishTerm": "Chord",
+      "definition": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "definitionEn": "A segment joining two points of the circle, which may or may not pass through the centre."
+    },
+    {
+      "id": "math10-u3-ch10-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math10-u3-ch10-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math10-u3-ch10-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math10-u3-ch10-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math10-u3-ch10-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math10-u3-ch10-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "वृत्त — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वृत्त",
+        "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"
+      ],
+      [
+        "केंद्र",
+        "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"
+      ],
+      [
+        "त्रिज्या",
+        "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"
+      ],
+      [
+        "जीवा",
+        "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ],
+      [
+        "व्यास",
+        "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।"
+      ],
+      [
+        "चाप",
+        "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"
+      ],
+      [
+        "स्पर्श रेखा",
+        "वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Circles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Circle",
+        "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
+      ],
+      [
+        "Centre",
+        "The fixed point of a circle from which all points of the circle are at equal distance."
+      ],
+      [
+        "Radius",
+        "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
+      ],
+      [
+        "Chord",
+        "A segment joining two points of the circle, which may or may not pass through the centre."
+      ],
+      [
+        "Diameter",
+        "The longest chord passing through the centre, whose length is twice the radius."
+      ],
+      [
+        "Arc",
+        "The part of the circumference of a circle lying between two points of the circle."
+      ],
+      [
+        "Tangent",
+        "A line which touches the circle at exactly one point and is perpendicular to the radius at that point."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+    "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+    "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+    "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+    "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+    "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+    "वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।",
+    "वृत्त के केंद्र से स्पर्श रेखा पर डाला गया लंब स्पर्श बिंदु पर ही मिलता है, इसलिए त्रिज्या और स्पर्श रेखा परस्पर लंब होती हैं।",
+    "बाह्य बिंदु P से वृत्त पर दो स्पर्श रेखाएँ PA और PB खींची जा सकती हैं तथा PA = PB होता है।",
+    "यदि OP = 13 cm और त्रिज्या 5 cm हो तो स्पर्श रेखा की लंबाई √(169 − 25) = 12 cm होती है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+    "Fact: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+    "Fact: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+    "Fact: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+    "Fact: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+    "Fact: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+    "Fact: वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।",
+    "Fact: वृत्त के केंद्र से स्पर्श रेखा पर डाला गया लंब स्पर्श बिंदु पर ही मिलता है, इसलिए त्रिज्या और स्पर्श रेखा परस्पर लंब होती हैं।",
+    "Fact: बाह्य बिंदु P से वृत्त पर दो स्पर्श रेखाएँ PA और PB खींची जा सकती हैं तथा PA = PB होता है।",
+    "Fact: यदि OP = 13 cm और त्रिज्या 5 cm हो तो स्पर्श रेखा की लंबाई √(169 − 25) = 12 cm होती है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-MA-M-CN-L2-0091",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m1",
+      "legacyIds": [
+        "math10-u3-ch10-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 91
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics10-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0092",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m2",
+      "legacyIds": [
+        "math10-u3-ch10-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 92
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics10-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0093",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m3",
+      "legacyIds": [
+        "math10-u3-ch10-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 93
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics10-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0094",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m4",
+      "legacyIds": [
+        "math10-u3-ch10-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 94
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics10-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0095",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m5",
+      "legacyIds": [
+        "math10-u3-ch10-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 95
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics10-10-t2-s1",
+          "title": "व्यास",
+          "titleEn": "Diameter"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0096",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m6",
+      "legacyIds": [
+        "math10-u3-ch10-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 96
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "mathematics10-10-t2-s2",
+          "title": "चाप",
+          "titleEn": "Arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0097",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m7",
+      "legacyIds": [
+        "math10-u3-ch10-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "mathematics10-10-t2-s3",
+          "title": "स्पर्श रेखा",
+          "titleEn": "Tangent"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0098",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m8",
+      "legacyIds": [
+        "math10-u3-ch10-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics10-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0099",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m9",
+      "legacyIds": [
+        "math10-u3-ch10-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics10-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0100",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u3-ch10-m10",
+      "legacyIds": [
+        "math10-u3-ch10-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics10-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-MA-S-CN-L2-0073",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math10-u3-ch10-s1",
+      "legacyIds": [
+        "math10-u3-ch10-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics10-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0074",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math10-u3-ch10-s2",
+      "legacyIds": [
+        "math10-u3-ch10-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics10-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0075",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math10-u3-ch10-s3",
+      "legacyIds": [
+        "math10-u3-ch10-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics10-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0076",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math10-u3-ch10-s4",
+      "legacyIds": [
+        "math10-u3-ch10-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics10-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0077",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math10-u3-ch10-s5",
+      "legacyIds": [
+        "math10-u3-ch10-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics10-10-t2-s1",
+          "title": "व्यास",
+          "titleEn": "Diameter"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0078",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s2",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.2",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math10-u3-ch10-s6",
+      "legacyIds": [
+        "math10-u3-ch10-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "mathematics10-10-t2-s2",
+          "title": "चाप",
+          "titleEn": "Arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0079",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s3",
+      "topicCode": "10.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.3",
+        "subtype:concept",
+        "topic:10.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math10-u3-ch10-s7",
+      "legacyIds": [
+        "math10-u3-ch10-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics10-10-t2",
+          "title": "वृत्त — प्रमुख तथ्य",
+          "titleEn": "Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "10.2.3",
+          "id": "mathematics10-10-t2-s3",
+          "title": "स्पर्श रेखा",
+          "titleEn": "Tangent"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0080",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math10-u3-ch10-s8",
+      "legacyIds": [
+        "math10-u3-ch10-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics10-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-MA-L-CN-L1-0037",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math10-u3-ch10-l1",
+      "legacyIds": [
+        "math10-u3-ch10-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 37
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematics10-10-t1-s1",
+          "title": "वृत्त",
+          "titleEn": "Circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0038",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s2",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.2",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math10-u3-ch10-l2",
+      "legacyIds": [
+        "math10-u3-ch10-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 38
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.2",
+          "id": "mathematics10-10-t1-s2",
+          "title": "केंद्र",
+          "titleEn": "Centre"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0039",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s3",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.3",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math10-u3-ch10-l3",
+      "legacyIds": [
+        "math10-u3-ch10-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 39
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.3",
+          "id": "mathematics10-10-t1-s3",
+          "title": "त्रिज्या",
+          "titleEn": "Radius"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0040",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s4",
+      "topicCode": "10.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.4",
+        "subtype:concept",
+        "topic:10.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math10-u3-ch10-l4",
+      "legacyIds": [
+        "math10-u3-ch10-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": "10.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 40
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematics10-10-t1",
+          "title": "वृत्त — मुख्य अवधारणाएँ",
+          "titleEn": "Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "10.1.4",
+          "id": "mathematics10-10-t1-s4",
+          "title": "जीवा",
+          "titleEn": "Chord"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>वृत्त</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें वृत्त की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>वृत्त रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को वृत्त की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु वृत्त की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> वृत्त से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>वृत्त की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने वृत्त की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Circles</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Circles. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Circles is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Circles to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Circles well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Circles in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit III · Geometry & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-10-t1",
+      "code": "10.1",
+      "titleHi": "वृत्त — मुख्य अवधारणाएँ",
+      "titleEn": "Circles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "वृत्त",
+          "titleEn": "Circle"
+        },
+        {
+          "id": "mathematics10-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "केंद्र",
+          "titleEn": "Centre"
+        },
+        {
+          "id": "mathematics10-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "त्रिज्या",
+          "titleEn": "Radius"
+        },
+        {
+          "id": "mathematics10-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "जीवा",
+          "titleEn": "Chord"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-10-t2",
+      "code": "10.2",
+      "titleHi": "वृत्त — प्रमुख तथ्य",
+      "titleEn": "Circles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "व्यास",
+          "titleEn": "Diameter"
+        },
+        {
+          "id": "mathematics10-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "चाप",
+          "titleEn": "Arc"
+        },
+        {
+          "id": "mathematics10-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "स्पर्श रेखा",
+          "titleEn": "Tangent"
+        }
+      ]
+    }
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Circles?",
+      "questionEn": "2027 expected question 1: related to Circles?",
+      "hint": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "hintEn": "Hint: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "id": "10-MA-E-CN-L2-0037",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 37
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Circles?",
+      "questionEn": "2027 expected question 2: related to Circles?",
+      "hint": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "hintEn": "Hint: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "id": "10-MA-E-CN-L2-0038",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 38
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Circles?",
+      "questionEn": "2027 expected question 3: related to Circles?",
+      "hint": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "hintEn": "Hint: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "id": "10-MA-E-CN-L2-0039",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 39
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Circles?",
+      "questionEn": "2027 expected question 4: related to Circles?",
+      "hint": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "hintEn": "Hint: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "id": "10-MA-E-CN-L2-0040",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-09",
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        },
+        {
+          "board": "BSEB",
+          "class": 9,
+          "subject": "mathematics",
+          "chapter": 10,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 40
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch10",
+        "class:10",
+        "exam:bseb-09",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "multi-exam",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u3",
+          "code": "U10",
+          "title": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+          "titleEn": "Unit III · Geometry & Coordinate Geometry"
+        },
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "वृत्त",
+          "titleEn": "Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

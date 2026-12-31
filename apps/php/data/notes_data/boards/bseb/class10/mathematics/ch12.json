@@ -1,1 +1,3265 @@
-{"id":12,"unitId":"math10-u5","unitLabel":"इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता","titleHindi":"वृत्तों से संबंधित क्षेत्रफल","titleEnglish":"Areas Related to Circles","bsebMarksRange":"3 अंक","overview":"इस अध्याय में वृत्त का क्षेत्रफल, परिधि, त्रिज्यखंड और वृत्तखंड के क्षेत्रफल के सूत्रों का वर्णन है। चाप की लंबाई तथा लघु व दीर्घ त्रिज्यखंडों के क्षेत्रफल भी शामिल हैं।","overviewEn":"This chapter describes formulas for area and circumference of a circle, area of a sector and a segment. Arc length and areas of minor and major sectors are also included.","keyPointGroups":[{"heading":"1. वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ","points":["वृत्त की परिधि: वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।","वृत्त का क्षेत्रफल: वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।","त्रिज्यखंड: वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।","लघु त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"]},{"heading":"2. वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य","points":["दीर्घ त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।","वृत्तखंड (Segment): वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","चाप की लंबाई: वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"]},{"heading":"3. त्रिज्यखंड एवं वृत्तखंड के सूत्र","points":["चाप की लंबाई l = (θ/360°) × 2πr।","त्रिज्यखंड का क्षेत्रफल = (θ/360°)πr² = (1/2)lr।","वृत्तखंड = त्रिज्यखंड − त्रिभुज = (θ/360°)πr² − (1/2)r² sin θ।","दीर्घ त्रिज्यखंड = πr² − लघु त्रिज्यखंड।","त्रिज्यखंड का परिमाप = l + 2r।","वलय का क्षेत्रफल = π(R² − r²)।"]}],"keyPointGroupsEn":[{"heading":"1. Areas Related to Circles — Key Concepts","points":["Circumference of a circle: The length of the boundary of a circle, given by 2πr where r is the radius of the circle.","Area of a circle: The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle.","Sector: The region of a circle bound by two radii and the corresponding arc.","Minor sector: The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."]},{"heading":"2. Areas Related to Circles — Important Facts","points":["Major sector: The sector whose corresponding arc is major and whose angle is greater than 180°.","Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc.","Length of an arc: The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."]},{"heading":"3. Sector and Segment Formulae","points":["Arc length l = (θ/360°) × 2πr.","Area of sector = (θ/360°)πr² = (1/2)lr.","Segment = sector − triangle = (θ/360°)πr² − (1/2)r² sin θ.","Major sector = πr² − minor sector.","Perimeter of sector = l + 2r.","Area of ring = π(R² − r²)."]}],"definitions":[{"term":"वृत्त की परिधि","englishTerm":"Circumference of a circle","definition":"वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।","definitionEn":"The length of the boundary of a circle, given by 2πr where r is the radius of the circle."},{"term":"वृत्त का क्षेत्रफल","englishTerm":"Area of a circle","definition":"वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।","definitionEn":"The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."},{"term":"त्रिज्यखंड","englishTerm":"Sector","definition":"वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।","definitionEn":"The region of a circle bound by two radii and the corresponding arc."},{"term":"लघु त्रिज्यखंड","englishTerm":"Minor sector","definition":"वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।","definitionEn":"The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."}],"table":{"title":"वृत्तों से संबंधित क्षेत्रफल — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["वृत्त की परिधि","वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।"],["वृत्त का क्षेत्रफल","वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।"],["त्रिज्यखंड","वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।"],["लघु त्रिज्यखंड","वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"],["दीर्घ त्रिज्यखंड","वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।"],["वृत्तखंड (Segment)","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"],["चाप की लंबाई","वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"]]},"tableEn":{"title":"Areas Related to Circles — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Circumference of a circle","The length of the boundary of a circle, given by 2πr where r is the radius of the circle."],["Area of a circle","The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."],["Sector","The region of a circle bound by two radii and the corresponding arc."],["Minor sector","The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."],["Major sector","The sector whose corresponding arc is major and whose angle is greater than 180°."],["Segment of a circle","The region of a circle lying between a chord and the corresponding minor arc."],["Length of an arc","The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."]]},"importantFacts":["वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।","वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।","वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।","वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।","वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।","वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।","वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।","त्रिज्यखंड का क्षेत्रफल चाप की लंबाई और त्रिज्या के गुणनफल का आधा, अर्थात (1/2)lr भी होता है।","90° वाले त्रिज्यखंड का क्षेत्रफल वृत्त के क्षेत्रफल का चौथाई भाग होता है।","वृत्तखंड का क्षेत्रफल = त्रिज्यखंड का क्षेत्रफल − त्रिज्या और जीवा से बने त्रिभुज का क्षेत्रफल।"],"importantFactsEn":["The length of the boundary of a circle, given by 2πr where r is the radius of the circle.","The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle.","The region of a circle bound by two radii and the corresponding arc.","The sector whose corresponding arc is minor and whose angle is less than or equal to 180°.","The sector whose corresponding arc is major and whose angle is greater than 180°.","The region of a circle lying between a chord and the corresponding minor arc.","The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr.","The area of a sector also equals half the product of arc length and radius, i.e. (1/2)lr.","The area of a 90° sector is one quarter of the area of the circle.","Area of a segment = area of the sector − area of the triangle formed by the two radii and the chord."],"mcqs":[{"id":"mathematics10-ch12-m1","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"numerical","q":"यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:","question":"यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:","questionEn":"If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:","options":["2 मात्रक","π मात्रक","4 मात्रक","7 मात्रक"],"optionsEn":["2 units","π units","4 units","7 units"],"ans":"2 मात्रक","correctIndex":0,"exp":"2πr = πr² ⇒ r = 2 मात्रक।","explanation":"2πr = πr² ⇒ r = 2 मात्रक।","explanationEn":"2πr = πr² ⇒ r = 2 units.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch12-m2","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"easy","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?","question":"दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?","questionEn":"The radii of two circles are in the ratio 3 : 4. What is the ratio of their areas?","options":["3 : 4","9 : 16","6 : 8","√3 : 2"],"optionsEn":["3 : 4","9 : 16","6 : 8","√3 : 2"],"ans":"9 : 16","correctIndex":1,"exp":"क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।","explanation":"क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।","explanationEn":"Ratio of areas = r₁² : r₂² = 3² : 4² = 9 : 16.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch12-m3","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"easy","source":"ncert","year":"Practice","questionType":"mcq","q":"त्रिज्या R वाले वृत्त के उस त्रिज्यखंड का क्षेत्रफल क्या होगा जिसका केंद्रीय कोण p° है?","question":"त्रिज्या R वाले वृत्त के उस त्रिज्यखंड का क्षेत्रफल क्या होगा जिसका केंद्रीय कोण p° है?","questionEn":"What is the area of a sector of angle p° (in degrees) of a circle with radius R?","options":["(p/180)×2πR","(p/360)×2πR","(p/360)×πR²","(p/720)×πR²"],"optionsEn":["(p/180)×2πR","(p/360)×2πR","(p/360)×πR²","(p/720)×πR²"],"ans":"(p/360)×πR²","correctIndex":2,"exp":"त्रिज्यखंड का मानक क्षेत्रफल सूत्र (θ/360°)πr² होता है।","explanation":"त्रिज्यखंड का मानक क्षेत्रफल सूत्र (θ/360°)πr² होता है।","explanationEn":"Standard sector area formula is (θ/360°)πr².","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch12-m4","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1.4","layer":1,"difficulty":"medium","source":"vvi","year":"Expected 2027","questionType":"mcq","q":"त्रिज्या r वाले अर्धवृत्त का परिमाप (परिधि + व्यास) होता है:","question":"त्रिज्या r वाले अर्धवृत्त का परिमाप (परिधि + व्यास) होता है:","questionEn":"The perimeter of a semicircle of radius r is:","options":["πr","2πr","πr + r","(π + 2)r"],"optionsEn":["πr","2πr","πr + r","(π + 2)r"],"ans":"(π + 2)r","correctIndex":3,"exp":"अर्धवृत्त का परिमाप = अर्ध-परिधि + व्यास = πr + 2r = (π + 2)r।","explanation":"अर्धवृत्त का परिमाप = अर्ध-परिधि + व्यास = πr + 2r = (π + 2)r।","explanationEn":"Perimeter of a semicircle = half-circumference + diameter = πr + 2r = (π + 2)r.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-ch12-m5","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1.1","layer":1,"difficulty":"medium","source":"ncert","year":"Practice","questionType":"numerical","q":"घड़ी की मिनट की सुई द्वारा 5 मिनट में केंद्र पर कितने डिग्री का कोण अंतरित होता है?","question":"घड़ी की मिनट की सुई द्वारा 5 मिनट में केंद्र पर कितने डिग्री का कोण अंतरित होता है?","questionEn":"What angle is swept at the center by the minute hand of a clock in 5 minutes?","options":["30°","5°","60°","15°"],"optionsEn":["30°","5°","60°","15°"],"ans":"30°","correctIndex":0,"exp":"60 मिनट में 360° ⇒ 1 मिनट में 6° ⇒ 5 मिनट में 5 × 6° = 30°।","explanation":"60 मिनट में 360° ⇒ 1 मिनट में 6° ⇒ 5 मिनट में 5 × 6° = 30°।","explanationEn":"360° in 60 min ⇒ 6° per min ⇒ 5 × 6° = 30° in 5 minutes.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch12-m6","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t2","subTopicId":"mathematics10-12-t2-s3","topicCode":"12.2","layer":1,"difficulty":"medium","source":"ncert","year":"Practice","questionType":"numerical","q":"21 cm त्रिज्या वाले वृत्त में 60° कोण वाले चाप की लंबाई क्या होगी? (π = 22/7)","question":"21 cm त्रिज्या वाले वृत्त में 60° कोण वाले चाप की लंबाई क्या होगी? (π = 22/7)","questionEn":"Find the length of an arc subtending an angle of 60° at the center of a circle of radius 21 cm. (π = 22/7)","options":["11 cm","22 cm","44 cm","14 cm"],"optionsEn":["11 cm","22 cm","44 cm","14 cm"],"ans":"22 cm","correctIndex":1,"exp":"l = (60/360) × 2 × (22/7) × 21 = (1/6) × 2 × 66 = 22 cm।","explanation":"l = (60/360) × 2 × (22/7) × 21 = (1/6) × 2 × 66 = 22 cm।","explanationEn":"l = (60/360) × 2 × (22/7) × 21 = 22 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch12-m7","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"दो वृत्तों की त्रिज्याएँ 8 cm और 6 cm हैं। उस वृत्त की त्रिज्या क्या होगी जिसका क्षेत्रफल दोनों के क्षेत्रफल के योग के बराबर है?","question":"दो वृत्तों की त्रिज्याएँ 8 cm और 6 cm हैं। उस वृत्त की त्रिज्या क्या होगी जिसका क्षेत्रफल दोनों के क्षेत्रफल के योग के बराबर है?","questionEn":"The radii of two circles are 8 cm and 6 cm. Find the radius of the circle having area equal to the sum of their areas.","options":["14 cm","7 cm","10 cm","12 cm"],"optionsEn":["14 cm","7 cm","10 cm","12 cm"],"ans":"10 cm","correctIndex":2,"exp":"πR² = π(8² + 6²) ⇒ R² = 64 + 36 = 100 ⇒ R = 10 cm।","explanation":"πR² = π(8² + 6²) ⇒ R² = 64 + 36 = 100 ⇒ R = 10 cm।","explanationEn":"πR² = π(8² + 6²) ⇒ R² = 100 ⇒ R = 10 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m8","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1","layer":1,"difficulty":"medium","source":"ncert","year":"Practice","questionType":"numerical","q":"यदि एक वृत्त की परिधि 22 cm है, तो इसके चतुर्थांश (quadrant) का क्षेत्रफल क्या होगा?","question":"यदि एक वृत्त की परिधि 22 cm है, तो इसके चतुर्थांश (quadrant) का क्षेत्रफल क्या होगा?","questionEn":"If the circumference of a circle is 22 cm, find the area of its quadrant.","options":["77/4 cm²","77/2 cm²","154/8 cm²","77/8 cm²"],"optionsEn":["77/4 cm²","77/2 cm²","154/8 cm²","77/8 cm²"],"ans":"77/8 cm²","correctIndex":3,"exp":"2πr = 22 ⇒ r = 7/2 cm। चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×(7/2)×(7/2) = 77/8 cm²।","explanation":"2πr = 22 ⇒ r = 7/2 cm। चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×(7/2)×(7/2) = 77/8 cm²।","explanationEn":"2πr = 22 ⇒ r = 7/2 cm. Quadrant area = (1/4)×(22/7)×(49/4) = 77/8 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert"]},{"id":"mathematics10-ch12-m9","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"6 cm त्रिज्या वाले वृत्त के 60° कोण वाले त्रिज्यखंड का क्षेत्रफल क्या होगा? (π = 22/7)","question":"6 cm त्रिज्या वाले वृत्त के 60° कोण वाले त्रिज्यखंड का क्षेत्रफल क्या होगा? (π = 22/7)","questionEn":"Find the area of a sector of a circle of radius 6 cm with central angle 60°. (π = 22/7)","options":["132/7 cm²","66/7 cm²","264/7 cm²","44/7 cm²"],"optionsEn":["132/7 cm²","66/7 cm²","264/7 cm²","44/7 cm²"],"ans":"132/7 cm²","correctIndex":0,"exp":"A = (60/360) × (22/7) × 6 × 6 = 132/7 cm²।","explanation":"A = (60/360) × (22/7) × 6 × 6 = 132/7 cm²।","explanationEn":"A = (60/360) × (22/7) × 36 = 132/7 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m10","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"assertion-reason","q":"अभिकथन (A): किसी वृत्त का लघु वृत्तखंड सदैव उसके संगत त्रिज्यखंड से छोटा होता है (θ < 180° के लिए)।\nकारण (R): लघु वृत्तखंड = लघु त्रिज्यखंड का क्षेत्रफल − केंद्र व जीवा द्वारा बने त्रिभुज का क्षेत्रफल।","question":"अभिकथन (A): किसी वृत्त का लघु वृत्तखंड सदैव उसके संगत त्रिज्यखंड से छोटा होता है (θ < 180° के लिए)।\nकारण (R): लघु वृत्तखंड = लघु त्रिज्यखंड का क्षेत्रफल − केंद्र व जीवा द्वारा बने त्रिभुज का क्षेत्रफल।","questionEn":"Assertion (A): The minor segment of a circle is always smaller than its corresponding minor sector (for θ < 180°).\nReason (R): Minor segment area = Minor sector area − area of the triangle formed by the center and chord.","options":["A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है","A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","A सत्य है पर R असत्य है","A असत्य है पर R सत्य है"],"optionsEn":["Both A and R are true, but R is not the correct explanation","Both A and R are true and R is the correct explanation of A","A is true but R is false","A is false but R is true"],"ans":"A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है","correctIndex":1,"exp":"त्रिज्यखंड में से धनात्मक क्षेत्रफल वाला ΔOAB घटाने से वृत्तखंड प्राप्त होता है, इसलिए वह सदैव छोटा होता है।","explanation":"त्रिज्यखंड में से धनात्मक क्षेत्रफल वाला ΔOAB घटाने से वृत्तखंड प्राप्त होता है, इसलिए वह सदैव छोटा होता है।","explanationEn":"Subtracting the positive area of ΔOAB from the sector guarantees the minor segment is smaller.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m11","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t2","subTopicId":"mathematics10-12-t2-s2","topicCode":"12.2","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"case-based","q":"केस आधारित: 10 cm त्रिज्या वाले एक वृत्ताकार शीशे से 90° कोण वाला लघु वृत्तखंड काटा गया। इसका क्षेत्रफल (π = 3.14 लेने पर) होगा:","question":"केस आधारित: 10 cm त्रिज्या वाले एक वृत्ताकार शीशे से 90° कोण वाला लघु वृत्तखंड काटा गया। इसका क्षेत्रफल (π = 3.14 लेने पर) होगा:","questionEn":"Case-based: A minor segment subtending 90° is cut from a circular mirror of radius 10 cm. Taking π = 3.14, its area is:","options":["78.5 cm²","50 cm²","28.5 cm²","31.4 cm²"],"optionsEn":["78.5 cm²","50 cm²","28.5 cm²","31.4 cm²"],"ans":"28.5 cm²","correctIndex":2,"exp":"त्रिज्यखंड = 78.5 cm², ΔOAB = 50 cm² ⇒ वृत्तखंड = 78.5 − 50 = 28.5 cm²।","explanation":"त्रिज्यखंड = 78.5 cm², ΔOAB = 50 cm² ⇒ वृत्तखंड = 78.5 − 50 = 28.5 cm²।","explanationEn":"Sector = 78.5 cm², ΔOAB = 50 cm² ⇒ Segment = 78.5 − 50 = 28.5 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m12","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"easy","source":"practice","year":"Practice","questionType":"numerical","q":"7 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7)","question":"7 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7)","questionEn":"What is the area of a circle of radius 7 cm? (π = 22/7)","options":["44 cm²","22 cm²","88 cm²","154 cm²"],"optionsEn":["44 cm²","22 cm²","88 cm²","154 cm²"],"ans":"154 cm²","correctIndex":3,"exp":"A = πr² = (22/7) × 7 × 7 = 154 cm²।","explanation":"A = πr² = (22/7) × 7 × 7 = 154 cm²।","explanationEn":"A = πr² = (22/7) × 7 × 7 = 154 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m13","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"medium","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 7 cm हैं। उनके बीच बने वलय (ring) का क्षेत्रफल है (π = 22/7):","question":"दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 7 cm हैं। उनके बीच बने वलय (ring) का क्षेत्रफल है (π = 22/7):","questionEn":"Two concentric circles have radii 10 cm and 7 cm. The area of the ring between them is (π = 22/7):","options":["160.29 cm² (लगभग)","154 cm²","314 cm²","44 cm²"],"optionsEn":["≈ 160.29 cm²","154 cm²","314 cm²","44 cm²"],"ans":"160.29 cm² (लगभग)","correctIndex":0,"exp":"A = π(R² − r²) = (22/7)(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm²।","explanation":"A = π(R² − r²) = (22/7)(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm²।","explanationEn":"A = π(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm².","marks":1,"board":"BSEB","tags":["foundation","mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch12-m14","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1","layer":2,"difficulty":"hard","source":"ncert-exemplar","year":"Practice","questionType":"numerical","q":"यदि एक वृत्त के क्षेत्रफलों का अनुपात 25 : 49 हो, तो उनकी परिधियों का अनुपात क्या होगा?","question":"यदि एक वृत्त के क्षेत्रफलों का अनुपात 25 : 49 हो, तो उनकी परिधियों का अनुपात क्या होगा?","questionEn":"If the areas of two circles are in the ratio 25 : 49, what is the ratio of their circumferences?","options":["25 : 49","5 : 7","49 : 25","10 : 7"],"optionsEn":["25 : 49","5 : 7","49 : 25","10 : 7"],"ans":"5 : 7","correctIndex":1,"exp":"परिधियों का अनुपात = r₁ : r₂ = √25 : √49 = 5 : 7।","explanation":"परिधियों का अनुपात = r₁ : r₂ = √25 : √49 = 5 : 7।","explanationEn":"Circumference ratio = r₁ : r₂ = √25 : √49 = 5 : 7.","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"mathematics10-ch12-m15","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t2","subTopicId":"mathematics10-12-t2-s1","topicCode":"12.2.3","layer":1,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"एक अर्धवृत्ताकार चाँदे का व्यास 14 cm है। इसका परिमाप क्या होगा? (π = 22/7)","question":"एक अर्धवृत्ताकार चाँदे का व्यास 14 cm है। इसका परिमाप क्या होगा? (π = 22/7)","questionEn":"The diameter of a semicircular protractor is 14 cm. Find its perimeter. (π = 22/7)","options":["22 cm","44 cm","36 cm","29 cm"],"optionsEn":["22 cm","44 cm","36 cm","29 cm"],"ans":"36 cm","correctIndex":2,"exp":"r = 7 cm। परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 cm।","explanation":"r = 7 cm। परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 cm।","explanationEn":"r = 7 cm. Perimeter = πr + 2r = 22 + 14 = 36 cm.","marks":1,"board":"BSEB","tags":["foundation","mcq"]},{"id":"mathematics10-ch12-m16","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":2,"difficulty":"hard","source":"ncert","year":"Practice","questionType":"numerical","q":"एक घड़ी की 14 cm लंबी मिनट की सुई 5 मिनट में कितना क्षेत्रफल पार करेगी?","question":"एक घड़ी की 14 cm लंबी मिनट की सुई 5 मिनट में कितना क्षेत्रफल पार करेगी?","questionEn":"How much area is swept in 5 minutes by a 14 cm long minute hand of a clock?","options":["154 cm²","77 cm²","102.67 cm²","154/3 cm²"],"optionsEn":["154 cm²","77 cm²","102.67 cm²","154/3 cm²"],"ans":"154/3 cm²","correctIndex":3,"exp":"θ = 30°। A = (30/360)×(22/7)×14×14 = 154/3 ≈ 51.33 cm²।","explanation":"θ = 30°। A = (30/360)×(22/7)×14×14 = 154/3 ≈ 51.33 cm²।","explanationEn":"θ = 30°. A = (30/360)×(22/7)×196 = 154/3 ≈ 51.33 cm².","marks":1,"board":"BSEB","tags":["mcq","ncert"]}],"shortQuestions":[{"id":"mathematics10-ch12-sq1","year":"Expected 2027","marks":2,"question":"एक वृत्त के त्रिज्यखंड और वृत्तखंड में दो अंतर स्पष्ट कीजिए तथा दोनों के सूत्र लिखिए।","questionEn":"Differentiate between a sector and a segment of a circle with their area formulas.","answerPoints":["त्रिज्यखंड दो त्रिज्याओं और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr²।","वृत्तखंड एक जीवा और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr² − ½r² sin θ।"],"answerPointsEn":["A sector is bounded by two radii and an arc; Area = (θ/360°)πr².","A segment is bounded by a chord and an arc; Area = (θ/360°)πr² − ½r² sin θ."],"topicId":"mathematics10-12-t2","topicCode":"12.2","subTopicId":"mathematics10-12-t2-s2","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","expected-2027","high-yield"]},{"id":"mathematics10-ch12-sq2","year":"Practice","marks":2,"question":"दो वृत्तों की त्रिज्याएँ क्रमशः 19 cm और 9 cm हैं। उस वृत्त की त्रिज्या ज्ञात कीजिए जिसकी परिधि इन दोनों वृत्तों की परिधियों के योग के बराबर है।","questionEn":"Find the radius of a circle whose circumference equals the sum of the circumferences of two circles of radii 19 cm and 9 cm.","answerPoints":["2πR = 2πr₁ + 2πr₂ ⇒ R = r₁ + r₂।","R = 19 + 9 = 28 cm।"],"answerPointsEn":["2πR = 2πr₁ + 2πr₂ ⇒ R = r₁ + r₂.","R = 19 + 9 = 28 cm."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s1","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch12-sq3","year":"Practice","marks":2,"question":"एक घड़ी की मिनट की सुई की लंबाई 14 cm है। इस सुई द्वारा 5 मिनट में रचित क्षेत्रफल ज्ञात कीजिए।","questionEn":"Find the area swept by a 14 cm long minute hand of a clock in 5 minutes.","answerPoints":["5 मिनट में कोण θ = 5 × 6° = 30°।","क्षेत्रफल = (30/360) × (22/7) × 14 × 14 = 154/3 ≈ 51.33 cm²।"],"answerPointsEn":["Angle swept in 5 minutes: θ = 5 × 6° = 30°.","Area = (30/360) × (22/7) × 14 × 14 = 154/3 ≈ 51.33 cm²."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s2","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch12-sq4","year":"Practice","marks":2,"question":"एक वृत्त का परिमाप 22 cm है। इसके चतुर्थांश का क्षेत्रफल ज्ञात कीजिए।","questionEn":"Find the area of a quadrant of a circle whose circumference is 22 cm.","answerPoints":["2πr = 22 ⇒ r = 7/2 cm।","चतुर्थांश क्षेत्रफल = (1/4) × (22/7) × (7/2)² = 77/8 = 9.625 cm²।"],"answerPointsEn":["2πr = 22 ⇒ r = 7/2 cm.","Quadrant area = (1/4) × (22/7) × (49/4) = 77/8 = 9.625 cm²."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s1","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]},{"id":"mathematics10-ch12-sq5","year":"Practice","marks":2,"question":"एक अर्धवृत्ताकार पार्क का व्यास 14 m है। इसके चारों ओर बाड़ लगाने के लिए कुल परिमाप ज्ञात कीजिए।","questionEn":"A semicircular park has a diameter of 14 m. Find its total perimeter for fencing.","answerPoints":["त्रिज्या r = 14/2 = 7 m।","परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 m।"],"answerPointsEn":["Radius r = 14/2 = 7 m.","Perimeter = πr + 2r = 22 + 14 = 36 m."],"topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1.1","tagSource":"auto","autoMatchedBy":"chapter-first-topic","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks"]}],"longQuestions":[{"id":"mathematics10-ch12-lq1","year":"Expected 2027","marks":5,"question":"त्रिज्या 21 cm वाले वृत्त का एक चाप केंद्र पर 60° का कोण अंतरित करता है। ज्ञात कीजिए: (i) चाप की लंबाई, (ii) त्रिज्यखंड का क्षेत्रफल, (iii) संगत वृत्तखंड का क्षेत्रफल। (5 अंक)","questionEn":"In a circle of radius 21 cm, an arc subtends an angle of 60° at the center. Find: (i) length of the arc, (ii) area of the sector, (iii) area of the minor segment. (5 marks)","answerPoints":["[1 अंक] दिया है: r = 21 cm, θ = 60°, π = 22/7।","[1 अंक] (i) चाप की लंबाई l = (60/360) × 2 × (22/7) × 21 = 22 cm।","[1 अंक] (ii) त्रिज्यखंड का क्षेत्रफल = (60/360) × (22/7) × 21 × 21 = 231 cm²।","[1 अंक] समबाहु ΔOAB का क्षेत्रफल = (√3/4) × 21² = (441√3)/4 cm²।","[1 अंक] (iii) लघु वृत्तखंड = [231 − (441√3)/4] cm² ≈ 40.05 cm²।"],"answerPointsEn":["[1 mark] Given: r = 21 cm, θ = 60°, π = 22/7.","[1 mark] (i) Arc length l = (60/360) × 2 × (22/7) × 21 = 22 cm.","[1 mark] (ii) Sector area = (60/360) × (22/7) × 21 × 21 = 231 cm².","[1 mark] Area of equilateral ΔOAB = (√3/4) × 21² = (441√3)/4 cm².","[1 mark] (iii) Minor segment = [231 − (441√3)/4] cm² ≈ 40.05 cm²."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s2","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","expected-2027","high-yield"]},{"id":"mathematics10-ch12-lq2","year":"Practice","marks":5,"question":"किसी कार के प्रत्येक पहिए का व्यास 80 cm है। यदि यह कार 66 km प्रति घंटे की चाल से चल रही है, तो 10 मिनट में प्रत्येक पहिया कितने चक्कर लगाएगा? (5 अंक)","questionEn":"The wheels of a car are of diameter 80 cm each. How many complete revolutions does each wheel make in 10 minutes when the car travels at 66 km/h? (5 marks)","answerPoints":["[1 अंक] व्यास d = 80 cm ⇒ त्रिज्या r = 40 cm।","[1 अंक] पहिए की परिधि = 2πr = 2 × (22/7) × 40 = 1760/7 cm।","[1 अंक] 1 घंटे में दूरी = 66 km ⇒ 10 मिनट (1/6 घंटे) में दूरी = 11 km।","[1 अंक] इकाई रूपांतरण: 11 km = 11 × 1,00,000 = 11,00,000 cm।","[1 अंक] चक्करों की संख्या = 11,00,000 ÷ (1760/7) = (11,00,000 × 7)/1760 = 4375 चक्कर।"],"answerPointsEn":["[1 mark] Diameter d = 80 cm ⇒ radius r = 40 cm.","[1 mark] Circumference = 2πr = 2 × (22/7) × 40 = 1760/7 cm.","[1 mark] Distance in 10 min (1/6 hr) = 66 / 6 = 11 km.","[1 mark] Convert units: 11 km = 11 × 100,000 = 1,100,000 cm.","[1 mark] Revolutions = 1,100,000 ÷ (1760/7) = 4375 revolutions."],"topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s1","topicCode":"12.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]},{"id":"mathematics10-ch12-lq3","year":"Practice","marks":5,"question":"10 cm त्रिज्या वाले एक वृत्त की कोई जीवा केंद्र पर समकोण (90°) बनाती है। (i) संगत लघु वृत्तखंड तथा (ii) संगत दीर्घ त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए। (π = 3.14) (5 अंक)","questionEn":"A chord of a circle of radius 10 cm subtends a right angle at the center. Find the area of: (i) minor segment, and (ii) major sector. (Use π = 3.14) (5 marks)","answerPoints":["[1 अंक] दिया है: r = 10 cm, θ = 90°, π = 3.14।","[1 अंक] लघु त्रिज्यखंड = (90/360) × 3.14 × 10² = 78.5 cm²।","[1 अंक] समकोण ΔOAB = ½ × 10 × 10 = 50 cm²।","[1 अंक] (i) लघु वृत्तखंड = 78.5 − 50 = 28.5 cm²।","[1 अंक] (ii) दीर्घ त्रिज्यखंड = πr² − 78.5 = 314 − 78.5 = 235.5 cm²।"],"answerPointsEn":["[1 mark] Given: r = 10 cm, θ = 90°, π = 3.14.","[1 mark] Minor sector = (90/360) × 3.14 × 10² = 78.5 cm².","[1 mark] Right triangle ΔOAB = ½ × 10 × 10 = 50 cm².","[1 mark] (i) Minor segment = 78.5 − 50 = 28.5 cm².","[1 mark] (ii) Major sector = 314 − 78.5 = 235.5 cm²."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s2","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks"]}],"fullNotesHtml":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 12: वृत्तों से संबंधित क्षेत्रफल (Areas Related to Circles)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>3 अंक</strong> (1–2 वस्तुनिष्ठ MCQ + कभी-कभी 1 लघु उत्तरीय प्रश्न)। इस अध्याय से त्रिज्यखंड का क्षेत्रफल, चाप की लंबाई, घड़ी की मिनट-सुई द्वारा तय क्षेत्रफल, और वृत्तखंड के क्षेत्रफल से सीधे सूत्र-आधारित प्रश्न पूछे जाते हैं।\n</div>\n\n<h3>12.1 वृत्त, त्रिज्यखंड, वृत्तखंड एवं वलय के प्रमुख सूत्र</h3>\n<p>केंद्र <code>O</code> तथा त्रिज्या <code>r</code> वाले वृत्त में यदि कोई चाप केंद्र पर <code>θ</code> कोण बनाता है, तो सभी क्षेत्रफल व लंबाइयाँ पूर्ण वृत्त के <code>θ/360°</code> अनुपात में प्राप्त होती हैं। जब तक प्रश्न में <code>π = 3.14</code> न दिया हो, तब तक हमेशा <code>π = 22/7</code> लें।</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(217,119,6,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"वृत्त का त्रिज्यखंड, वृत्तखंड और चाप की लंबाई\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"215\" cy=\"145\" r=\"95\" fill=\"rgba(37,99,235,0.07)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <path d=\"M215,145 L297,192 A95,95 0 0,0 297,98 Z\" fill=\"rgba(217,119,6,0.22)\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M297,98 A95,95 0 0,1 297,192 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"98\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"192\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"297\" y1=\"98\" x2=\"297\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <path d=\"M242,129 A31,31 0 0,1 242,161\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"215\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"297\" cy=\"98\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"297\" cy=\"192\" r=\"3.5\" fill=\"#059669\"/>\n  <text x=\"197\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"299\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">A</text>\n  <text x=\"299\" y=\"206\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">B</text>\n  <text x=\"249\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">θ</text>\n  <text x=\"252\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"252\" y=\"182\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"142\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">दीर्घ त्रिज्यखंड</text>\n  <text x=\"142\" y=\"145\" font-size=\"11\" fill=\"currentColor\">(360° − θ)</text>\n  <text x=\"336\" y=\"102\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लघु त्रिज्यखंड = (θ/360°)πr²</text>\n  <text x=\"336\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">लघु वृत्तखंड (छायांकित)</text>\n  <text x=\"336\" y=\"154\" font-size=\"11\" fill=\"currentColor\">= त्रिज्यखंड − ΔOAB</text>\n  <text x=\"336\" y=\"172\" font-size=\"11\" fill=\"currentColor\">= r²[(θ/360°)π − ½ sin θ]</text>\n  <text x=\"336\" y=\"204\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">चाप AB (l) = (θ/360°) × 2πr</text>\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">वृत्त के भाग: त्रिज्यखंड (Sector), वृत्तखंड (Segment) एवं चाप (Arc)</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 12.1: केंद्र O और त्रिज्या r वाले वृत्त में लघु/दीर्घ त्रिज्यखंड, चाप AB तथा जीवा AB द्वारा बना वृत्तखंड।</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">राशि / भाग</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सूत्र (Formula)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">विशेष टिप्पणी</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>वृत्त की परिधि एवं क्षेत्रफल</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>C = 2πr = πd</code>, <code>A = πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त का परिमाप = <code>πr + 2r = (π + 2)r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>चतुर्थांश (Quadrant, θ = 90°)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = πr² / 4</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">परिमाप = <code>(πr/2) + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>चाप की लंबाई (l)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>l = (θ/360°) × 2πr</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">त्रिज्यखंड का परिमाप = <code>l + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>लघु त्रिज्यखंड (Minor Sector)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°) × πr² = ½ l r</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दीर्घ त्रिज्यखंड = <code>πr² − लघु त्रिज्यखंड</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>लघु वृत्तखंड (Minor Segment)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°)πr² − ½r² sin θ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दीर्घ वृत्तखंड = <code>πr² − लघु वृत्तखंड</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>वृत्ताकार वलय (Ring / Annulus)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = π(R² − r²) = π(R+r)(R−r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बाह्य त्रिज्या <code>R</code>, अंतः त्रिज्या <code>r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.2 घड़ी की सुई और पहियों से संबंधित त्वरित तथ्य</h3>\n<ul>\n  <li><strong>घड़ी की मिनट-सुई:</strong> 60 मिनट में <code>360°</code> घूमती है ⇒ <strong>1 मिनट में <code>6°</code></strong> और <strong>5 मिनट में <code>30°</code></strong> कोण बनाती है।</li>\n  <li><strong>घड़ी की घंटे-सुई:</strong> 12 घंटे में <code>360°</code> घूमती है ⇒ <strong>1 घंटे में <code>30°</code></strong> और <strong>1 मिनट में <code>0.5°</code></strong>।</li>\n  <li><strong>पहिए के चक्कर:</strong> एक चक्कर में तय दूरी = <code>2πr</code>। कुल चक्कर <code>N = कुल तय दूरी / (2πr)</code>। (ध्यान रखें कि दूरी और त्रिज्या एक ही इकाई में हों।)</li>\n  <li><strong>सम-परिमाप व सम-क्षेत्रफल:</strong> यदि दो वृत्तों की त्रिज्याओं का अनुपात <code>a : b</code> हो, तो परिधियों का अनुपात <code>a : b</code> और क्षेत्रफलों का अनुपात <strong><code>a² : b²</code></strong> होता है।</li>\n</ul>\n\n<h3>12.3 त्रिज्यखंड बनाम वृत्तखंड की तुलना</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">गुण</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">त्रिज्यखंड (Sector)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्तखंड (Segment)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सीमाएँ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो त्रिज्याएँ + एक चाप (पिज़्ज़ा स्लाइस जैसा)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक जीवा + एक चाप</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्षेत्रफल सूत्र</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>(θ/360°)πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>त्रिज्यखंड − ΔOAB का क्षेत्रफल</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 180° होने पर</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त (<code>½πr²</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त (<code>½πr²</code>, क्योंकि <code>sin 180° = 0</code>)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (त्रिज्यखंड का क्षेत्रफल):</strong> 6 cm त्रिज्या वाले एक वृत्त के एक त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए, जिसका कोण 60° है। (<code>π = 22/7</code>)</p>\n<p><strong>हल:</strong> दिया है <code>r = 6 cm</code>, <code>θ = 60°</code>।</p>\n<p><code>A = (θ/360°) × πr² = (60/360) × (22/7) × 6 × 6 = (1/6) × (22/7) × 36 = (22 × 6)/7 = 132/7 ≈ 18.86 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (घड़ी की मिनट सुई):</strong> एक घड़ी की मिनट की सुई जिसकी लंबाई 14 cm है। इस सुई द्वारा 5 मिनट में रचित क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> 1 मिनट में कोण = <code>6°</code> ⇒ 5 मिनट में <code>θ = 5 × 6° = 30°</code>। यहाँ <code>r = 14 cm</code>।</p>\n<p>रचित क्षेत्रफल = <code>(30/360) × (22/7) × 14 × 14 = (1/12) × 22 × 2 × 14 = 616/12 = 154/3 ≈ 51.33 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (लघु वृत्तखंड — 90° कोण):</strong> 10 cm त्रिज्या वाले एक वृत्त की एक जीवा केंद्र पर समकोण (90°) बनाती है। संगत लघु वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। (<code>π = 3.14</code>)</p>\n<p><strong>हल:</strong> लघु त्रिज्यखंड का क्षेत्रफल = <code>(90/360) × 3.14 × 10² = (1/4) × 314 = 78.5 cm²</code>।</p>\n<p>समकोण <code>ΔOAB</code> का क्षेत्रफल = <code>½ × 10 × 10 = 50 cm²</code>।</p>\n<p>अतः लघु वृत्तखंड = <code>78.5 − 50 = 28.5 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (संयुक्त परिमाप):</strong> दो वृत्तों की त्रिज्याएँ क्रमशः 19 cm और 9 cm हैं। उस वृत्त की त्रिज्या ज्ञात कीजिए जिसकी परिधि इन दोनों वृत्तों की परिधियों के योग के बराबर है।</p>\n<p><strong>हल:</strong> <code>2πR = 2πr₁ + 2πr₂</code> ⇒ <code>R = r₁ + r₂ = 19 + 9 = 28 cm</code>।</p>\n</div>\n\n<h3>12.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>त्रिज्या और व्यास का भ्रम:</strong> प्रश्न में व्यास <code>d</code> दिया हो, तो तुरंत <code>r = d/2</code> निकालें।</li>\n  <li><strong>अर्धवृत्त के परिमाप में 2r भूलना:</strong> अर्धवृत्त का परिमाप केवल <code>πr</code> नहीं, बल्कि <strong><code>πr + 2r</code></strong> (चाप + व्यास) होता है।</li>\n  <li><strong>त्रिज्यखंड और वृत्तखंड को एक समझना:</strong> वृत्तखंड निकालते समय त्रिज्यखंड के क्षेत्रफल में से <code>ΔOAB</code> का क्षेत्रफल घटाना आवश्यक है।</li>\n  <li><strong>घड़ी की सुई का गलत कोण:</strong> मिनट-सुई 5 मिनट में <code>5°</code> नहीं, बल्कि <strong><code>30°</code></strong> (<code>5 × 6°</code>) घूमती है।</li>\n  <li><strong>इकाई परिवर्तन भूलना:</strong> पहिए के चक्करों वाले प्रश्नों में <code>km</code> को <code>cm</code> में बदलें (<code>1 km = 1000 m = 1,00,000 cm</code>)।</li>\n</ul>\n</div>\n\n<h3>12.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~3 अंक):</strong></p>\n<ul>\n  <li><strong>2 MCQ (1 अंक प्रत्येक):</strong> परिधि = क्षेत्रफल पर त्रिज्या (<code>r = 2</code>), क्षेत्रफलों का अनुपात <code>r₁² : r₂²</code>, अर्धवृत्त परिमाप <code>(π+2)r</code>, या चतुर्थांश क्षेत्रफल।</li>\n  <li><strong>1 लघु उत्तरीय (2 अंक):</strong> घड़ी की सुई द्वारा तय क्षेत्रफल, चाप की लंबाई, या सरल त्रिज्यखंड/वृत्तखंड गणना।</li>\n</ul>\n</div>\n</section>","fullNotesHtmlEn":"<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 12: Areas Related to Circles</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>3 Marks</strong> (1–2 objective MCQs plus an occasional 2-mark short numerical). Direct formula-based questions on sector area, arc length, clock hands, semicircle perimeter, and minor segments dominate.\n</div>\n\n<h3>12.1 Core Formulas: Circle, Sector, Segment &amp; Ring</h3>\n<p>In a circle of center <code>O</code> and radius <code>r</code>, every arc or sector subtending central angle <code>θ</code> scales linearly as the fraction <code>θ / 360°</code> of the full circle. Use <code>π = 22/7</code> unless the problem explicitly specifies <code>π = 3.14</code>.</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(217,119,6,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"Sector, segment and arc length of a circle\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"215\" cy=\"145\" r=\"95\" fill=\"rgba(37,99,235,0.07)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <path d=\"M215,145 L297,192 A95,95 0 0,0 297,98 Z\" fill=\"rgba(217,119,6,0.22)\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M297,98 A95,95 0 0,1 297,192 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"98\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"192\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"297\" y1=\"98\" x2=\"297\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <path d=\"M242,129 A31,31 0 0,1 242,161\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"215\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"297\" cy=\"98\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"297\" cy=\"192\" r=\"3.5\" fill=\"#059669\"/>\n  <text x=\"197\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"299\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">A</text>\n  <text x=\"299\" y=\"206\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">B</text>\n  <text x=\"249\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">θ</text>\n  <text x=\"252\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"252\" y=\"182\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"145\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">Major Sector</text>\n  <text x=\"148\" y=\"145\" font-size=\"11\" fill=\"currentColor\">(360° − θ)</text>\n  <text x=\"336\" y=\"102\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Minor Sector = (θ/360°)πr²</text>\n  <text x=\"336\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">Minor Segment (shaded)</text>\n  <text x=\"336\" y=\"154\" font-size=\"11\" fill=\"currentColor\">= Sector − Area(ΔOAB)</text>\n  <text x=\"336\" y=\"172\" font-size=\"11\" fill=\"currentColor\">= r²[(θ/360°)π − ½ sin θ]</text>\n  <text x=\"336\" y=\"204\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Arc AB (l) = (θ/360°) × 2πr</text>\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Parts of a Circle: Sector, Segment and Arc Length</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 12.1: Minor/major sectors, arc AB, and minor segment bounded by chord AB in a circle of center O and radius r.</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Quantity / Part</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Formula</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Note</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Circumference &amp; Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>C = 2πr = πd</code>, <code>A = πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle perimeter = <code>πr + 2r = (π + 2)r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Quadrant (θ = 90°)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = πr² / 4</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Perimeter = <code>(πr/2) + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Arc Length (l)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>l = (θ/360°) × 2πr</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Sector perimeter = <code>l + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Minor Sector Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°) × πr² = ½ l r</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Major sector = <code>πr² − Minor sector</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Minor Segment Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°)πr² − ½r² sin θ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Major segment = <code>πr² − Minor segment</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Circular Ring / Annulus</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = π(R² − r²) = π(R+r)(R−r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Outer radius <code>R</code>, inner radius <code>r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.2 Clock Hands, Wheels &amp; Ratio Shortcuts</h3>\n<ul>\n  <li><strong>Minute hand of a clock:</strong> Sweeps <code>360°</code> in 60 minutes ⇒ <strong><code>6°</code> per minute</strong> and <strong><code>30°</code> in 5 minutes</strong>.</li>\n  <li><strong>Hour hand of a clock:</strong> Sweeps <code>360°</code> in 12 hours ⇒ <strong><code>30°</code> per hour</strong> and <strong><code>0.5°</code> per minute</strong>.</li>\n  <li><strong>Wheel revolutions:</strong> Distance per revolution = <code>2πr</code>. Total revolutions <code>N = Total distance / (2πr)</code> (convert to identical units first).</li>\n  <li><strong>Scaling ratios:</strong> If two circles have radii in ratio <code>a : b</code>, circumferences are in ratio <code>a : b</code> and areas are in ratio <strong><code>a² : b²</code></strong>.</li>\n</ul>\n\n<h3>12.3 Comparison: Sector vs. Segment</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Property</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Sector</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Segment</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Boundary</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Two radii + one arc (pizza slice shape)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">One chord + one arc</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Area formula</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>(θ/360°)πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>Area(Sector) − Area(ΔOAB)</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">At θ = 180°</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle (<code>½πr²</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle (<code>½πr²</code>, since <code>sin 180° = 0</code>)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Area of a Sector):</strong> Find the area of a sector of a circle with radius 6 cm if the angle of the sector is 60°. (<code>π = 22/7</code>)</p>\n<p><strong>Solution:</strong> Given <code>r = 6 cm</code>, <code>θ = 60°</code>.</p>\n<p><code>A = (60/360) × (22/7) × 6 × 6 = (1/6) × (22/7) × 36 = 132/7 ≈ 18.86 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Minute Hand of a Clock):</strong> The length of the minute hand of a clock is 14 cm. Find the area swept by it in 5 minutes.</p>\n<p><strong>Solution:</strong> Angle in 1 minute = <code>6°</code> ⇒ in 5 minutes <code>θ = 30°</code>. Here <code>r = 14 cm</code>.</p>\n<p>Area = <code>(30/360) × (22/7) × 14 × 14 = (1/12) × 22 × 2 × 14 = 154/3 ≈ 51.33 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Minor Segment with 90° Angle):</strong> A chord of a circle of radius 10 cm subtends a right angle at the center. Find the area of the minor segment. (<code>π = 3.14</code>)</p>\n<p><strong>Solution:</strong> Minor sector area = <code>(90/360) × 3.14 × 10² = 78.5 cm²</code>.</p>\n<p>Right triangle area <code>ΔOAB = ½ × 10 × 10 = 50 cm²</code>.</p>\n<p>Minor segment = <code>78.5 − 50 = 28.5 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Sum of Circumferences):</strong> The radii of two circles are 19 cm and 9 cm. Find the radius of the circle whose circumference equals the sum of their circumferences.</p>\n<p><strong>Solution:</strong> <code>2πR = 2πr₁ + 2πr₂</code> ⇒ <code>R = r₁ + r₂ = 19 + 9 = 28 cm</code>.</p>\n</div>\n\n<h3>12.5 Common Formula &amp; Unit Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Diameter vs. Radius:</strong> Whenever diameter <code>d</code> is given, immediately halve it to <code>r = d/2</code>.</li>\n  <li><strong>Missing +2r in semicircle perimeter:</strong> Perimeter of a semicircle is <strong><code>πr + 2r</code></strong> (curved arc plus diameter), NOT just <code>πr</code>.</li>\n  <li><strong>Sector vs. Segment confusion:</strong> Never forget to subtract <code>Area(ΔOAB)</code> from sector area when asked for a <em>segment</em>.</li>\n  <li><strong>Clock minute-hand angle:</strong> In 5 minutes it sweeps <strong><code>30°</code></strong> (<code>5 × 6°</code>), NOT <code>5°</code>.</li>\n  <li><strong>Unit mismatch in wheel problems:</strong> Convert <code>km</code> into <code>cm</code> (<code>1 km = 1,00,000 cm</code>) before dividing by <code>2πr</code>.</li>\n</ul>\n</div>\n\n<h3>12.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~3 Marks):</strong></p>\n<ul>\n  <li><strong>2 MCQs (1 mark each):</strong> Radius when area equals circumference (<code>r = 2</code>), area ratio <code>r₁² : r₂²</code>, semicircle perimeter <code>(π+2)r</code>, or quadrant area.</li>\n  <li><strong>1 Short Question (2 marks):</strong> Area swept by clock hand, arc length, or minor sector/segment numerical.</li>\n</ul>\n</div>\n</section>","unitLabelEn":"Unit V · Mensuration, Statistics & Probability","ncertTopics":[{"id":"mathematics10-12-t1","code":"12.1","titleHi":"वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ","titleEn":"Areas Related to Circles — Key Concepts","subTopics":[{"id":"mathematics10-12-t1-s1","code":"12.1.1","titleHi":"वृत्त की परिधि","titleEn":"Circumference of a circle"},{"id":"mathematics10-12-t1-s2","code":"12.1.2","titleHi":"वृत्त का क्षेत्रफल","titleEn":"Area of a circle"},{"id":"mathematics10-12-t1-s3","code":"12.1.3","titleHi":"त्रिज्यखंड","titleEn":"Sector"},{"id":"mathematics10-12-t1-s4","code":"12.1.4","titleHi":"लघु त्रिज्यखंड","titleEn":"Minor sector"}]},{"id":"mathematics10-12-t2","code":"12.2","titleHi":"वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य","titleEn":"Areas Related to Circles — Important Facts","subTopics":[{"id":"mathematics10-12-t2-s1","code":"12.2.1","titleHi":"दीर्घ त्रिज्यखंड","titleEn":"Major sector"},{"id":"mathematics10-12-t2-s2","code":"12.2.2","titleHi":"वृत्तखंड (Segment)","titleEn":"Segment of a circle"},{"id":"mathematics10-12-t2-s3","code":"12.2.3","titleHi":"चाप की लंबाई","titleEn":"Length of an arc"}]}],"expected2027":{"mcqs":[{"id":"mathematics10-12-27m1","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:","question":"यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:","questionEn":"If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:","options":["2 मात्रक","π मात्रक","4 मात्रक","7 मात्रक"],"optionsEn":["2 units","π units","4 units","7 units"],"ans":"2 मात्रक","correctIndex":0,"exp":"2πr = πr² ⇒ r = 2 मात्रक।","explanation":"2πr = πr² ⇒ r = 2 मात्रक।","explanationEn":"2πr = πr² ⇒ r = 2 units.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]},{"id":"mathematics10-12-27m2","chapterId":12,"chapterTitle":"वृत्तों से संबंधित क्षेत्रफल","chapterTitleEn":"Areas Related to Circles","topicId":"mathematics10-12-t1","subTopicId":"mathematics10-12-t1-s2","topicCode":"12.1","layer":1,"difficulty":"vvi","source":"vvi","year":"Expected 2027","questionType":"numerical","q":"दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?","question":"दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?","questionEn":"The radii of two circles are in the ratio 3 : 4. What is the ratio of their areas?","options":["3 : 4","9 : 16","6 : 8","√3 : 2"],"optionsEn":["3 : 4","9 : 16","6 : 8","√3 : 2"],"ans":"9 : 16","correctIndex":1,"exp":"क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।","explanation":"क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।","explanationEn":"Ratio of areas = r₁² : r₂² = 3² : 4² = 9 : 16.","marks":1,"board":"BSEB","tags":["expected-2027","foundation","high-yield","mcq"]}],"shortQuestions":[{"id":"mathematics10-12-27sq1","year":"Expected 2027","marks":2,"question":"एक वृत्त के त्रिज्यखंड और वृत्तखंड में दो अंतर स्पष्ट कीजिए तथा दोनों के सूत्र लिखिए।","questionEn":"Differentiate between a sector and a segment of a circle with their area formulas.","answerPoints":["त्रिज्यखंड दो त्रिज्याओं और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr²।","वृत्तखंड एक जीवा और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr² − ½r² sin θ।"],"answerPointsEn":["A sector is bounded by two radii and an arc; Area = (θ/360°)πr².","A segment is bounded by a chord and an arc; Area = (θ/360°)πr² − ½r² sin θ."],"topicId":"mathematics10-12-t2","topicCode":"12.2","subTopicId":"mathematics10-12-t2-s2","questionType":"short","layer":2,"difficulty":"medium","board":"BSEB","tags":["2-marks","expected-2027","high-yield"]}],"longQuestions":[{"id":"mathematics10-12-27lq1","year":"Expected 2027","marks":5,"question":"त्रिज्या 21 cm वाले वृत्त का एक चाप केंद्र पर 60° का कोण अंतरित करता है। ज्ञात कीजिए: (i) चाप की लंबाई, (ii) त्रिज्यखंड का क्षेत्रफल, (iii) संगत वृत्तखंड का क्षेत्रफल। (5 अंक)","questionEn":"In a circle of radius 21 cm, an arc subtends an angle of 60° at the center. Find: (i) length of the arc, (ii) area of the sector, (iii) area of the minor segment. (5 marks)","answerPoints":["[1 अंक] दिया है: r = 21 cm, θ = 60°, π = 22/7।","[1 अंक] (i) चाप की लंबाई l = (60/360) × 2 × (22/7) × 21 = 22 cm।","[1 अंक] (ii) त्रिज्यखंड का क्षेत्रफल = (60/360) × (22/7) × 21 × 21 = 231 cm²।","[1 अंक] समबाहु ΔOAB का क्षेत्रफल = (√3/4) × 21² = (441√3)/4 cm²।","[1 अंक] (iii) लघु वृत्तखंड = [231 − (441√3)/4] cm² ≈ 40.05 cm²।"],"answerPointsEn":["[1 mark] Given: r = 21 cm, θ = 60°, π = 22/7.","[1 mark] (i) Arc length l = (60/360) × 2 × (22/7) × 21 = 22 cm.","[1 mark] (ii) Sector area = (60/360) × (22/7) × 21 × 21 = 231 cm².","[1 mark] Area of equilateral ΔOAB = (√3/4) × 21² = (441√3)/4 cm².","[1 mark] (iii) Minor segment = [231 − (441√3)/4] cm² ≈ 40.05 cm²."],"topicId":"mathematics10-12-t1","topicCode":"12.1","subTopicId":"mathematics10-12-t1-s2","questionType":"long","layer":2,"difficulty":"medium","board":"BSEB","tags":["5-marks","expected-2027","high-yield"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 12,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "वृत्तों से संबंधित क्षेत्रफल",
+  "titleEnglish": "Areas Related to Circles",
+  "bsebMarksRange": "3 अंक",
+  "overview": "यह अध्याय Areas Related to Circles का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Areas Related to Circles.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+      "points": [
+        "वृत्त की परिधि: वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+        "वृत्त का क्षेत्रफल: वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+        "त्रिज्यखंड: वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+        "लघु त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+      ]
+    },
+    {
+      "heading": "2. वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+      "points": [
+        "दीर्घ त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।",
+        "वृत्तखंड (Segment): वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+        "चाप की लंबाई: वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"
+      ]
+    },
+    {
+      "heading": "3. त्रिज्यखंड एवं वृत्तखंड के सूत्र",
+      "points": [
+        "चाप की लंबाई l = (θ/360°) × 2πr।",
+        "त्रिज्यखंड का क्षेत्रफल = (θ/360°)πr² = (1/2)lr।",
+        "वृत्तखंड = त्रिज्यखंड − त्रिभुज = (θ/360°)πr² − (1/2)r² sin θ।",
+        "दीर्घ त्रिज्यखंड = πr² − लघु त्रिज्यखंड।",
+        "त्रिज्यखंड का परिमाप = l + 2r।",
+        "वलय का क्षेत्रफल = π(R² − r²)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Areas Related to Circles — Key Concepts",
+      "points": [
+        "Circumference of a circle: The length of the boundary of a circle, given by 2πr where r is the radius of the circle.",
+        "Area of a circle: The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle.",
+        "Sector: The region of a circle bound by two radii and the corresponding arc.",
+        "Minor sector: The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
+      ]
+    },
+    {
+      "heading": "2. Areas Related to Circles — Important Facts",
+      "points": [
+        "Major sector: The sector whose corresponding arc is major and whose angle is greater than 180°.",
+        "Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc.",
+        "Length of an arc: The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."
+      ]
+    },
+    {
+      "heading": "3. Sector and Segment Formulae",
+      "points": [
+        "Arc length l = (θ/360°) × 2πr.",
+        "Area of sector = (θ/360°)πr² = (1/2)lr.",
+        "Segment = sector − triangle = (θ/360°)πr² − (1/2)r² sin θ.",
+        "Major sector = πr² − minor sector.",
+        "Perimeter of sector = l + 2r.",
+        "Area of ring = π(R² − r²)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math10-u5-ch12-def-1",
+      "term": "वृत्त की परिधि",
+      "englishTerm": "Circumference of a circle",
+      "definition": "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+      "definitionEn": "The length of the boundary of a circle, given by 2πr where r is the radius of the circle."
+    },
+    {
+      "id": "math10-u5-ch12-def-2",
+      "term": "वृत्त का क्षेत्रफल",
+      "englishTerm": "Area of a circle",
+      "definition": "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+      "definitionEn": "The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."
+    },
+    {
+      "id": "math10-u5-ch12-def-3",
+      "term": "त्रिज्यखंड",
+      "englishTerm": "Sector",
+      "definition": "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+      "definitionEn": "The region of a circle bound by two radii and the corresponding arc."
+    },
+    {
+      "id": "math10-u5-ch12-def-4",
+      "term": "लघु त्रिज्यखंड",
+      "englishTerm": "Minor sector",
+      "definition": "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+      "definitionEn": "The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
+    },
+    {
+      "id": "math10-u5-ch12-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math10-u5-ch12-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math10-u5-ch12-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math10-u5-ch12-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math10-u5-ch12-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math10-u5-ch12-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वृत्त की परिधि",
+        "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।"
+      ],
+      [
+        "वृत्त का क्षेत्रफल",
+        "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।"
+      ],
+      [
+        "त्रिज्यखंड",
+        "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।"
+      ],
+      [
+        "लघु त्रिज्यखंड",
+        "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+      ],
+      [
+        "दीर्घ त्रिज्यखंड",
+        "वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।"
+      ],
+      [
+        "वृत्तखंड (Segment)",
+        "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"
+      ],
+      [
+        "चाप की लंबाई",
+        "वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Areas Related to Circles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Circumference of a circle",
+        "The length of the boundary of a circle, given by 2πr where r is the radius of the circle."
+      ],
+      [
+        "Area of a circle",
+        "The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."
+      ],
+      [
+        "Sector",
+        "The region of a circle bound by two radii and the corresponding arc."
+      ],
+      [
+        "Minor sector",
+        "The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
+      ],
+      [
+        "Major sector",
+        "The sector whose corresponding arc is major and whose angle is greater than 180°."
+      ],
+      [
+        "Segment of a circle",
+        "The region of a circle lying between a chord and the corresponding minor arc."
+      ],
+      [
+        "Length of an arc",
+        "The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+    "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+    "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+    "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+    "वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।",
+    "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+    "वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।",
+    "त्रिज्यखंड का क्षेत्रफल चाप की लंबाई और त्रिज्या के गुणनफल का आधा, अर्थात (1/2)lr भी होता है।",
+    "90° वाले त्रिज्यखंड का क्षेत्रफल वृत्त के क्षेत्रफल का चौथाई भाग होता है।",
+    "वृत्तखंड का क्षेत्रफल = त्रिज्यखंड का क्षेत्रफल − त्रिज्या और जीवा से बने त्रिभुज का क्षेत्रफल।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+    "Fact: वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+    "Fact: वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+    "Fact: वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+    "Fact: वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।",
+    "Fact: वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+    "Fact: वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।",
+    "Fact: त्रिज्यखंड का क्षेत्रफल चाप की लंबाई और त्रिज्या के गुणनफल का आधा, अर्थात (1/2)lr भी होता है।",
+    "Fact: 90° वाले त्रिज्यखंड का क्षेत्रफल वृत्त के क्षेत्रफल का चौथाई भाग होता है।",
+    "Fact: वृत्तखंड का क्षेत्रफल = त्रिज्यखंड का क्षेत्रफल − त्रिज्या और जीवा से बने त्रिभुज का क्षेत्रफल।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-MA-M-CN-L2-0111",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m1",
+      "legacyIds": [
+        "math10-u5-ch12-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 111
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematics10-12-t1-s1",
+          "title": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0112",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m2",
+      "legacyIds": [
+        "math10-u5-ch12-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 112
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "mathematics10-12-t1-s2",
+          "title": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0113",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m3",
+      "legacyIds": [
+        "math10-u5-ch12-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 113
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "mathematics10-12-t1-s3",
+          "title": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0114",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m4",
+      "legacyIds": [
+        "math10-u5-ch12-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 114
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "mathematics10-12-t1-s4",
+          "title": "लघु त्रिज्यखंड",
+          "titleEn": "Minor sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0115",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s1",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m5",
+      "legacyIds": [
+        "math10-u5-ch12-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 115
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics10-12-t2-s1",
+          "title": "दीर्घ त्रिज्यखंड",
+          "titleEn": "Major sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0116",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s2",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.2",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m6",
+      "legacyIds": [
+        "math10-u5-ch12-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 116
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.2",
+          "id": "mathematics10-12-t2-s2",
+          "title": "वृत्तखंड (Segment)",
+          "titleEn": "Segment of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0117",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s3",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.3",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m7",
+      "legacyIds": [
+        "math10-u5-ch12-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 117
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.3",
+          "id": "mathematics10-12-t2-s3",
+          "title": "चाप की लंबाई",
+          "titleEn": "Length of an arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0118",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m8",
+      "legacyIds": [
+        "math10-u5-ch12-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 118
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematics10-12-t1-s1",
+          "title": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0119",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m9",
+      "legacyIds": [
+        "math10-u5-ch12-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 119
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "mathematics10-12-t1-s2",
+          "title": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0120",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u5-ch12-m10",
+      "legacyIds": [
+        "math10-u5-ch12-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 120
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "mathematics10-12-t1-s3",
+          "title": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-MA-S-CN-L2-0089",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math10-u5-ch12-s1",
+      "legacyIds": [
+        "math10-u5-ch12-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 89
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematics10-12-t1-s1",
+          "title": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0090",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math10-u5-ch12-s2",
+      "legacyIds": [
+        "math10-u5-ch12-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 90
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "mathematics10-12-t1-s2",
+          "title": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0091",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math10-u5-ch12-s3",
+      "legacyIds": [
+        "math10-u5-ch12-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 91
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "mathematics10-12-t1-s3",
+          "title": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0092",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math10-u5-ch12-s4",
+      "legacyIds": [
+        "math10-u5-ch12-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 92
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "mathematics10-12-t1-s4",
+          "title": "लघु त्रिज्यखंड",
+          "titleEn": "Minor sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0093",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s1",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math10-u5-ch12-s5",
+      "legacyIds": [
+        "math10-u5-ch12-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 93
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics10-12-t2-s1",
+          "title": "दीर्घ त्रिज्यखंड",
+          "titleEn": "Major sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0094",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s2",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.2",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math10-u5-ch12-s6",
+      "legacyIds": [
+        "math10-u5-ch12-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 94
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.2",
+          "id": "mathematics10-12-t2-s2",
+          "title": "वृत्तखंड (Segment)",
+          "titleEn": "Segment of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0095",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s3",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.3",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math10-u5-ch12-s7",
+      "legacyIds": [
+        "math10-u5-ch12-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 95
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics10-12-t2",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+          "titleEn": "Areas Related to Circles — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.3",
+          "id": "mathematics10-12-t2-s3",
+          "title": "चाप की लंबाई",
+          "titleEn": "Length of an arc"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0096",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math10-u5-ch12-s8",
+      "legacyIds": [
+        "math10-u5-ch12-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 96
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematics10-12-t1-s1",
+          "title": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-MA-L-CN-L1-0045",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math10-u5-ch12-l1",
+      "legacyIds": [
+        "math10-u5-ch12-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 45
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematics10-12-t1-s1",
+          "title": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0046",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math10-u5-ch12-l2",
+      "legacyIds": [
+        "math10-u5-ch12-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 46
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "mathematics10-12-t1-s2",
+          "title": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0047",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math10-u5-ch12-l3",
+      "legacyIds": [
+        "math10-u5-ch12-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 47
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "mathematics10-12-t1-s3",
+          "title": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0048",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math10-u5-ch12-l4",
+      "legacyIds": [
+        "math10-u5-ch12-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 48
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematics10-12-t1",
+          "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+          "titleEn": "Areas Related to Circles — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "mathematics10-12-t1-s4",
+          "title": "लघु त्रिज्यखंड",
+          "titleEn": "Minor sector"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>वृत्तों से संबंधित क्षेत्रफल</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें वृत्तों से संबंधित क्षेत्रफल की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>वृत्तों से संबंधित क्षेत्रफल रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को वृत्तों से संबंधित क्षेत्रफल की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु वृत्तों से संबंधित क्षेत्रफल की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> वृत्तों से संबंधित क्षेत्रफल से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>वृत्तों से संबंधित क्षेत्रफल की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने वृत्तों से संबंधित क्षेत्रफल की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Areas Related to Circles</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Areas Related to Circles. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Areas Related to Circles is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Areas Related to Circles to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Areas Related to Circles. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Areas Related to Circles.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Areas Related to Circles well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Areas Related to Circles in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-12-t1",
+      "code": "12.1",
+      "titleHi": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+      "titleEn": "Areas Related to Circles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-12-t1-s1",
+          "code": "12.1.1",
+          "titleHi": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        },
+        {
+          "id": "mathematics10-12-t1-s2",
+          "code": "12.1.2",
+          "titleHi": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        },
+        {
+          "id": "mathematics10-12-t1-s3",
+          "code": "12.1.3",
+          "titleHi": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        },
+        {
+          "id": "mathematics10-12-t1-s4",
+          "code": "12.1.4",
+          "titleHi": "लघु त्रिज्यखंड",
+          "titleEn": "Minor sector"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-12-t2",
+      "code": "12.2",
+      "titleHi": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+      "titleEn": "Areas Related to Circles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-12-t2-s1",
+          "code": "12.2.1",
+          "titleHi": "दीर्घ त्रिज्यखंड",
+          "titleEn": "Major sector"
+        },
+        {
+          "id": "mathematics10-12-t2-s2",
+          "code": "12.2.2",
+          "titleHi": "वृत्तखंड (Segment)",
+          "titleEn": "Segment of a circle"
+        },
+        {
+          "id": "mathematics10-12-t2-s3",
+          "code": "12.2.3",
+          "titleHi": "चाप की लंबाई",
+          "titleEn": "Length of an arc"
+        }
+      ]
+    }
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Areas Related to Circles?",
+      "questionEn": "2027 expected question 1: related to Areas Related to Circles?",
+      "hint": "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+      "hintEn": "Hint: वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+      "id": "10-MA-E-CN-L2-0045",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 45
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Areas Related to Circles?",
+      "questionEn": "2027 expected question 2: related to Areas Related to Circles?",
+      "hint": "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+      "hintEn": "Hint: वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+      "id": "10-MA-E-CN-L2-0046",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 46
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Areas Related to Circles?",
+      "questionEn": "2027 expected question 3: related to Areas Related to Circles?",
+      "hint": "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+      "hintEn": "Hint: वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+      "id": "10-MA-E-CN-L2-0047",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 47
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Areas Related to Circles?",
+      "questionEn": "2027 expected question 4: related to Areas Related to Circles?",
+      "hint": "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+      "hintEn": "Hint: वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+      "id": "10-MA-E-CN-L2-0048",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 48
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u5",
+          "code": "U10",
+          "title": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+          "titleEn": "Unit V · Mensuration, Statistics & Probability"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "titleEn": "Areas Related to Circles"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

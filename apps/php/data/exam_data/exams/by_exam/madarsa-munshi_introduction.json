@@ -1,0 +1,67 @@
+{
+  "packId": "madarsa-munshi_introduction",
+  "title": "Bihar Madarsa Board — Munshi/Faukani Exam",
+  "titleHi": "बिहार मदरसा बोर्ड — मुंशी/फौकानि परीक्षा",
+  "description": "Class 5-8 equivalent — Quran, Hadith, Fiqh, Arabic, Urdu, GK.",
+  "descriptionHi": "कक्षा 5-8 समतुल्य — कुरान, हदीस, फिक्ह, अरबी, उर्दू, सामान्य ज्ञान।",
+  "examId": "madarsa-munshi",
+  "targetClasses": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "tier": "board",
+  "examDate": "2027-03-15",
+  "totalMarks": 100,
+  "durationMinutes": 120,
+  "subjects": [
+    "quran",
+    "hadith",
+    "fiqh",
+    "arabic",
+    "urdu",
+    "gk"
+  ],
+  "totalNotes": 32,
+  "totalPyqSets": 6,
+  "totalTestSets": 6,
+  "totalRevisionSheets": 6,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "120 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation before advancing"
+  ],
+  "tags": [
+    "hadith",
+    "board",
+    "competitive",
+    "quran",
+    "arabic",
+    "mcq",
+    "islamic",
+    "concept",
+    "pyq",
+    "definition",
+    "fiqh"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

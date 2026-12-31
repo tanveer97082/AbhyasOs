@@ -1,0 +1,3536 @@
+{
+  "chapterId": 1,
+  "classId": "class6",
+  "subjectId": "english",
+  "title": "कक्षा 6 English Foundation PYQ 2025",
+  "titleEn": "",
+  "years": [
+    2025
+  ],
+  "setIds": [
+    "u10-english-6-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "06-EN-M-DF-L1-0171",
+      "chapterId": 1,
+      "topicId": "english-class6-t1",
+      "topicCode": "T1",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 1",
+      "questionEn": "English Foundation Question 1",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q1",
+      "legacyIds": [
+        "u10-english-6-2025-q1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "T1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 171
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0172",
+      "chapterId": 2,
+      "topicId": "english-class6-t2",
+      "topicCode": "T2",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 2",
+      "questionEn": "English Foundation Question 2",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q2",
+      "legacyIds": [
+        "u10-english-6-2025-q2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 2,
+          "topicCode": "T2"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 172
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0173",
+      "chapterId": 3,
+      "topicId": "english-class6-t3",
+      "topicCode": "T3",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 3",
+      "questionEn": "English Foundation Question 3",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q3",
+      "legacyIds": [
+        "u10-english-6-2025-q3"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 3,
+          "topicCode": "T3"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 173
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0174",
+      "chapterId": 4,
+      "topicId": "english-class6-t4",
+      "topicCode": "T4",
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 4",
+      "questionEn": "English Foundation Question 4",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q4",
+      "legacyIds": [
+        "u10-english-6-2025-q4"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 4,
+          "topicCode": "T4"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 174
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0175",
+      "chapterId": 5,
+      "topicId": "english-class6-t5",
+      "topicCode": "T5",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 5",
+      "questionEn": "English Foundation Question 5",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q5",
+      "legacyIds": [
+        "u10-english-6-2025-q5"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 5,
+          "topicCode": "T5"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 175
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0176",
+      "chapterId": 6,
+      "topicId": "english-class6-t6",
+      "topicCode": "T6",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 6",
+      "questionEn": "English Foundation Question 6",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q6",
+      "legacyIds": [
+        "u10-english-6-2025-q6"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 6,
+          "topicCode": "T6"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 176
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0177",
+      "chapterId": 7,
+      "topicId": "english-class6-t7",
+      "topicCode": "T7",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 7",
+      "questionEn": "English Foundation Question 7",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q7",
+      "legacyIds": [
+        "u10-english-6-2025-q7"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 7,
+          "topicCode": "T7"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 177
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0178",
+      "chapterId": 8,
+      "topicId": "english-class6-t8",
+      "topicCode": "T8",
+      "level": "L1",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 8",
+      "questionEn": "English Foundation Question 8",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q8",
+      "legacyIds": [
+        "u10-english-6-2025-q8"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 8,
+          "topicCode": "T8"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 178
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0179",
+      "chapterId": 9,
+      "topicId": "english-class6-t9",
+      "topicCode": "T9",
+      "level": "L1",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 9",
+      "questionEn": "English Foundation Question 9",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q9",
+      "legacyIds": [
+        "u10-english-6-2025-q9"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 9,
+          "topicCode": "T9"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 179
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L1-0180",
+      "chapterId": 10,
+      "topicId": "english-class6-t10",
+      "topicCode": "T10",
+      "level": "L1",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "question": "English फाउंडेशन प्रश्न 10",
+      "questionEn": "English Foundation Question 10",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह english का बुनियादी सिद्धांत है।",
+      "explanationEn": "This is the correct answer because it is a basic principle of english.",
+      "subTopicId": "english-class6-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtype:definition",
+        "type:mcq",
+        "under10"
+      ],
+      "classId": "class6",
+      "legacyId": "u10-english-6-2025-q10",
+      "legacyIds": [
+        "u10-english-6-2025-q10"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 10,
+          "topicCode": "T10"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 180
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0181",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 11",
+      "questionEn": "English foundation question 11",
+      "options": [
+        "विकल्प A - 11",
+        "विकल्प B - 11",
+        "विकल्प C - 11",
+        "विकल्प D - 11"
+      ],
+      "optionsEn": [
+        "Option A - 11",
+        "Option B - 11",
+        "Option C - 11",
+        "Option D - 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q011",
+      "legacyIds": [
+        "u10-english-class6-q011"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 181
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0182",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 12",
+      "questionEn": "English foundation question 12",
+      "options": [
+        "विकल्प A - 12",
+        "विकल्प B - 12",
+        "विकल्प C - 12",
+        "विकल्प D - 12"
+      ],
+      "optionsEn": [
+        "Option A - 12",
+        "Option B - 12",
+        "Option C - 12",
+        "Option D - 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q012",
+      "legacyIds": [
+        "u10-english-class6-q012"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 182
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0183",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 13",
+      "questionEn": "English foundation question 13",
+      "options": [
+        "विकल्प A - 13",
+        "विकल्प B - 13",
+        "विकल्प C - 13",
+        "विकल्प D - 13"
+      ],
+      "optionsEn": [
+        "Option A - 13",
+        "Option B - 13",
+        "Option C - 13",
+        "Option D - 13"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q013",
+      "legacyIds": [
+        "u10-english-class6-q013"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 183
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0184",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 14",
+      "questionEn": "English foundation question 14",
+      "options": [
+        "विकल्प A - 14",
+        "विकल्प B - 14",
+        "विकल्प C - 14",
+        "विकल्प D - 14"
+      ],
+      "optionsEn": [
+        "Option A - 14",
+        "Option B - 14",
+        "Option C - 14",
+        "Option D - 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q014",
+      "legacyIds": [
+        "u10-english-class6-q014"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 184
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0185",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 15",
+      "questionEn": "English foundation question 15",
+      "options": [
+        "विकल्प A - 15",
+        "विकल्प B - 15",
+        "विकल्प C - 15",
+        "विकल्प D - 15"
+      ],
+      "optionsEn": [
+        "Option A - 15",
+        "Option B - 15",
+        "Option C - 15",
+        "Option D - 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q015",
+      "legacyIds": [
+        "u10-english-class6-q015"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 185
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0186",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 16",
+      "questionEn": "English foundation question 16",
+      "options": [
+        "विकल्प A - 16",
+        "विकल्प B - 16",
+        "विकल्प C - 16",
+        "विकल्प D - 16"
+      ],
+      "optionsEn": [
+        "Option A - 16",
+        "Option B - 16",
+        "Option C - 16",
+        "Option D - 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q016",
+      "legacyIds": [
+        "u10-english-class6-q016"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 186
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0187",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 17",
+      "questionEn": "English foundation question 17",
+      "options": [
+        "विकल्प A - 17",
+        "विकल्प B - 17",
+        "विकल्प C - 17",
+        "विकल्प D - 17"
+      ],
+      "optionsEn": [
+        "Option A - 17",
+        "Option B - 17",
+        "Option C - 17",
+        "Option D - 17"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q017",
+      "legacyIds": [
+        "u10-english-class6-q017"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 187
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0188",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 18",
+      "questionEn": "English foundation question 18",
+      "options": [
+        "विकल्प A - 18",
+        "विकल्प B - 18",
+        "विकल्प C - 18",
+        "विकल्प D - 18"
+      ],
+      "optionsEn": [
+        "Option A - 18",
+        "Option B - 18",
+        "Option C - 18",
+        "Option D - 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q018",
+      "legacyIds": [
+        "u10-english-class6-q018"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 188
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0189",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 19",
+      "questionEn": "English foundation question 19",
+      "options": [
+        "विकल्प A - 19",
+        "विकल्प B - 19",
+        "विकल्प C - 19",
+        "विकल्प D - 19"
+      ],
+      "optionsEn": [
+        "Option A - 19",
+        "Option B - 19",
+        "Option C - 19",
+        "Option D - 19"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q019",
+      "legacyIds": [
+        "u10-english-class6-q019"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 189
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0190",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 20",
+      "questionEn": "English foundation question 20",
+      "options": [
+        "विकल्प A - 20",
+        "विकल्प B - 20",
+        "विकल्प C - 20",
+        "विकल्प D - 20"
+      ],
+      "optionsEn": [
+        "Option A - 20",
+        "Option B - 20",
+        "Option C - 20",
+        "Option D - 20"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q020",
+      "legacyIds": [
+        "u10-english-class6-q020"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 190
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0191",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 21",
+      "questionEn": "English foundation question 21",
+      "options": [
+        "विकल्प A - 21",
+        "विकल्प B - 21",
+        "विकल्प C - 21",
+        "विकल्प D - 21"
+      ],
+      "optionsEn": [
+        "Option A - 21",
+        "Option B - 21",
+        "Option C - 21",
+        "Option D - 21"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q021",
+      "legacyIds": [
+        "u10-english-class6-q021"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 191
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0192",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 22",
+      "questionEn": "English foundation question 22",
+      "options": [
+        "विकल्प A - 22",
+        "विकल्प B - 22",
+        "विकल्प C - 22",
+        "विकल्प D - 22"
+      ],
+      "optionsEn": [
+        "Option A - 22",
+        "Option B - 22",
+        "Option C - 22",
+        "Option D - 22"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q022",
+      "legacyIds": [
+        "u10-english-class6-q022"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 192
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0193",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 23",
+      "questionEn": "English foundation question 23",
+      "options": [
+        "विकल्प A - 23",
+        "विकल्प B - 23",
+        "विकल्प C - 23",
+        "विकल्प D - 23"
+      ],
+      "optionsEn": [
+        "Option A - 23",
+        "Option B - 23",
+        "Option C - 23",
+        "Option D - 23"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q023",
+      "legacyIds": [
+        "u10-english-class6-q023"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 193
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0194",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 24",
+      "questionEn": "English foundation question 24",
+      "options": [
+        "विकल्प A - 24",
+        "विकल्प B - 24",
+        "विकल्प C - 24",
+        "विकल्प D - 24"
+      ],
+      "optionsEn": [
+        "Option A - 24",
+        "Option B - 24",
+        "Option C - 24",
+        "Option D - 24"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q024",
+      "legacyIds": [
+        "u10-english-class6-q024"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 194
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-M-DF-L2-0195",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा English फाउंडेशन",
+      "chapterTitleEn": "Class English Foundation",
+      "topicId": "english-f-1",
+      "subTopicId": "english-f-1-s1",
+      "topicCode": "F.1.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "pyq",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "literature",
+        "marks:1",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:F.1.1",
+        "subtype:definition",
+        "topic:F.1",
+        "type:mcq",
+        "under10"
+      ],
+      "question": "English फाउंडेशन प्रश्न 25",
+      "questionEn": "English foundation question 25",
+      "options": [
+        "विकल्प A - 25",
+        "विकल्प B - 25",
+        "विकल्प C - 25",
+        "विकल्प D - 25"
+      ],
+      "optionsEn": [
+        "Option A - 25",
+        "Option B - 25",
+        "Option C - 25",
+        "Option D - 25"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह English फाउंडेशन अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on English foundation concept.",
+      "legacyId": "u10-english-class6-q025",
+      "legacyIds": [
+        "u10-english-class6-q025"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "F.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 195
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा English फाउंडेशन",
+          "titleEn": "Class English Foundation"
+        },
+        "topic": {
+          "code": "F.1",
+          "id": "english-f-1"
+        },
+        "subTopic": {
+          "code": "F.1.1",
+          "id": "english-f-1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "06-EN-S-DF-L1-0137",
+      "marks": 2,
+      "year": 2025,
+      "question": "English संक्षिप्त प्रश्न 1",
+      "questionEn": "English Short Question 1",
+      "answerPoints": [
+        "बिंदु 1: english का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of english",
+        "Point 2: Practical application"
+      ],
+      "topicId": "english6-1-t1",
+      "subTopicId": "english6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:answer-points",
+        "level:l1",
+        "literature",
+        "marks:2",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-english-6-2025-sq1",
+      "legacyIds": [
+        "u10-english-6-2025-sq1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 137
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "english-1-t1",
+          "title": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+          "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "english-1-t1-s1",
+          "title": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)",
+          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-S-DF-L1-0138",
+      "marks": 2,
+      "year": 2025,
+      "question": "English संक्षिप्त प्रश्न 2",
+      "questionEn": "English Short Question 2",
+      "answerPoints": [
+        "बिंदु 1: english का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of english",
+        "Point 2: Practical application"
+      ],
+      "topicId": "english6-1-t1",
+      "subTopicId": "english6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:answer-points",
+        "level:l1",
+        "literature",
+        "marks:2",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-english-6-2025-sq2",
+      "legacyIds": [
+        "u10-english-6-2025-sq2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 138
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "english-1-t1",
+          "title": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+          "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "english-1-t1-s1",
+          "title": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)",
+          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-S-DF-L1-0139",
+      "marks": 2,
+      "year": 2025,
+      "question": "English संक्षिप्त प्रश्न 3",
+      "questionEn": "English Short Question 3",
+      "answerPoints": [
+        "बिंदु 1: english का मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of english",
+        "Point 2: Practical application"
+      ],
+      "topicId": "english6-1-t1",
+      "subTopicId": "english6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:answer-points",
+        "level:l1",
+        "literature",
+        "marks:2",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:short",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-english-6-2025-sq3",
+      "legacyIds": [
+        "u10-english-6-2025-sq3"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 139
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "english-1-t1",
+          "title": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+          "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "english-1-t1-s1",
+          "title": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)",
+          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "06-EN-L-DF-L1-0069",
+      "marks": 5,
+      "year": 2025,
+      "question": "English दीर्घ उत्तर प्रश्न 1",
+      "questionEn": "English Long Question 1",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: english का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of english",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "english6-1-t1",
+      "subTopicId": "english6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:answer-points",
+        "level:l1",
+        "literature",
+        "marks:5",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:long",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-english-6-2025-lq1",
+      "legacyIds": [
+        "u10-english-6-2025-lq1"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 69
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "english-1-t1",
+          "title": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+          "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "english-1-t1-s1",
+          "title": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)",
+          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "06-EN-L-DF-L1-0070",
+      "marks": 5,
+      "year": 2025,
+      "question": "English दीर्घ उत्तर प्रश्न 2",
+      "questionEn": "English Long Question 2",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: english का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of english",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "english6-1-t1",
+      "subTopicId": "english6-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:06",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "english",
+        "exam:foundation",
+        "exam:jnvst-aligned",
+        "foundation",
+        "grammar",
+        "has:answer-points",
+        "level:l1",
+        "literature",
+        "marks:5",
+        "medium:bilingual",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:recall",
+        "source:pyq",
+        "status:live",
+        "subject:english",
+        "subtopic:1.1.1",
+        "subtype:definition",
+        "topic:1.1",
+        "type:long",
+        "under10"
+      ],
+      "classId": "class6",
+      "source": "pyq",
+      "legacyId": "u10-english-6-2025-lq2",
+      "legacyIds": [
+        "u10-english-6-2025-lq2"
+      ],
+      "exams": [
+        "FOUNDATION"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 6,
+          "subject": "english",
+          "chapter": 1,
+          "topicCode": "1.1.1"
+        }
+      ],
+      "idMeta": {
+        "class": "06",
+        "subject": "EN",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 70
+      },
+      "hierarchy": {
+        "class": 6,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 6 English Foundation PYQ 2025"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "english-1-t1",
+          "title": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+          "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "english-1-t1-s1",
+          "title": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)",
+          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [],
+        "byExam": {},
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "meta": {
+    "generatedFrom": "pyq_data/under10/under10_pyq_sets.json",
+    "schemaVersion": "2.0.0",
+    "type": "pyq_chapter",
+    "tags": [
+      "definition",
+      "olympiad",
+      "competitive",
+      "concept",
+      "english",
+      "foundation",
+      "grammar",
+      "pyq",
+      "literature",
+      "under10"
+    ]
+  }
+}

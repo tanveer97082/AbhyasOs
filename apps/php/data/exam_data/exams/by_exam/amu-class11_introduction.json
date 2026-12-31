@@ -1,0 +1,59 @@
+{
+  "packId": "amu-class11_introduction",
+  "title": "AMU — Class 11 Entrance Exam",
+  "titleHi": "एएमयू — कक्षा 11 प्रवेश परीक्षा",
+  "description": "Class 11 — Math, Science, English, Hindi, Urdu, Islamic Studies, GK.",
+  "descriptionHi": "कक्षा 11 — गणित, विज्ञान, अंग्रेजी, हिंदी, उर्दू, इस्लामी अध्ययन, सामान्य ज्ञान।",
+  "examId": "amu-class11",
+  "targetClasses": [
+    11
+  ],
+  "tier": "competitive",
+  "examDate": "2027-05-14",
+  "totalMarks": 100,
+  "durationMinutes": 120,
+  "subjects": [
+    "math",
+    "science",
+    "english",
+    "hindi",
+    "urdu",
+    "islamic-studies",
+    "gk"
+  ],
+  "totalNotes": 54,
+  "totalPyqSets": 7,
+  "totalTestSets": 7,
+  "totalRevisionSheets": 7,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "120 minutes",
+    "markingScheme": "+1 for correct, -0.25 for incorrect",
+    "difficultyLevels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "layers": [
+      "foundation",
+      "board",
+      "competitive"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT concepts first",
+    "Practice previous year questions regularly",
+    "Take mock tests in timed conditions",
+    "Review mistakes and weak areas",
+    "Build strong foundation before advancing"
+  ],
+  "tags": [
+    "competitive",
+    "mcq",
+    "concept",
+    "pyq",
+    "definition"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

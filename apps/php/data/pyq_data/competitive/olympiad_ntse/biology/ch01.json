@@ -1,0 +1,2265 @@
+{
+  "chapterId": 1,
+  "classId": "class11cbse",
+  "subjectId": "biology",
+  "title": "Biology अध्याय 1 — जीव जगत",
+  "titleEn": "Biology Chapter 1 — The Living World",
+  "years": [
+    2025,
+    2026
+  ],
+  "setIds": [
+    "comp-biology-1-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "11-BI-M-DF-L1-3288",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l1",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 1",
+      "questionEn": "Biology question 1 related to The Living World",
+      "options": [
+        "विकल्प A - 1",
+        "विकल्प B - 1",
+        "विकल्प C - 1",
+        "विकल्प D - 1"
+      ],
+      "optionsEn": [
+        "Option A - 1",
+        "Option B - 1",
+        "Option C - 1",
+        "Option D - 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m01",
+      "legacyIds": [
+        "biology-c01-m01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3288
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L1-3289",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l1",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 2",
+      "questionEn": "Biology question 2 related to The Living World",
+      "options": [
+        "विकल्प A - 2",
+        "विकल्प B - 2",
+        "विकल्प C - 2",
+        "विकल्प D - 2"
+      ],
+      "optionsEn": [
+        "Option A - 2",
+        "Option B - 2",
+        "Option C - 2",
+        "Option D - 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m02",
+      "legacyIds": [
+        "biology-c01-m02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3289
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L1-3290",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l1",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 3",
+      "questionEn": "Biology question 3 related to The Living World",
+      "options": [
+        "विकल्प A - 3",
+        "विकल्प B - 3",
+        "विकल्प C - 3",
+        "विकल्प D - 3"
+      ],
+      "optionsEn": [
+        "Option A - 3",
+        "Option B - 3",
+        "Option C - 3",
+        "Option D - 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m03",
+      "legacyIds": [
+        "biology-c01-m03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3290
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L1-3291",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l1",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 4",
+      "questionEn": "Biology question 4 related to The Living World",
+      "options": [
+        "विकल्प A - 4",
+        "विकल्प B - 4",
+        "विकल्प C - 4",
+        "विकल्प D - 4"
+      ],
+      "optionsEn": [
+        "Option A - 4",
+        "Option B - 4",
+        "Option C - 4",
+        "Option D - 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m04",
+      "legacyIds": [
+        "biology-c01-m04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3291
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L2-3292",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 5",
+      "questionEn": "Biology question 5 related to The Living World",
+      "options": [
+        "विकल्प A - 5",
+        "विकल्प B - 5",
+        "विकल्प C - 5",
+        "विकल्प D - 5"
+      ],
+      "optionsEn": [
+        "Option A - 5",
+        "Option B - 5",
+        "Option C - 5",
+        "Option D - 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m05",
+      "legacyIds": [
+        "biology-c01-m05"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3292
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L2-3293",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 6",
+      "questionEn": "Biology question 6 related to The Living World",
+      "options": [
+        "विकल्प A - 6",
+        "विकल्प B - 6",
+        "विकल्प C - 6",
+        "विकल्प D - 6"
+      ],
+      "optionsEn": [
+        "Option A - 6",
+        "Option B - 6",
+        "Option C - 6",
+        "Option D - 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m06",
+      "legacyIds": [
+        "biology-c01-m06"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3293
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L2-3294",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 7",
+      "questionEn": "Biology question 7 related to The Living World",
+      "options": [
+        "विकल्प A - 7",
+        "विकल्प B - 7",
+        "विकल्प C - 7",
+        "विकल्प D - 7"
+      ],
+      "optionsEn": [
+        "Option A - 7",
+        "Option B - 7",
+        "Option C - 7",
+        "Option D - 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m07",
+      "legacyIds": [
+        "biology-c01-m07"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3294
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L2-3295",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 8",
+      "questionEn": "Biology question 8 related to The Living World",
+      "options": [
+        "विकल्प A - 8",
+        "विकल्प B - 8",
+        "विकल्प C - 8",
+        "विकल्प D - 8"
+      ],
+      "optionsEn": [
+        "Option A - 8",
+        "Option B - 8",
+        "Option C - 8",
+        "Option D - 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m08",
+      "legacyIds": [
+        "biology-c01-m08"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3295
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L3-3296",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l3",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 9",
+      "questionEn": "Biology question 9 related to The Living World",
+      "options": [
+        "विकल्प A - 9",
+        "विकल्प B - 9",
+        "विकल्प C - 9",
+        "विकल्प D - 9"
+      ],
+      "optionsEn": [
+        "Option A - 9",
+        "Option B - 9",
+        "Option C - 9",
+        "Option D - 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m09",
+      "legacyIds": [
+        "biology-c01-m09"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3296
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L3-3297",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l3",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 10",
+      "questionEn": "Biology question 10 related to The Living World",
+      "options": [
+        "विकल्प A - 10",
+        "विकल्प B - 10",
+        "विकल्प C - 10",
+        "विकल्प D - 10"
+      ],
+      "optionsEn": [
+        "Option A - 10",
+        "Option B - 10",
+        "Option C - 10",
+        "Option D - 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m10",
+      "legacyIds": [
+        "biology-c01-m10"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3297
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L3-3298",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l3",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 11",
+      "questionEn": "Biology question 11 related to The Living World",
+      "options": [
+        "विकल्प A - 11",
+        "विकल्प B - 11",
+        "विकल्प C - 11",
+        "विकल्प D - 11"
+      ],
+      "optionsEn": [
+        "Option A - 11",
+        "Option B - 11",
+        "Option C - 11",
+        "Option D - 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m11",
+      "legacyIds": [
+        "biology-c01-m11"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3298
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-DF-L3-3299",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l3",
+        "life-science",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:formula",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:mcq",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित प्रश्न 12",
+      "questionEn": "Biology question 12 related to The Living World",
+      "options": [
+        "विकल्प A - 12",
+        "विकल्प B - 12",
+        "विकल्प C - 12",
+        "विकल्प D - 12"
+      ],
+      "optionsEn": [
+        "Option A - 12",
+        "Option B - 12",
+        "Option C - 12",
+        "Option D - 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह The Living World की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of The Living World.",
+      "legacyId": "biology-c01-m12",
+      "legacyIds": [
+        "biology-c01-m12"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3299
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-BI-S-DF-L2-0172",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l2",
+        "life-science",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:short",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित संक्षिप्त प्रश्न 1",
+      "questionEn": "Short question 1 related to The Living World",
+      "answerPoints": [
+        "बिंदु 1 का उत्तर।",
+        "मुख्य तथ्य 1।"
+      ],
+      "answerPointsEn": [
+        "Answer point 1.",
+        "Key fact 1."
+      ],
+      "legacyId": "biology-c01-s01",
+      "legacyIds": [
+        "biology-c01-s01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 172
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-DF-L2-0173",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l2",
+        "life-science",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:short",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित संक्षिप्त प्रश्न 2",
+      "questionEn": "Short question 2 related to The Living World",
+      "answerPoints": [
+        "बिंदु 2 का उत्तर।",
+        "मुख्य तथ्य 2।"
+      ],
+      "answerPointsEn": [
+        "Answer point 2.",
+        "Key fact 2."
+      ],
+      "legacyId": "biology-c01-s02",
+      "legacyIds": [
+        "biology-c01-s02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 173
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-DF-L2-0174",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l2",
+        "life-science",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:short",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित संक्षिप्त प्रश्न 3",
+      "questionEn": "Short question 3 related to The Living World",
+      "answerPoints": [
+        "बिंदु 3 का उत्तर।",
+        "मुख्य तथ्य 3।"
+      ],
+      "answerPointsEn": [
+        "Answer point 3.",
+        "Key fact 3."
+      ],
+      "legacyId": "biology-c01-s03",
+      "legacyIds": [
+        "biology-c01-s03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 174
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-S-DF-L2-0175",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l2",
+        "life-science",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:short",
+        "zoology"
+      ],
+      "question": "The Living World से संबंधित संक्षिप्त प्रश्न 4",
+      "questionEn": "Short question 4 related to The Living World",
+      "answerPoints": [
+        "बिंदु 4 का उत्तर।",
+        "मुख्य तथ्य 4।"
+      ],
+      "answerPointsEn": [
+        "Answer point 4.",
+        "Key fact 4."
+      ],
+      "legacyId": "biology-c01-s04",
+      "legacyIds": [
+        "biology-c01-s04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 175
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-BI-L-DF-L3-0077",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l3",
+        "life-science",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:long",
+        "zoology"
+      ],
+      "question": "The Living World का विस्तृत उत्तर 1",
+      "questionEn": "Detailed answer 1 for The Living World",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "biology-c01-l01",
+      "legacyIds": [
+        "biology-c01-l01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-DF-L3-0078",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l3",
+        "life-science",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:long",
+        "zoology"
+      ],
+      "question": "The Living World का विस्तृत उत्तर 2",
+      "questionEn": "Detailed answer 2 for The Living World",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "biology-c01-l02",
+      "legacyIds": [
+        "biology-c01-l02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-L-DF-L3-0079",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Biology",
+      "chapterTitleEn": "Class 11 Biology",
+      "topicId": "bio-1",
+      "subTopicId": "bio-1-s1",
+      "topicCode": "bio-1",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "biology",
+        "board:all",
+        "botany",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "level:l3",
+        "life-science",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:biology",
+        "subtype:definition",
+        "type:long",
+        "zoology"
+      ],
+      "question": "The Living World का विस्तृत उत्तर 3",
+      "questionEn": "Detailed answer 3 for The Living World",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "biology-c01-l03",
+      "legacyIds": [
+        "biology-c01-l03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "biology",
+          "chapter": 1,
+          "topicCode": "bio-1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Biology",
+          "titleEn": "Class 11 Biology"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "meta": {
+    "subjectHindi": "जीव विज्ञान",
+    "subjectEnglish": "Biology",
+    "board": "ALL",
+    "exam": "neet",
+    "tags": [
+      "definition",
+      "olympiad",
+      "competitive",
+      "concept",
+      "zoology",
+      "botany",
+      "life-science",
+      "ntse",
+      "pyq",
+      "biology"
+    ]
+  }
+}

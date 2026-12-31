@@ -1,0 +1,139 @@
+{
+  "packId": "amu-class9_taxonomy",
+  "title": "AMU — Class 9 Entrance Exam - Complete Taxonomy",
+  "titleHi": "एएमयू — कक्षा 9 प्रवेश परीक्षा - पूर्ण वर्गीकरण",
+  "description": "Complete taxonomic classification of all amu-class9 topics, chapters, subjects, and difficulty levels.",
+  "descriptionHi": "सभी amu-class9 विषयों, अध्यायों, विषयों और कठिनाई स्तरों का पूर्ण वर्गीकरण।",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-31",
+  "subjects": {
+    "math": {
+      "nameEn": "Math",
+      "tier": "competitive",
+      "totalNotes": 10,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "science": {
+      "nameEn": "Science",
+      "tier": "competitive",
+      "totalNotes": 10,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "english": {
+      "nameEn": "English",
+      "tier": "competitive",
+      "totalNotes": 6,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "hindi": {
+      "nameEn": "Hindi",
+      "tier": "competitive",
+      "totalNotes": 6,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    },
+    "gk": {
+      "nameEn": "Gk",
+      "tier": "competitive",
+      "totalNotes": 8,
+      "totalMcqs": 0,
+      "totalSqs": 0,
+      "totalLqs": 0,
+      "tags": [
+        "competitive",
+        "mcq",
+        "concept",
+        "pyq",
+        "definition"
+      ]
+    }
+  },
+  "difficultyLevels": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "layers": {
+    "1": "foundation",
+    "2": "board",
+    "3": "competitive"
+  },
+  "marks": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "questionTypes": [
+    "mcq",
+    "short",
+    "long"
+  ],
+  "tagsCanonical": [
+    "mcq",
+    "concept",
+    "definition",
+    "pyq",
+    "ncert",
+    "board",
+    "competitive",
+    "olympiad",
+    "ntse",
+    "under10",
+    "foundation",
+    "short",
+    "long",
+    "ncert-exemplar",
+    "board-official",
+    "high-yield",
+    "2-marks",
+    "5-marks",
+    "1-mark",
+    "easy",
+    "medium",
+    "hard",
+    "neet",
+    "jee-main",
+    "islamic",
+    "madarsa",
+    "urdu",
+    "arabic"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

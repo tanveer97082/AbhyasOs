@@ -1,0 +1,2241 @@
+{
+  "chapterId": 4,
+  "classId": "class11cbse",
+  "subjectId": "mathematics",
+  "title": "Mathematics अध्याय 4 — गणितीय आगमन",
+  "titleEn": "Mathematics Chapter 4 — Mathematical Induction",
+  "years": [
+    2025,
+    2026
+  ],
+  "setIds": [
+    "comp-mathematics-4-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "11-MA-M-DF-L1-3256",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 1",
+      "questionEn": "Mathematics question 1 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 1",
+        "विकल्प B - 1",
+        "विकल्प C - 1",
+        "विकल्प D - 1"
+      ],
+      "optionsEn": [
+        "Option A - 1",
+        "Option B - 1",
+        "Option C - 1",
+        "Option D - 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m01",
+      "legacyIds": [
+        "mathematics-c04-m01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3256
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L1-3257",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 2",
+      "questionEn": "Mathematics question 2 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 2",
+        "विकल्प B - 2",
+        "विकल्प C - 2",
+        "विकल्प D - 2"
+      ],
+      "optionsEn": [
+        "Option A - 2",
+        "Option B - 2",
+        "Option C - 2",
+        "Option D - 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m02",
+      "legacyIds": [
+        "mathematics-c04-m02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3257
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L1-3258",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 3",
+      "questionEn": "Mathematics question 3 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 3",
+        "विकल्प B - 3",
+        "विकल्प C - 3",
+        "विकल्प D - 3"
+      ],
+      "optionsEn": [
+        "Option A - 3",
+        "Option B - 3",
+        "Option C - 3",
+        "Option D - 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m03",
+      "legacyIds": [
+        "mathematics-c04-m03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3258
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L1-3259",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l1",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 4",
+      "questionEn": "Mathematics question 4 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 4",
+        "विकल्प B - 4",
+        "विकल्प C - 4",
+        "विकल्प D - 4"
+      ],
+      "optionsEn": [
+        "Option A - 4",
+        "Option B - 4",
+        "Option C - 4",
+        "Option D - 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m04",
+      "legacyIds": [
+        "mathematics-c04-m04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 3259
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L2-3260",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 5",
+      "questionEn": "Mathematics question 5 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 5",
+        "विकल्प B - 5",
+        "विकल्प C - 5",
+        "विकल्प D - 5"
+      ],
+      "optionsEn": [
+        "Option A - 5",
+        "Option B - 5",
+        "Option C - 5",
+        "Option D - 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m05",
+      "legacyIds": [
+        "mathematics-c04-m05"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3260
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L2-3261",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 6",
+      "questionEn": "Mathematics question 6 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 6",
+        "विकल्प B - 6",
+        "विकल्प C - 6",
+        "विकल्प D - 6"
+      ],
+      "optionsEn": [
+        "Option A - 6",
+        "Option B - 6",
+        "Option C - 6",
+        "Option D - 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m06",
+      "legacyIds": [
+        "mathematics-c04-m06"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3261
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L2-3262",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 7",
+      "questionEn": "Mathematics question 7 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 7",
+        "विकल्प B - 7",
+        "विकल्प C - 7",
+        "विकल्प D - 7"
+      ],
+      "optionsEn": [
+        "Option A - 7",
+        "Option B - 7",
+        "Option C - 7",
+        "Option D - 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m07",
+      "legacyIds": [
+        "mathematics-c04-m07"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3262
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L2-3263",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 8",
+      "questionEn": "Mathematics question 8 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 8",
+        "विकल्प B - 8",
+        "विकल्प C - 8",
+        "विकल्प D - 8"
+      ],
+      "optionsEn": [
+        "Option A - 8",
+        "Option B - 8",
+        "Option C - 8",
+        "Option D - 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m08",
+      "legacyIds": [
+        "mathematics-c04-m08"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 3263
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L3-3264",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l3",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 9",
+      "questionEn": "Mathematics question 9 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 9",
+        "विकल्प B - 9",
+        "विकल्प C - 9",
+        "विकल्प D - 9"
+      ],
+      "optionsEn": [
+        "Option A - 9",
+        "Option B - 9",
+        "Option C - 9",
+        "Option D - 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m09",
+      "legacyIds": [
+        "mathematics-c04-m09"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3264
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L3-3265",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l3",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 10",
+      "questionEn": "Mathematics question 10 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 10",
+        "विकल्प B - 10",
+        "विकल्प C - 10",
+        "विकल्प D - 10"
+      ],
+      "optionsEn": [
+        "Option A - 10",
+        "Option B - 10",
+        "Option C - 10",
+        "Option D - 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m10",
+      "legacyIds": [
+        "mathematics-c04-m10"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3265
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L3-3266",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l3",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 11",
+      "questionEn": "Mathematics question 11 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 11",
+        "विकल्प B - 11",
+        "विकल्प C - 11",
+        "विकल्प D - 11"
+      ],
+      "optionsEn": [
+        "Option A - 11",
+        "Option B - 11",
+        "Option C - 11",
+        "Option D - 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m11",
+      "legacyIds": [
+        "mathematics-c04-m11"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3266
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-DF-L3-3267",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch01",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:explanation",
+        "has:options",
+        "level:l3",
+        "marks:1",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Mathematical Induction से संबंधित प्रश्न 12",
+      "questionEn": "Mathematics question 12 related to Mathematical Induction",
+      "options": [
+        "विकल्प A - 12",
+        "विकल्प B - 12",
+        "विकल्प C - 12",
+        "विकल्प D - 12"
+      ],
+      "optionsEn": [
+        "Option A - 12",
+        "Option B - 12",
+        "Option C - 12",
+        "Option D - 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Mathematical Induction की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Mathematical Induction.",
+      "legacyId": "mathematics-c04-m12",
+      "legacyIds": [
+        "mathematics-c04-m12"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 1,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 3267
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-MA-S-DF-L2-0139",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Mathematical Induction से संबंधित संक्षिप्त प्रश्न 1",
+      "questionEn": "Short question 1 related to Mathematical Induction",
+      "answerPoints": [
+        "बिंदु 1 का उत्तर।",
+        "मुख्य तथ्य 1।"
+      ],
+      "answerPointsEn": [
+        "Answer point 1.",
+        "Key fact 1."
+      ],
+      "legacyId": "mathematics-c04-s01",
+      "legacyIds": [
+        "mathematics-c04-s01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 139
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-S-DF-L2-0140",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Mathematical Induction से संबंधित संक्षिप्त प्रश्न 2",
+      "questionEn": "Short question 2 related to Mathematical Induction",
+      "answerPoints": [
+        "बिंदु 2 का उत्तर।",
+        "मुख्य तथ्य 2।"
+      ],
+      "answerPointsEn": [
+        "Answer point 2.",
+        "Key fact 2."
+      ],
+      "legacyId": "mathematics-c04-s02",
+      "legacyIds": [
+        "mathematics-c04-s02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 140
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-S-DF-L2-0141",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Mathematical Induction से संबंधित संक्षिप्त प्रश्न 3",
+      "questionEn": "Short question 3 related to Mathematical Induction",
+      "answerPoints": [
+        "बिंदु 3 का उत्तर।",
+        "मुख्य तथ्य 3।"
+      ],
+      "answerPointsEn": [
+        "Answer point 3.",
+        "Key fact 3."
+      ],
+      "legacyId": "mathematics-c04-s03",
+      "legacyIds": [
+        "mathematics-c04-s03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 141
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-S-DF-L2-0142",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Mathematical Induction से संबंधित संक्षिप्त प्रश्न 4",
+      "questionEn": "Short question 4 related to Mathematical Induction",
+      "answerPoints": [
+        "बिंदु 4 का उत्तर।",
+        "मुख्य तथ्य 4।"
+      ],
+      "answerPointsEn": [
+        "Answer point 4.",
+        "Key fact 4."
+      ],
+      "legacyId": "mathematics-c04-s04",
+      "legacyIds": [
+        "mathematics-c04-s04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 142
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-MA-L-DF-L3-0066",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l3",
+        "marks:5",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Mathematical Induction का विस्तृत उत्तर 1",
+      "questionEn": "Detailed answer 1 for Mathematical Induction",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "mathematics-c04-l01",
+      "legacyIds": [
+        "mathematics-c04-l01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 66
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-L-DF-L3-0067",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l3",
+        "marks:5",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Mathematical Induction का विस्तृत उत्तर 2",
+      "questionEn": "Detailed answer 2 for Mathematical Induction",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "mathematics-c04-l02",
+      "legacyIds": [
+        "mathematics-c04-l02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 67
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-L-DF-L3-0068",
+      "chapterId": 4,
+      "chapterTitle": "कक्षा 11 Mathematics",
+      "chapterTitleEn": "Class 11 Mathematics",
+      "topicId": "math-4",
+      "subTopicId": "math-4-s1",
+      "topicCode": "math-4",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "algebra",
+        "board:all",
+        "calculus",
+        "chapter:ch04",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:olympiad_ntse",
+        "geometry",
+        "has:answer-points",
+        "level:l3",
+        "marks:5",
+        "mathematics",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:mathematics",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Mathematical Induction का विस्तृत उत्तर 3",
+      "questionEn": "Detailed answer 3 for Mathematical Induction",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "mathematics-c04-l03",
+      "legacyIds": [
+        "mathematics-c04-l03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "mathematics",
+          "chapter": 4,
+          "topicCode": "math-4"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 68
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "कक्षा 11 Mathematics",
+          "titleEn": "Class 11 Mathematics"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "meta": {
+    "subjectHindi": "गणित",
+    "subjectEnglish": "Mathematics",
+    "board": "ALL",
+    "exam": "jeeadvanced",
+    "tags": [
+      "definition",
+      "olympiad",
+      "competitive",
+      "concept",
+      "geometry",
+      "ntse",
+      "algebra",
+      "pyq",
+      "mathematics",
+      "calculus"
+    ]
+  }
+}

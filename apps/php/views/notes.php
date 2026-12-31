@@ -71,7 +71,10 @@ use App\Support\Http;
 
   <p id="notesStatus" class="status" role="status"></p>
 
+  <div id="trInlinePanel" hidden></div>
+
   <article id="notesReader" class="stack">
     <div class="card empty-state">Select class, subject, and chapter to read bilingual notes with topic-by-topic navigation and inline tier recall.</div>
   </article>
 </section>
+<script src="/assets/js/topic-recall.js" defer></script>

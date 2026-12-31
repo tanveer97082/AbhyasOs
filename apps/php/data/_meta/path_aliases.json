@@ -87,6 +87,6 @@
     "subjects_index.json": "_meta/subjects_index.json",
     "syllabus_scope.json": "exam_data/syllabus/syllabus_scope.json",
     "topic_taxonomy.json": "_meta/topic_taxonomy.json",
-    "under10_pyq_sets.json": "pyq_data/under10/under10_pyq_sets.json"
+    "under10_pyq_sets.json": "pyq_data/under10/foundation/under10_pyq_sets.json"
   }
 }

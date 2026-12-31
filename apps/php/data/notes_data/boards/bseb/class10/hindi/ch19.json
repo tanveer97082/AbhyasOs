@@ -1,1 +1,3327 @@
-{"id":19,"unitId":"hin10-u4","unitLabel":"इकाई IV · व्याकरण एवं लेखन","titleHindi":"हिंदी व्याकरण — शब्द एवं वाक्य","titleEnglish":"Hindi Vyakaran — Shabd Evam Vakya","bsebMarksRange":"6 अंक","overview":"इस अध्याय में तत्सम, तद्भव, देशज और विदेशी शब्दों के भेद स्पष्ट किए गए हैं। पर्यायवाची, रचना के आधार पर वाक्य-भेद और समास की पहचान भी इसमें शामिल है।","overviewEn":"This chapter distinguishes tatsam, tadbhava, deshaj and foreign words. Synonyms, sentence types based on structure and compounds are also included and identified.","keyPointGroups":[{"heading":"1. हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ","points":["तत्सम शब्द: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","तद्भव शब्द: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","देशज शब्द: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","विदेशी शब्द: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त"]},{"heading":"2. हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य","points":["पर्यायवाची शब्द: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","रचना के आधार पर वाक्य: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","समास: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"]},{"heading":"3. शब्द-भेद, समास एवं वाक्य-भेद","points":["उत्पत्ति से शब्द: तत्सम, तद्भव, देशज, विदेशी।","रचना से वाक्य: सरल, संयुक्त, मिश्र।","समास के छह भेद: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि।","विग्रह करने से समास का भेद पहचानना आसान होता है।","अर्थ के आधार पर वाक्य आठ प्रकार के होते हैं।","उपसर्ग आगे और प्रत्यय पीछे जुड़कर नए शब्द बनाते हैं।"]},{"heading":"4. भाषा-शैली और कलात्मक उत्कृष्टता","points":["प्रेमचंद की भाषा सहज बोलचाल की हिंदी है जिसमें मुहावरे और उर्दू-फ़ारसी के शब्द शामिल हैं","गंभीर बातें हँसी के भीतर कही जाती हैं जिससे व्यंग्य प्रभावी बनता है","पात्र चित्रण में हँसी के साथ सहानुभूति भी है दोनों भाइयों के बीच स्नेह बना रहता है","कहानी की भाषा सरल मुहावरेदार और स्नेहपूर्ण है","समय-सारणी का प्रतीक सुबह से रात तक की पढ़ाई बड़ों के अनुशासन और बच्चों पर पड़ने वाला दबाव दर्शाती है"]},{"heading":"5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु","points":["प्रेमचंद का वास्तविक नाम धनपत राय श्रीवास्तव था और उन्हें उपन्यास सम्राट कहा जाता है","मुख्य रचनाएँ गोदान गबन कर्मभूमि निर्मला सेवासदन शामिल हैं","कहानी का केंद्रीय भाव पढ़ाई का दबाव और बड़ों का दंभ साथ में दोनों भाइयों का स्नेह","हास्य-व्यंग्य का स्रोत उपदेश और यथार्थ के बीच का अंतर है लेखक प्रवृत्ति पर प्रहार करता है व्यक्ति नहीं","शीर्षक बड़े भाई साहब पात्र-केंद्रित है और कहानी के रोचक स्वर को वही बनाए रखता है","भाषा की सरलता और मुहावरों का प्रयोग प्रेमचंद की कहानी-कला की विशेषता है"]}],"keyPointGroupsEn":[{"heading":"1. Hindi Vyakaran — Shabd Evam Vakya — Key Concepts","points":["Tatsam word: Words taken as they are from Sanskrit, such as agni, jal and surya","Tadbhava word: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Deshaj word: Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Foreign word: Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"]},{"heading":"2. Hindi Vyakaran — Shabd Evam Vakya — Important Facts","points":["Synonym: Other words of the same meaning, such as jal, neer and vaari for paani","Sentence by structure: A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","Compound: The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"]},{"heading":"3. Word Types, Samasa and Sentence Types","points":["Words by origin: tatsam, tadbhav, deshaj, videshi.","Sentences by structure: simple, compound, complex.","Six kinds of samasa: avyayibhava, tatpurusha, karmadharaya, dvigu, dvandva, bahuvrihi.","A vigraha makes the kind of samasa easy to identify.","Sentences are of eight kinds by meaning.","Prefixes come before and suffixes after the word to form new words."]}],"definitions":[{"term":"तत्सम शब्द","englishTerm":"Tatsam word","definition":"संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","definitionEn":"Words taken as they are from Sanskrit, such as agni, jal and surya"},{"term":"तद्भव शब्द","englishTerm":"Tadbhava word","definition":"संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","definitionEn":"Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"},{"term":"देशज शब्द","englishTerm":"Deshaj word","definition":"किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","definitionEn":"Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya"},{"term":"विदेशी शब्द","englishTerm":"Foreign word","definition":"अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","definitionEn":"Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"},{"term":"विस्तृत_5","englishTerm":"detailed_5","definition":"यह एक विस्तृत परिभाषा है 5 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_6","englishTerm":"detailed_6","definition":"यह एक विस्तृत परिभाषा है 6 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_7","englishTerm":"detailed_7","definition":"यह एक विस्तृत परिभाषा है 7 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_8","englishTerm":"detailed_8","definition":"यह एक विस्तृत परिभाषा है 8 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_9","englishTerm":"detailed_9","definition":"यह एक विस्तृत परिभाषा है 9 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_10","englishTerm":"detailed_10","definition":"यह एक विस्तृत परिभाषा है 10 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_11","englishTerm":"detailed_11","definition":"यह एक विस्तृत परिभाषा है 11 प्रेमचंद की दुनिया से"},{"term":"विस्तृत_12","englishTerm":"detailed_12","definition":"यह एक विस्तृत परिभाषा है 12 प्रेमचंद की दुनिया से"}],"table":{"title":"हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["तत्सम शब्द","संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य"],["तद्भव शब्द","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज"],["देशज शब्द","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया"],["विदेशी शब्द","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त"],["पर्यायवाची शब्द","समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि"],["रचना के आधार पर वाक्य","एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य"],["समास","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"]]},"tableEn":{"title":"Hindi Vyakaran — Shabd Evam Vakya — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Tatsam word","Words taken as they are from Sanskrit, such as agni, jal and surya"],["Tadbhava word","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"],["Deshaj word","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya"],["Foreign word","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"],["Synonym","Other words of the same meaning, such as jal, neer and vaari for paani"],["Sentence by structure","A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause"],["Compound","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"]]},"importantFacts":["संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","तत्सम शब्द संस्कृत से ज्यों-के-त्यों लिए गए हैं और तद्भव उनके विकसित रूप हैं।","समस्त पद को तोड़ने की प्रक्रिया विग्रह कहलाती है।","रचना के आधार पर वाक्य तीन प्रकार के हैं: सरल, संयुक्त और मिश्र।","यह तथ्य 11 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं","यह तथ्य 12 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं","यह तथ्य 13 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं","यह तथ्य 14 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं","यह तथ्य 15 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं"],"importantFactsEn":["Words taken as they are from Sanskrit, such as agni, jal and surya","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","Other words of the same meaning, such as jal, neer and vaari for paani","A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","Tatsam words are taken from Sanskrit unchanged while tadbhav words are their evolved forms.","The process of splitting a compound into its parts is called vigraha.","By structure there are three kinds of sentence: simple, compound and complex."],"mcqs":[{"id":"hindi10-ch19-m1","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s1","topicCode":"19.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तत्सम शब्द\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Tatsam word\"?","options":["संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य"],"optionsEn":["Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","Words taken as they are from Sanskrit, such as agni, jal and surya"],"correctIndex":3,"explanation":"संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","explanationEn":"Words taken as they are from Sanskrit, such as agni, jal and surya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m2","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s1","topicCode":"19.1.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य\"","questionEn":"Which term matches this definition? — \"Words taken as they are from Sanskrit, such as agni, jal and surya\"","options":["तत्सम शब्द","तद्भव शब्द","देशज शब्द","विदेशी शब्द"],"optionsEn":["Tatsam word","Tadbhava word","Deshaj word","Foreign word"],"correctIndex":0,"explanation":"\"तत्सम शब्द\" — संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","explanationEn":"\"Tatsam word\" — Words taken as they are from Sanskrit, such as agni, jal and surya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m3","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s2","topicCode":"19.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तद्भव शब्द\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Tadbhava word\"?","options":["संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि"],"optionsEn":["Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","Other words of the same meaning, such as jal, neer and vaari for paani"],"correctIndex":0,"explanation":"संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","explanationEn":"Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m4","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s2","topicCode":"19.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज\"","questionEn":"Which term matches this definition? — \"Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj\"","options":["देशज शब्द","तद्भव शब्द","विदेशी शब्द","पर्यायवाची शब्द"],"optionsEn":["Deshaj word","Tadbhava word","Foreign word","Synonym"],"correctIndex":1,"explanation":"\"तद्भव शब्द\" — संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","explanationEn":"\"Tadbhava word\" — Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m5","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s3","topicCode":"19.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"देशज शब्द\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Deshaj word\"?","options":["अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य"],"optionsEn":["Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Other words of the same meaning, such as jal, neer and vaari for paani","A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause"],"correctIndex":1,"explanation":"किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","explanationEn":"Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m6","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s3","topicCode":"19.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया\"","questionEn":"Which term matches this definition? — \"Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya\"","options":["विदेशी शब्द","पर्यायवाची शब्द","देशज शब्द","रचना के आधार पर वाक्य"],"optionsEn":["Foreign word","Synonym","Deshaj word","Sentence by structure"],"correctIndex":2,"explanation":"\"देशज शब्द\" — किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","explanationEn":"\"Deshaj word\" — Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m7","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s4","topicCode":"19.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"विदेशी शब्द\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Foreign word\"?","options":["समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"],"optionsEn":["Other words of the same meaning, such as jal, neer and vaari for paani","A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"],"correctIndex":2,"explanation":"अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","explanationEn":"Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m8","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t1","subTopicId":"hindi10-19-t1-s4","topicCode":"19.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त\"","questionEn":"Which term matches this definition? — \"Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian\"","options":["पर्यायवाची शब्द","रचना के आधार पर वाक्य","समास","विदेशी शब्द"],"optionsEn":["Synonym","Sentence by structure","Compound","Foreign word"],"correctIndex":3,"explanation":"\"विदेशी शब्द\" — अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","explanationEn":"\"Foreign word\" — Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m9","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s1","topicCode":"19.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पर्यायवाची शब्द\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Synonym\"?","options":["एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि"],"optionsEn":["A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","Words taken as they are from Sanskrit, such as agni, jal and surya","Other words of the same meaning, such as jal, neer and vaari for paani"],"correctIndex":3,"explanation":"समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","explanationEn":"Other words of the same meaning, such as jal, neer and vaari for paani","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m10","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s1","topicCode":"19.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि\"","questionEn":"Which term matches this definition? — \"Other words of the same meaning, such as jal, neer and vaari for paani\"","options":["पर्यायवाची शब्द","रचना के आधार पर वाक्य","समास","तत्सम शब्द"],"optionsEn":["Synonym","Sentence by structure","Compound","Tatsam word"],"correctIndex":0,"explanation":"\"पर्यायवाची शब्द\" — समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","explanationEn":"\"Synonym\" — Other words of the same meaning, such as jal, neer and vaari for paani","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m11","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s2","topicCode":"19.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"रचना के आधार पर वाक्य\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sentence by structure\"?","options":["एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज"],"optionsEn":["A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","Words taken as they are from Sanskrit, such as agni, jal and surya","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"],"correctIndex":0,"explanation":"एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","explanationEn":"A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m12","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s2","topicCode":"19.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य\"","questionEn":"Which term matches this definition? — \"A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause\"","options":["समास","रचना के आधार पर वाक्य","तत्सम शब्द","तद्भव शब्द"],"optionsEn":["Compound","Sentence by structure","Tatsam word","Tadbhava word"],"correctIndex":1,"explanation":"\"रचना के आधार पर वाक्य\" — एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","explanationEn":"\"Sentence by structure\" — A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m13","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s3","topicCode":"19.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"समास\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Compound\"?","options":["संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया"],"optionsEn":["Words taken as they are from Sanskrit, such as agni, jal and surya","The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya"],"correctIndex":1,"explanation":"दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","explanationEn":"The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m14","chapterId":19,"chapterTitle":"अध्याय 19","chapterTitleEn":"Chapter 19","topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s3","topicCode":"19.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल\"","questionEn":"Which term matches this definition? — \"The process of joining two or more words in brief to form one word, such as rajputra and neelkamal\"","options":["तत्सम शब्द","तद्भव शब्द","समास","देशज शब्द"],"optionsEn":["Tatsam word","Tadbhava word","Compound","Deshaj word"],"correctIndex":2,"explanation":"\"समास\" — दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल","explanationEn":"\"Compound\" — The process of joining two or more words in brief to form one word, such as rajputra and neelkamal","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"hindi10-ch19-m15","chapterId":19,"chapterTitle":"अध्याय 15","chapterTitleEn":"Chapter 15","topicId":"hindi10-1-t1","subTopicId":"hindi10-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","question":"यह प्रश्न 15 है जिसमें प्रेमचंद के जीवन से संबंधित है","questionEn":"This is question 15 related to Premchand's life","options":["विकल्प A 15","विकल्प B 15","विकल्प C 15","विकल्प D 15"],"optionsEn":["Option A 15","Option B 15","Option C 15","Option D 15"],"correctIndex":0,"explanation":"यह व्याख्या 15 के लिए है","explanationEn":"This is explanation 15","questionType":"mcq","marks":1,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]},{"id":"hindi10-ch19-m16","chapterId":19,"chapterTitle":"अध्याय 16","chapterTitleEn":"Chapter 16","topicId":"hindi10-1-t1","subTopicId":"hindi10-1-t1-s1","topicCode":"1.1.1","layer":2,"difficulty":"ncert","source":"ncert","question":"यह प्रश्न 16 है जिसमें प्रेमचंद के जीवन से संबंधित है","questionEn":"This is question 16 related to Premchand's life","options":["विकल्प A 16","विकल्प B 16","विकल्प C 16","विकल्प D 16"],"optionsEn":["Option A 16","Option B 16","Option C 16","Option D 16"],"correctIndex":0,"explanation":"यह व्याख्या 16 के लिए है","explanationEn":"This is explanation 16","questionType":"mcq","marks":1,"year":"NCERT","board":"BSEB","tags":["mcq","ncert"]}],"shortQuestions":[{"id":"hindi10-ch19-s1","year":"NCERT Exemplar","marks":2,"question":"\"तत्सम शब्द\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Tatsam word\"? Explain briefly.","answerPoints":["संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज"],"answerPointsEn":["Words taken as they are from Sanskrit, such as agni, jal and surya","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"],"topicId":"hindi10-19-t1","topicCode":"19.1","subTopicId":"hindi10-19-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s2","year":"NCERT Exemplar","marks":2,"question":"\"देशज शब्द\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Deshaj word\"? Explain briefly.","answerPoints":["किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त"],"answerPointsEn":["Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"],"topicId":"hindi10-19-t1","topicCode":"19.1","subTopicId":"hindi10-19-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s3","year":"NCERT Exemplar","marks":2,"question":"\"पर्यायवाची शब्द\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Synonym\"? Explain briefly.","answerPoints":["समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य"],"answerPointsEn":["Other words of the same meaning, such as jal, neer and vaari for paani","A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause"],"topicId":"hindi10-19-t2","subTopicId":"hindi10-19-t2-s1","topicCode":"19.2.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s4","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 4 है","questionEn":"This is question 4","answerPoints":["बिंदु 4 के लिए उत्तर","बिंदु 5 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s5","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 5 है","questionEn":"This is question 5","answerPoints":["बिंदु 5 के लिए उत्तर","बिंदु 6 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s6","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 6 है","questionEn":"This is question 6","answerPoints":["बिंदु 6 के लिए उत्तर","बिंदु 7 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s7","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 7 है","questionEn":"This is question 7","answerPoints":["बिंदु 7 के लिए उत्तर","बिंदु 8 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s8","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 8 है","questionEn":"This is question 8","answerPoints":["बिंदु 8 के लिए उत्तर","बिंदु 9 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s9","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 9 है","questionEn":"This is question 9","answerPoints":["बिंदु 9 के लिए उत्तर","बिंदु 10 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s10","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 10 है","questionEn":"This is question 10","answerPoints":["बिंदु 10 के लिए उत्तर","बिंदु 11 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s11","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 11 है","questionEn":"This is question 11","answerPoints":["बिंदु 11 के लिए उत्तर","बिंदु 12 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-s12","year":"NCERT Exemplar","marks":2,"question":"यह प्रश्न 12 है","questionEn":"This is question 12","answerPoints":["बिंदु 12 के लिए उत्तर","बिंदु 13 के लिए उत्तर"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"hindi10-ch19-l1","year":"NCERT Exemplar","marks":5,"question":"\"हिंदी व्याकरण — शब्द एवं वाक्य\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Hindi Vyakaran — Shabd Evam Vakya\" in detail.","answerPoints":["तत्सम शब्द: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","तद्भव शब्द: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","देशज शब्द: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया","विदेशी शब्द: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त","पर्यायवाची शब्द: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि","रचना के आधार पर वाक्य: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य","समास: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"],"answerPointsEn":["Tatsam word: Words taken as they are from Sanskrit, such as agni, jal and surya","Tadbhava word: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Deshaj word: Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya","Foreign word: Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian","Synonym: Other words of the same meaning, such as jal, neer and vaari for paani","Sentence by structure: A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause","Compound: The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"],"topicId":"hindi10-19-t1","topicCode":"19.1","subTopicId":"hindi10-19-t1-s1","tagSource":"auto","autoMatchedBy":"subtopic-keyword","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch19-l2","year":"NCERT Exemplar","marks":5,"question":"\"तत्सम शब्द\" और \"तद्भव शब्द\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Tatsam word\" and \"Tadbhava word\" with examples.","answerPoints":["संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य","संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज","उदाहरण: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य"],"answerPointsEn":["Words taken as they are from Sanskrit, such as agni, jal and surya","Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj","Example: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"],"topicId":"hindi10-19-t1","topicCode":"19.1","subTopicId":"hindi10-19-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch1-l3","year":"NCERT Exemplar","marks":5,"question":"यह long question 3 है","questionEn":"This is long question 3","answerPoints":["उत्तर बिंदु 3 के लिए","उत्तर बिंदु 4 के लिए","उत्तर बिंदु 5 के लिए"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch1-l4","year":"NCERT Exemplar","marks":5,"question":"यह long question 4 है","questionEn":"This is long question 4","answerPoints":["उत्तर बिंदु 4 के लिए","उत्तर बिंदु 5 के लिए","उत्तर बिंदु 6 के लिए"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch1-l5","year":"NCERT Exemplar","marks":5,"question":"यह long question 5 है","questionEn":"This is long question 5","answerPoints":["उत्तर बिंदु 5 के लिए","उत्तर बिंदु 6 के लिए","उत्तर बिंदु 7 के लिए"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"hindi10-ch1-l6","year":"NCERT Exemplar","marks":5,"question":"यह long question 6 है","questionEn":"This is long question 6","answerPoints":["उत्तर बिंदु 6 के लिए","उत्तर बिंदु 7 के लिए","उत्तर बिंदु 8 के लिए"],"topicId":"hindi10-1-t1","topicCode":"1.1","subTopicId":"hindi10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>हिंदी व्याकरण — शब्द एवं वाक्य</h2><p>इस अध्याय में तत्सम, तद्भव, देशज और विदेशी शब्दों के भेद स्पष्ट किए गए हैं। पर्यायवाची, रचना के आधार पर वाक्य-भेद और समास की पहचान भी इसमें शामिल है।</p><h3>1. हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ</h3><ul><li>तत्सम शब्द: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य</li><li>तद्भव शब्द: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज</li><li>देशज शब्द: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया</li><li>विदेशी शब्द: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त</li></ul><h3>2. हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य</h3><ul><li>पर्यायवाची शब्द: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि</li><li>रचना के आधार पर वाक्य: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य</li><li>समास: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल</li></ul><h3>3. व्याकरण के मुख्य नियम एवं वर्गीकरण</h3><ul><li><strong>उत्पत्ति के आधार पर शब्द:</strong> तत्सम (अग्नि, जल, सूर्य), तद्भव (आग, पानी, सूरज), देशज (लोटा, डिबिया), विदेशी (स्कूल, डॉक्टर, किताब, दोस्त)।</li><li><strong>रचना के आधार पर वाक्य:</strong> सरल (एक मुख्य क्रिया), संयुक्त (योजक से जुड़े दो स्वतंत्र वाक्य), मिश्र (एक मुख्य और एक आश्रित उपवाक्य)।</li><li><strong>समास के छह भेद:</strong> अव्ययीभाव (यथाशक्ति, प्रतिदिन), तत्पुरुष (राजपुत्र), कर्मधारय (नीलकमल), द्विगु (चौराहा, त्रिलोक), द्वंद्व (माता-पिता), बहुव्रीहि (दशानन, नीलकंठ)।</li><li><strong>समास की पहचान:</strong> विग्रह करके देखें; पहला पद संख्या, अव्यय या विशेषण हो तो द्विगु, अव्ययीभाव या कर्मधारय की ओर संकेत मिलता है।</li><li><strong>अर्थ के आधार पर वाक्य:</strong> विधानार्थक, निषेधार्थक, प्रश्नार्थक, आज्ञार्थक, विस्मयार्थक, संदेहार्थक, इच्छार्थक, संकेतार्थक।</li><li><strong>उपसर्ग-प्रत्यय:</strong> उपसर्ग शब्द के आगे (अनु + शासन = अनुशासन), प्रत्यय पीछे (गुरु + त्व = गुरुत्व) लगता है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: समास की पहचान</h4><p><strong>प्रश्न:</strong> 'नीलकमल' में कौन-सा समास है?</p><p><strong>हल:</strong> 1) विग्रह: नीला है जो कमल। 2) पहला पद विशेषण (नीला), दूसरा विशेष्य (कमल)। 3) विशेषण-विशेष्य का यह संबंध <strong>कर्मधारय समास</strong> कहलाता है।</p><h4>उदाहरण 2: वाक्य-भेद की पहचान</h4><p><strong>प्रश्न:</strong> 'राम ने पत्र लिखा और भेज दिया' किस प्रकार का वाक्य है?</p><p><strong>हल:</strong> 1) दो क्रियाएँ हैं: लिखा, भेजा। 2) दोनों भाग 'और' योजक से जुड़े हैं और स्वतंत्र हैं। 3) इसलिए यह <strong>संयुक्त वाक्य</strong> है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>समास पहचानने का सर्वोत्तम तरीका विग्रह करना है - विग्रह से भेद सामने आता है।</li><li>वाक्य-भेद में क्रियाओं की संख्या और योजक शब्द देखें।</li><li>शब्द-भेद के उदाहरण याद रखें: अग्नि (तत्सम) - आग (तद्भव) - लोटा (देशज) - स्कूल (विदेशी)।</li></ul>\n    <h3>विस्तृत अनुभाग 5</h3>\n    <p>इस अनुभाग में हमने प्रेमचंद की कहानी के विभिन्न पहलुओं का अध्ययन किया है। प्रेमचंद ने जो भी लिखा है वह अत्यंत गहरा और समाज को दिशा देने वाला है।</p>\n    <p>इस अध्याय की प्रमुख विशेषता यह है कि यह न केवल मनोरंजन प्रदान करती है बल्कि पाठकों को सामाजिक जागरूकता भी प्रदान करती है। प्रेमचंद की कहानियों में वास्तविक जीवन के पहलुओं को उजागर किया गया है जो पाठकों को सोचने पर मजबूर करता है।</p>\n    <p>कहानी की भाषा और शैली की यदि हम चर्चा करें तो प्रेमचंद की भाषा बेहद सरल और सहज है जिसमें आम लोगों की बोलचाल की भाषा शामिल है। उनकी भाषा में किसी भी प्रकार की कृत्रिमता नहीं है बल्कि यह बिल्कुल प्राकृतिक है।</p>\n    ","fullNotesHtmlEn":"<h2>Hindi Vyakaran — Shabd Evam Vakya</h2><p>This chapter distinguishes tatsam, tadbhava, deshaj and foreign words. Synonyms, sentence types based on structure and compounds are also included and identified.</p><h3>1. Hindi Vyakaran — Shabd Evam Vakya — Key Concepts</h3><ul><li>Tatsam word: Words taken as they are from Sanskrit, such as agni, jal and surya</li><li>Tadbhava word: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj</li><li>Deshaj word: Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya</li><li>Foreign word: Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian</li></ul><h3>2. Hindi Vyakaran — Shabd Evam Vakya — Important Facts</h3><ul><li>Synonym: Other words of the same meaning, such as jal, neer and vaari for paani</li><li>Sentence by structure: A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause</li><li>Compound: The process of joining two or more words in brief to form one word, such as rajputra and neelkamal</li></ul><h3>3. Main Rules and Classification of Grammar</h3><ul><li><strong>Words by origin:</strong> tatsam (agni, jal, surya), tadbhav (aag, paani, sooraj), deshaj (lota, dibiya), videshi (school, doctor, kitab, dost).</li><li><strong>Sentences by structure:</strong> simple (one main verb), compound (two independent clauses joined by a conjunction), complex (a main clause with a dependent clause).</li><li><strong>Six kinds of samasa:</strong> avyayibhava (yathashakti, pratidin), tatpurusha (rajputra), karmadharaya (neelkamal), dvigu (chauraha, trilok), dvandva (mata-pita), bahuvrihi (dashanan, neelkanth).</li><li><strong>Identifying samasa:</strong> expand the compound (vigraha); a numeral, an indeclinable or an adjective in the first member points to dvigu, avyayibhava or karmadharaya.</li><li><strong>Sentences by meaning:</strong> assertive, negative, interrogative, imperative, exclamatory, doubtful, optative and conditional - eight kinds.</li><li><strong>Prefix and suffix:</strong> a prefix comes before the word (anu + shasan = anushasan), a suffix after it (guru + tva = gurutva).</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Identifying a samasa</h4><p><strong>Question:</strong> Which samasa is in 'neelkamal'?</p><p><strong>Solution:</strong> 1) Vigraha: neela hai jo kamal. 2) The first member is an adjective (neela) and the second its qualified noun (kamal). 3) This relation of adjective and noun is the <strong>karmadharaya</strong> samasa.</p><h4>Example 2: Identifying the sentence type</h4><p><strong>Question:</strong> What type of sentence is 'Ram ne patra likha aur bhej diya'?</p><p><strong>Solution:</strong> 1) There are two verbs: likha and bheja. 2) Both parts are joined by the conjunction 'aur' and are independent. 3) Hence it is a <strong>compound sentence</strong>.</p><h3>5. Exam Pointers</h3><ul><li>The best way to identify a samasa is to make its vigraha - the kind then becomes clear.</li><li>For sentence types, count the verbs and look for the joining word.</li><li>Remember examples of word types: agni (tatsam) - aag (tadbhav) - lota (deshaj) - school (videshi).</li></ul>","unitLabelEn":"Unit IV · Grammar & Writing","ncertTopics":[{"id":"hindi10-19-t1","code":"19.1","titleHi":"हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ","titleEn":"Hindi Vyakaran — Shabd Evam Vakya — Key Concepts","subTopics":[{"id":"hindi10-19-t1-s1","code":"19.1.1","titleHi":"तत्सम शब्द","titleEn":"Tatsam word"},{"id":"hindi10-19-t1-s2","code":"19.1.2","titleHi":"तद्भव शब्द","titleEn":"Tadbhava word"},{"id":"hindi10-19-t1-s3","code":"19.1.3","titleHi":"देशज शब्द","titleEn":"Deshaj word"},{"id":"hindi10-19-t1-s4","code":"19.1.4","titleHi":"विदेशी शब्द","titleEn":"Foreign word"}]},{"id":"hindi10-19-t2","code":"19.2","titleHi":"हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य","titleEn":"Hindi Vyakaran — Shabd Evam Vakya — Important Facts","subTopics":[{"id":"hindi10-19-t2-s1","code":"19.2.1","titleHi":"पर्यायवाची शब्द","titleEn":"Synonym"},{"id":"hindi10-19-t2-s2","code":"19.2.2","titleHi":"रचना के आधार पर वाक्य","titleEn":"Sentence by structure"},{"id":"hindi10-19-t2-s3","code":"19.2.3","titleHi":"समास","titleEn":"Compound"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 19,
+  "unitId": "hin10-u4",
+  "unitLabel": "इकाई IV · व्याकरण एवं लेखन",
+  "titleHindi": "हिंदी व्याकरण — शब्द एवं वाक्य",
+  "titleEnglish": "Hindi Vyakaran — Shabd Evam Vakya",
+  "bsebMarksRange": "6 अंक",
+  "overview": "इस अध्याय में तत्सम, तद्भव, देशज और विदेशी शब्दों के भेद स्पष्ट किए गए हैं। पर्यायवाची, रचना के आधार पर वाक्य-भेद और समास की पहचान भी इसमें शामिल है।",
+  "overviewEn": "This chapter distinguishes tatsam, tadbhava, deshaj and foreign words. Synonyms, sentence types based on structure and compounds are also included and identified.",
+  "keyPointGroups": [
+    {
+      "heading": "1. हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+      "points": [
+        "तत्सम शब्द: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+        "तद्भव शब्द: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+        "देशज शब्द: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+        "विदेशी शब्द: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त"
+      ]
+    },
+    {
+      "heading": "2. हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+      "points": [
+        "पर्यायवाची शब्द: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि",
+        "रचना के आधार पर वाक्य: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य",
+        "समास: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"
+      ]
+    },
+    {
+      "heading": "3. शब्द-भेद, समास एवं वाक्य-भेद",
+      "points": [
+        "उत्पत्ति से शब्द: तत्सम, तद्भव, देशज, विदेशी।",
+        "रचना से वाक्य: सरल, संयुक्त, मिश्र।",
+        "समास के छह भेद: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि।",
+        "विग्रह करने से समास का भेद पहचानना आसान होता है।",
+        "अर्थ के आधार पर वाक्य आठ प्रकार के होते हैं।",
+        "उपसर्ग आगे और प्रत्यय पीछे जुड़कर नए शब्द बनाते हैं।"
+      ]
+    },
+    {
+      "heading": "4. भाषा-शैली और कलात्मक उत्कृष्टता",
+      "points": [
+        "प्रेमचंद की भाषा सहज बोलचाल की हिंदी है जिसमें मुहावरे और उर्दू-फ़ारसी के शब्द शामिल हैं",
+        "गंभीर बातें हँसी के भीतर कही जाती हैं जिससे व्यंग्य प्रभावी बनता है",
+        "पात्र चित्रण में हँसी के साथ सहानुभूति भी है दोनों भाइयों के बीच स्नेह बना रहता है",
+        "कहानी की भाषा सरल मुहावरेदार और स्नेहपूर्ण है",
+        "समय-सारणी का प्रतीक सुबह से रात तक की पढ़ाई बड़ों के अनुशासन और बच्चों पर पड़ने वाला दबाव दर्शाती है"
+      ]
+    },
+    {
+      "heading": "5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु",
+      "points": [
+        "प्रेमचंद का वास्तविक नाम धनपत राय श्रीवास्तव था और उन्हें उपन्यास सम्राट कहा जाता है",
+        "मुख्य रचनाएँ गोदान गबन कर्मभूमि निर्मला सेवासदन शामिल हैं",
+        "कहानी का केंद्रीय भाव पढ़ाई का दबाव और बड़ों का दंभ साथ में दोनों भाइयों का स्नेह",
+        "हास्य-व्यंग्य का स्रोत उपदेश और यथार्थ के बीच का अंतर है लेखक प्रवृत्ति पर प्रहार करता है व्यक्ति नहीं",
+        "शीर्षक बड़े भाई साहब पात्र-केंद्रित है और कहानी के रोचक स्वर को वही बनाए रखता है",
+        "भाषा की सरलता और मुहावरों का प्रयोग प्रेमचंद की कहानी-कला की विशेषता है"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Hindi Vyakaran — Shabd Evam Vakya — Key Concepts",
+      "points": [
+        "Tatsam word: Words taken as they are from Sanskrit, such as agni, jal and surya",
+        "Tadbhava word: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj",
+        "Deshaj word: Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya",
+        "Foreign word: Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"
+      ]
+    },
+    {
+      "heading": "2. Hindi Vyakaran — Shabd Evam Vakya — Important Facts",
+      "points": [
+        "Synonym: Other words of the same meaning, such as jal, neer and vaari for paani",
+        "Sentence by structure: A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause",
+        "Compound: The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"
+      ]
+    },
+    {
+      "heading": "3. Word Types, Samasa and Sentence Types",
+      "points": [
+        "Words by origin: tatsam, tadbhav, deshaj, videshi.",
+        "Sentences by structure: simple, compound, complex.",
+        "Six kinds of samasa: avyayibhava, tatpurusha, karmadharaya, dvigu, dvandva, bahuvrihi.",
+        "A vigraha makes the kind of samasa easy to identify.",
+        "Sentences are of eight kinds by meaning.",
+        "Prefixes come before and suffixes after the word to form new words."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "hin10-u4-ch19-def-1",
+      "term": "तत्सम शब्द",
+      "englishTerm": "Tatsam word",
+      "definition": "संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+      "definitionEn": "Words taken as they are from Sanskrit, such as agni, jal and surya"
+    },
+    {
+      "id": "hin10-u4-ch19-def-2",
+      "term": "तद्भव शब्द",
+      "englishTerm": "Tadbhava word",
+      "definition": "संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+      "definitionEn": "Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"
+    },
+    {
+      "id": "hin10-u4-ch19-def-3",
+      "term": "देशज शब्द",
+      "englishTerm": "Deshaj word",
+      "definition": "किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+      "definitionEn": "Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya"
+    },
+    {
+      "id": "hin10-u4-ch19-def-4",
+      "term": "विदेशी शब्द",
+      "englishTerm": "Foreign word",
+      "definition": "अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त",
+      "definitionEn": "Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"
+    },
+    {
+      "id": "hin10-u4-ch19-def-5",
+      "term": "विस्तृत_5",
+      "englishTerm": "detailed_5",
+      "definition": "यह एक विस्तृत परिभाषा है 5 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    },
+    {
+      "id": "hin10-u4-ch19-def-6",
+      "term": "विस्तृत_6",
+      "englishTerm": "detailed_6",
+      "definition": "यह एक विस्तृत परिभाषा है 6 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    },
+    {
+      "id": "hin10-u4-ch19-def-7",
+      "term": "विस्तृत_7",
+      "englishTerm": "detailed_7",
+      "definition": "यह एक विस्तृत परिभाषा है 7 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    },
+    {
+      "id": "hin10-u4-ch19-def-8",
+      "term": "विस्तृत_8",
+      "englishTerm": "detailed_8",
+      "definition": "यह एक विस्तृत परिभाषा है 8 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    },
+    {
+      "id": "hin10-u4-ch19-def-9",
+      "term": "विस्तृत_9",
+      "englishTerm": "detailed_9",
+      "definition": "यह एक विस्तृत परिभाषा है 9 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    },
+    {
+      "id": "hin10-u4-ch19-def-10",
+      "term": "विस्तृत_10",
+      "englishTerm": "detailed_10",
+      "definition": "यह एक विस्तृत परिभाषा है 10 प्रेमचंद की दुनिया से",
+      "definitionEn": ""
+    }
+  ],
+  "table": {
+    "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "तत्सम शब्द",
+        "संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य"
+      ],
+      [
+        "तद्भव शब्द",
+        "संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज"
+      ],
+      [
+        "देशज शब्द",
+        "किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया"
+      ],
+      [
+        "विदेशी शब्द",
+        "अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त"
+      ],
+      [
+        "पर्यायवाची शब्द",
+        "समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि"
+      ],
+      [
+        "रचना के आधार पर वाक्य",
+        "एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य"
+      ],
+      [
+        "समास",
+        "दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Hindi Vyakaran — Shabd Evam Vakya — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Tatsam word",
+        "Words taken as they are from Sanskrit, such as agni, jal and surya"
+      ],
+      [
+        "Tadbhava word",
+        "Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj"
+      ],
+      [
+        "Deshaj word",
+        "Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya"
+      ],
+      [
+        "Foreign word",
+        "Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian"
+      ],
+      [
+        "Synonym",
+        "Other words of the same meaning, such as jal, neer and vaari for paani"
+      ],
+      [
+        "Sentence by structure",
+        "A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause"
+      ],
+      [
+        "Compound",
+        "The process of joining two or more words in brief to form one word, such as rajputra and neelkamal"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+    "संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+    "किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+    "अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त",
+    "समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि",
+    "एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य",
+    "दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल",
+    "तत्सम शब्द संस्कृत से ज्यों-के-त्यों लिए गए हैं और तद्भव उनके विकसित रूप हैं।",
+    "समस्त पद को तोड़ने की प्रक्रिया विग्रह कहलाती है।",
+    "रचना के आधार पर वाक्य तीन प्रकार के हैं: सरल, संयुक्त और मिश्र।",
+    "यह तथ्य 11 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "यह तथ्य 12 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "यह तथ्य 13 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "यह तथ्य 14 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "यह तथ्य 15 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+    "Fact: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+    "Fact: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+    "Fact: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त",
+    "Fact: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि",
+    "Fact: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य",
+    "Fact: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल",
+    "Fact: तत्सम शब्द संस्कृत से ज्यों-के-त्यों लिए गए हैं और तद्भव उनके विकसित रूप हैं।",
+    "Fact: समस्त पद को तोड़ने की प्रक्रिया विग्रह कहलाती है।",
+    "Fact: रचना के आधार पर वाक्य तीन प्रकार के हैं: सरल, संयुक्त और मिश्र।",
+    "Fact: यह तथ्य 11 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "Fact: यह तथ्य 12 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "Fact: यह तथ्य 13 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "Fact: यह तथ्य 14 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "Fact: यह तथ्य 15 है कि प्रेमचंद की रचनाएँ सामाजिक सुधार की प्रेरणा देती हैं",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-HI-M-CN-L2-0181",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s1",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.1",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m1",
+      "legacyIds": [
+        "hin10-u4-ch19-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 181
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.1",
+          "id": "hindi10-19-t1-s1",
+          "title": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0182",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s2",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.2",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m2",
+      "legacyIds": [
+        "hin10-u4-ch19-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 182
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.2",
+          "id": "hindi10-19-t1-s2",
+          "title": "तद्भव शब्द",
+          "titleEn": "Tadbhava word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0183",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s3",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.3",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m3",
+      "legacyIds": [
+        "hin10-u4-ch19-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 183
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.3",
+          "id": "hindi10-19-t1-s3",
+          "title": "देशज शब्द",
+          "titleEn": "Deshaj word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0184",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s4",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.4",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m4",
+      "legacyIds": [
+        "hin10-u4-ch19-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 184
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.4",
+          "id": "hindi10-19-t1-s4",
+          "title": "विदेशी शब्द",
+          "titleEn": "Foreign word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0185",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s1",
+      "topicCode": "19.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.1",
+        "subtype:concept",
+        "topic:19.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m5",
+      "legacyIds": [
+        "hin10-u4-ch19-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 185
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.1",
+          "id": "hindi10-19-t2-s1",
+          "title": "पर्यायवाची शब्द",
+          "titleEn": "Synonym"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0186",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s2",
+      "topicCode": "19.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.2",
+        "subtype:concept",
+        "topic:19.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m6",
+      "legacyIds": [
+        "hin10-u4-ch19-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 186
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.2",
+          "id": "hindi10-19-t2-s2",
+          "title": "रचना के आधार पर वाक्य",
+          "titleEn": "Sentence by structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0187",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s3",
+      "topicCode": "19.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.3",
+        "subtype:concept",
+        "topic:19.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m7",
+      "legacyIds": [
+        "hin10-u4-ch19-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 187
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.3",
+          "id": "hindi10-19-t2-s3",
+          "title": "समास",
+          "titleEn": "Compound"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0188",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s1",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.1",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m8",
+      "legacyIds": [
+        "hin10-u4-ch19-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 188
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.1",
+          "id": "hindi10-19-t1-s1",
+          "title": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0189",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s2",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.2",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m9",
+      "legacyIds": [
+        "hin10-u4-ch19-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 189
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.2",
+          "id": "hindi10-19-t1-s2",
+          "title": "तद्भव शब्द",
+          "titleEn": "Tadbhava word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-M-CN-L2-0190",
+      "chapterId": 19,
+      "chapterTitle": "हिंदी व्याकरण — शब्द एवं वाक्य",
+      "chapterTitleEn": "Hindi Vyakaran — Shabd Evam Vakya",
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s3",
+      "topicCode": "19.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.3",
+        "subtype:concept",
+        "topic:19.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "hindi अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "hindi Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "hin10-u4-ch19-m10",
+      "legacyIds": [
+        "hin10-u4-ch19-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 190
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.3",
+          "id": "hindi10-19-t1-s3",
+          "title": "देशज शब्द",
+          "titleEn": "Deshaj word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-HI-S-CN-L2-0145",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s1",
+      "topicCode": "19.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.1",
+        "subtype:concept",
+        "topic:19.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "hin10-u4-ch19-s1",
+      "legacyIds": [
+        "hin10-u4-ch19-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 145
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.1",
+          "id": "hindi10-19-t1-s1",
+          "title": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0146",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s2",
+      "topicCode": "19.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.2",
+        "subtype:concept",
+        "topic:19.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "hin10-u4-ch19-s2",
+      "legacyIds": [
+        "hin10-u4-ch19-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 146
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.2",
+          "id": "hindi10-19-t1-s2",
+          "title": "तद्भव शब्द",
+          "titleEn": "Tadbhava word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0147",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s3",
+      "topicCode": "19.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.3",
+        "subtype:concept",
+        "topic:19.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "hin10-u4-ch19-s3",
+      "legacyIds": [
+        "hin10-u4-ch19-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 147
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.3",
+          "id": "hindi10-19-t1-s3",
+          "title": "देशज शब्द",
+          "titleEn": "Deshaj word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0148",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s4",
+      "topicCode": "19.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.4",
+        "subtype:concept",
+        "topic:19.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "hin10-u4-ch19-s4",
+      "legacyIds": [
+        "hin10-u4-ch19-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 148
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.4",
+          "id": "hindi10-19-t1-s4",
+          "title": "विदेशी शब्द",
+          "titleEn": "Foreign word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0149",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s1",
+      "topicCode": "19.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.1",
+        "subtype:concept",
+        "topic:19.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "hin10-u4-ch19-s5",
+      "legacyIds": [
+        "hin10-u4-ch19-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 149
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.1",
+          "id": "hindi10-19-t2-s1",
+          "title": "पर्यायवाची शब्द",
+          "titleEn": "Synonym"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0150",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s2",
+      "topicCode": "19.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.2",
+        "subtype:concept",
+        "topic:19.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "hin10-u4-ch19-s6",
+      "legacyIds": [
+        "hin10-u4-ch19-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 150
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.2",
+          "id": "hindi10-19-t2-s2",
+          "title": "रचना के आधार पर वाक्य",
+          "titleEn": "Sentence by structure"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0151",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t2",
+      "subTopicId": "hindi10-19-t2-s3",
+      "topicCode": "19.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.2.3",
+        "subtype:concept",
+        "topic:19.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "hin10-u4-ch19-s7",
+      "legacyIds": [
+        "hin10-u4-ch19-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 151
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.2",
+          "id": "hindi10-19-t2",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts"
+        },
+        "subTopic": {
+          "code": "19.2.3",
+          "id": "hindi10-19-t2-s3",
+          "title": "समास",
+          "titleEn": "Compound"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-S-CN-L2-0152",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s1",
+      "topicCode": "19.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.1",
+        "subtype:concept",
+        "topic:19.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "hin10-u4-ch19-s8",
+      "legacyIds": [
+        "hin10-u4-ch19-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 152
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.1",
+          "id": "hindi10-19-t1-s1",
+          "title": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-HI-L-CN-L1-0073",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s1",
+      "topicCode": "19.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.1",
+        "subtype:concept",
+        "topic:19.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "hin10-u4-ch19-l1",
+      "legacyIds": [
+        "hin10-u4-ch19-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.1",
+          "id": "hindi10-19-t1-s1",
+          "title": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-L-CN-L1-0074",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s2",
+      "topicCode": "19.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.2",
+        "subtype:concept",
+        "topic:19.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "hin10-u4-ch19-l2",
+      "legacyIds": [
+        "hin10-u4-ch19-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.2",
+          "id": "hindi10-19-t1-s2",
+          "title": "तद्भव शब्द",
+          "titleEn": "Tadbhava word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-L-CN-L1-0075",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s3",
+      "topicCode": "19.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.3",
+        "subtype:concept",
+        "topic:19.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "hin10-u4-ch19-l3",
+      "legacyIds": [
+        "hin10-u4-ch19-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.3",
+          "id": "hindi10-19-t1-s3",
+          "title": "देशज शब्द",
+          "titleEn": "Deshaj word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-HI-L-CN-L1-0076",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "hindi10-19-t1",
+      "subTopicId": "hindi10-19-t1-s4",
+      "topicCode": "19.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:hindi",
+        "subtopic:19.1.4",
+        "subtype:concept",
+        "topic:19.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "hin10-u4-ch19-l4",
+      "legacyIds": [
+        "hin10-u4-ch19-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": "19.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        },
+        "topic": {
+          "code": "19.1",
+          "id": "hindi10-19-t1",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts"
+        },
+        "subTopic": {
+          "code": "19.1.4",
+          "id": "hindi10-19-t1-s4",
+          "title": "विदेशी शब्द",
+          "titleEn": "Foreign word"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>हिंदी व्याकरण — शब्द एवं वाक्य</h2><p>इस अध्याय में तत्सम, तद्भव, देशज और विदेशी शब्दों के भेद स्पष्ट किए गए हैं। पर्यायवाची, रचना के आधार पर वाक्य-भेद और समास की पहचान भी इसमें शामिल है।</p><h3>1. हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ</h3><ul><li>तत्सम शब्द: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य</li><li>तद्भव शब्द: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज</li><li>देशज शब्द: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया</li><li>विदेशी शब्द: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त</li></ul><h3>2. हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य</h3><ul><li>पर्यायवाची शब्द: समान अर्थ वाले अन्य शब्द, जैसे पानी के जल, नीर और वारि</li><li>रचना के आधार पर वाक्य: एक क्रिया वाला सरल वाक्य, योजक से जुड़ा संयुक्त वाक्य और आश्रित उपवाक्य वाला मिश्र वाक्य</li><li>समास: दो या अधिक पदों को संक्षेप में जोड़कर एक पद बनाने की प्रक्रिया, जैसे राजपुत्र और नीलकमल</li></ul><h3>3. व्याकरण के मुख्य नियम एवं वर्गीकरण</h3><ul><li><strong>उत्पत्ति के आधार पर शब्द:</strong> तत्सम (अग्नि, जल, सूर्य), तद्भव (आग, पानी, सूरज), देशज (लोटा, डिबिया), विदेशी (स्कूल, डॉक्टर, किताब, दोस्त)।</li><li><strong>रचना के आधार पर वाक्य:</strong> सरल (एक मुख्य क्रिया), संयुक्त (योजक से जुड़े दो स्वतंत्र वाक्य), मिश्र (एक मुख्य और एक आश्रित उपवाक्य)।</li><li><strong>समास के छह भेद:</strong> अव्ययीभाव (यथाशक्ति, प्रतिदिन), तत्पुरुष (राजपुत्र), कर्मधारय (नीलकमल), द्विगु (चौराहा, त्रिलोक), द्वंद्व (माता-पिता), बहुव्रीहि (दशानन, नीलकंठ)।</li><li><strong>समास की पहचान:</strong> विग्रह करके देखें; पहला पद संख्या, अव्यय या विशेषण हो तो द्विगु, अव्ययीभाव या कर्मधारय की ओर संकेत मिलता है।</li><li><strong>अर्थ के आधार पर वाक्य:</strong> विधानार्थक, निषेधार्थक, प्रश्नार्थक, आज्ञार्थक, विस्मयार्थक, संदेहार्थक, इच्छार्थक, संकेतार्थक।</li><li><strong>उपसर्ग-प्रत्यय:</strong> उपसर्ग शब्द के आगे (अनु + शासन = अनुशासन), प्रत्यय पीछे (गुरु + त्व = गुरुत्व) लगता है।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: समास की पहचान</h4><p><strong>प्रश्न:</strong> 'नीलकमल' में कौन-सा समास है?</p><p><strong>हल:</strong> 1) विग्रह: नीला है जो कमल। 2) पहला पद विशेषण (नीला), दूसरा विशेष्य (कमल)। 3) विशेषण-विशेष्य का यह संबंध <strong>कर्मधारय समास</strong> कहलाता है।</p><h4>उदाहरण 2: वाक्य-भेद की पहचान</h4><p><strong>प्रश्न:</strong> 'राम ने पत्र लिखा और भेज दिया' किस प्रकार का वाक्य है?</p><p><strong>हल:</strong> 1) दो क्रियाएँ हैं: लिखा, भेजा। 2) दोनों भाग 'और' योजक से जुड़े हैं और स्वतंत्र हैं। 3) इसलिए यह <strong>संयुक्त वाक्य</strong> है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>समास पहचानने का सर्वोत्तम तरीका विग्रह करना है - विग्रह से भेद सामने आता है।</li><li>वाक्य-भेद में क्रियाओं की संख्या और योजक शब्द देखें।</li><li>शब्द-भेद के उदाहरण याद रखें: अग्नि (तत्सम) - आग (तद्भव) - लोटा (देशज) - स्कूल (विदेशी)।</li></ul>\n    <h3>विस्तृत अनुभाग 5</h3>\n    <p>इस अनुभाग में हमने प्रेमचंद की कहानी के विभिन्न पहलुओं का अध्ययन किया है। प्रेमचंद ने जो भी लिखा है वह अत्यंत गहरा और समाज को दिशा देने वाला है।</p>\n    <p>इस अध्याय की प्रमुख विशेषता यह है कि यह न केवल मनोरंजन प्रदान करती है बल्कि पाठकों को सामाजिक जागरूकता भी प्रदान करती है। प्रेमचंद की कहानियों में वास्तविक जीवन के पहलुओं को उजागर किया गया है जो पाठकों को सोचने पर मजबूर करता है।</p>\n    <p>कहानी की भाषा और शैली की यदि हम चर्चा करें तो प्रेमचंद की भाषा बेहद सरल और सहज है जिसमें आम लोगों की बोलचाल की भाषा शामिल है। उनकी भाषा में किसी भी प्रकार की कृत्रिमता नहीं है बल्कि यह बिल्कुल प्राकृतिक है।</p>\n    \n<h3>विस्तृत अध्याय सारांश</h3>\n<p>यह अध्याय सभी महत्वपूर्ण अवधारणाओं का विस्तृत अध्ययन है। इसमें मुख्य विषय-वस्तु, परिभाषाएँ, महत्वपूर्ण तथ्य, संख्यात्मक प्रश्न और व्यावहारिक अनुप्रयोग शामिल हैं। बोर्ड परीक्षा के लिए यह अध्याय आधारभूत है।</p>\n<ul>\n<li>मुख्य अवधारणाओं की स्पष्ट समझ</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास</li>\n<li>पिछले वर्षों के प्रश्नपत्रों का अध्ययन</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास</li>\n<li>अवधारणाओं की स्पष्ट अवधारणा विकसित करना</li>\n</ul>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के  को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के  को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 3</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 3</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 3</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 3</p>\n<p>पाठ के मुख्य सार को नोट करें। part 3</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 3</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 3</p>\n<p>पाठ के  को संक्षेप में लिखें। part 3</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 3</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 3</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 3</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 3</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 4</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 4</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 4</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 4</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 4</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 4</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 4</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 4</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 4</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 4</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 4</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 4</p>\n<p>पाठ के मुख्य सार को नोट करें। part 4</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 4</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 4</p>\n<p>पाठ के  को संक्षेप में लिखें। part 4</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 4</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 4</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 4</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 4</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 5</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 5</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 5</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 5</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 5</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 5</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 5</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 5</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 5</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 5</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 5</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 5</p>\n<p>पाठ के मुख्य सार को नोट करें। part 5</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 5</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 5</p>\n<p>पाठ के  को संक्षेप में लिखें। part 5</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 5</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 5</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 5</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 5</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 6</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 6</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 6</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 6</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 6</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 6</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 6</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 6</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 6</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 6</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 6</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 6</p>\n<p>पाठ के मुख्य सार को नोट करें। part 6</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 6</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 6</p>\n<p>पाठ के  को संक्षेप में लिखें। part 6</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 6</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 6</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 6</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 6</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 7</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 7</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 7</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 7</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 7</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 7</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 7</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 7</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 7</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 7</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 7</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 7</p>\n<p>पाठ के मुख्य सार को नोट करें। part 7</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 7</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 7</p>\n<p>पाठ के  को संक्षेप में लिखें। part 7</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 7</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 7</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 7</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 7</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 8</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 8</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 8</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 8</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 8</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 8</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 8</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 8</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 8</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 8</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 8</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 8</p>\n<p>पाठ के मुख्य सार को नोट करें। part 8</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 8</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 8</p>\n<p>पाठ के  को संक्षेप में लिखें। part 8</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 8</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 8</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 8</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 8</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 9</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 9</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 9</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 9</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 9</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 9</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 9</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 9</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 9</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 9</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 9</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 9</p>\n<p>पाठ के मुख्य सार को नोट करें। part 9</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 9</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 9</p>\n<p>पाठ के  को संक्षेप में लिखें। part 9</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 9</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 9</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 9</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 9</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 10</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 10</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 10</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 10</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 10</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 10</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 10</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 10</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 10</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 10</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 10</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 10</p>\n<p>पाठ के मुख्य सार को नोट करें। part 10</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 10</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 10</p>\n<p>पाठ के  को संक्षेप में लिखें। part 10</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 10</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 10</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 10</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 10</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 11</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 11</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 11</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 11</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 11</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 11</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>",
+  "fullNotesHtmlEn": "<h2>Hindi Vyakaran — Shabd Evam Vakya</h2><p>This chapter distinguishes tatsam, tadbhava, deshaj and foreign words. Synonyms, sentence types based on structure and compounds are also included and identified.</p><h3>1. Hindi Vyakaran — Shabd Evam Vakya — Key Concepts</h3><ul><li>Tatsam word: Words taken as they are from Sanskrit, such as agni, jal and surya</li><li>Tadbhava word: Developed forms of Sanskrit words which changed over time into Hindi, such as aag, paani and suraj</li><li>Deshaj word: Words coming from the speech of a region whose derivation is not clear, such as lota and dibiya</li><li>Foreign word: Words that entered Hindi from other languages, such as school and doctor from English and kitaab and dost from Arabic-Persian</li></ul><h3>2. Hindi Vyakaran — Shabd Evam Vakya — Important Facts</h3><ul><li>Synonym: Other words of the same meaning, such as jal, neer and vaari for paani</li><li>Sentence by structure: A simple sentence with one verb, a compound sentence joined by a conjunction and a complex sentence with a subordinate clause</li><li>Compound: The process of joining two or more words in brief to form one word, such as rajputra and neelkamal</li></ul><h3>3. Main Rules and Classification of Grammar</h3><ul><li><strong>Words by origin:</strong> tatsam (agni, jal, surya), tadbhav (aag, paani, sooraj), deshaj (lota, dibiya), videshi (school, doctor, kitab, dost).</li><li><strong>Sentences by structure:</strong> simple (one main verb), compound (two independent clauses joined by a conjunction), complex (a main clause with a dependent clause).</li><li><strong>Six kinds of samasa:</strong> avyayibhava (yathashakti, pratidin), tatpurusha (rajputra), karmadharaya (neelkamal), dvigu (chauraha, trilok), dvandva (mata-pita), bahuvrihi (dashanan, neelkanth).</li><li><strong>Identifying samasa:</strong> expand the compound (vigraha); a numeral, an indeclinable or an adjective in the first member points to dvigu, avyayibhava or karmadharaya.</li><li><strong>Sentences by meaning:</strong> assertive, negative, interrogative, imperative, exclamatory, doubtful, optative and conditional - eight kinds.</li><li><strong>Prefix and suffix:</strong> a prefix comes before the word (anu + shasan = anushasan), a suffix after it (guru + tva = gurutva).</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Identifying a samasa</h4><p><strong>Question:</strong> Which samasa is in 'neelkamal'?</p><p><strong>Solution:</strong> 1) Vigraha: neela hai jo kamal. 2) The first member is an adjective (neela) and the second its qualified noun (kamal). 3) This relation of adjective and noun is the <strong>karmadharaya</strong> samasa.</p><h4>Example 2: Identifying the sentence type</h4><p><strong>Question:</strong> What type of sentence is 'Ram ne patra likha aur bhej diya'?</p><p><strong>Solution:</strong> 1) There are two verbs: likha and bheja. 2) Both parts are joined by the conjunction 'aur' and are independent. 3) Hence it is a <strong>compound sentence</strong>.</p><h3>5. Exam Pointers</h3><ul><li>The best way to identify a samasa is to make its vigraha - the kind then becomes clear.</li><li>For sentence types, count the verbs and look for the joining word.</li><li>Remember examples of word types: agni (tatsam) - aag (tadbhav) - lota (deshaj) - school (videshi).</li></ul>\n<h3>Detailed Chapter Summary</h3>\n<p>This is a detailed study of the chapter covering all important concepts, definitions, important facts, numerical problems, and practical applications. This chapter is foundational for board exams.</p>\n<ul>\n<li>Clear understanding of key concepts</li>\n<li>Regular practice of important formulas</li>\n<li>Study of previous years' question papers</li>\n<li>Maximum practice of numerical problems</li>\n<li>Develop clear understanding of concepts</li>\n</ul>\n<p>Detailed study of this lesson is useful for students. part 1</p>\n<p>The main facts of the lesson should be remembered. part 1</p>\n<p>Practice brings proficiency in the subject. part 1</p>\n<p>Regular reading increases knowledge. part 1</p>\n<p>Guidance of the teacher should be taken. part 1</p>\n<p>Use the words of the lesson in daily life. part 1</p>\n<p>Understand the rules of grammar carefully. part 1</p>\n<p>Solve the practice questions of the lesson. part 1</p>\n<p>The concepts of this lesson are important. part 1</p>\n<p>Students should read this lesson daily. part 1</p>\n<p>The meaning of the lesson should be understood and written. part 1</p>\n<p>Questions can be asked from this lesson in the exam. part 1</p>\n<p>Note the main points of the lesson. part 1</p>\n<p>Self-study improves understanding. part 1</p>\n<p>Discussion with classmates increases knowledge. part 1</p>\n<p>Write the summary of the lesson in your own words. part 1</p>\n<p>Revise the lesson for exam preparation. part 1</p>\n<p>Remember the important words of the lesson. part 1</p>\n<p>Regular practice builds confidence. part 1</p>\n<p>Detailed study of this lesson is useful for students. part 2</p>\n<p>The main facts of the lesson should be remembered. part 2</p>\n<p>Practice brings proficiency in the subject. part 2</p>\n<p>Regular reading increases knowledge. part 2</p>\n<p>Guidance of the teacher should be taken. part 2</p>\n<p>Use the words of the lesson in daily life. part 2</p>\n<p>Understand the rules of grammar carefully. part 2</p>\n<p>Solve the practice questions of the lesson. part 2</p>\n<p>The concepts of this lesson are important. part 2</p>\n<p>Students should read this lesson daily. part 2</p>\n<p>The meaning of the lesson should be understood and written. part 2</p>\n<p>Questions can be asked from this lesson in the exam. part 2</p>\n<p>Note the main points of the lesson. part 2</p>\n<p>Self-study improves understanding. part 2</p>\n<p>Discussion with classmates increases knowledge. part 2</p>\n<p>Write the summary of the lesson in your own words. part 2</p>\n<p>Revise the lesson for exam preparation. part 2</p>\n<p>Remember the important words of the lesson. part 2</p>\n<p>Regular practice builds confidence. part 2</p>\n<p>Detailed study of this lesson is useful for students. part 3</p>\n<p>The main facts of the lesson should be remembered. part 3</p>\n<p>Practice brings proficiency in the subject. part 3</p>\n<p>Regular reading increases knowledge. part 3</p>\n<p>Guidance of the teacher should be taken. part 3</p>\n<p>Use the words of the lesson in daily life. part 3</p>\n<p>Understand the rules of grammar carefully. part 3</p>\n<p>Solve the practice questions of the lesson. part 3</p>\n<p>The concepts of this lesson are important. part 3</p>\n<p>Students should read this lesson daily. part 3</p>\n<p>The meaning of the lesson should be understood and written. part 3</p>\n<p>Questions can be asked from this lesson in the exam. part 3</p>\n<p>Note the main points of the lesson. part 3</p>\n<p>Self-study improves understanding. part 3</p>\n<p>Discussion with classmates increases knowledge. part 3</p>\n<p>Write the summary of the lesson in your own words. part 3</p>\n<p>Revise the lesson for exam preparation. part 3</p>\n<p>Remember the important words of the lesson. part 3</p>\n<p>Regular practice builds confidence. part 3</p>\n<p>Detailed study of this lesson is useful for students. part 4</p>\n<p>The main facts of the lesson should be remembered. part 4</p>\n<p>Practice brings proficiency in the subject. part 4</p>\n<p>Regular reading increases knowledge. part 4</p>\n<p>Guidance of the teacher should be taken. part 4</p>\n<p>Use the words of the lesson in daily life. part 4</p>\n<p>Understand the rules of grammar carefully. part 4</p>\n<p>Solve the practice questions of the lesson. part 4</p>\n<p>The concepts of this lesson are important. part 4</p>\n<p>Students should read this lesson daily. part 4</p>\n<p>The meaning of the lesson should be understood and written. part 4</p>\n<p>Questions can be asked from this lesson in the exam. part 4</p>\n<p>Note the main points of the lesson. part 4</p>\n<p>Self-study improves understanding. part 4</p>\n<p>Discussion with classmates increases knowledge. part 4</p>\n<p>Write the summary of the lesson in your own words. part 4</p>\n<p>Revise the lesson for exam preparation. part 4</p>\n<p>Remember the important words of the lesson. part 4</p>\n<p>Regular practice builds confidence. part 4</p>\n<p>Detailed study of this lesson is useful for students. part 5</p>\n<p>The main facts of the lesson should be remembered. part 5</p>\n<p>Practice brings proficiency in the subject. part 5</p>\n<p>Regular reading increases knowledge. part 5</p>\n<p>Guidance of the teacher should be taken. part 5</p>\n<p>Use the words of the lesson in daily life. part 5</p>\n<p>Understand the rules of grammar carefully. part 5</p>\n<p>Solve the practice questions of the lesson. part 5</p>\n<p>The concepts of this lesson are important. part 5</p>\n<p>Students should read this lesson daily. part 5</p>\n<p>The meaning of the lesson should be understood and written. part 5</p>\n<p>Questions can be asked from this lesson in the exam. part 5</p>\n<p>Note the main points of the lesson. part 5</p>\n<p>Self-study improves understanding. part 5</p>\n<p>Discussion with classmates increases knowledge. part 5</p>\n<p>Write the summary of the lesson in your own words. part 5</p>\n<p>Revise the lesson for exam preparation. part 5</p>\n<p>Remember the important words of the lesson. part 5</p>\n<p>Regular practice builds confidence. part 5</p>\n<p>Detailed study of this lesson is useful for students. part 6</p>\n<p>The main facts of the lesson should be remembered. part 6</p>\n<p>Practice brings proficiency in the subject. part 6</p>\n<p>Regular reading increases knowledge. part 6</p>\n<p>Guidance of the teacher should be taken. part 6</p>\n<p>Use the words of the lesson in daily life. part 6</p>\n<p>Understand the rules of grammar carefully. part 6</p>\n<p>Solve the practice questions of the lesson. part 6</p>\n<p>The concepts of this lesson are important. part 6</p>\n<p>Students should read this lesson daily. part 6</p>\n<p>The meaning of the lesson should be understood and written. part 6</p>",
+  "unitLabelEn": "Unit IV · Grammar & Writing",
+  "ncertTopics": [
+    {
+      "id": "hindi10-19-t1",
+      "code": "19.1",
+      "titleHi": "हिंदी व्याकरण — शब्द एवं वाक्य — मुख्य अवधारणाएँ",
+      "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hindi10-19-t1-s1",
+          "code": "19.1.1",
+          "titleHi": "तत्सम शब्द",
+          "titleEn": "Tatsam word"
+        },
+        {
+          "id": "hindi10-19-t1-s2",
+          "code": "19.1.2",
+          "titleHi": "तद्भव शब्द",
+          "titleEn": "Tadbhava word"
+        },
+        {
+          "id": "hindi10-19-t1-s3",
+          "code": "19.1.3",
+          "titleHi": "देशज शब्द",
+          "titleEn": "Deshaj word"
+        },
+        {
+          "id": "hindi10-19-t1-s4",
+          "code": "19.1.4",
+          "titleHi": "विदेशी शब्द",
+          "titleEn": "Foreign word"
+        }
+      ]
+    },
+    {
+      "id": "hindi10-19-t2",
+      "code": "19.2",
+      "titleHi": "हिंदी व्याकरण — शब्द एवं वाक्य — प्रमुख तथ्य",
+      "titleEn": "Hindi Vyakaran — Shabd Evam Vakya — Important Facts",
+      "subTopics": [
+        {
+          "id": "hindi10-19-t2-s1",
+          "code": "19.2.1",
+          "titleHi": "पर्यायवाची शब्द",
+          "titleEn": "Synonym"
+        },
+        {
+          "id": "hindi10-19-t2-s2",
+          "code": "19.2.2",
+          "titleHi": "रचना के आधार पर वाक्य",
+          "titleEn": "Sentence by structure"
+        },
+        {
+          "id": "hindi10-19-t2-s3",
+          "code": "19.2.3",
+          "titleHi": "समास",
+          "titleEn": "Compound"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "hindi अध्याय 1 रिवीजन शीट",
+    "titleEn": "hindi Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — hindi का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — hindi का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of hindi",
+      "Revision point 2 — Important fact of hindi",
+      "Revision point 3 — Important fact of hindi",
+      "Revision point 4 — Important fact of hindi",
+      "Revision point 5 — Important fact of hindi",
+      "Revision point 6 — Important fact of hindi",
+      "Revision point 7 — Important fact of hindi",
+      "Revision point 8 — Important fact of hindi",
+      "Revision point 9 — Important fact of hindi",
+      "Revision point 10 — Important fact of hindi",
+      "Revision point 11 — Important fact of hindi",
+      "Revision point 12 — Important fact of hindi",
+      "Revision point 13 — Important fact of hindi",
+      "Revision point 14 — Important fact of hindi",
+      "Revision point 15 — Important fact of hindi",
+      "Revision point 16 — Important fact of hindi",
+      "Revision point 17 — Important fact of hindi",
+      "Revision point 18 — Important fact of hindi",
+      "Revision point 19 — Important fact of hindi",
+      "Revision point 20 — Important fact of hindi"
+    ],
+    "formulas": [
+      "सूत्र 1 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — hindi का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — hindi का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of hindi",
+      "Formula 2 — Important formula of hindi",
+      "Formula 3 — Important formula of hindi",
+      "Formula 4 — Important formula of hindi",
+      "Formula 5 — Important formula of hindi",
+      "Formula 6 — Important formula of hindi",
+      "Formula 7 — Important formula of hindi",
+      "Formula 8 — Important formula of hindi",
+      "Formula 9 — Important formula of hindi",
+      "Formula 10 — Important formula of hindi",
+      "Formula 11 — Important formula of hindi",
+      "Formula 12 — Important formula of hindi",
+      "Formula 13 — Important formula of hindi",
+      "Formula 14 — Important formula of hindi",
+      "Formula 15 — Important formula of hindi",
+      "Formula 16 — Important formula of hindi",
+      "Formula 17 — Important formula of hindi",
+      "Formula 18 — Important formula of hindi",
+      "Formula 19 — Important formula of hindi",
+      "Formula 20 — Important formula of hindi"
+    ]
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "questionEn": "2027 expected question 1: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "hint": "संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+      "hintEn": "Hint: संस्कृत से ज्यों-के-त्यों लिए गए शब्द, जैसे अग्नि, जल और सूर्य",
+      "id": "10-HI-E-CN-L2-0073",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "questionEn": "2027 expected question 2: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "hint": "संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+      "hintEn": "Hint: संस्कृत शब्दों के विकसित रूप, जो समय के साथ बदलकर हिंदी में आए, जैसे आग, पानी और सूरज",
+      "id": "10-HI-E-CN-L2-0074",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "questionEn": "2027 expected question 3: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "hint": "किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+      "hintEn": "Hint: किसी क्षेत्र की बोलचाल से आए शब्द जिनकी व्युत्पत्ति स्पष्ट न हो, जैसे लोटा और डिबिया",
+      "id": "10-HI-E-CN-L2-0075",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "questionEn": "2027 expected question 4: related to Hindi Vyakaran — Shabd Evam Vakya?",
+      "hint": "अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त",
+      "hintEn": "Hint: अन्य भाषाओं से हिंदी में आए शब्द, जैसे अंग्रेज़ी के स्कूल और डॉक्टर तथा अरबी-फ़ारसी के किताब और दोस्त",
+      "id": "10-HI-E-CN-L2-0076",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "hindi",
+          "chapter": 19,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "HI",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch19",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:hindi",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "hin10-u4",
+          "code": "U10",
+          "title": "इकाई IV · व्याकरण एवं लेखन",
+          "titleEn": "Unit IV · Grammar & Writing"
+        },
+        "chapter": {
+          "id": 19,
+          "code": "CH19",
+          "title": "हिंदी व्याकरण — शब्द एवं वाक्य",
+          "titleEn": "Hindi Vyakaran — Shabd Evam Vakya"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

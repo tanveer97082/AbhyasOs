@@ -1,0 +1,2260 @@
+{
+  "chapterId": 6,
+  "classId": "class11cbse",
+  "subjectId": "chemistry",
+  "title": "Chemistry अध्याय 6 — साम्यावस्था",
+  "titleEn": "Chemistry Chapter 6 — Equilibrium",
+  "years": [
+    2025,
+    2026
+  ],
+  "setIds": [
+    "comp-chemistry-6-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "11-CH-M-DF-L1-6588",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l1",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 1",
+      "questionEn": "Chemistry question 1 related to Equilibrium",
+      "options": [
+        "विकल्प A - 1",
+        "विकल्प B - 1",
+        "विकल्प C - 1",
+        "विकल्प D - 1"
+      ],
+      "optionsEn": [
+        "Option A - 1",
+        "Option B - 1",
+        "Option C - 1",
+        "Option D - 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m01",
+      "legacyIds": [
+        "chemistry-c06-m01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 6588
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L1-6589",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l1",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 2",
+      "questionEn": "Chemistry question 2 related to Equilibrium",
+      "options": [
+        "विकल्प A - 2",
+        "विकल्प B - 2",
+        "विकल्प C - 2",
+        "विकल्प D - 2"
+      ],
+      "optionsEn": [
+        "Option A - 2",
+        "Option B - 2",
+        "Option C - 2",
+        "Option D - 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m02",
+      "legacyIds": [
+        "chemistry-c06-m02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 6589
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L1-6590",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l1",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 3",
+      "questionEn": "Chemistry question 3 related to Equilibrium",
+      "options": [
+        "विकल्प A - 3",
+        "विकल्प B - 3",
+        "विकल्प C - 3",
+        "विकल्प D - 3"
+      ],
+      "optionsEn": [
+        "Option A - 3",
+        "Option B - 3",
+        "Option C - 3",
+        "Option D - 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m03",
+      "legacyIds": [
+        "chemistry-c06-m03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 6590
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L1-6591",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "easy",
+      "layer": 1,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:easy",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l1",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:recall",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 4",
+      "questionEn": "Chemistry question 4 related to Equilibrium",
+      "options": [
+        "विकल्प A - 4",
+        "विकल्प B - 4",
+        "विकल्प C - 4",
+        "विकल्प D - 4"
+      ],
+      "optionsEn": [
+        "Option A - 4",
+        "Option B - 4",
+        "Option C - 4",
+        "Option D - 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m04",
+      "legacyIds": [
+        "chemistry-c06-m04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L1",
+        "seq": 6591
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L2-6592",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l2",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 5",
+      "questionEn": "Chemistry question 5 related to Equilibrium",
+      "options": [
+        "विकल्प A - 5",
+        "विकल्प B - 5",
+        "विकल्प C - 5",
+        "विकल्प D - 5"
+      ],
+      "optionsEn": [
+        "Option A - 5",
+        "Option B - 5",
+        "Option C - 5",
+        "Option D - 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m05",
+      "legacyIds": [
+        "chemistry-c06-m05"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 6592
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L2-6593",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l2",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 6",
+      "questionEn": "Chemistry question 6 related to Equilibrium",
+      "options": [
+        "विकल्प A - 6",
+        "विकल्प B - 6",
+        "विकल्प C - 6",
+        "विकल्प D - 6"
+      ],
+      "optionsEn": [
+        "Option A - 6",
+        "Option B - 6",
+        "Option C - 6",
+        "Option D - 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m06",
+      "legacyIds": [
+        "chemistry-c06-m06"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 6593
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L2-6594",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l2",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 7",
+      "questionEn": "Chemistry question 7 related to Equilibrium",
+      "options": [
+        "विकल्प A - 7",
+        "विकल्प B - 7",
+        "विकल्प C - 7",
+        "विकल्प D - 7"
+      ],
+      "optionsEn": [
+        "Option A - 7",
+        "Option B - 7",
+        "Option C - 7",
+        "Option D - 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m07",
+      "legacyIds": [
+        "chemistry-c06-m07"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 6594
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L2-6595",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l2",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 8",
+      "questionEn": "Chemistry question 8 related to Equilibrium",
+      "options": [
+        "विकल्प A - 8",
+        "विकल्प B - 8",
+        "विकल्प C - 8",
+        "विकल्प D - 8"
+      ],
+      "optionsEn": [
+        "Option A - 8",
+        "Option B - 8",
+        "Option C - 8",
+        "Option D - 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m08",
+      "legacyIds": [
+        "chemistry-c06-m08"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 6595
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L3-6596",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l3",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 9",
+      "questionEn": "Chemistry question 9 related to Equilibrium",
+      "options": [
+        "विकल्प A - 9",
+        "विकल्प B - 9",
+        "विकल्प C - 9",
+        "विकल्प D - 9"
+      ],
+      "optionsEn": [
+        "Option A - 9",
+        "Option B - 9",
+        "Option C - 9",
+        "Option D - 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m09",
+      "legacyIds": [
+        "chemistry-c06-m09"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 6596
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L3-6597",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l3",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 10",
+      "questionEn": "Chemistry question 10 related to Equilibrium",
+      "options": [
+        "विकल्प A - 10",
+        "विकल्प B - 10",
+        "विकल्प C - 10",
+        "विकल्प D - 10"
+      ],
+      "optionsEn": [
+        "Option A - 10",
+        "Option B - 10",
+        "Option C - 10",
+        "Option D - 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m10",
+      "legacyIds": [
+        "chemistry-c06-m10"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 6597
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L3-6598",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l3",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 11",
+      "questionEn": "Chemistry question 11 related to Equilibrium",
+      "options": [
+        "विकल्प A - 11",
+        "विकल्प B - 11",
+        "विकल्प C - 11",
+        "विकल्प D - 11"
+      ],
+      "optionsEn": [
+        "Option A - 11",
+        "Option B - 11",
+        "Option C - 11",
+        "Option D - 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m11",
+      "legacyIds": [
+        "chemistry-c06-m11"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 6598
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-DF-L3-6599",
+      "chapterId": 1,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "mcq",
+      "marks": 1,
+      "year": 2025,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:explanation",
+        "has:options",
+        "inorganic",
+        "level:l3",
+        "marks:1",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:mcq"
+      ],
+      "question": "Equilibrium से संबंधित प्रश्न 12",
+      "questionEn": "Chemistry question 12 related to Equilibrium",
+      "options": [
+        "विकल्प A - 12",
+        "विकल्प B - 12",
+        "विकल्प C - 12",
+        "विकल्प D - 12"
+      ],
+      "optionsEn": [
+        "Option A - 12",
+        "Option B - 12",
+        "Option C - 12",
+        "Option D - 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह Equilibrium की अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the concept of Equilibrium.",
+      "legacyId": "chemistry-c06-m12",
+      "legacyIds": [
+        "chemistry-c06-m12"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 1,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 6599
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-CH-S-DF-L2-0103",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Equilibrium से संबंधित संक्षिप्त प्रश्न 1",
+      "questionEn": "Short question 1 related to Equilibrium",
+      "answerPoints": [
+        "बिंदु 1 का उत्तर।",
+        "मुख्य तथ्य 1।"
+      ],
+      "answerPointsEn": [
+        "Answer point 1.",
+        "Key fact 1."
+      ],
+      "legacyId": "chemistry-c06-s01",
+      "legacyIds": [
+        "chemistry-c06-s01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 103
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-DF-L2-0104",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Equilibrium से संबंधित संक्षिप्त प्रश्न 2",
+      "questionEn": "Short question 2 related to Equilibrium",
+      "answerPoints": [
+        "बिंदु 2 का उत्तर।",
+        "मुख्य तथ्य 2।"
+      ],
+      "answerPointsEn": [
+        "Answer point 2.",
+        "Key fact 2."
+      ],
+      "legacyId": "chemistry-c06-s02",
+      "legacyIds": [
+        "chemistry-c06-s02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 104
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-DF-L2-0105",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Equilibrium से संबंधित संक्षिप्त प्रश्न 3",
+      "questionEn": "Short question 3 related to Equilibrium",
+      "answerPoints": [
+        "बिंदु 3 का उत्तर।",
+        "मुख्य तथ्य 3।"
+      ],
+      "answerPointsEn": [
+        "Answer point 3.",
+        "Key fact 3."
+      ],
+      "legacyId": "chemistry-c06-s03",
+      "legacyIds": [
+        "chemistry-c06-s03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 105
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-S-DF-L2-0106",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "short",
+      "marks": 2,
+      "year": 2025,
+      "difficulty": "medium",
+      "layer": 2,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2025",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2025",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:short"
+      ],
+      "question": "Equilibrium से संबंधित संक्षिप्त प्रश्न 4",
+      "questionEn": "Short question 4 related to Equilibrium",
+      "answerPoints": [
+        "बिंदु 4 का उत्तर।",
+        "मुख्य तथ्य 4।"
+      ],
+      "answerPointsEn": [
+        "Answer point 4.",
+        "Key fact 4."
+      ],
+      "legacyId": "chemistry-c06-s04",
+      "legacyIds": [
+        "chemistry-c06-s04"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "S",
+        "subtype": "DF",
+        "level": "L2",
+        "seq": 106
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-CH-L-DF-L3-0052",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Equilibrium का विस्तृत उत्तर 1",
+      "questionEn": "Detailed answer 1 for Equilibrium",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "chemistry-c06-l01",
+      "legacyIds": [
+        "chemistry-c06-l01"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 52
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-L-DF-L3-0053",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Equilibrium का विस्तृत उत्तर 2",
+      "questionEn": "Detailed answer 2 for Equilibrium",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "chemistry-c06-l02",
+      "legacyIds": [
+        "chemistry-c06-l02"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 53
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-L-DF-L3-0054",
+      "chapterId": 6,
+      "chapterTitle": "कक्षा 11 Chemistry",
+      "chapterTitleEn": "Class 11 Chemistry",
+      "topicId": "chem-6",
+      "subTopicId": "chem-6-s1",
+      "topicCode": "chem-6",
+      "questionType": "long",
+      "marks": 5,
+      "year": 2026,
+      "difficulty": "hard",
+      "layer": 3,
+      "source": "olympiad",
+      "board": "ALL",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "chemistry",
+        "class:11",
+        "competitive",
+        "concept",
+        "definition",
+        "diff:hard",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "exam:olympiad_ntse",
+        "has:answer-points",
+        "inorganic",
+        "level:l3",
+        "marks:5",
+        "medium:bilingual",
+        "ntse",
+        "olympiad",
+        "organic",
+        "physical-chemistry",
+        "pyq",
+        "pyq:2026",
+        "pyq:olympiad_ntse",
+        "pyq:olympiad_ntse:2026",
+        "pyq:recent",
+        "section:subjective",
+        "skill:definition",
+        "skill:hots",
+        "source:olympiad",
+        "status:live",
+        "subject:chemistry",
+        "subtype:definition",
+        "type:long"
+      ],
+      "question": "Equilibrium का विस्तृत उत्तर 3",
+      "questionEn": "Detailed answer 3 for Equilibrium",
+      "answerPoints": [
+        "विस्तृत बिंदु 1",
+        "विस्तृत बिंदु 2",
+        "विस्तृत बिंदु 3"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1",
+        "Detailed point 2",
+        "Detailed point 3"
+      ],
+      "legacyId": "chemistry-c06-l03",
+      "legacyIds": [
+        "chemistry-c06-l03"
+      ],
+      "exams": [
+        "OLYMPIAD_NTSE"
+      ],
+      "placements": [
+        {
+          "board": "ALL",
+          "class": 11,
+          "subject": "chemistry",
+          "chapter": 6,
+          "topicCode": "chem-6"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "L",
+        "subtype": "DF",
+        "level": "L3",
+        "seq": 54
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "कक्षा 11 Chemistry",
+          "titleEn": "Class 11 Chemistry"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2026
+        ],
+        "exams": [
+          "OLYMPIAD_NTSE"
+        ],
+        "byExam": {
+          "OLYMPIAD_NTSE": [
+            2026
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "meta": {
+    "subjectHindi": "रसायन विज्ञान",
+    "subjectEnglish": "Chemistry",
+    "board": "ALL",
+    "exam": "jeemains",
+    "tags": [
+      "definition",
+      "olympiad",
+      "competitive",
+      "concept",
+      "inorganic",
+      "organic",
+      "chemistry",
+      "physical-chemistry",
+      "ntse",
+      "pyq"
+    ]
+  }
+}

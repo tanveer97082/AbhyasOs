@@ -283,7 +283,7 @@
     updateRouter: null,
     dataReady: false,
     notesMode: "a4",
-    notesClassFilter: "all",
+    notesClassFilter: "",
     notesSearch: "",
     ebooksSearch: "",
     activeSubject: null,
@@ -300,6 +300,16 @@
     activeCommGroup: null,
     commScope: "all",
     loadedFrames: { dashboard: true, revision: false, tests: false },
+    preLoginGate: !!(state.auth && state.auth.configured !== false && !state.auth.signedIn && !state.auth.guestMode),
+    authFullscreen: false,
+    onboardingActive: false,
+    examMode: false,
+    xpFullscreen: false,
+    lbPageOpen: false,
+    adminPanelOpen: false,
+    studentChrome: true,
+    adminHomeTab: "home",
+    portalOverlayOpen: false,
     pendingModal: null,
     openSettingsSection: "",
     analyticsActiveTab: "records",
@@ -382,10 +392,14 @@
     var titleEl = $("tvTopBarTitle");
     if (titleEl) {
       if (runtime.activeTab === "dashboard") {
-        var hr = new Date().getHours();
-        var greet = hr < 12 ? "Good Morning" : (hr < 17 ? "Good Afternoon" : "Good Evening");
-        var first = String(name).trim().split(/\s+/)[0] || "Student";
-        titleEl.textContent = greet + ", " + first;
+        if (!runtime.studentChrome) {
+          titleEl.textContent = "Admin Console";
+        } else {
+          var hr = new Date().getHours();
+          var greet = hr < 12 ? "Good Morning" : (hr < 17 ? "Good Afternoon" : "Good Evening");
+          var first = String(name).trim().split(/\s+/)[0] || "Student";
+          titleEl.textContent = greet + ", " + first;
+        }
       } else if (runtime.activeTab === "notes") {
         titleEl.textContent = runtime.notesMode === "ebooks" ? "NCERT / BSEB E-Books" : "A4 Notes & PDF Studio";
       } else if (runtime.activeTab === "revision") {
@@ -402,6 +416,14 @@
     if (badge) {
       badge.textContent = String(unread);
       badge.hidden = unread <= 0;
+    }
+    var admBadge = $("tvAdminAlertBadge");
+    if (admBadge) {
+      var crashCnt = 0;
+      try { var cl = JSON.parse(localStorage.getItem(CRASH_KEY) || "[]"); crashCnt = Array.isArray(cl) ? cl.length : 0; } catch (_e) {}
+      var totalAdmAlerts = unread + crashCnt;
+      admBadge.textContent = String(totalAdmAlerts);
+      admBadge.hidden = totalAdmAlerts <= 0;
     }
     var nSub = $("drawerNoticesSub");
     if (nSub) {
@@ -443,6 +465,7 @@
     if (aiSw) aiSw.checked = state.floatingAiBubble === true;
     var aiFab = $("aiTutorFab");
     if (aiFab) aiFab.hidden = state.floatingAiBubble !== true;
+    syncShellChromeVisibility();
     var syncSub = $("drawerSyncSub");
     if (syncSub) {
       syncSub.textContent = (state.auth && state.auth.signedIn)
@@ -499,8 +522,14 @@
   }
 
   /* Drawer */
-  function openDrawer() {
+  function openDrawer(forceMode) {
+    if (forceMode === "admin" || forceMode === "student") {
+      runtime.drawerMode = forceMode;
+    } else if ((!runtime.studentChrome || runtime.adminPanelOpen) && state.auth && state.auth.isAdmin) {
+      runtime.drawerMode = "admin";
+    }
     updateChrome();
+    document.documentElement.setAttribute("data-drawer-open", "1");
     var bd = $("drawerBackdrop");
     if (bd) {
       bd.classList.add("open");
@@ -508,11 +537,129 @@
     }
   }
   function closeDrawer() {
+    document.documentElement.removeAttribute("data-drawer-open");
     var bd = $("drawerBackdrop");
     if (bd) {
       bd.classList.remove("open");
       bd.setAttribute("aria-hidden", "true");
     }
+  }
+
+  /* Hide outer shell chrome (top bar, bottom nav, floating FABs, drawer)
+     whenever a fullscreen portal view (Sign-In, Setup Wizard, Live Exam, XP Hub,
+     Leaderboard) is active so no background shell UI leaks around it. */
+  function isShellFullscreenActive() {
+    if (runtime.preLoginGate || runtime.authFullscreen || runtime.onboardingActive || runtime.examMode || runtime.adminPanelOpen) {
+      return true;
+    }
+    if (!runtime.studentChrome && runtime.adminHomeTab && runtime.adminHomeTab !== "home") {
+      return true;
+    }
+    if (runtime.activeTab === "dashboard" && (runtime.xpFullscreen || runtime.lbPageOpen)) {
+      return true;
+    }
+    return false;
+  }
+
+  function syncShellChromeVisibility() {
+    var rootEl = document.documentElement;
+    var fs = isShellFullscreenActive();
+    var hideBottom = fs || !runtime.studentChrome;
+    var isAdminSubtab = !runtime.studentChrome && runtime.adminHomeTab && runtime.adminHomeTab !== "home";
+    var ov = !!runtime.portalOverlayOpen && (runtime.activeTab === "dashboard" || runtime.activeTab === "revision" || runtime.activeTab === "tests");
+    if (fs) {
+      rootEl.setAttribute("data-shell-fullscreen", "1");
+      if (!runtime.adminPanelOpen) closeDrawer();
+    } else {
+      rootEl.removeAttribute("data-shell-fullscreen");
+    }
+    if (hideBottom) {
+      rootEl.setAttribute("data-hide-bottom-nav", "1");
+    } else {
+      rootEl.removeAttribute("data-hide-bottom-nav");
+    }
+    if (!runtime.studentChrome) {
+      rootEl.setAttribute("data-admin-role", "1");
+    } else {
+      rootEl.removeAttribute("data-admin-role");
+    }
+    if (isAdminSubtab) {
+      rootEl.setAttribute("data-admin-subtab", "1");
+    } else {
+      rootEl.removeAttribute("data-admin-subtab");
+    }
+    if (ov) {
+      rootEl.setAttribute("data-shell-overlay", "1");
+    } else {
+      rootEl.removeAttribute("data-shell-overlay");
+    }
+    var bottomNav = $("bottomNav");
+    if (bottomNav) bottomNav.style.display = hideBottom ? "none" : "";
+    var topBar = $("topAppBar");
+    if (topBar) topBar.style.display = fs ? "none" : "";
+    var aiFab = $("aiTutorFab");
+    if (aiFab) {
+      aiFab.style.display = (fs || ov) ? "none" : "";
+    }
+    var adminFab = $("adminTestFab");
+    if (adminFab) {
+      adminFab.style.display = (fs || ov) ? "none" : "";
+    }
+    updateGlobalBack();
+  }
+
+  /* Admin Top Bar Alerts Modal (Bugs, System Notices & Queue) */
+  function openAdminAlertsModal() {
+    var crashes = [];
+    try { crashes = JSON.parse(localStorage.getItem(CRASH_KEY) || "[]"); } catch (_e) { crashes = []; }
+    if (!Array.isArray(crashes)) crashes = [];
+    var unread = runtime.notices.filter(function (n) { return (state.readNotices || []).indexOf(n.id) === -1; });
+    var activeTab = "bugs";
+    function buildBody() {
+      var listHtml = "";
+      if (activeTab === "bugs") {
+        listHtml = crashes.length
+          ? crashes.slice(0, 12).map(function (c) {
+              return '<div class="adm-pop-row"><span class="adm-pop-ico is-rose">🐞</span><div class="adm-pop-copy"><strong>' + esc(c.level || "ERROR") + '</strong><small>' + esc(c.message || "Unknown error") + '</small><span class="adm-pop-meta">' + esc(String(c.ts || "").replace("T", " ").slice(0, 16)) + '</span></div></div>';
+            }).join("")
+          : '<div class="adm-pop-empty">✅ No crash logs recorded. App is running smoothly.</div>';
+      } else if (activeTab === "notices") {
+        listHtml = unread.length
+          ? unread.slice(0, 10).map(function (n) {
+              return '<div class="adm-pop-row"><span class="adm-pop-ico is-amber">📢</span><div class="adm-pop-copy"><strong>' + esc(n.title || n.titleEn || "Notice") + '</strong><small>' + esc((n.date || "") + (n.summary ? " · " + n.summary : "")) + '</small></div></div>';
+            }).join("")
+          : '<div class="adm-pop-empty">📭 All board &amp; system notices are read.</div>';
+      } else {
+        listHtml = '<div class="adm-pop-row"><span class="adm-pop-ico is-emerald">🛡️</span><div class="adm-pop-copy"><strong>Preview Admin Session Active</strong><small>Connected to local dev server &amp; PHP SQLite runtime.</small></div></div>' +
+          '<div class="adm-pop-row"><span class="adm-pop-ico is-blue">🔄</span><div class="adm-pop-copy"><strong>Background Jobs</strong><small>No pending scheduled tasks in preview mode.</small></div></div>';
+      }
+      return '<div class="seg-row" style="display:flex;width:100%;margin-bottom:10px;gap:4px;">' +
+        '<button type="button" class="seg-btn' + (activeTab === "bugs" ? " active" : "") + '" data-adm-alert-tab="bugs" style="flex:1;">Bugs (' + crashes.length + ')</button>' +
+        '<button type="button" class="seg-btn' + (activeTab === "notices" ? " active" : "") + '" data-adm-alert-tab="notices" style="flex:1;">Notices (' + unread.length + ')</button>' +
+        '<button type="button" class="seg-btn' + (activeTab === "system" ? " active" : "") + '" data-adm-alert-tab="system" style="flex:1;">System</button>' +
+      '</div><div class="adm-pop-list">' + listHtml + '</div>' +
+      (activeTab === "bugs" ? '<button type="button" class="btn btn-sm btn-primary" id="btnAdmOpenCrashesTab" style="width:100%;margin-top:10px;">Open Full Crash Reports →</button>' : '');
+    }
+    openModal("Admin Notices & Bugs", buildBody(), function (body) {
+      function bindPop() {
+        body.querySelectorAll("[data-adm-alert-tab]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            activeTab = b.getAttribute("data-adm-alert-tab") || "bugs";
+            body.innerHTML = buildBody();
+            bindPop();
+          });
+        });
+        var goCr = body.querySelector("#btnAdmOpenCrashesTab");
+        if (goCr) goCr.addEventListener("click", function () {
+          closeModal();
+          var frame = $("frameDashboard");
+          if (frame && frame.contentWindow) {
+            try { frame.contentWindow.postMessage({ source: "abhyas-android-shell", type: "openAdminTab", tab: "crashes" }, "*"); } catch (_e) {}
+          }
+        });
+      }
+      bindPop();
+    });
   }
 
   /* Modal Sheet */
@@ -532,7 +679,90 @@
   }
 
   /* Tab Switching */
+  function shellTopOverlay() {
+    var ids = ["screenSettings", "screenProfile", "screenNotices", "screenAnalytics", "screenSyllabus"];
+    for (var i = 0; i < ids.length; i++) {
+      var el = $(ids[i]);
+      if (el && !el.hidden) return el;
+    }
+    return null;
+  }
+  function updateGlobalBack() {
+    var btn = $("btnGlobalBackFab");
+    if (!btn) return;
+    var portalHandled = !!(runtime.xpFullscreen || runtime.lbPageOpen || runtime.preLoginGate || runtime.authFullscreen || runtime.onboardingActive || runtime.examMode);
+    var show = false;
+    if (!portalHandled) {
+      var reader = $("viewNotesReader"), units = $("viewNotesUnits"), ebooks = $("viewEbooksSubpage");
+      if (shellTopOverlay()) show = true;
+      else if ($("modalBackdrop") && !$("modalBackdrop").hidden) show = true;
+      else if (reader && !reader.hidden) show = true;
+      else if (ebooks && !ebooks.hidden) show = true;
+      else if (units && !units.hidden) show = true;
+      else if (runtime.activeTab && runtime.activeTab !== "dashboard") show = true;
+    }
+    btn.hidden = !show;
+  }
+  var _gbObserver = null, _gbTimer = null;
+  function watchGlobalBack() {
+    if (_gbObserver || !document.body) return;
+    _gbObserver = new MutationObserver(function () {
+      clearTimeout(_gbTimer);
+      _gbTimer = setTimeout(updateGlobalBack, 30);
+    });
+    _gbObserver.observe(document.body, { attributes: true, subtree: true, attributeFilter: ["hidden", "class", "style"] });
+  }
+  function bindGlobalBack() {
+    var btn = $("btnGlobalBackFab");
+    if (btn && !btn._gbBound) {
+      btn._gbBound = true;
+      btn.addEventListener("click", function () {
+        var modal = $("modalBackdrop");
+        if (modal && !modal.hidden) {
+          var mc = $("btnModalClose");
+          if (mc) mc.click(); else modal.hidden = true;
+          return;
+        }
+        var ov = shellTopOverlay();
+        if (ov) {
+          var backBtn = ov.querySelector(".topbar-icon-btn");
+          if (backBtn) backBtn.click(); else ov.hidden = true;
+          return;
+        }
+        var reader2 = $("viewNotesReader");
+        if (reader2 && !reader2.hidden) { var bu = $("btnBackToUnits"); if (bu) bu.click(); return; }
+        var eb2 = $("viewEbooksSubpage");
+        if (eb2 && !eb2.hidden) { var be = $("btnBackToEbooks"); if (be) be.click(); return; }
+        var un2 = $("viewNotesUnits");
+        if (un2 && !un2.hidden) { var bs = $("btnBackToSubjects"); if (bs) bs.click(); return; }
+        var stack = runtime.tabStack || [];
+        var dest = stack.length ? stack.pop() : "dashboard";
+        if (runtime.activeTab !== dest) { runtime._gbSkipPush = true; switchTab(dest); runtime._gbSkipPush = false; }
+        updateGlobalBack();
+      });
+    }
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="/admin"]') : null;
+      if (!a) return;
+      var isAdminUser = !!(state.auth && state.auth.signedIn && state.auth.isAdmin);
+      if (!isAdminUser) {
+        ev.preventDefault();
+        toast("Sign in as an admin to open the Admin Panel");
+        invokePortalModal("openPortalAccountModal", "dashboard");
+      }
+    }, true);
+    watchGlobalBack();
+    updateGlobalBack();
+  }
+
   function switchTab(tab) {
+    if (runtime.preLoginGate && tab !== "dashboard") {
+      tab = "dashboard";
+    }
+    if (runtime.activeTab && runtime.activeTab !== tab && !runtime._gbSkipPush) {
+      runtime.tabStack = runtime.tabStack || [];
+      runtime.tabStack.push(runtime.activeTab);
+    }
     runtime.activeTab = tab;
     document.querySelectorAll(".tab-pane").forEach(function (p) { p.classList.remove("active"); });
     var map = {
@@ -567,6 +797,7 @@
       renderCommunity();
     }
     updateChrome();
+    updateGlobalBack();
   }
 
   /* Subject Metadata Parser & Local Chapter Matcher */
@@ -667,11 +898,19 @@
     var meta = $("notesSubjectsMeta");
     if (!grid) return;
     var q = runtime.notesSearch.trim().toLowerCase();
-    var cls = runtime.notesClassFilter;
+    var profileCls = String((state.profile && state.profile.classLevel) || "12").replace(/\D/g, "") || "12";
+    var cls = runtime.notesClassFilter && runtime.notesClassFilter !== "all" ? runtime.notesClassFilter : profileCls;
+    runtime.notesClassFilter = cls;
+    var fWrap = $("notesClassFilter");
+    if (fWrap) {
+      fWrap.querySelectorAll("[data-cls]").forEach(function (x) {
+        x.classList.toggle("active", x.getAttribute("data-cls") === cls);
+      });
+    }
 
     var filtered = runtime.subjects.filter(function (s) {
       var info = parseSubjectInfo(s);
-      if (cls !== "all" && info.cls !== cls) return false;
+      if (info.cls !== cls) return false;
       if (q) {
         var hay = (s.e + " " + s.h + " " + s.i + " class " + info.cls + " " + info.board).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -2677,12 +2916,12 @@
     /* 1. Header Hero Banner */
     html += '<div class="analytics-hero-banner">' +
       '<div class="analytics-hero-left">' +
-        '<div class="analytics-hero-title">📊 Performance &amp; Examination Analytics</div>' +
-        '<div class="analytics-hero-sub">Complete record of your computer-based mock tests, speed metrics, accuracy trends, and subject mastery.</div>' +
+        '<div class="analytics-hero-title">📊 Performance Analytics</div>' +
+        '<div class="analytics-hero-sub">Mock test scores, accuracy trends &amp; subject mastery at a glance.</div>' +
       '</div>' +
       '<div class="analytics-hero-actions">' +
-        (totalTests > 0 ? '<button type="button" class="btn btn-sm" id="btnAnalyticsReset" title="Reset test history">Reset Records</button>' : '<button type="button" class="btn btn-sm" id="btnAnalyticsLoadDemo">Load Sample Data</button>') +
-        '<button type="button" class="btn btn-sm btn-primary" id="btnAnalyticsNewTest">+ Start Real Test</button>' +
+        (totalTests > 0 ? '<button type="button" class="btn btn-sm" id="btnAnalyticsReset" title="Reset test history">Reset</button>' : '<button type="button" class="btn btn-sm" id="btnAnalyticsLoadDemo">Load Demo</button>') +
+        '<button type="button" class="btn btn-sm btn-primary" id="btnAnalyticsNewTest">+ Start Test</button>' +
       '</div>' +
     '</div>';
 
@@ -2712,9 +2951,9 @@
 
     /* 3. Sub-Tabs */
     html += '<div class="analytics-nav-tabs" role="tablist">' +
-      '<button type="button" class="analytics-tab-btn' + (activeTab === "records" ? " active" : "") + '" data-tab-id="records">📝 Past Test Records (' + totalTests + ')</button>' +
-      '<button type="button" class="analytics-tab-btn' + (activeTab === "subjects" ? " active" : "") + '" data-tab-id="subjects">📊 Subject Breakdown</button>' +
-      '<button type="button" class="analytics-tab-btn' + (activeTab === "insights" ? " active" : "") + '" data-tab-id="insights">🎯 Strengths &amp; Focus</button>' +
+      '<button type="button" class="analytics-tab-btn' + (activeTab === "records" ? " active" : "") + '" data-tab-id="records">📝 Records (' + totalTests + ')</button>' +
+      '<button type="button" class="analytics-tab-btn' + (activeTab === "subjects" ? " active" : "") + '" data-tab-id="subjects">📊 Subjects</button>' +
+      '<button type="button" class="analytics-tab-btn' + (activeTab === "insights" ? " active" : "") + '" data-tab-id="insights">🎯 Focus Tips</button>' +
     '</div>';
 
     /* Tab Content */
@@ -2737,13 +2976,16 @@
             return '<button type="button" class="sub-chip' + (subFilter === fs.id ? ' active' : '') + '" data-filter-sub="' + esc(fs.id) + '">' + esc(fs.label) + '</button>';
           }).join('') +
         '</div>' +
-        '<div style="display:flex;align-items:center;gap:6px;">' +
-          '<span style="font-size:11.5px;color:var(--muted);font-weight:600;">Sort:</span>' +
-          '<select id="selectAnalyticsSort" class="drawer-class-select" style="padding:4px 8px;font-size:12px;border-radius:8px;">' +
-            '<option value="latest"' + (sortOrder === "latest" ? " selected" : "") + '>Latest First</option>' +
-            '<option value="highest"' + (sortOrder === "highest" ? " selected" : "") + '>Highest Score</option>' +
-            '<option value="lowest"' + (sortOrder === "lowest" ? " selected" : "") + '>Lowest Score</option>' +
-          '</select>' +
+        '<div class="analytics-sort-bar">' +
+          '<span class="analytics-count-lbl">' + allRecords.filter(function (r) { return subFilter === "all" || r.subjectId.indexOf(subFilter) !== -1; }).length + ' tests</span>' +
+          '<div style="display:flex;align-items:center;gap:6px;">' +
+            '<span style="font-size:11px;color:var(--muted);font-weight:700;">Sort:</span>' +
+            '<select id="selectAnalyticsSort" class="drawer-class-select" style="padding:4px 8px;font-size:11.5px;border-radius:8px;">' +
+              '<option value="latest"' + (sortOrder === "latest" ? " selected" : "") + '>Latest</option>' +
+              '<option value="highest"' + (sortOrder === "highest" ? " selected" : "") + '>Highest %</option>' +
+              '<option value="lowest"' + (sortOrder === "lowest" ? " selected" : "") + '>Lowest %</option>' +
+            '</select>' +
+          '</div>' +
         '</div>' +
       '</div>';
 
@@ -2786,7 +3028,7 @@
         displayRecords.forEach(function (rec) {
           var accClass = rec.percentage >= 75 ? "high" : rec.percentage >= 50 ? "mid" : "low";
           var barColor = rec.percentage >= 75 ? "var(--brand)" : rec.percentage >= 50 ? "var(--warn)" : "var(--danger)";
-          html += '<div class="test-record-card">' +
+          html += '<div class="test-record-card acc-' + accClass + '">' +
             '<div class="test-record-head">' +
               '<div class="test-sub-tag">' +
                 '<span class="test-sub-icon-badge">' + rec.icon + '</span>' +
@@ -2804,17 +3046,17 @@
                 '<span class="test-score-num">' + rec.earned + '</span>' +
                 '<span class="test-score-denom">/ ' + rec.max + ' Marks</span>' +
               '</div>' +
-              '<span class="test-accuracy-text ' + accClass + '">' + rec.percentage + '% Accuracy</span>' +
+              '<span class="test-accuracy-text ' + accClass + '">' + rec.percentage + '%</span>' +
             '</div>' +
             '<div class="test-progress-bar-wrap">' +
               '<div class="test-progress-bar-fill" style="width:' + rec.percentage + '%;background:' + barColor + ';"></div>' +
             '</div>' +
             '<div class="test-record-foot">' +
               '<div class="test-foot-meta">' +
-                '<span>⏱️ ' + rec.durationMin + ' mins</span>' +
-                '<span>📝 ' + rec.qCount + ' Qs Attempted</span>' +
+                '<span>⏱ ' + rec.durationMin + 'm</span>' +
+                '<span>📝 ' + rec.qCount + ' Qs</span>' +
               '</div>' +
-              '<button type="button" class="btn btn-sm btn-primary" data-action="practice-sub" data-sub="' + esc(rec.subjectId) + '">Retake / Practice →</button>' +
+              '<button type="button" class="btn btn-sm btn-primary" data-action="practice-sub" data-sub="' + esc(rec.subjectId) + '">Retake →</button>' +
             '</div>' +
           '</div>';
         });
@@ -3405,6 +3647,22 @@
     if (btnXp) btnXp.addEventListener("click", function () { invokePortalModal("openXpBreakdownModal", "dashboard"); });
     var btnLb = $("btnTopBarLeaderboard");
     if (btnLb) btnLb.addEventListener("click", function () { invokePortalModal("openLeaderboardModal", "dashboard"); });
+    var btnAdmSync = $("btnAdminTopSync");
+    if (btnAdmSync) btnAdmSync.addEventListener("click", function () {
+      var frame = $("frameDashboard");
+      if (frame && frame.contentWindow) {
+        try { frame.contentWindow.postMessage({ source: "abhyas-android-shell", type: "adminSync" }, "*"); } catch (_e) {}
+      }
+      toast("Syncing admin data…");
+    });
+    var btnAdmAlerts = $("btnAdminTopAlerts");
+    if (btnAdmAlerts) btnAdmAlerts.addEventListener("click", openAdminAlertsModal);
+    var btnAdmSignOut = $("btnAdminTopSignOut");
+    if (btnAdmSignOut) btnAdmSignOut.addEventListener("click", function () {
+      var dl = $("btnDrawerLogout");
+      if (dl) dl.click();
+    });
+    bindGlobalBack();
 
     /* Bottom Nav */
     document.querySelectorAll("#bottomNav .nav-item").forEach(function (btn) {
@@ -3597,96 +3855,6 @@
     /* Floating AI Tutor Bubble */
     $("aiTutorFab").addEventListener("click", function () { openAiTutorModal(); });
 
-    /* Floating View as Admin Shortcut (Preview Testing Only — zero password) */
-    function enterPreviewAdminMode(afterAction) {
-      return fetch("/__preview/view-as-admin", {
-        method: "POST",
-        credentials: "same-origin",
-        headers: { "Content-Type": "application/json" }
-      })
-        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
-        .then(function (res) {
-          if (!res.ok || !res.data || !res.data.user) {
-            throw new Error((res.data && res.data.error) || "Could not switch to Admin mode.");
-          }
-          var u = res.data.user;
-          state.studentName = u.name || "Preview Admin";
-          state.auth = {
-            configured: true,
-            signedIn: true,
-            consentAccepted: true,
-            isAdmin: true,
-            role: u.role || "super_admin",
-            guestMode: false,
-            uid: String(u.id || "1"),
-            email: u.email || "preview.admin@abhyasos.local",
-            displayName: u.name || "Preview Admin",
-            provider: "preview-admin",
-            phoneNumber: "",
-            recentEmail: u.email || "preview.admin@abhyasos.local",
-            recentName: u.name || "Preview Admin",
-            recentProvider: "preview-admin",
-            csrfToken: res.data.csrfToken || ""
-          };
-          saveState(true);
-          broadcastToPortals({ type: "authResult" });
-          updateChrome();
-          if (typeof afterAction === "function") afterAction();
-        })
-        .catch(function (err) {
-          toast(err.message || "Admin view failed");
-        });
-    }
-
-    function openAdminTestModal() {
-      var isAdmin = !!(state.auth && state.auth.signedIn && state.auth.isAdmin);
-      var statusText = isAdmin
-        ? ("Active: Super Admin (" + esc(state.auth.email || "preview.admin") + ")")
-        : "Viewing as Student / Guest";
-
-      var html = '<p class="page-sub" style="margin-top:0;">Preview-only <strong>View as Admin</strong> shortcut — no password required. Status: <strong>' + statusText + '</strong>.</p>' +
-        '<div style="display:flex;flex-direction:column;gap:8px;">' +
-        '<button type="button" class="btn btn-primary" id="btnOpenAppAdmin" style="width:100%;">Open App Admin Section (Android)</button>' +
-        '<a href="/__preview/view-as-admin?next=/admin" class="btn btn-accent" style="width:100%;text-align:center;text-decoration:none;">Open PHP Admin Panel (/admin)</a>' +
-        (isAdmin
-          ? '<button type="button" class="btn btn-danger" id="btnExitAdminView" style="width:100%;">Exit Admin (View as Student)</button>'
-          : '') +
-        '</div>' +
-        '<p style="font-size:11.5px;color:var(--muted);margin:12px 0 0;">Both panels load real data from the preview SQLite database. Production auth inside <code>apps/php/</code> stays protected.</p>';
-
-      openModal("View as Admin (Testing)", html, function (body) {
-        body.querySelector("#btnOpenAppAdmin").addEventListener("click", function (ev) {
-          ev.currentTarget.disabled = true;
-          enterPreviewAdminMode(function () {
-            closeModal();
-            switchTab("dashboard");
-            setTimeout(function () {
-              invokePortalModal("openPortalAdminPanel", "dashboard");
-            }, 220);
-            toast("Admin Mode active — opening App Admin Panel");
-          });
-        });
-
-        var exitBtn = body.querySelector("#btnExitAdminView");
-        if (exitBtn) {
-          exitBtn.addEventListener("click", function () {
-            var csrf = (state.auth && state.auth.csrfToken) || "";
-            var hdrs = { "X-Requested-With": "XMLHttpRequest" };
-            if (csrf) hdrs["X-CSRF-Token"] = csrf;
-            fetch("/api/auth/logout", { method: "POST", credentials: "same-origin", headers: hdrs }).catch(function () {});
-            state.auth = defaultState().auth;
-            state.auth.guestMode = true;
-            saveState(true);
-            broadcastToPortals({ type: "authResult" });
-            updateChrome();
-            closeModal();
-            toast("Switched back to Student view");
-          });
-        }
-      });
-    }
-    $("adminTestFab").addEventListener("click", openAdminTestModal);
-
     /* Drawer */
     $("btnCloseDrawer").addEventListener("click", closeDrawer);
     $("drawerBackdrop").addEventListener("click", function (e) {
@@ -3710,7 +3878,7 @@
       });
     }
     var dAuthBtn = $("btnDrawerAuth");
-    if (dAuthBtn) dAuthBtn.addEventListener("click", function () { closeDrawer(); openAuthModal(); });
+    if (dAuthBtn) dAuthBtn.addEventListener("click", function () { closeDrawer(); invokePortalModal("openPortalAccountModal", "dashboard"); });
     var dLogoutBtn = $("btnDrawerLogout");
     if (dLogoutBtn) {
       dLogoutBtn.addEventListener("click", function () {
@@ -3729,16 +3897,33 @@
       });
     }
     var dAppAdmin = $("btnDrawerAppAdmin");
+    document.querySelectorAll("[data-app-admin-tab]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var tab = btn.getAttribute("data-app-admin-tab") || "users";
+        closeDrawer();
+        if (runtime.activeTab !== "dashboard") switchTab("dashboard");
+        var frame = $("frameDashboard");
+        if (frame && frame.contentWindow) {
+          try {
+            frame.contentWindow.postMessage({ source: "abhyas-android-shell", type: "openAdminTab", tab: tab }, "*");
+          } catch (_e) {}
+        }
+      });
+    });
     if (dAppAdmin) {
       dAppAdmin.addEventListener("click", function () {
+        var isAdminUser = !!(state.auth && state.auth.signedIn && state.auth.isAdmin);
+        if (!isAdminUser) {
+          closeDrawer();
+          toast("Sign in as an admin to open the Admin Panel");
+          invokePortalModal("openPortalAccountModal", "dashboard");
+          return;
+        }
         closeDrawer();
-        enterPreviewAdminMode(function () {
-          switchTab("dashboard");
-          setTimeout(function () {
-            invokePortalModal("openPortalAdminPanel", "dashboard");
-          }, 220);
-          toast("Admin Mode active — opening App Admin Panel");
-        });
+        switchTab("dashboard");
+        setTimeout(function () {
+          invokePortalModal("openPortalAdminPanel", "dashboard");
+        }, 220);
       });
     }
     var bindDrawerClick = function (id, fn) {
@@ -3777,6 +3962,38 @@
       $("screenSyllabus").hidden = false;
     });
     bindDrawerClick("btnDrawerHomeNotices", function () { renderNotices(); $("screenNotices").hidden = false; });
+    bindDrawerClick("btnDrawerAdmSync", function () {
+      var frame = $("frameDashboard");
+      if (frame && frame.contentWindow) {
+        try { frame.contentWindow.postMessage({ source: "abhyas-android-shell", type: "adminSync" }, "*"); } catch (_e) {}
+      }
+      toast("Syncing admin data…");
+    });
+    bindDrawerClick("btnDrawerAdmAlerts", function () { openAdminAlertsModal(); });
+    bindDrawerClick("btnDrawerAdmBoardNotices", function () { renderNotices(); $("screenNotices").hidden = false; });
+    bindDrawerClick("btnDrawerAdmExport", function () {
+      try {
+        var snap = {
+          exportedAt: new Date().toISOString(),
+          liveTests: JSON.parse(localStorage.getItem("abhyasos.adminLiveTests.v1") || "[]"),
+          questionFlags: JSON.parse(localStorage.getItem("abhyasos.questionFlags.v1") || "{}"),
+          featureControls: JSON.parse(localStorage.getItem("abhyasos.featureControls.v1") || "{}"),
+          leaderboardConfig: JSON.parse(localStorage.getItem("abhyasos.leaderboardConfig.v1") || "{}")
+        };
+        var blob = new Blob([JSON.stringify(snap, null, 2)], { type: "application/json" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "abhyasos-admin-snapshot.json";
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+        toast("Admin snapshot exported!");
+      } catch (_e) { toast("Export failed"); }
+    });
+    bindDrawerClick("btnDrawerAdmStudentMode", function () {
+      var btn = $("btnDrawerModeStudent");
+      if (btn) btn.click();
+      switchTab("dashboard");
+    });
     bindDrawerClick("btnDrawerHomeAiClass", function () {
       var fab = $("aiTutorFab");
       if (fab) fab.click();
@@ -3930,6 +4147,11 @@
     window.addEventListener("message", function (e) {
       if (!e.data || e.data.source !== "abhyas-portal-frame") return;
       var msg = e.data;
+      var dashFrame = $("frameDashboard");
+      var isDashFrame = !!(dashFrame && dashFrame.contentWindow && e.source === dashFrame.contentWindow);
+      var activeFrameId = runtime.activeTab === "revision" ? "frameRevision" : (runtime.activeTab === "tests" ? "frameTests" : "frameDashboard");
+      var activeFrame = $(activeFrameId);
+      var isActiveFrame = !!(activeFrame && activeFrame.contentWindow && e.source === activeFrame.contentWindow);
       var cleanBadge = function (s) { return String(s || "").replace(/^[^\w\d]+/, "").trim() || String(s || ""); };
       if (msg.type === "badgeTarget" && msg.text) {
         var bTgt = $("tvTopBarTargetVal") || $("btnTopBarTarget");
@@ -3940,15 +4162,63 @@
       } else if (msg.type === "badgeXp" && msg.text) {
         var bXp = $("tvTopBarXpVal") || $("btnTopBarXp");
         if (bXp) bXp.textContent = cleanBadge(msg.text);
+      } else if (msg.type === "preLoginGate") {
+        if (!isDashFrame) return;
+        var nextGate = !!msg.active;
+        runtime.preLoginGate = nextGate;
+        if (nextGate && runtime.activeTab !== "dashboard") {
+          runtime._gbSkipPush = true;
+          switchTab("dashboard");
+          runtime._gbSkipPush = false;
+        }
+        syncShellChromeVisibility();
+      } else if (msg.type === "authFullscreen") {
+        if (!isActiveFrame && !isDashFrame) return;
+        runtime.authFullscreen = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "onboardingActive") {
+        if (!isDashFrame) return;
+        runtime.onboardingActive = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "examMode") {
+        if (!isActiveFrame) return;
+        runtime.examMode = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "portalOverlayOpen") {
+        if (!isActiveFrame) return;
+        runtime.portalOverlayOpen = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "leaderboardPage") {
+        if (!isDashFrame) return;
+        runtime.lbPageOpen = !!msg.active;
+        document.querySelectorAll("#bottomNav .nav-item").forEach(function (it) {
+          var on = !msg.active && it.getAttribute("data-tab") === runtime.activeTab;
+          it.classList.toggle("active", on);
+          if (on) it.setAttribute("aria-current", "page"); else it.removeAttribute("aria-current");
+        });
+        syncShellChromeVisibility();
       } else if (msg.type === "xpHubFullscreen") {
-        var bottomNav = $("bottomNav");
-        var topBar = $("topAppBar");
-        var drawerBtn = $("btnOpenDrawer");
-        if (bottomNav) bottomNav.style.display = msg.active ? "none" : "";
-        if (topBar) topBar.style.display = msg.active ? "none" : "";
-        if (drawerBtn) drawerBtn.style.display = msg.active ? "none" : "";
+        if (!isDashFrame) return;
+        runtime.xpFullscreen = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "adminPanelOpen") {
+        if (!isActiveFrame && !isDashFrame) return;
+        runtime.adminPanelOpen = !!msg.active;
+        syncShellChromeVisibility();
+      } else if (msg.type === "roleChrome") {
+        if (!isDashFrame) return;
+        runtime.studentChrome = msg.showStudent !== false;
+        if (runtime.studentChrome) runtime.adminHomeTab = "home";
+        updateChrome();
+      } else if (msg.type === "adminHomeTab") {
+        if (!isDashFrame) return;
+        runtime.adminHomeTab = String(msg.tab || "home");
+        syncShellChromeVisibility();
       }
-      else if (msg.type === "openDrawer") openDrawer();
+      else if (msg.type === "openDrawer") {
+        if (runtime.preLoginGate || runtime.authFullscreen || runtime.onboardingActive || runtime.examMode) return;
+        openDrawer(msg.mode || ((!runtime.studentChrome || runtime.adminPanelOpen) ? "admin" : ""));
+      }
       else if (msg.type === "openSettings") { renderSettings(); $("screenSettings").hidden = false; }
       else if (msg.type === "openNotices") { renderNotices(); $("screenNotices").hidden = false; }
       else if (msg.type === "openTestHistoryHub" || msg.type === "openAnalytics") { renderAnalyticsScreen(); $("screenAnalytics").hidden = false; }
@@ -3963,6 +4233,9 @@
         broadcastToPortals({ type: "applyTheme", themeMode: state.themeMode });
       } else if (msg.type === "stateChanged" || msg.type === "profileUpdated" || msg.type === "authUpdated") {
         state = loadState();
+        if (msg.type === "authUpdated") {
+          runtime.preLoginGate = !!(state.auth && state.auth.configured !== false && !state.auth.signedIn && !state.auth.guestMode);
+        }
         applyThemeAndScale();
         updateChrome();
       }
@@ -4027,6 +4300,7 @@
           csrfToken: d.csrfToken || ""
         };
         saveState(false);
+        runtime.preLoginGate = false;
         broadcastToPortals({ type: "authResult" });
         updateChrome();
         syncProgressWithPhp("pull", true);

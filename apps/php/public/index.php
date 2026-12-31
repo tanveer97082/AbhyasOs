@@ -238,6 +238,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
         $method === 'GET' && $path === '/api/taxonomy' => (new NotesController())->taxonomy(),
         $method === 'GET' && $path === '/api/chapter' => (new NotesController())->chapter(),
+        $method === 'GET' && $path === '/api/notes/topic-recall' => (new NotesController())->topicRecall(),
         $method === 'GET' && $path === '/api/offline/manifest' => (new NotesController())->offlineManifest(),
 
         // OpenCode / BYO-API-Key AI Online Class stateless relay

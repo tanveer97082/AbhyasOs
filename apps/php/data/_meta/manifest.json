@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2.0.0",
   "layout": "v2",
-  "generatedAt": "2026-12-30T19:30:38.929933+00:00",
+  "generatedAt": "2026-12-31T15:56:31.539988+00:00",
   "migratedAt": "2026-12-30T19:22:10.656198+00:00",
-  "totalJsonFiles": 2559,
-  "totalBytes": 252586442,
+  "totalJsonFiles": 2628,
+  "totalBytes": 352737435,
   "indices": {
     "tagsRegistry": "_meta/tags_registry.json",
     "pathAliases": "_meta/path_aliases.json",
@@ -13,6 +13,7 @@
     "taxonomyIndex": "_meta/taxonomy/index.json",
     "revisionIndex": "revision_data/index.json",
     "under10Index": "pyq_data/under10/index.json",
+    "foundationIndex": "pyq_data/under10/foundation/index.json",
     "jnvstIndex": "pyq_data/under10/jnvst/index.json",
     "olympiadIndex": "pyq_data/competitive/olympiad_ntse/index.json",
     "modelPapersIndex": "model_papers/index.json",
@@ -34,17 +35,17 @@
     "prefixAliases": 39,
     "fileAliases": 44,
     "competitiveExamsSplit": 26,
-    "competitiveExamsIndexBytes": 18358,
+    "competitiveExamsIndexBytes": 18360,
     "taxonomyUniqueFiles": 75,
     "taxonomySubjects": 79,
-    "indexedQuestions": 89813,
-    "indexedTags": 19
+    "indexedQuestions": 103399,
+    "indexedTags": 47
   },
   "datasets": {
     "chapterNotes": {
-      "files": 1054,
-      "bytes": 73423656,
-      "questions": 23397
+      "files": 1055,
+      "bytes": 126069082,
+      "questions": 35758
     },
     "revisionData": {
       "files": 1054,
@@ -52,39 +53,39 @@
       "chapters": 1054
     },
     "modelPapers": {
-      "files": 30,
-      "bytes": 13249990,
-      "questions": 9860
+      "files": 41,
+      "bytes": 18673439,
+      "questions": 10564
     },
     "practiceBank": {
       "files": 79,
-      "bytes": 19939475,
+      "bytes": 24745974,
       "questions": 14853
     },
     "competitiveBank": {
       "neet": {
         "files": 92,
-        "bytes": 47563519
+        "bytes": 54122742
       },
       "jee": {
         "files": 84,
-        "bytes": 43188920
+        "bytes": 49739145
       },
       "questions": 39789
     },
     "under10Jnvst": {
-      "files": 22,
-      "bytes": 2337865,
-      "questions": 1835
+      "files": 25,
+      "bytes": 3204565,
+      "questions": 2014
     },
     "olympiadNtse": {
-      "files": 5,
-      "bytes": 94820,
-      "questions": 79
+      "files": 26,
+      "bytes": 1737455,
+      "questions": 421
     },
     "examData": {
-      "files": 35,
-      "bytes": 31484961,
+      "files": 68,
+      "bytes": 50816281,
       "competitiveExams": 26
     },
     "taxonomyCache": {
@@ -107,7 +108,7 @@
   },
   "retainedLegacy": [
     "notes_data/_fixtures/old-schema-chapter.json (referenced by scripts/test-contracts.mjs and scripts/migrate-old-schema.mjs)",
-    "pyq_data/under10/under10_pyq_sets.json (legacy API compatibility)",
+    "pyq_data/under10/foundation/under10_pyq_sets.json (legacy API compatibility)",
     "pyq_data/under10/jnvst/jnvst_pyq_sets.json (legacy API compatibility)",
     "pyq_data/competitive/olympiad_ntse/competitive_pyq_sets.json (legacy API compatibility)"
   ],

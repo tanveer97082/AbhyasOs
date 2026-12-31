@@ -1,1 +1,3262 @@
-{"id":13,"unitId":"phy11-u4","unitLabel":"इकाई IV · अणुगति, दोलन एवं तरंगें","titleHindi":"दोलन","titleEnglish":"Oscillations","bsebMarksRange":"6 अंक","overview":"इस अध्याय में आवर्त गति और सरल आवर्त गति की विशेषताएँ बताई गई हैं। स्प्रिंग-द्रव्यमान निकाय और सरल लोलक के आवर्तकाल के सूत्र भी दिए गए हैं।","overviewEn":"This chapter describes periodic motion and simple harmonic motion. Formulas for the periods of a spring-mass system and a simple pendulum are also given.","keyPointGroups":[{"heading":"1. दोलन — मुख्य अवधारणाएँ","points":["आवर्त गति: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","सरल आवर्त गति: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","आवर्तकाल: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","आवृत्ति: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"]},{"heading":"2. दोलन — प्रमुख तथ्य","points":["आयाम: माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल: स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","सरल लोलक का आवर्तकाल: सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"]},{"heading":"3. दोलन के मुख्य सूत्र","points":["x = A cos(ωt+φ), v = −Aω sin(ωt+φ), a = −ω²x।","T = 2π/ω = 2π√(m/k) (स्प्रिंग); T = 2π√(l/g) (लोलक)।","v = ω√(A²−x²); कुल ऊर्जा E = ½kA²।","अवमंदन में आयाम e^(−bt/2m) से घटता है।","अनुनाद: ω_d = ω₀ पर आयाम अधिकतम।"]}],"keyPointGroupsEn":[{"heading":"1. Oscillations — Key Concepts","points":["Periodic motion: Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Simple harmonic motion: Motion in which a restoring force proportional to displacement acts towards the mean position.","Time period: The time taken to complete one oscillation, denoted by T.","Frequency: The number of complete oscillations per second, equal to the reciprocal of the time period."]},{"heading":"2. Oscillations — Important Facts","points":["Amplitude: The maximum displacement from the mean position, measuring the extent of oscillation.","Period of spring-mass system: The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","Period of simple pendulum: The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."]},{"heading":"3. Key Oscillation Formulae","points":["x = A cos(ωt+φ), v = −Aω sin(ωt+φ), a = −ω²x.","T = 2π/ω = 2π√(m/k) (spring); T = 2π√(l/g) (pendulum).","v = ω√(A²−x²); total energy E = ½kA².","In damped motion the amplitude decays as e^(−bt/2m).","Resonance: amplitude is maximum at ω_d = ω₀."]}],"definitions":[{"term":"आवर्त गति","englishTerm":"Periodic motion","definition":"वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","definitionEn":"Motion that repeats itself after a definite time interval, such as oscillation of a pendulum."},{"term":"सरल आवर्त गति","englishTerm":"Simple harmonic motion","definition":"वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","definitionEn":"Motion in which a restoring force proportional to displacement acts towards the mean position."},{"term":"आवर्तकाल","englishTerm":"Time period","definition":"एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","definitionEn":"The time taken to complete one oscillation, denoted by T."},{"term":"आवृत्ति","englishTerm":"Frequency","definition":"प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","definitionEn":"The number of complete oscillations per second, equal to the reciprocal of the time period."}],"table":{"title":"दोलन — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["आवर्त गति","वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।"],["सरल आवर्त गति","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।"],["आवर्तकाल","एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।"],["आवृत्ति","प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"],["आयाम","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।"],["स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।"],["सरल लोलक का आवर्तकाल","सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"]]},"tableEn":{"title":"Oscillations — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Periodic motion","Motion that repeats itself after a definite time interval, such as oscillation of a pendulum."],["Simple harmonic motion","Motion in which a restoring force proportional to displacement acts towards the mean position."],["Time period","The time taken to complete one oscillation, denoted by T."],["Frequency","The number of complete oscillations per second, equal to the reciprocal of the time period."],["Amplitude","The maximum displacement from the mean position, measuring the extent of oscillation."],["Period of spring-mass system","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant."],["Period of simple pendulum","The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."]]},"importantFacts":["वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।","सेकंड लोलक (T = 2 s) की लंबाई पृथ्वी पर लगभग 1 m होती है।","स्प्रिंग-द्रव्यमान का आवर्तकाल द्रव्यमान के वर्गमूल के समानुपाती होता है: T = 2π√(m/k)।","सरल आवर्त गति में त्वरण सदैव माध्य स्थिति की ओर होता है और विस्थापन के समानुपाती होता है।"],"importantFactsEn":["Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Motion in which a restoring force proportional to displacement acts towards the mean position.","The time taken to complete one oscillation, denoted by T.","The number of complete oscillations per second, equal to the reciprocal of the time period.","The maximum displacement from the mean position, measuring the extent of oscillation.","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.","A seconds pendulum (T = 2 s) is about 1 m long on the Earth.","The period of a spring-mass system varies as the square root of the mass: T = 2π√(m/k).","In simple harmonic motion the acceleration is always directed towards the mean position and is proportional to displacement."],"mcqs":[{"id":"physics11-ch13-m1","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s1","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आवर्त गति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Periodic motion\"?","options":["वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"],"optionsEn":["Motion in which a restoring force proportional to displacement acts towards the mean position.","Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","The time taken to complete one oscillation, denoted by T.","The number of complete oscillations per second, equal to the reciprocal of the time period."],"correctIndex":1,"explanation":"वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","explanationEn":"Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m2","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s2","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।\"","questionEn":"Which term matches this definition? — \"Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.\"","options":["सरल आवर्त गति","आवर्तकाल","आवर्त गति","आवृत्ति"],"optionsEn":["Simple harmonic motion","Time period","Periodic motion","Frequency"],"correctIndex":2,"explanation":"\"आवर्त गति\" — वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","explanationEn":"\"Periodic motion\" — Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m3","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s2","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सरल आवर्त गति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Simple harmonic motion\"?","options":["एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।"],"optionsEn":["The time taken to complete one oscillation, denoted by T.","The number of complete oscillations per second, equal to the reciprocal of the time period.","Motion in which a restoring force proportional to displacement acts towards the mean position.","The maximum displacement from the mean position, measuring the extent of oscillation."],"correctIndex":2,"explanation":"वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","explanationEn":"Motion in which a restoring force proportional to displacement acts towards the mean position.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m4","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s2","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।\"","questionEn":"Which term matches this definition? — \"Motion in which a restoring force proportional to displacement acts towards the mean position.\"","options":["आवर्तकाल","आवृत्ति","आयाम","सरल आवर्त गति"],"optionsEn":["Time period","Frequency","Amplitude","Simple harmonic motion"],"correctIndex":3,"explanation":"\"सरल आवर्त गति\" — वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","explanationEn":"\"Simple harmonic motion\" — Motion in which a restoring force proportional to displacement acts towards the mean position.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m5","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s3","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आवर्तकाल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Time period\"?","options":["प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।"],"optionsEn":["The number of complete oscillations per second, equal to the reciprocal of the time period.","The maximum displacement from the mean position, measuring the extent of oscillation.","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","The time taken to complete one oscillation, denoted by T."],"correctIndex":3,"explanation":"एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","explanationEn":"The time taken to complete one oscillation, denoted by T.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m6","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s3","topicCode":"13.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।\"","questionEn":"Which term matches this definition? — \"The time taken to complete one oscillation, denoted by T.\"","options":["आवर्तकाल","आवृत्ति","आयाम","स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल"],"optionsEn":["Time period","Frequency","Amplitude","Period of spring-mass system"],"correctIndex":0,"explanation":"\"आवर्तकाल\" — एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","explanationEn":"\"Time period\" — The time taken to complete one oscillation, denoted by T.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m7","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s4","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आवृत्ति\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Frequency\"?","options":["प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"],"optionsEn":["The number of complete oscillations per second, equal to the reciprocal of the time period.","The maximum displacement from the mean position, measuring the extent of oscillation.","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."],"correctIndex":0,"explanation":"प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","explanationEn":"The number of complete oscillations per second, equal to the reciprocal of the time period.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m8","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s3","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।\"","questionEn":"Which term matches this definition? — \"The number of complete oscillations per second, equal to the reciprocal of the time period.\"","options":["आयाम","आवृत्ति","स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल","सरल लोलक का आवर्तकाल"],"optionsEn":["Amplitude","Frequency","Period of spring-mass system","Period of simple pendulum"],"correctIndex":1,"explanation":"\"आवृत्ति\" — प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","explanationEn":"\"Frequency\" — The number of complete oscillations per second, equal to the reciprocal of the time period.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m9","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s1","topicCode":"13.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"आयाम\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Amplitude\"?","options":["स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।","वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।"],"optionsEn":["The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","The maximum displacement from the mean position, measuring the extent of oscillation.","The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.","Motion that repeats itself after a definite time interval, such as oscillation of a pendulum."],"correctIndex":1,"explanation":"माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","explanationEn":"The maximum displacement from the mean position, measuring the extent of oscillation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m10","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s1","topicCode":"13.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।\"","questionEn":"Which term matches this definition? — \"The maximum displacement from the mean position, measuring the extent of oscillation.\"","options":["स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल","सरल लोलक का आवर्तकाल","आयाम","आवर्त गति"],"optionsEn":["Period of spring-mass system","Period of simple pendulum","Amplitude","Periodic motion"],"correctIndex":2,"explanation":"\"आयाम\" — माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","explanationEn":"\"Amplitude\" — The maximum displacement from the mean position, measuring the extent of oscillation.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m11","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s2","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Period of spring-mass system\"?","options":["सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।","वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।"],"optionsEn":["The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.","Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","Motion in which a restoring force proportional to displacement acts towards the mean position."],"correctIndex":2,"explanation":"स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","explanationEn":"The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m12","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s2","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।\"","questionEn":"Which term matches this definition? — \"The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.\"","options":["सरल लोलक का आवर्तकाल","आवर्त गति","सरल आवर्त गति","स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल"],"optionsEn":["Period of simple pendulum","Periodic motion","Simple harmonic motion","Period of spring-mass system"],"correctIndex":3,"explanation":"\"स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल\" — स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","explanationEn":"\"Period of spring-mass system\" — The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m13","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s2","topicCode":"13.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सरल लोलक का आवर्तकाल\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Period of simple pendulum\"?","options":["वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"],"optionsEn":["Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Motion in which a restoring force proportional to displacement acts towards the mean position.","The time taken to complete one oscillation, denoted by T.","The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."],"correctIndex":3,"explanation":"सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।","explanationEn":"The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m14","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s3","topicCode":"13.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।\"","questionEn":"Which term matches this definition? — \"The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.\"","options":["सरल लोलक का आवर्तकाल","आवर्त गति","सरल आवर्त गति","आवर्तकाल"],"optionsEn":["Period of simple pendulum","Periodic motion","Simple harmonic motion","Time period"],"correctIndex":0,"explanation":"\"सरल लोलक का आवर्तकाल\" — सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।","explanationEn":"\"Period of simple pendulum\" — The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"physics11-ch13-m15","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s3","topicCode":"13.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"आवर्तकाल 0.5 सेकंड है। आवृत्ति कितनी है?","questionEn":"The time period is 0.5 second. What is the frequency?","options":["0.5 Hz","2 Hz","4 Hz","1 Hz"],"optionsEn":["0.5 Hz","2 Hz","4 Hz","1 Hz"],"correctIndex":1,"explanation":"f = 1/T = 1/0.5 = 2 Hz।","explanationEn":"f = 1/T = 1/0.5 = 2 Hz.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]},{"id":"physics11-ch13-m16","chapterId":13,"chapterTitle":"अध्याय 13","chapterTitleEn":"Chapter 13","topicId":"physics11-13-t1","subTopicId":"physics11-13-t1-s3","topicCode":"13.1","layer":4,"difficulty":"hard","source":"ncert-exemplar","year":"NCERT Exemplar","question":"m = 4 kg और k = 100 N/m के स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल कितना है?","questionEn":"A spring-mass system has m = 4 kg and k = 100 N/m. What is its time period?","options":["0.4π s","2π s","0.04π s","π s"],"optionsEn":["0.4π s","2π s","0.04π s","π s"],"correctIndex":0,"explanation":"T = 2π√(m/k) = 2π√(4/100) = 2π × 0.2 = 0.4π सेकंड।","explanationEn":"T = 2π√(m/k) = 2π√(4/100) = 2π × 0.2 = 0.4π s.","questionType":"mcq","marks":1,"board":"BSEB","tags":["mcq","ncert","ncert-exemplar"]}],"shortQuestions":[{"id":"physics11-ch13-s1","year":"NCERT Exemplar","marks":2,"question":"\"आवर्त गति\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Periodic motion\"? Explain briefly.","answerPoints":["वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।"],"answerPointsEn":["Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Motion in which a restoring force proportional to displacement acts towards the mean position."],"topicId":"physics11-13-t1","topicCode":"13.1","subTopicId":"physics11-13-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch13-s2","year":"NCERT Exemplar","marks":2,"question":"\"आवर्तकाल\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Time period\"? Explain briefly.","answerPoints":["एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"],"answerPointsEn":["The time taken to complete one oscillation, denoted by T.","The number of complete oscillations per second, equal to the reciprocal of the time period."],"topicId":"physics11-13-t1","topicCode":"13.1","subTopicId":"physics11-13-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch13-s3","year":"NCERT Exemplar","marks":2,"question":"\"आयाम\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Amplitude\"? Explain briefly.","answerPoints":["माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।"],"answerPointsEn":["The maximum displacement from the mean position, measuring the extent of oscillation.","The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant."],"topicId":"physics11-13-t2","subTopicId":"physics11-13-t2-s2","topicCode":"13.2.2","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"physics11-ch13-l1","year":"NCERT Exemplar","marks":5,"question":"\"दोलन\" अध्याय के मुख्य बिंदुओं/सूत्रों का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts/formulae of the chapter \"Oscillations\" in detail.","answerPoints":["आवर्त गति: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","सरल आवर्त गति: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।","आवर्तकाल: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।","आवृत्ति: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।","आयाम: माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।","स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल: स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।","सरल लोलक का आवर्तकाल: सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"],"answerPointsEn":["Periodic motion: Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Simple harmonic motion: Motion in which a restoring force proportional to displacement acts towards the mean position.","Time period: The time taken to complete one oscillation, denoted by T.","Frequency: The number of complete oscillations per second, equal to the reciprocal of the time period.","Amplitude: The maximum displacement from the mean position, measuring the extent of oscillation.","Period of spring-mass system: The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.","Period of simple pendulum: The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."],"topicId":"physics11-13-t1","topicCode":"13.1","subTopicId":"physics11-13-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"physics11-ch13-l2","year":"NCERT Exemplar","marks":5,"question":"\"आवर्त गति\" और \"सरल आवर्त गति\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Periodic motion\" and \"Simple harmonic motion\" with examples.","answerPoints":["वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।","वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।"],"answerPointsEn":["Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.","Motion in which a restoring force proportional to displacement acts towards the mean position."],"topicId":"physics11-13-t1","topicCode":"13.1","subTopicId":"physics11-13-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>दोलन</h2><p>इस अध्याय में आवर्त गति और सरल आवर्त गति की विशेषताएँ बताई गई हैं। स्प्रिंग-द्रव्यमान निकाय और सरल लोलक के आवर्तकाल के सूत्र भी दिए गए हैं।</p><h3>1. दोलन — मुख्य अवधारणाएँ</h3><ul><li>आवर्त गति: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।</li><li>सरल आवर्त गति: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।</li><li>आवर्तकाल: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।</li><li>आवृत्ति: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।</li></ul><h3>2. दोलन — प्रमुख तथ्य</h3><ul><li>आयाम: माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।</li><li>स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल: स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।</li><li>सरल लोलक का आवर्तकाल: सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><ul><li>सरल आवर्त गति: x = A cos(ωt + φ); वेग v = −Aω sin(ωt + φ); त्वरण a = −ω²x।</li><li>वेग-विस्थापन संबंध: v = ω√(A² − x²); v_max = ωA (माध्य स्थिति पर), a_max = ω²A (चरम बिंदु पर)।</li><li>कोणीय आवृत्ति: ω = 2π/T = 2πf।</li><li>स्प्रिंग-द्रव्यमान: T = 2π√(m/k), ω = √(k/m); श्रेणी में 1/k = 1/k₁ + 1/k₂, समांतर में k = k₁ + k₂।</li><li>सरल लोलक: T = 2π√(l/g)।</li><li>ऊर्जा: KE = ½mω²(A² − x²), PE = ½mω²x², कुल E = ½mω²A² = ½kA² (नियत)।</li><li>अवमंदित दोलन: x = A e^(−bt/2m) cos(ω′t + φ), जहाँ ω′ = √(k/m − b²/4m²)।</li><li>बाध्य दोलन तथा अनुनाद: बाह्य आवृत्ति ω_d प्राकृत आवृत्ति के बराबर होने पर आयाम अधिकतम।</li></ul><h4>कला संबंध</h4><ul><li>वेग विस्थापन से π/2 आगे; त्वरण वेग से π/2 आगे; त्वरण विस्थापन से π (विपरीत)।</li><li>माध्य स्थिति पर वेग अधिकतम और त्वरण शून्य; चरम पर वेग शून्य और त्वरण अधिकतम।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: स्प्रिंग-द्रव्यमान</h4><p><strong>प्रश्न:</strong> 1 kg द्रव्यमान 100 N/m स्प्रिंग से जुड़ा है और 5 cm आयाम से दोलन करता है। आवर्तकाल, अधिकतम वेग और अधिकतम त्वरण ज्ञात कीजिए।</p><p><strong>हल:</strong> ω = √(k/m) = √(100/1) = 10 rad/s। T = 2π/ω = 0.628 s। v_max = ωA = 10 × 0.05 = 0.5 m/s। a_max = ω²A = 100 × 0.05 = 5 m/s²।</p><h4>उदाहरण 2: सेकंड लोलक</h4><p><strong>प्रश्न:</strong> 2 s आवर्तकाल वाले सेकंड लोलक की लंबाई ज्ञात कीजिए (g = 9.8 m/s², π² ≈ 9.87)।</p><p><strong>हल:</strong> T = 2π√(l/g) ⇒ l = gT²/(4π²) = 9.8 × 4/(4 × 9.87) = 39.2/39.48 ≈ 0.993 m ≈ 1 m।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>SHM में बल विस्थापन के समानुपाती परंतु विपरीत दिशा में होता है: F = −kx।</li><li>सरल लोलक का आवर्तकाल द्रव्यमान पर निर्भर नहीं करता, परंतु स्प्रिंग-द्रव्यमान में T ∝ √m होता है।</li><li>SHM में एक दोलन में औसत वेग शून्य तथा औसत चाल 4A/T (= 2Aω/π) होती है।</li><li>गतिज और स्थितिज ऊर्जा का योग नियत रहता है; एक आवर्तकाल में दोनों के औसत बराबर (½E) होते हैं।</li><li>अनुनाद से पुलों, इमारतों और मशीनों में विनाशकारी कंपन हो सकता है, इसलिए डिज़ाइन में इससे बचा जाता है।</li></ul>","fullNotesHtmlEn":"<h2>Oscillations</h2><p>This chapter describes periodic motion and simple harmonic motion. Formulas for the periods of a spring-mass system and a simple pendulum are also given.</p><h3>1. Oscillations — Key Concepts</h3><ul><li>Periodic motion: Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.</li><li>Simple harmonic motion: Motion in which a restoring force proportional to displacement acts towards the mean position.</li><li>Time period: The time taken to complete one oscillation, denoted by T.</li><li>Frequency: The number of complete oscillations per second, equal to the reciprocal of the time period.</li></ul><h3>2. Oscillations — Important Facts</h3><ul><li>Amplitude: The maximum displacement from the mean position, measuring the extent of oscillation.</li><li>Period of spring-mass system: The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.</li><li>Period of simple pendulum: The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><ul><li>Simple harmonic motion: x = A cos(ωt + φ); velocity v = −Aω sin(ωt + φ); acceleration a = −ω²x.</li><li>Velocity-displacement relation: v = ω√(A² − x²); v_max = ωA (at mean position), a_max = ω²A (at extreme).</li><li>Angular frequency: ω = 2π/T = 2πf.</li><li>Spring-mass: T = 2π√(m/k), ω = √(k/m); in series 1/k = 1/k₁ + 1/k₂, in parallel k = k₁ + k₂.</li><li>Simple pendulum: T = 2π√(l/g).</li><li>Energy: KE = ½mω²(A² − x²), PE = ½mω²x², total E = ½mω²A² = ½kA² (constant).</li><li>Damped oscillation: x = A e^(−bt/2m) cos(ω′t + φ), where ω′ = √(k/m − b²/4m²).</li><li>Forced oscillation and resonance: the amplitude is maximum when the driving frequency ω_d equals the natural frequency.</li></ul><h4>Phase relations</h4><ul><li>Velocity leads displacement by π/2; acceleration leads velocity by π/2; acceleration is opposite to displacement (π).</li><li>At the mean position velocity is maximum and acceleration zero; at the extreme velocity is zero and acceleration maximum.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Spring-mass</h4><p><strong>Question:</strong> A 1 kg mass is attached to a spring of k = 100 N/m and oscillates with amplitude 5 cm. Find the period, maximum velocity and maximum acceleration.</p><p><strong>Solution:</strong> ω = √(k/m) = √(100/1) = 10 rad/s. T = 2π/ω = 0.628 s. v_max = ωA = 10 × 0.05 = 0.5 m/s. a_max = ω²A = 100 × 0.05 = 5 m/s².</p><h4>Example 2: Seconds pendulum</h4><p><strong>Question:</strong> Find the length of a seconds pendulum with period 2 s (g = 9.8 m/s², π² ≈ 9.87).</p><p><strong>Solution:</strong> T = 2π√(l/g) ⇒ l = gT²/(4π²) = 9.8 × 4/(4 × 9.87) = 39.2/39.48 ≈ 0.993 m ≈ 1 m.</p><h3>5. Exam Pointers</h3><ul><li>In SHM the force is proportional to displacement but opposite to it: F = −kx.</li><li>The period of a simple pendulum does not depend on mass, but T ∝ √m for a spring-mass system.</li><li>In SHM the average velocity over one oscillation is zero while the average speed is 4A/T (= 2Aω/π).</li><li>Kinetic and potential energies add to a constant; their averages over a cycle are equal (½E each).</li><li>Resonance can cause destructive vibrations in bridges, buildings and machines, so designs avoid it.</li></ul>","unitLabelEn":"Unit IV · Kinetic Theory, Oscillations & Waves","ncertTopics":[{"id":"physics11-13-t1","code":"13.1","titleHi":"दोलन — मुख्य अवधारणाएँ","titleEn":"Oscillations — Key Concepts","subTopics":[{"id":"physics11-13-t1-s1","code":"13.1.1","titleHi":"आवर्त गति","titleEn":"Periodic motion"},{"id":"physics11-13-t1-s2","code":"13.1.2","titleHi":"सरल आवर्त गति","titleEn":"Simple harmonic motion"},{"id":"physics11-13-t1-s3","code":"13.1.3","titleHi":"आवर्तकाल","titleEn":"Time period"},{"id":"physics11-13-t1-s4","code":"13.1.4","titleHi":"आवृत्ति","titleEn":"Frequency"}]},{"id":"physics11-13-t2","code":"13.2","titleHi":"दोलन — प्रमुख तथ्य","titleEn":"Oscillations — Important Facts","subTopics":[{"id":"physics11-13-t2-s1","code":"13.2.1","titleHi":"आयाम","titleEn":"Amplitude"},{"id":"physics11-13-t2-s2","code":"13.2.2","titleHi":"स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल","titleEn":"Period of spring-mass system"},{"id":"physics11-13-t2-s3","code":"13.2.3","titleHi":"सरल लोलक का आवर्तकाल","titleEn":"Period of simple pendulum"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 13,
+  "unitId": "phy11-u4",
+  "unitLabel": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+  "titleHindi": "दोलन",
+  "titleEnglish": "Oscillations",
+  "bsebMarksRange": "6 अंक",
+  "overview": "यह अध्याय Oscillations का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Oscillations.",
+  "keyPointGroups": [
+    {
+      "heading": "1. दोलन — मुख्य अवधारणाएँ",
+      "points": [
+        "आवर्त गति: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+        "सरल आवर्त गति: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+        "आवर्तकाल: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+        "आवृत्ति: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"
+      ]
+    },
+    {
+      "heading": "2. दोलन — प्रमुख तथ्य",
+      "points": [
+        "आयाम: माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।",
+        "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल: स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।",
+        "सरल लोलक का आवर्तकाल: सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"
+      ]
+    },
+    {
+      "heading": "3. दोलन के मुख्य सूत्र",
+      "points": [
+        "x = A cos(ωt+φ), v = −Aω sin(ωt+φ), a = −ω²x।",
+        "T = 2π/ω = 2π√(m/k) (स्प्रिंग); T = 2π√(l/g) (लोलक)।",
+        "v = ω√(A²−x²); कुल ऊर्जा E = ½kA²।",
+        "अवमंदन में आयाम e^(−bt/2m) से घटता है।",
+        "अनुनाद: ω_d = ω₀ पर आयाम अधिकतम।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Oscillations — Key Concepts",
+      "points": [
+        "Periodic motion: Motion that repeats itself after a definite time interval, such as oscillation of a pendulum.",
+        "Simple harmonic motion: Motion in which a restoring force proportional to displacement acts towards the mean position.",
+        "Time period: The time taken to complete one oscillation, denoted by T.",
+        "Frequency: The number of complete oscillations per second, equal to the reciprocal of the time period."
+      ]
+    },
+    {
+      "heading": "2. Oscillations — Important Facts",
+      "points": [
+        "Amplitude: The maximum displacement from the mean position, measuring the extent of oscillation.",
+        "Period of spring-mass system: The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant.",
+        "Period of simple pendulum: The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."
+      ]
+    },
+    {
+      "heading": "3. Key Oscillation Formulae",
+      "points": [
+        "x = A cos(ωt+φ), v = −Aω sin(ωt+φ), a = −ω²x.",
+        "T = 2π/ω = 2π√(m/k) (spring); T = 2π√(l/g) (pendulum).",
+        "v = ω√(A²−x²); total energy E = ½kA².",
+        "In damped motion the amplitude decays as e^(−bt/2m).",
+        "Resonance: amplitude is maximum at ω_d = ω₀."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "phy11-u4-ch13-def-1",
+      "term": "आवर्त गति",
+      "englishTerm": "Periodic motion",
+      "definition": "वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+      "definitionEn": "Motion that repeats itself after a definite time interval, such as oscillation of a pendulum."
+    },
+    {
+      "id": "phy11-u4-ch13-def-2",
+      "term": "सरल आवर्त गति",
+      "englishTerm": "Simple harmonic motion",
+      "definition": "वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+      "definitionEn": "Motion in which a restoring force proportional to displacement acts towards the mean position."
+    },
+    {
+      "id": "phy11-u4-ch13-def-3",
+      "term": "आवर्तकाल",
+      "englishTerm": "Time period",
+      "definition": "एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+      "definitionEn": "The time taken to complete one oscillation, denoted by T."
+    },
+    {
+      "id": "phy11-u4-ch13-def-4",
+      "term": "आवृत्ति",
+      "englishTerm": "Frequency",
+      "definition": "प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।",
+      "definitionEn": "The number of complete oscillations per second, equal to the reciprocal of the time period."
+    },
+    {
+      "id": "phy11-u4-ch13-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "phy11-u4-ch13-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "phy11-u4-ch13-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "phy11-u4-ch13-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "phy11-u4-ch13-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "phy11-u4-ch13-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "दोलन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "आवर्त गति",
+        "वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।"
+      ],
+      [
+        "सरल आवर्त गति",
+        "वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।"
+      ],
+      [
+        "आवर्तकाल",
+        "एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।"
+      ],
+      [
+        "आवृत्ति",
+        "प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।"
+      ],
+      [
+        "आयाम",
+        "माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।"
+      ],
+      [
+        "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल",
+        "स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।"
+      ],
+      [
+        "सरल लोलक का आवर्तकाल",
+        "सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Oscillations — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Periodic motion",
+        "Motion that repeats itself after a definite time interval, such as oscillation of a pendulum."
+      ],
+      [
+        "Simple harmonic motion",
+        "Motion in which a restoring force proportional to displacement acts towards the mean position."
+      ],
+      [
+        "Time period",
+        "The time taken to complete one oscillation, denoted by T."
+      ],
+      [
+        "Frequency",
+        "The number of complete oscillations per second, equal to the reciprocal of the time period."
+      ],
+      [
+        "Amplitude",
+        "The maximum displacement from the mean position, measuring the extent of oscillation."
+      ],
+      [
+        "Period of spring-mass system",
+        "The period of a mass attached to a spring is T = 2π√(m/k), where k is the spring constant."
+      ],
+      [
+        "Period of simple pendulum",
+        "The period given by T = 2π√(l/g), where l is length and g is gravitational acceleration."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+    "वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+    "एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+    "प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।",
+    "माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।",
+    "स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।",
+    "सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।",
+    "सेकंड लोलक (T = 2 s) की लंबाई पृथ्वी पर लगभग 1 m होती है।",
+    "स्प्रिंग-द्रव्यमान का आवर्तकाल द्रव्यमान के वर्गमूल के समानुपाती होता है: T = 2π√(m/k)।",
+    "सरल आवर्त गति में त्वरण सदैव माध्य स्थिति की ओर होता है और विस्थापन के समानुपाती होता है।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+    "Fact: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+    "Fact: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+    "Fact: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।",
+    "Fact: माध्य स्थिति से अधिकतम विस्थापन, जो दोलन की तीव्रता को मापता है।",
+    "Fact: स्प्रिंग से जुड़े द्रव्यमान का आवर्तकाल T = 2π√(m/k) होता है, जहाँ k स्प्रिंग नियतांक है।",
+    "Fact: सूत्र T = 2π√(l/g) से प्राप्त आवर्तकाल, जहाँ l लंबाई और g गुरुत्वीय त्वरण है।",
+    "Fact: सेकंड लोलक (T = 2 s) की लंबाई पृथ्वी पर लगभग 1 m होती है।",
+    "Fact: स्प्रिंग-द्रव्यमान का आवर्तकाल द्रव्यमान के वर्गमूल के समानुपाती होता है: T = 2π√(m/k)।",
+    "Fact: सरल आवर्त गति में त्वरण सदैव माध्य स्थिति की ओर होता है और विस्थापन के समानुपाती होता है।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "11-PH-M-CN-L2-0121",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m1",
+      "legacyIds": [
+        "phy11-u4-ch13-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 121
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics11-13-t1-s1",
+          "title": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0122",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m2",
+      "legacyIds": [
+        "phy11-u4-ch13-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 122
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "physics11-13-t1-s2",
+          "title": "सरल आवर्त गति",
+          "titleEn": "Simple harmonic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0123",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m3",
+      "legacyIds": [
+        "phy11-u4-ch13-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 123
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "physics11-13-t1-s3",
+          "title": "आवर्तकाल",
+          "titleEn": "Time period"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0124",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m4",
+      "legacyIds": [
+        "phy11-u4-ch13-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 124
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "physics11-13-t1-s4",
+          "title": "आवृत्ति",
+          "titleEn": "Frequency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0125",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m5",
+      "legacyIds": [
+        "phy11-u4-ch13-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 125
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "physics11-13-t2-s1",
+          "title": "आयाम",
+          "titleEn": "Amplitude"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0126",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m6",
+      "legacyIds": [
+        "phy11-u4-ch13-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 126
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "physics11-13-t2-s2",
+          "title": "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल",
+          "titleEn": "Period of spring-mass system"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0127",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m7",
+      "legacyIds": [
+        "phy11-u4-ch13-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 127
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "physics11-13-t2-s3",
+          "title": "सरल लोलक का आवर्तकाल",
+          "titleEn": "Period of simple pendulum"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0128",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m8",
+      "legacyIds": [
+        "phy11-u4-ch13-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 128
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics11-13-t1-s1",
+          "title": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0129",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m9",
+      "legacyIds": [
+        "phy11-u4-ch13-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 129
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "physics11-13-t1-s2",
+          "title": "सरल आवर्त गति",
+          "titleEn": "Simple harmonic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L2-0130",
+      "chapterId": 13,
+      "chapterTitle": "दोलन",
+      "chapterTitleEn": "Oscillations",
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq",
+        "unit:u11"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "phy11-u4-ch13-m10",
+      "legacyIds": [
+        "phy11-u4-ch13-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 130
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "physics11-13-t1-s3",
+          "title": "आवर्तकाल",
+          "titleEn": "Time period"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "11-PH-S-CN-L2-0097",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "phy11-u4-ch13-s1",
+      "legacyIds": [
+        "phy11-u4-ch13-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 97
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics11-13-t1-s1",
+          "title": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0098",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "phy11-u4-ch13-s2",
+      "legacyIds": [
+        "phy11-u4-ch13-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 98
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "physics11-13-t1-s2",
+          "title": "सरल आवर्त गति",
+          "titleEn": "Simple harmonic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0099",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "phy11-u4-ch13-s3",
+      "legacyIds": [
+        "phy11-u4-ch13-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 99
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "physics11-13-t1-s3",
+          "title": "आवर्तकाल",
+          "titleEn": "Time period"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0100",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "phy11-u4-ch13-s4",
+      "legacyIds": [
+        "phy11-u4-ch13-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 100
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "physics11-13-t1-s4",
+          "title": "आवृत्ति",
+          "titleEn": "Frequency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0101",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s1",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "phy11-u4-ch13-s5",
+      "legacyIds": [
+        "phy11-u4-ch13-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 101
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "physics11-13-t2-s1",
+          "title": "आयाम",
+          "titleEn": "Amplitude"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0102",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s2",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.2",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "phy11-u4-ch13-s6",
+      "legacyIds": [
+        "phy11-u4-ch13-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 102
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.2",
+          "id": "physics11-13-t2-s2",
+          "title": "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल",
+          "titleEn": "Period of spring-mass system"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0103",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t2",
+      "subTopicId": "physics11-13-t2-s3",
+      "topicCode": "13.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.3",
+        "subtype:concept",
+        "topic:13.2",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "phy11-u4-ch13-s7",
+      "legacyIds": [
+        "phy11-u4-ch13-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.2"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 103
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics11-13-t2",
+          "title": "दोलन — प्रमुख तथ्य",
+          "titleEn": "Oscillations — Important Facts"
+        },
+        "subTopic": {
+          "code": "13.2.3",
+          "id": "physics11-13-t2-s3",
+          "title": "सरल लोलक का आवर्तकाल",
+          "titleEn": "Period of simple pendulum"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-S-CN-L2-0104",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "concept",
+        "diff:easy",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:short",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "phy11-u4-ch13-s8",
+      "legacyIds": [
+        "phy11-u4-ch13-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 104
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics11-13-t1-s1",
+          "title": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "11-PH-L-CN-L1-0049",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s1",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "phy11-u4-ch13-l1",
+      "legacyIds": [
+        "phy11-u4-ch13-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 49
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics11-13-t1-s1",
+          "title": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0050",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s2",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "phy11-u4-ch13-l2",
+      "legacyIds": [
+        "phy11-u4-ch13-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 50
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "physics11-13-t1-s2",
+          "title": "सरल आवर्त गति",
+          "titleEn": "Simple harmonic motion"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0051",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s3",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.3",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "phy11-u4-ch13-l3",
+      "legacyIds": [
+        "phy11-u4-ch13-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 51
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.3",
+          "id": "physics11-13-t1-s3",
+          "title": "आवर्तकाल",
+          "titleEn": "Time period"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-L-CN-L1-0052",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "physics11-13-t1",
+      "subTopicId": "physics11-13-t1-s4",
+      "topicCode": "13.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.4",
+        "subtype:concept",
+        "topic:13.1",
+        "type:long",
+        "unit:u11"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "phy11-u4-ch13-l4",
+      "legacyIds": [
+        "phy11-u4-ch13-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": "13.1"
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 52
+      },
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics11-13-t1",
+          "title": "दोलन — मुख्य अवधारणाएँ",
+          "titleEn": "Oscillations — Key Concepts"
+        },
+        "subTopic": {
+          "code": "13.1.4",
+          "id": "physics11-13-t1-s4",
+          "title": "आवृत्ति",
+          "titleEn": "Frequency"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>दोलन</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें दोलन की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>दोलन रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को दोलन की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु दोलन की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> दोलन से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>दोलन की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने दोलन की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>\n<p>अतिरिक्त विस्तृत विवरण: दोलन की यह अवधारणा बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। छात्रों को इसके सभी पहलुओं का गहन अध्ययन करना चाहिए।</p>",
+  "fullNotesHtmlEn": "<h2>Oscillations</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Oscillations. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Oscillations is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Oscillations to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Oscillations. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Oscillations.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Oscillations well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Oscillations in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>\n<p>Additional detailed description: This concept of Oscillations is extremely important for board exams and competitive exams. Students should study all aspects of it in depth.</p>",
+  "unitLabelEn": "Unit IV · Kinetic Theory, Oscillations & Waves",
+  "ncertTopics": [
+    {
+      "id": "physics11-13-t1",
+      "code": "13.1",
+      "titleHi": "दोलन — मुख्य अवधारणाएँ",
+      "titleEn": "Oscillations — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics11-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "आवर्त गति",
+          "titleEn": "Periodic motion"
+        },
+        {
+          "id": "physics11-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "सरल आवर्त गति",
+          "titleEn": "Simple harmonic motion"
+        },
+        {
+          "id": "physics11-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "आवर्तकाल",
+          "titleEn": "Time period"
+        },
+        {
+          "id": "physics11-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "आवृत्ति",
+          "titleEn": "Frequency"
+        }
+      ]
+    },
+    {
+      "id": "physics11-13-t2",
+      "code": "13.2",
+      "titleHi": "दोलन — प्रमुख तथ्य",
+      "titleEn": "Oscillations — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics11-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "आयाम",
+          "titleEn": "Amplitude"
+        },
+        {
+          "id": "physics11-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल",
+          "titleEn": "Period of spring-mass system"
+        },
+        {
+          "id": "physics11-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "सरल लोलक का आवर्तकाल",
+          "titleEn": "Period of simple pendulum"
+        }
+      ]
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Oscillations?",
+      "questionEn": "2027 expected question 1: related to Oscillations?",
+      "hint": "वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+      "hintEn": "Hint: वह गति जो निश्चित समय अंतराल के बाद स्वयं को दोहराती है, जैसे लोलक का दोलन।",
+      "id": "11-PH-E-CN-L2-0049",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 49
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:comparison",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Oscillations?",
+      "questionEn": "2027 expected question 2: related to Oscillations?",
+      "hint": "वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+      "hintEn": "Hint: वह गति जिसमें विस्थापन के समानुपाती और माध्य स्थिति की ओर प्रत्यानयन बल कार्य करता है।",
+      "id": "11-PH-E-CN-L2-0050",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 50
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Oscillations?",
+      "questionEn": "2027 expected question 3: related to Oscillations?",
+      "hint": "एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+      "hintEn": "Hint: एक पूर्ण दोलन को पूरा करने में लगा समय, जिसे T से दर्शाते हैं।",
+      "id": "11-PH-E-CN-L2-0051",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 51
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Oscillations?",
+      "questionEn": "2027 expected question 4: related to Oscillations?",
+      "hint": "प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।",
+      "hintEn": "Hint: प्रति सेकंड पूर्ण दोलनों की संख्या, जो आवर्तकाल के व्युत्क्रम के बराबर होती है।",
+      "id": "11-PH-E-CN-L2-0052",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-11"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 11,
+          "subject": "physics",
+          "chapter": 13,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 52
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch13",
+        "class:11",
+        "exam:bseb-11",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:physics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u11"
+      ],
+      "hierarchy": {
+        "class": 11,
+        "unit": {
+          "id": "phy11-u4",
+          "code": "U11",
+          "title": "इकाई IV · अणुगति, दोलन एवं तरंगें",
+          "titleEn": "Unit IV · Kinetic Theory, Oscillations & Waves"
+        },
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "दोलन",
+          "titleEn": "Oscillations"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ]
+}

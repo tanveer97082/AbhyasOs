@@ -1,0 +1,82 @@
+{
+  "packId": "under10_introduction",
+  "title": "Under-10 / Foundation - Complete Introduction",
+  "titleHi": "अंडर-10 / फाउंडेशन - पूर्ण परिचय",
+  "description": "Foundation level PYQ sets for Classes 6-8 covering Science, Mathematics, English, and Hindi. Designed for school-level foundation building and early competitive exam preparation.",
+  "descriptionHi": "कक्षाएं 6-8 के लिए फाउंडेशन स्तर के पीवाईक्यू सेट जिसमें विज्ञान, गणित, अंग्रेजी और हिंदी शामिल हैं। स्कूल स्तर की नींव बनाने और प्रारंभिक प्रतियोगी परीक्षा तैयारी के लिए डिज़ाइन किया गया।",
+  "examsCovered": [
+    "under10",
+    "foundation",
+    "school-level",
+    "olympiad-junior"
+  ],
+  "subjects": [
+    "science",
+    "mathematics",
+    "english",
+    "hindi"
+  ],
+  "classes": [
+    "class6",
+    "class7",
+    "class8"
+  ],
+  "totalSets": 13,
+  "totalQuestions": 325,
+  "examPattern": {
+    "type": "Multiple Choice Questions",
+    "duration": "60-90 minutes",
+    "markingScheme": "+1 for correct, no negative marking",
+    "difficultyLevels": [
+      "easy",
+      "medium"
+    ],
+    "layers": [
+      "foundation"
+    ]
+  },
+  "syllabusOverview": {
+    "science": [
+      "Basic Science",
+      "Natural Phenomena",
+      "Living Organisms",
+      "Materials",
+      "Energy"
+    ],
+    "mathematics": [
+      "Numbers",
+      "Geometry",
+      "Algebra",
+      "Measurement",
+      "Data Handling"
+    ],
+    "english": [
+      "Grammar",
+      "Comprehension",
+      "Writing",
+      "Vocabulary"
+    ],
+    "hindi": [
+      "व्याकरण",
+      "अपठित बोध",
+      "लेखन",
+      "शब्दावली"
+    ]
+  },
+  "preparationTips": [
+    "Focus on NCERT textbook concepts",
+    "Practice daily with small sets",
+    "Build strong foundation in basics",
+    "Regular revision of formulas and definitions",
+    "Take weekly mock tests"
+  ],
+  "tags": [
+    "under10",
+    "foundation",
+    "introduction",
+    "guide",
+    "school-level"
+  ],
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31"
+}

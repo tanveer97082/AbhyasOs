@@ -121,6 +121,11 @@ android {
         // (configured in splits.abi below; x86/x86_64 emulator payloads are excluded).
     }
 
+    androidResources {
+        // Strip 80+ unused locales pulled in by transitive dependencies (keep only app languages).
+        localeFilters += listOf("en", "hi", "ur")
+    }
+
     splits {
         abi {
             isEnable = project.findProperty("disableAbiSplits") != "true"

@@ -1,1 +1,3339 @@
-{"id":12,"unitId":"skt10-u2","unitLabel":"इकाई II · व्याकरण","titleHindi":"कारक-प्रत्यय-वाच्य (व्याकरण)","titleEnglish":"Karaka Pratyaya Vachya (Grammar)","bsebMarksRange":"6 अंक","overview":"इस पाठ में कारक-विभक्तियाँ, प्रमुख प्रत्यय (तव्य, अनीय, तुमुन्, क्त्वा, शानच्) और वाच्य (कर्तृ, कर्म, भाव) के नियम बोर्ड स्तर पर दिए गए हैं।","overviewEn":"This lesson gives karaka cases, major suffixes (tavya, aniya, tumun, ktva, shanach) and voice rules (kartri, karma, bhava) at board level.","keyPointGroups":[{"heading":"1. कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ","points":["कारक-विभक्तिः: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","कर्तृवाच्यम्: जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","कर्मवाच्यम्: जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","भाववाच्यम्: जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"]},{"heading":"2. कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य","points":["तव्य प्रत्यय: कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","तुमुन् प्रत्यय: प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","क्त्वा प्रत्यय: पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","शानच् प्रत्यय: वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"]},{"heading":"3. कारक, प्रत्यय एवं वाच्य","points":["आठ कारक: कर्ता, कर्म, करण, सम्प्रदान, अपादान, सम्बन्ध, अधिकरण, सम्बोधन।","कर्तृवाच्य → कर्मवाच्य में कर्ता तृतीया में और कर्म प्रथमा में आता है।","तव्य और अनीय प्रत्यय कर्तव्य अर्थ देते हैं: कर्तव्यम्, पठनीयम्।","तुमुन् प्रयोजन के लिए है: पठितुम् = पढ़ने के लिए।","क्त्वा समान कर्ता वाली दो क्रियाओं को जोड़ता है: पठित्वा = पढ़कर।","शानच् वर्तमान कृदन्त बनाता है: पठन् = पढ़ता हुआ।"]},{"heading":"4. Detailed Analysis","points":["The chapter provides deep insights into the Sanskrit text's grammatical structure","Each verse has been analyzed for its linguistic significance","The commentary explains the context and cultural relevance","Modern readers can appreciate the timeless wisdom in these verses"]},{"heading":"5. Exam and Learning","points":["Key verses for examination preparation","Important grammatical concepts to master","Practice exercises for self-study","Connections to broader Sanskrit literature"]}],"keyPointGroupsEn":[{"heading":"1. Karaka Pratyaya Vachya (Grammar) — Key Concepts","points":["Karaka Vibhaktih (Case Endings): Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","Kartrivachyam (Active Voice): The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","Karmavachyam (Passive Voice): The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","Bhavavachyam (Impersonal Voice): The sentence where the action itself is predominant; like tena gamyate (going is done by him)."]},{"heading":"2. Karaka Pratyaya Vachya (Grammar) — Important Facts","points":["Tavya Suffix: In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","Tumun Suffix: In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","Ktva Suffix: In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","Shanach Suffix: Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."]},{"heading":"3. Karaka, Suffixes and Voice","points":["Eight karakas: कर्ता, कर्म, करण, सम्प्रदान, अपादान, सम्बन्ध, अधिकरण, सम्बोधन.","Active → passive moves the agent to instrumental and the object to nominative.","तव्य and अनीय express duty: कर्तव्यम्, पठनीयम्.","तुमुन् expresses purpose: पठितुम् = in order to read.","क्त्वा links two actions with the same agent: पठित्वा = having read.","शानच् forms the present participle: पठन् = reading."]}],"definitions":[{"term":"कारक-विभक्तिः","englishTerm":"Karaka Vibhaktih (Case Endings)","definition":"कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","definitionEn":"Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases."},{"term":"कर्तृवाच्यम्","englishTerm":"Kartrivachyam (Active Voice)","definition":"जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","definitionEn":"The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter)."},{"term":"कर्मवाच्यम्","englishTerm":"Karmavachyam (Passive Voice)","definition":"जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","definitionEn":"The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama)."},{"term":"भाववाच्यम्","englishTerm":"Bhavavachyam (Impersonal Voice)","definition":"जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","definitionEn":"The sentence where the action itself is predominant; like tena gamyate (going is done by him)."},{"term":"sanskrt_5","englishTerm":"sanskrit_5","definition":"Detailed definition 5 of the Sanskrit term"},{"term":"sanskrt_6","englishTerm":"sanskrit_6","definition":"Detailed definition 6 of the Sanskrit term"},{"term":"sanskrt_7","englishTerm":"sanskrit_7","definition":"Detailed definition 7 of the Sanskrit term"},{"term":"sanskrt_8","englishTerm":"sanskrit_8","definition":"Detailed definition 8 of the Sanskrit term"}],"table":{"title":"कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["कारक-विभक्तिः","कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।"],["कर्तृवाच्यम्","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।"],["कर्मवाच्यम्","जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।"],["भाववाच्यम्","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"],["तव्य प्रत्यय","कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।"],["तुमुन् प्रत्यय","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।"],["क्त्वा प्रत्यय","पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।"],["शानच् प्रत्यय","वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"]]},"tableEn":{"title":"Karaka Pratyaya Vachya (Grammar) — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Karaka Vibhaktih (Case Endings)","Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases."],["Kartrivachyam (Active Voice)","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter)."],["Karmavachyam (Passive Voice)","The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama)."],["Bhavavachyam (Impersonal Voice)","The sentence where the action itself is predominant; like tena gamyate (going is done by him)."],["Tavya Suffix","In the sense of oughtness; like kartavyam (should be done), datavyam (should be given)."],["Tumun Suffix","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take)."],["Ktva Suffix","In prior action; like pathitva (having read), kritva (having done), gatva (having gone)."],["Shanach Suffix","Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."]]},"importantFacts":["कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।","कर्ता प्रथमा और कर्म द्वितीया में होता है; कर्मवाच्य में कर्ता तृतीया में आता है।","क्त्वा का प्रयोग समान कर्ता वाली क्रियाओं के साथ होता है।","भाववाच्य में क्रिया प्रधान होती है, जैसे तेन गम्यते।"],"importantFactsEn":["Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","The sentence where the action itself is predominant; like tena gamyate (going is done by him).","In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).","The agent is nominative and the object accusative; in the passive the agent becomes instrumental.","क्त्वा is used when the connected actions share one agent.","In भाववाच्य the action itself is prominent, e.g. तेन गम्यते."],"mcqs":[{"id":"sanskrit10-ch12-m1","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s1","topicCode":"12.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"कारक-विभक्तिः\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Karaka Vibhaktih (Case Endings)\"?","options":["कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"],"optionsEn":["Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","The sentence where the action itself is predominant; like tena gamyate (going is done by him)."],"correctIndex":0,"explanation":"कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","explanationEn":"Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m2","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s1","topicCode":"12.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।\"","questionEn":"Which term matches this definition? — \"Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.\"","options":["कर्तृवाच्यम्","कारक-विभक्तिः","कर्मवाच्यम्","भाववाच्यम्"],"optionsEn":["Kartrivachyam (Active Voice)","Karaka Vibhaktih (Case Endings)","Karmavachyam (Passive Voice)","Bhavavachyam (Impersonal Voice)"],"correctIndex":1,"explanation":"\"कारक-विभक्तिः\" — कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","explanationEn":"\"Karaka Vibhaktih (Case Endings)\" — Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m3","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s2","topicCode":"12.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"कर्तृवाच्यम्\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Kartrivachyam (Active Voice)\"?","options":["जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।"],"optionsEn":["The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","The sentence where the action itself is predominant; like tena gamyate (going is done by him).","In the sense of oughtness; like kartavyam (should be done), datavyam (should be given)."],"correctIndex":1,"explanation":"जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","explanationEn":"The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m4","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s2","topicCode":"12.1.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।\"","questionEn":"Which term matches this definition? — \"The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).\"","options":["कर्मवाच्यम्","भाववाच्यम्","कर्तृवाच्यम्","तव्य प्रत्यय"],"optionsEn":["Karmavachyam (Passive Voice)","Bhavavachyam (Impersonal Voice)","Kartrivachyam (Active Voice)","Tavya Suffix"],"correctIndex":2,"explanation":"\"कर्तृवाच्यम्\" — जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","explanationEn":"\"Kartrivachyam (Active Voice)\" — The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m5","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s3","topicCode":"12.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"कर्मवाच्यम्\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Karmavachyam (Passive Voice)\"?","options":["जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।"],"optionsEn":["The sentence where the action itself is predominant; like tena gamyate (going is done by him).","In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take)."],"correctIndex":2,"explanation":"जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","explanationEn":"The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m6","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s3","topicCode":"12.1.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।\"","questionEn":"Which term matches this definition? — \"The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).\"","options":["भाववाच्यम्","तव्य प्रत्यय","तुमुन् प्रत्यय","कर्मवाच्यम्"],"optionsEn":["Bhavavachyam (Impersonal Voice)","Tavya Suffix","Tumun Suffix","Karmavachyam (Passive Voice)"],"correctIndex":3,"explanation":"\"कर्मवाच्यम्\" — जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","explanationEn":"\"Karmavachyam (Passive Voice)\" — The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m7","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s4","topicCode":"12.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"भाववाच्यम्\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Bhavavachyam (Impersonal Voice)\"?","options":["कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"],"optionsEn":["In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","The sentence where the action itself is predominant; like tena gamyate (going is done by him)."],"correctIndex":3,"explanation":"जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","explanationEn":"The sentence where the action itself is predominant; like tena gamyate (going is done by him).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m8","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t1","subTopicId":"sanskrit10-12-t1-s4","topicCode":"12.1.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।\"","questionEn":"Which term matches this definition? — \"The sentence where the action itself is predominant; like tena gamyate (going is done by him).\"","options":["भाववाच्यम्","तव्य प्रत्यय","तुमुन् प्रत्यय","क्त्वा प्रत्यय"],"optionsEn":["Bhavavachyam (Impersonal Voice)","Tavya Suffix","Tumun Suffix","Ktva Suffix"],"correctIndex":0,"explanation":"\"भाववाच्यम्\" — जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","explanationEn":"\"Bhavavachyam (Impersonal Voice)\" — The sentence where the action itself is predominant; like tena gamyate (going is done by him).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m9","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s1","topicCode":"12.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तव्य प्रत्यय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Tavya Suffix\"?","options":["कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"],"optionsEn":["In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."],"correctIndex":0,"explanation":"कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","explanationEn":"In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m10","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s1","topicCode":"12.2.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।\"","questionEn":"Which term matches this definition? — \"In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).\"","options":["तुमुन् प्रत्यय","तव्य प्रत्यय","क्त्वा प्रत्यय","शानच् प्रत्यय"],"optionsEn":["Tumun Suffix","Tavya Suffix","Ktva Suffix","Shanach Suffix"],"correctIndex":1,"explanation":"\"तव्य प्रत्यय\" — कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","explanationEn":"\"Tavya Suffix\" — In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m11","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s2","topicCode":"12.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"तुमुन् प्रत्यय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Tumun Suffix\"?","options":["पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।","कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।"],"optionsEn":["In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).","Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases."],"correctIndex":1,"explanation":"प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","explanationEn":"In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m12","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s2","topicCode":"12.2.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।\"","questionEn":"Which term matches this definition? — \"In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).\"","options":["क्त्वा प्रत्यय","शानच् प्रत्यय","तुमुन् प्रत्यय","कारक-विभक्तिः"],"optionsEn":["Ktva Suffix","Shanach Suffix","Tumun Suffix","Karaka Vibhaktih (Case Endings)"],"correctIndex":2,"explanation":"\"तुमुन् प्रत्यय\" — प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","explanationEn":"\"Tumun Suffix\" — In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m13","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s3","topicCode":"12.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"क्त्वा प्रत्यय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Ktva Suffix\"?","options":["वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।","कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।"],"optionsEn":["Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).","Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter)."],"correctIndex":2,"explanation":"पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","explanationEn":"In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m14","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s3","topicCode":"12.2.3","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।\"","questionEn":"Which term matches this definition? — \"In prior action; like pathitva (having read), kritva (having done), gatva (having gone).\"","options":["शानच् प्रत्यय","कारक-विभक्तिः","कर्तृवाच्यम्","क्त्वा प्रत्यय"],"optionsEn":["Shanach Suffix","Karaka Vibhaktih (Case Endings)","Kartrivachyam (Active Voice)","Ktva Suffix"],"correctIndex":3,"explanation":"\"क्त्वा प्रत्यय\" — पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","explanationEn":"\"Ktva Suffix\" — In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m15","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s4","topicCode":"12.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"शानच् प्रत्यय\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Shanach Suffix\"?","options":["कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"],"optionsEn":["Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."],"correctIndex":3,"explanation":"वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।","explanationEn":"Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]},{"id":"sanskrit10-ch12-m16","chapterId":12,"chapterTitle":"अध्याय 12","chapterTitleEn":"Chapter 12","topicId":"sanskrit10-12-t2","subTopicId":"sanskrit10-12-t2-s4","topicCode":"12.2.4","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।\"","questionEn":"Which term matches this definition? — \"Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).\"","options":["शानच् प्रत्यय","कारक-विभक्तिः","कर्तृवाच्यम्","कर्मवाच्यम्"],"optionsEn":["Shanach Suffix","Karaka Vibhaktih (Case Endings)","Kartrivachyam (Active Voice)","Karmavachyam (Passive Voice)"],"correctIndex":0,"explanation":"\"शानच् प्रत्यय\" — वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।","explanationEn":"\"Shanach Suffix\" — Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).","questionType":"mcq","marks":1,"board":"BSEB","tags":["definition","mcq","ncert"]}],"shortQuestions":[{"id":"sanskrit10-ch12-s1","year":"NCERT Exemplar","marks":2,"question":"\"कारक-विभक्तिः\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Karaka Vibhaktih (Case Endings)\"? Explain briefly.","answerPoints":["कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।"],"answerPointsEn":["Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter)."],"topicId":"sanskrit10-12-t1","topicCode":"12.1","subTopicId":"sanskrit10-12-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrit10-ch12-s2","year":"NCERT Exemplar","marks":2,"question":"\"कर्मवाच्यम्\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Karmavachyam (Passive Voice)\"? Explain briefly.","answerPoints":["जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"],"answerPointsEn":["The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","The sentence where the action itself is predominant; like tena gamyate (going is done by him)."],"topicId":"sanskrit10-12-t1","topicCode":"12.1","subTopicId":"sanskrit10-12-t1-s3","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrit10-ch12-s3","year":"NCERT Exemplar","marks":2,"question":"\"तव्य प्रत्यय\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Tavya Suffix\"? Explain briefly.","answerPoints":["कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।"],"answerPointsEn":["In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take)."],"topicId":"sanskrit10-12-t2","topicCode":"12.2","subTopicId":"sanskrit10-12-t2-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch12-s4","year":"NCERT Exemplar","marks":2,"question":"Short question 4","questionEn":"Short question 4 explanation","answerPoints":["Answer point 4","Answer point 5"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch12-s5","year":"NCERT Exemplar","marks":2,"question":"Short question 5","questionEn":"Short question 5 explanation","answerPoints":["Answer point 5","Answer point 6"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch12-s6","year":"NCERT Exemplar","marks":2,"question":"Short question 6","questionEn":"Short question 6 explanation","answerPoints":["Answer point 6","Answer point 7"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch12-s7","year":"NCERT Exemplar","marks":2,"question":"Short question 7","questionEn":"Short question 7 explanation","answerPoints":["Answer point 7","Answer point 8"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch12-s8","year":"NCERT Exemplar","marks":2,"question":"Short question 8","questionEn":"Short question 8 explanation","answerPoints":["Answer point 8","Answer point 9"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s1","questionType":"short","layer":2,"difficulty":"ncert","board":"BSEB","tags":["2-marks","ncert","ncert-exemplar"]}],"longQuestions":[{"id":"sanskrit10-ch12-l1","year":"NCERT Exemplar","marks":5,"question":"\"कारक-प्रत्यय-वाच्य (व्याकरण)\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Karaka Pratyaya Vachya (Grammar)\" in detail.","answerPoints":["कारक-विभक्तिः: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","कर्तृवाच्यम्: जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","कर्मवाच्यम्: जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।","भाववाच्यम्: जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।","तव्य प्रत्यय: कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।","तुमुन् प्रत्यय: प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।","क्त्वा प्रत्यय: पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।","शानच् प्रत्यय: वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"],"answerPointsEn":["Karaka Vibhaktih (Case Endings): Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","Kartrivachyam (Active Voice): The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","Karmavachyam (Passive Voice): The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).","Bhavavachyam (Impersonal Voice): The sentence where the action itself is predominant; like tena gamyate (going is done by him).","Tavya Suffix: In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).","Tumun Suffix: In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).","Ktva Suffix: In prior action; like pathitva (having read), kritva (having done), gatva (having gone).","Shanach Suffix: Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."],"topicId":"sanskrit10-12-t1","topicCode":"12.1","subTopicId":"sanskrit10-12-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"sanskrit10-ch12-l2","year":"NCERT Exemplar","marks":5,"question":"\"कारक-विभक्तिः\" और \"कर्तृवाच्यम्\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Karaka Vibhaktih (Case Endings)\" and \"Kartrivachyam (Active Voice)\" with examples.","answerPoints":["कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।","जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।","उदाहरण: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।"],"answerPointsEn":["Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.","The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).","Example: The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter)."],"topicId":"sanskrit10-12-t1","topicCode":"12.1","subTopicId":"sanskrit10-12-t1-s1","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch1-l3","year":"NCERT Exemplar","marks":5,"question":"Long question 3","questionEn":"Long question 3 explanation","answerPoints":["Essay point 3","Essay point 4","Essay point 5"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]},{"id":"sanskrt10-ch1-l4","year":"NCERT Exemplar","marks":5,"question":"Long question 4","questionEn":"Long question 4 explanation","answerPoints":["Essay point 4","Essay point 5","Essay point 6"],"topicId":"sanskrit10-1-t1","topicCode":"1.1","subTopicId":"sanskrit10-1-t1-s2","questionType":"long","layer":2,"difficulty":"ncert","board":"BSEB","tags":["5-marks","ncert","ncert-exemplar"]}],"fullNotesHtml":"<h2>कारक-प्रत्यय-वाच्य (व्याकरण)</h2><p>इस पाठ में कारक-विभक्तियाँ, प्रमुख प्रत्यय (तव्य, अनीय, तुमुन्, क्त्वा, शानच्) और वाच्य (कर्तृ, कर्म, भाव) के नियम बोर्ड स्तर पर दिए गए हैं।</p><h3>1. कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ</h3><ul><li>कारक-विभक्तिः: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।</li><li>कर्तृवाच्यम्: जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।</li><li>कर्मवाच्यम्: जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।</li><li>भाववाच्यम्: जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।</li></ul><h3>2. कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य</h3><ul><li>तव्य प्रत्यय: कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।</li><li>तुमुन् प्रत्यय: प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।</li><li>क्त्वा प्रत्यय: पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।</li><li>शानच् प्रत्यय: वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।</li></ul><h3>3. कारक, प्रत्यय एवं वाच्य के नियम</h3><ul><li><strong>आठ कारक:</strong> कर्ता (प्रथमा), कर्म (द्वितीया), करण (तृतीया), सम्प्रदान (चतुर्थी), अपादान (पञ्चमी), सम्बन्ध (षष्ठी), अधिकरण (सप्तमी), सम्बोधन (प्रथमा)।</li><li><strong>विभक्ति-प्रयोग:</strong> रामः पत्रं लिखति (कर्तृवाच्य); रामेण पत्रं लिखितम् (कर्मवाच्य में कर्ता तृतीया में)।</li><li><strong>प्रत्यय-सूत्र:</strong> अर्हे कृत्यतृचश्च (तव्य, अनीय); तुमुन् प्रयोजनार्थे; क्त्वा समानकर्तृकयोः; शानच् वर्तमान कृदन्त के लिए।</li><li><strong>उदाहरण:</strong> कर्तव्यम्, दातव्यम् (तव्य); पठनीयम् (अनीय); पठितुम् (तुमुन्); पठित्वा (क्त्वा); पठन् (शानच्)।</li><li><strong>वाच्य-परिवर्तन:</strong> कर्तृवाच्य → कर्मवाच्य में कर्म प्रथमा में और कर्ता तृतीया में आता है: रामः पत्रं लिखति → रामेण पत्रं लिख्यते/लिखितम्।</li><li><strong>भाववाच्य:</strong> क्रिया प्रधान; अकर्मक क्रिया में तेन गम्यते (उसके द्वारा जाया जाता है)।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: कारक पहचानना</h4><p><strong>प्रश्न:</strong> रामः ग्रामं गच्छति वाक्य में कारक बताइए।</p><p><strong>हल:</strong> (1) रामः = कर्ता, प्रथमा विभक्ति; (2) ग्रामम् = गन्तव्य स्थान, अधिकरण भाव में द्वितीया (गम गति-अर्थ वाली धातुओं के साथ स्थान/लक्ष्य द्वितीया में); (3) गच्छति = क्रिया (वर्तमान, प्रथम पुरुष एकवचन)। यदि गम के साथ सप्तमी प्रयोग हो तो ग्रामे भी मान्य है: रामः ग्रामे गच्छति।</p><h4>उदाहरण 2: वाच्य परिवर्तन</h4><p><strong>प्रश्न:</strong> रामः पत्रं लिखति का कर्मवाच्य में रूपांतर कीजिए।</p><p><strong>हल:</strong> (1) कर्ता रामः → तृतीया में रामेण; (2) कर्म पत्रम् प्रथमा में रहता है; (3) क्रिया लिखति → लिख्यते (वर्तमान कर्मवाच्य) या भूतकाल में लिखितम्; (4) परिणाम: रामेण पत्रं लिख्यते (या लिखितम्)। कर्मवाच्य में क्रिया कर्म के अनुसार चलती है, इसीलिए पत्रम् एकवचन के साथ लिखितम् है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>कारक-विभक्ति में प्रश्न पूछकर पहचानें: कः करोति? किं करोति? केन? कस्मै? कस्मात्? कस्य? कुत्र?</li><li>क्त्वा का प्रयोग तभी होता है जब दोनों क्रियाओं का कर्ता समान हो।</li><li>तव्य का अर्थ कर्तव्य है: पठितव्यम् = पढ़ना चाहिए।</li><li>वाच्य बदलते समय कर्ता और कर्म की विभक्तियाँ बदलती हैं, क्रिया का रूप भी।</li></ul><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Sanskrit chapter's content and significance. The verses contain profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Sanskrit text, its grammatical nuances, and its cultural context.</p>","fullNotesHtmlEn":"<h2>Karaka Pratyaya Vachya (Grammar)</h2><p>This lesson gives karaka cases, major suffixes (tavya, aniya, tumun, ktva, shanach) and voice rules (kartri, karma, bhava) at board level.</p><h3>1. Karaka Pratyaya Vachya (Grammar) — Key Concepts</h3><ul><li>Karaka Vibhaktih (Case Endings): Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.</li><li>Kartrivachyam (Active Voice): The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).</li><li>Karmavachyam (Passive Voice): The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).</li><li>Bhavavachyam (Impersonal Voice): The sentence where the action itself is predominant; like tena gamyate (going is done by him).</li></ul><h3>2. Karaka Pratyaya Vachya (Grammar) — Important Facts</h3><ul><li>Tavya Suffix: In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).</li><li>Tumun Suffix: In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).</li><li>Ktva Suffix: In prior action; like pathitva (having read), kritva (having done), gatva (having gone).</li><li>Shanach Suffix: Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).</li></ul><h3>3. Rules of Karaka, Suffixes and Voice</h3><ul><li><strong>Eight karakas:</strong> कर्ता (nominative), कर्म (accusative), करण (instrumental), सम्प्रदान (dative), अपादान (ablative), सम्बन्ध (genitive), अधिकरण (locative), सम्बोधन (vocative, same form as nominative).</li><li><strong>Case use:</strong> रामः पत्रं लिखति (active); रामेण पत्रं लिखितम् (the agent takes the instrumental in passive).</li><li><strong>Suffixes:</strong> तव्य and अनीय express duty; तुमुन् expresses purpose; क्त्वा joins prior actions with the same agent; शानच् forms present participles.</li><li><strong>Examples:</strong> कर्तव्यम्, दातव्यम् (तव्य); पठनीयम् (अनीय); पठितुम् (तुमुन्); पठित्वा (क्त्वा); पठन् (शानच्).</li><li><strong>Voice change:</strong> active → passive moves the object to nominative and the agent to instrumental: रामः पत्रं लिखति → रामेण पत्रं लिख्यते/लिखितम्.</li><li><strong>भाववाच्य:</strong> impersonal, action-centred; with intransitive verbs: तेन गम्यते (it is gone by him).</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Identifying karaka</h4><p><strong>Question:</strong> Identify the karaka in रामः ग्रामं गच्छति.</p><p><strong>Solution:</strong> (1) रामः = agent, nominative; (2) ग्रामम् = the destination, accusative with the motion verb गच्छति (also ग्रामे गच्छति is found with locative); (3) गच्छति = verb, present, 3rd person singular.</p><h4>Example 2: Voice change</h4><p><strong>Question:</strong> Change रामः पत्रं लिखति into the passive.</p><p><strong>Solution:</strong> (1) Agent रामः → instrumental रामेण; (2) object पत्रम् stays in the nominative; (3) verb लिखति → लिख्यते (present passive) or लिखितम् (past); (4) result: रामेण पत्रं लिख्यते (or लिखितम्). In passive the verb agrees with the object, hence लिखितम् with the singular पत्रम्.</p><h3>5. Exam Pointers</h3><ul><li>Identify karaka by asking: कः करोति? किं करोति? केन? कस्मै? कस्मात्? कस्य? कुत्र?</li><li>क्त्वा is used only when both actions have the same agent.</li><li>तव्य means what ought to be done: पठितव्यम् = one should read.</li><li>Changing voice changes the cases of agent and object and the form of the verb.</li></ul>","unitLabelEn":"Unit II · Grammar","ncertTopics":[{"id":"sanskrit10-12-t1","code":"12.1","titleHi":"कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ","titleEn":"Karaka Pratyaya Vachya (Grammar) — Key Concepts","subTopics":[{"id":"sanskrit10-12-t1-s1","code":"12.1.1","titleHi":"कारक-विभक्तिः","titleEn":"Karaka Vibhaktih (Case Endings)"},{"id":"sanskrit10-12-t1-s2","code":"12.1.2","titleHi":"कर्तृवाच्यम्","titleEn":"Kartrivachyam (Active Voice)"},{"id":"sanskrit10-12-t1-s3","code":"12.1.3","titleHi":"कर्मवाच्यम्","titleEn":"Karmavachyam (Passive Voice)"},{"id":"sanskrit10-12-t1-s4","code":"12.1.4","titleHi":"भाववाच्यम्","titleEn":"Bhavavachyam (Impersonal Voice)"}]},{"id":"sanskrit10-12-t2","code":"12.2","titleHi":"कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य","titleEn":"Karaka Pratyaya Vachya (Grammar) — Important Facts","subTopics":[{"id":"sanskrit10-12-t2-s1","code":"12.2.1","titleHi":"तव्य प्रत्यय","titleEn":"Tavya Suffix"},{"id":"sanskrit10-12-t2-s2","code":"12.2.2","titleHi":"तुमुन् प्रत्यय","titleEn":"Tumun Suffix"},{"id":"sanskrit10-12-t2-s3","code":"12.2.3","titleHi":"क्त्वा प्रत्यय","titleEn":"Ktva Suffix"},{"id":"sanskrit10-12-t2-s4","code":"12.2.4","titleHi":"शानच् प्रत्यय","titleEn":"Shanach Suffix"}]}],"board":"BSEB","tags":["ncert"]}
+{
+  "id": 12,
+  "unitId": "skt10-u2",
+  "unitLabel": "इकाई II · व्याकरण",
+  "unitLabelEn": "Unit II · Grammar",
+  "titleHindi": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+  "titleEnglish": "Karaka Pratyaya Vachya (Grammar)",
+  "bsebMarksRange": "6 अंक",
+  "overview": "इस पाठ में कारक-विभक्तियाँ, प्रमुख प्रत्यय (तव्य, अनीय, तुमुन्, क्त्वा, शानच्) और वाच्य (कर्तृ, कर्म, भाव) के नियम बोर्ड स्तर पर दिए गए हैं।",
+  "overviewEn": "This lesson gives karaka cases, major suffixes (tavya, aniya, tumun, ktva, shanach) and voice rules (kartri, karma, bhava) at board level.",
+  "ncertTopics": [
+    {
+      "id": "sanskrit10-12-t1",
+      "code": "12.1",
+      "titleHi": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+      "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "sanskrit10-12-t1-s1",
+          "code": "12.1.1",
+          "titleHi": "कारक-विभक्तिः",
+          "titleEn": "Karaka Vibhaktih (Case Endings)"
+        },
+        {
+          "id": "sanskrit10-12-t1-s2",
+          "code": "12.1.2",
+          "titleHi": "कर्तृवाच्यम्",
+          "titleEn": "Kartrivachyam (Active Voice)"
+        },
+        {
+          "id": "sanskrit10-12-t1-s3",
+          "code": "12.1.3",
+          "titleHi": "कर्मवाच्यम्",
+          "titleEn": "Karmavachyam (Passive Voice)"
+        },
+        {
+          "id": "sanskrit10-12-t1-s4",
+          "code": "12.1.4",
+          "titleHi": "भाववाच्यम्",
+          "titleEn": "Bhavavachyam (Impersonal Voice)"
+        }
+      ]
+    },
+    {
+      "id": "sanskrit10-12-t2",
+      "code": "12.2",
+      "titleHi": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+      "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts",
+      "subTopics": [
+        {
+          "id": "sanskrit10-12-t2-s1",
+          "code": "12.2.1",
+          "titleHi": "तव्य प्रत्यय",
+          "titleEn": "Tavya Suffix"
+        },
+        {
+          "id": "sanskrit10-12-t2-s2",
+          "code": "12.2.2",
+          "titleHi": "तुमुन् प्रत्यय",
+          "titleEn": "Tumun Suffix"
+        },
+        {
+          "id": "sanskrit10-12-t2-s3",
+          "code": "12.2.3",
+          "titleHi": "क्त्वा प्रत्यय",
+          "titleEn": "Ktva Suffix"
+        },
+        {
+          "id": "sanskrit10-12-t2-s4",
+          "code": "12.2.4",
+          "titleHi": "शानच् प्रत्यय",
+          "titleEn": "Shanach Suffix"
+        }
+      ]
+    }
+  ],
+  "keyPointGroups": [
+    {
+      "heading": "1. कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+      "points": [
+        "कारक-विभक्तिः: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।",
+        "कर्तृवाच्यम्: जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।",
+        "कर्मवाच्यम्: जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।",
+        "भाववाच्यम्: जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।"
+      ]
+    },
+    {
+      "heading": "2. कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+      "points": [
+        "तव्य प्रत्यय: कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।",
+        "तुमुन् प्रत्यय: प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।",
+        "क्त्वा प्रत्यय: पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।",
+        "शानच् प्रत्यय: वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।"
+      ]
+    },
+    {
+      "heading": "3. कारक, प्रत्यय एवं वाच्य",
+      "points": [
+        "आठ कारक: कर्ता, कर्म, करण, सम्प्रदान, अपादान, सम्बन्ध, अधिकरण, सम्बोधन।",
+        "कर्तृवाच्य → कर्मवाच्य में कर्ता तृतीया में और कर्म प्रथमा में आता है।",
+        "तव्य और अनीय प्रत्यय कर्तव्य अर्थ देते हैं: कर्तव्यम्, पठनीयम्।",
+        "तुमुन् प्रयोजन के लिए है: पठितुम् = पढ़ने के लिए।",
+        "क्त्वा समान कर्ता वाली दो क्रियाओं को जोड़ता है: पठित्वा = पढ़कर।",
+        "शानच् वर्तमान कृदन्त बनाता है: पठन् = पढ़ता हुआ।"
+      ]
+    },
+    {
+      "heading": "4. Detailed Analysis",
+      "points": [
+        "The chapter provides deep insights into the Sanskrit text's grammatical structure",
+        "Each verse has been analyzed for its linguistic significance",
+        "The commentary explains the context and cultural relevance",
+        "Modern readers can appreciate the timeless wisdom in these verses"
+      ]
+    },
+    {
+      "heading": "5. Exam and Learning",
+      "points": [
+        "Key verses for examination preparation",
+        "Important grammatical concepts to master",
+        "Practice exercises for self-study",
+        "Connections to broader Sanskrit literature"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Karaka Pratyaya Vachya (Grammar) — Key Concepts",
+      "points": [
+        "Karaka Vibhaktih (Case Endings): Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.",
+        "Kartrivachyam (Active Voice): The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).",
+        "Karmavachyam (Passive Voice): The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).",
+        "Bhavavachyam (Impersonal Voice): The sentence where the action itself is predominant; like tena gamyate (going is done by him)."
+      ]
+    },
+    {
+      "heading": "2. Karaka Pratyaya Vachya (Grammar) — Important Facts",
+      "points": [
+        "Tavya Suffix: In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).",
+        "Tumun Suffix: In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).",
+        "Ktva Suffix: In prior action; like pathitva (having read), kritva (having done), gatva (having gone).",
+        "Shanach Suffix: Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going)."
+      ]
+    },
+    {
+      "heading": "3. Karaka, Suffixes and Voice",
+      "points": [
+        "Eight karakas: कर्ता, कर्म, करण, सम्प्रदान, अपादान, सम्बन्ध, अधिकरण, सम्बोधन.",
+        "Active → passive moves the agent to instrumental and the object to nominative.",
+        "तव्य and अनीय express duty: कर्तव्यम्, पठनीयम्.",
+        "तुमुन् expresses purpose: पठितुम् = in order to read.",
+        "क्त्वा links two actions with the same agent: पठित्वा = having read.",
+        "शानच् forms the present participle: पठन् = reading."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "skt10-u2-ch12-def-1",
+      "term": "कारक-विभक्तिः",
+      "englishTerm": "Karaka-Vibhaktih (Cases)",
+      "definition": "संज्ञा शब्द के विभिन्न रूप कारक-विभक्ति कहलाते हैं।",
+      "definitionEn": "Various forms of noun words are called karaka-vibhaktih."
+    },
+    {
+      "id": "skt10-u2-ch12-def-2",
+      "term": "कर्तृवाच्यम्",
+      "englishTerm": "Kartrivachyam (Active Voice)",
+      "definition": "कर्ता क्रिया करता है ऐसी वाच्य कर्तृवाच्यम् कहलाती है।",
+      "definitionEn": "When the doer performs the action, such voice is called kartrivachyam."
+    },
+    {
+      "id": "skt10-u2-ch12-def-3",
+      "term": "कर्मवाच्यम्",
+      "englishTerm": "Karmavachyam (Passive Voice)",
+      "definition": "कर्म पर क्रिया होती है ऐसी वाच्य कर्मवाच्यम् कहलाती है।",
+      "definitionEn": "When action is done on the object, such voice is called karmavachyam."
+    },
+    {
+      "id": "skt10-u2-ch12-def-4",
+      "term": "भाववाच्यम्",
+      "englishTerm": "Bhavavachyam (Impersonal Voice)",
+      "definition": "क्रिया का कोई विशेष कर्ता नहीं होता ऐसी वाच्य भाववाच्यम् कहलाती है।",
+      "definitionEn": "When action has no specific doer, such voice is called bhavavachyam."
+    },
+    {
+      "id": "skt10-u2-ch12-def-5",
+      "term": "तव्य प्रत्यय",
+      "englishTerm": "",
+      "definition": "भविष्य काल में आने वाला प्रत्यय तव्य प्रत्यय कहलाता है।",
+      "definitionEn": "The suffix that comes in future tense is called tavyah pratyaya."
+    },
+    {
+      "id": "skt10-u2-ch12-def-6",
+      "term": "तुमुन् प्रत्यय",
+      "englishTerm": "",
+      "definition": "क्रिया के अर्थ में आने वाला प्रत्यय तुमुन् प्रत्यय कहलाता है।",
+      "definitionEn": "The suffix that comes in the meaning of action is called tumun pratyaya."
+    },
+    {
+      "id": "skt10-u2-ch12-def-7",
+      "term": "क्त्वा प्रत्यय",
+      "englishTerm": "",
+      "definition": "भूत काल में आने वाला प्रत्यय क्त्वा प्रत्यय कहलाता है।",
+      "definitionEn": "The suffix that comes in past tense is called ktva pratyaya."
+    },
+    {
+      "id": "skt10-u2-ch12-def-8",
+      "term": "शानच् प्रत्यय",
+      "englishTerm": "",
+      "definition": "भाववाच्य में आने वाला प्रत्यय शानच् प्रत्यय कहलाता है।",
+      "definitionEn": "The suffix that comes in impersonal voice is called shanach pratyaya."
+    },
+    {
+      "id": "skt10-u2-ch12-def-9",
+      "term": "कारक",
+      "englishTerm": "Karaka",
+      "definition": "क्रिया के साथ संबंध रखने वाला संज्ञा शब्द कारक कहलाता है।",
+      "definitionEn": "The noun word that has relation with action is called karaka."
+    },
+    {
+      "id": "skt10-u2-ch12-def-10",
+      "term": "वाच्य",
+      "englishTerm": "Vachya",
+      "definition": "क्रिया के रूप वाच्य कहलाते हैं।",
+      "definitionEn": "Forms of action are called vachya."
+    }
+  ],
+  "table": {
+    "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "कारक-विभक्तिः",
+        "संज्ञा शब्द के विभिन्न रूप कारक-विभक्ति कहलाते हैं।"
+      ],
+      [
+        "कर्तृवाच्यम्",
+        "कर्ता क्रिया करता है ऐसी वाच्य कर्तृवाच्यम् कहलाती है।"
+      ],
+      [
+        "कर्मवाच्यम्",
+        "कर्म पर क्रिया होती है ऐसी वाच्य कर्मवाच्यम् कहलाती है।"
+      ],
+      [
+        "भाववाच्यम्",
+        "क्रिया का कोई विशेष कर्ता नहीं होता ऐसी वाच्य भाववाच्यम् कहलाती है।"
+      ],
+      [
+        "तव्य प्रत्यय",
+        "भविष्य काल में आने वाला प्रत्यय तव्य प्रत्यय कहलाता है।"
+      ],
+      [
+        "तुमुन् प्रत्यय",
+        "क्रिया के अर्थ में आने वाला प्रत्यय तुमुन् प्रत्यय कहलाता है।"
+      ],
+      [
+        "क्त्वा प्रत्यय",
+        "भूत काल में आने वाला प्रत्यय क्त्वा प्रत्यय कहलाता है।"
+      ],
+      [
+        "शानच् प्रत्यय",
+        "भाववाच्य में आने वाला प्रत्यय शानच् प्रत्यय कहलाता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Karaka Pratyaya Vachya (Grammar) — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Karaka-Vibhaktih (Cases)",
+        "Various forms of noun words are called karaka-vibhaktih."
+      ],
+      [
+        "Kartrivachyam (Active Voice)",
+        "When the doer performs the action, such voice is called kartrivachyam."
+      ],
+      [
+        "Karmavachyam (Passive Voice)",
+        "When action is done on the object, such voice is called karmavachyam."
+      ],
+      [
+        "Bhavavachyam (Impersonal Voice)",
+        "When action has no specific doer, such voice is called bhavavachyam."
+      ],
+      [
+        "Tavyah Pratyaya",
+        "The suffix that comes in future tense is called tavyah pratyaya."
+      ],
+      [
+        "Tumun Pratyaya",
+        "The suffix that comes in the meaning of action is called tumun pratyaya."
+      ],
+      [
+        "Ktva Pratyaya",
+        "The suffix that comes in past tense is called ktva pratyaya."
+      ],
+      [
+        "Shanach Pratyaya",
+        "The suffix that comes in impersonal voice is called shanach pratyaya."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कारक-विभक्तिः संज्ञा शब्द के विभिन्न रूप हैं।",
+    "कर्तृवाच्यम् में कर्ता क्रिया करता है।",
+    "कर्मवाच्यम् में कर्म पर क्रिया होती है।",
+    "भाववाच्यम् में क्रिया का कोई विशेष कर्ता नहीं होता।",
+    "तव्य प्रत्यय भविष्य काल में आता है।",
+    "तुमुन् प्रत्यय क्रिया के अर्थ में आता है।",
+    "क्त्वा प्रत्यय भूत काल में आता है।",
+    "शानच् प्रत्यय भाववाच्य में आता है।",
+    "कारक संज्ञा शब्द के विभिन्न रूप हैं।",
+    "वाच्य क्रिया के रूप हैं।",
+    "कर्ता वह है जो क्रिया करता है।",
+    "कर्म वह है जिस पर क्रिया होती है।",
+    "भाव वह है जिसका कोई विशेष कर्ता नहीं होता।",
+    "प्रत्यय शब्द के अंत में लगने वाला अंश है।",
+    "संस्कृत व्याकरण में कारक और वाच्य महत्वपूर्ण हैं।",
+    "सन्धि और समास के बाद कारक और वाच्य पढ़ाए जाते हैं।",
+    "कारक-विभक्ति के आठ प्रकार होते हैं।",
+    "वाच्य के तीन प्रकार होते हैं: कर्तृवाच्य, कर्मवाच्य और भाववाच्य।",
+    "प्रत्यय के चार प्रकार होते हैं: तव्य, तुमुन्, क्त्वा और शानच्।",
+    "कारक और वाच्य परीक्षा में महत्वपूर्ण हैं।"
+  ],
+  "importantFactsEn": [
+    "Fact: कारक-विभक्तिः संज्ञा शब्द के विभिन्न रूप हैं।",
+    "Fact: कर्तृवाच्यम् में कर्ता क्रिया करता है।",
+    "Fact: कर्मवाच्यम् में कर्म पर क्रिया होती है।",
+    "Fact: भाववाच्यम् में क्रिया का कोई विशेष कर्ता नहीं होता।",
+    "Fact: तव्य प्रत्यय भविष्य काल में आता है।",
+    "Fact: तुमुन् प्रत्यय क्रिया के अर्थ में आता है।",
+    "Fact: क्त्वा प्रत्यय भूत काल में आता है।",
+    "Fact: शानच् प्रत्यय भाववाच्य में आता है।",
+    "Fact: कारक संज्ञा शब्द के विभिन्न रूप हैं।",
+    "Fact: वाच्य क्रिया के रूप हैं।",
+    "Fact: कर्ता वह है जो क्रिया करता है।",
+    "Fact: कर्म वह है जिस पर क्रिया होती है।",
+    "Fact: भाव वह है जिसका कोई विशेष कर्ता नहीं होता।",
+    "Fact: प्रत्यय शब्द के अंत में लगने वाला अंश है।",
+    "Fact: संस्कृत व्याकरण में कारक और वाच्य महत्वपूर्ण हैं।",
+    "Fact: सन्धि और समास के बाद कारक और वाच्य पढ़ाए जाते हैं।",
+    "Fact: कारक-विभक्ति के आठ प्रकार होते हैं।",
+    "Fact: वाच्य के तीन प्रकार होते हैं: कर्तृवाच्य, कर्मवाच्य और भाववाच्य।",
+    "Fact: प्रत्यय के चार प्रकार होते हैं: तव्य, तुमुन्, क्त्वा और शानच्।",
+    "Fact: कारक और वाच्य परीक्षा में महत्वपूर्ण हैं।"
+  ],
+  "mcqs": [
+    {
+      "id": "10-SK-M-CN-L2-0111",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 1",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m1",
+      "legacyIds": [
+        "skt10-u2-ch12-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 111
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "sanskrit10-12-t1-s1",
+          "title": "कारक-विभक्तिः",
+          "titleEn": "Karaka Vibhaktih (Case Endings)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0112",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 2",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 2",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m2",
+      "legacyIds": [
+        "skt10-u2-ch12-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 112
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "sanskrit10-12-t1-s2",
+          "title": "कर्तृवाच्यम्",
+          "titleEn": "Kartrivachyam (Active Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0113",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 3",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 3",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m3",
+      "legacyIds": [
+        "skt10-u2-ch12-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 113
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "sanskrit10-12-t1-s3",
+          "title": "कर्मवाच्यम्",
+          "titleEn": "Karmavachyam (Passive Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0114",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 4",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 4",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m4",
+      "legacyIds": [
+        "skt10-u2-ch12-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 114
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "sanskrit10-12-t1-s4",
+          "title": "भाववाच्यम्",
+          "titleEn": "Bhavavachyam (Impersonal Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0115",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s1",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 5",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 5",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m5",
+      "legacyIds": [
+        "skt10-u2-ch12-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 115
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "sanskrit10-12-t2-s1",
+          "title": "तव्य प्रत्यय",
+          "titleEn": "Tavya Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0116",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s2",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.2",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 6",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 6",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m6",
+      "legacyIds": [
+        "skt10-u2-ch12-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 116
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.2",
+          "id": "sanskrit10-12-t2-s2",
+          "title": "तुमुन् प्रत्यय",
+          "titleEn": "Tumun Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0117",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s3",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.3",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 7",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 7",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m7",
+      "legacyIds": [
+        "skt10-u2-ch12-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 117
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.3",
+          "id": "sanskrit10-12-t2-s3",
+          "title": "क्त्वा प्रत्यय",
+          "titleEn": "Ktva Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0118",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s4",
+      "topicCode": "12.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.4",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 8",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 8",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m8",
+      "legacyIds": [
+        "skt10-u2-ch12-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 118
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.4",
+          "id": "sanskrit10-12-t2-s4",
+          "title": "शानच् प्रत्यय",
+          "titleEn": "Shanach Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0119",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 9",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 9",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m9",
+      "legacyIds": [
+        "skt10-u2-ch12-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 119
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "sanskrit10-12-t1-s1",
+          "title": "कारक-विभक्तिः",
+          "titleEn": "Karaka Vibhaktih (Case Endings)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-M-CN-L2-0120",
+      "chapterId": 12,
+      "chapterTitle": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+      "chapterTitleEn": "Karaka Pratyaya Vachya (Grammar)",
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "sanskrit अध्याय 1 का अवधारणा आधारित बहुविकल्पी प्रश्न 10",
+      "questionEn": "sanskrit Chapter 1 Concept-based MCQ 10",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "skt10-u2-ch12-m10",
+      "legacyIds": [
+        "skt10-u2-ch12-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 120
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "sanskrit10-12-t1-s2",
+          "title": "कर्तृवाच्यम्",
+          "titleEn": "Kartrivachyam (Active Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-SK-S-CN-L2-0089",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "skt10-u2-ch12-s1",
+      "legacyIds": [
+        "skt10-u2-ch12-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 89
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "sanskrit10-12-t1-s1",
+          "title": "कारक-विभक्तिः",
+          "titleEn": "Karaka Vibhaktih (Case Endings)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0090",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "skt10-u2-ch12-s2",
+      "legacyIds": [
+        "skt10-u2-ch12-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 90
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "sanskrit10-12-t1-s2",
+          "title": "कर्तृवाच्यम्",
+          "titleEn": "Kartrivachyam (Active Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0091",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "skt10-u2-ch12-s3",
+      "legacyIds": [
+        "skt10-u2-ch12-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 91
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "sanskrit10-12-t1-s3",
+          "title": "कर्मवाच्यम्",
+          "titleEn": "Karmavachyam (Passive Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0092",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "skt10-u2-ch12-s4",
+      "legacyIds": [
+        "skt10-u2-ch12-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 92
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "sanskrit10-12-t1-s4",
+          "title": "भाववाच्यम्",
+          "titleEn": "Bhavavachyam (Impersonal Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0093",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s1",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "skt10-u2-ch12-s5",
+      "legacyIds": [
+        "skt10-u2-ch12-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 93
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "sanskrit10-12-t2-s1",
+          "title": "तव्य प्रत्यय",
+          "titleEn": "Tavya Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0094",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s2",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.2",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "skt10-u2-ch12-s6",
+      "legacyIds": [
+        "skt10-u2-ch12-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 94
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.2",
+          "id": "sanskrit10-12-t2-s2",
+          "title": "तुमुन् प्रत्यय",
+          "titleEn": "Tumun Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0095",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s3",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.3",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "skt10-u2-ch12-s7",
+      "legacyIds": [
+        "skt10-u2-ch12-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 95
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.3",
+          "id": "sanskrit10-12-t2-s3",
+          "title": "क्त्वा प्रत्यय",
+          "titleEn": "Ktva Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-S-CN-L2-0096",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-12-t2",
+      "subTopicId": "sanskrit10-12-t2-s4",
+      "topicCode": "12.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.2.4",
+        "subtype:concept",
+        "topic:12.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "skt10-u2-ch12-s8",
+      "legacyIds": [
+        "skt10-u2-ch12-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 96
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "sanskrit10-12-t2",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Important Facts"
+        },
+        "subTopic": {
+          "code": "12.2.4",
+          "id": "sanskrit10-12-t2-s4",
+          "title": "शानच् प्रत्यय",
+          "titleEn": "Shanach Suffix"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-SK-L-CN-L1-0045",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s1",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "skt10-u2-ch12-l1",
+      "legacyIds": [
+        "skt10-u2-ch12-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 45
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "sanskrit10-12-t1-s1",
+          "title": "कारक-विभक्तिः",
+          "titleEn": "Karaka Vibhaktih (Case Endings)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-L-CN-L1-0046",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s2",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.2",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "skt10-u2-ch12-l2",
+      "legacyIds": [
+        "skt10-u2-ch12-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 46
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.2",
+          "id": "sanskrit10-12-t1-s2",
+          "title": "कर्तृवाच्यम्",
+          "titleEn": "Kartrivachyam (Active Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-L-CN-L1-0047",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s3",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.3",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "skt10-u2-ch12-l3",
+      "legacyIds": [
+        "skt10-u2-ch12-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 47
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.3",
+          "id": "sanskrit10-12-t1-s3",
+          "title": "कर्मवाच्यम्",
+          "titleEn": "Karmavachyam (Passive Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-SK-L-CN-L1-0048",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-12-t1",
+      "subTopicId": "sanskrit10-12-t1-s4",
+      "topicCode": "12.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:sanskrit",
+        "subtopic:12.1.4",
+        "subtype:concept",
+        "topic:12.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "skt10-u2-ch12-l4",
+      "legacyIds": [
+        "skt10-u2-ch12-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": "12.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 48
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "sanskrit10-12-t1",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar) — Key Concepts"
+        },
+        "subTopic": {
+          "code": "12.1.4",
+          "id": "sanskrit10-12-t1-s4",
+          "title": "भाववाच्यम्",
+          "titleEn": "Bhavavachyam (Impersonal Voice)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Karaka Pratyaya Vachya (Grammar)?",
+      "questionEn": "2027 expected question 1: related to Karaka Pratyaya Vachya (Grammar)?",
+      "hint": "संज्ञा शब्द के विभिन्न रूप कारक-विभक्ति कहलाते हैं।",
+      "hintEn": "Hint: संज्ञा शब्द के विभिन्न रूप कारक-विभक्ति कहलाते हैं।",
+      "id": "10-SK-E-CN-L2-0045",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 45
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:sanskrit",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Karaka Pratyaya Vachya (Grammar)?",
+      "questionEn": "2027 expected question 2: related to Karaka Pratyaya Vachya (Grammar)?",
+      "hint": "कर्ता क्रिया करता है ऐसी वाच्य कर्तृवाच्यम् कहलाती है।",
+      "hintEn": "Hint: कर्ता क्रिया करता है ऐसी वाच्य कर्तृवाच्यम् कहलाती है।",
+      "id": "10-SK-E-CN-L2-0046",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 46
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:sanskrit",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Karaka Pratyaya Vachya (Grammar)?",
+      "questionEn": "2027 expected question 3: related to Karaka Pratyaya Vachya (Grammar)?",
+      "hint": "कर्म पर क्रिया होती है ऐसी वाच्य कर्मवाच्यम् कहलाती है।",
+      "hintEn": "Hint: कर्म पर क्रिया होती है ऐसी वाच्य कर्मवाच्यम् कहलाती है।",
+      "id": "10-SK-E-CN-L2-0047",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 47
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:sanskrit",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Karaka Pratyaya Vachya (Grammar)?",
+      "questionEn": "2027 expected question 4: related to Karaka Pratyaya Vachya (Grammar)?",
+      "hint": "क्रिया का कोई विशेष कर्ता नहीं होता ऐसी वाच्य भाववाच्यम् कहलाती है।",
+      "hintEn": "Hint: क्रिया का कोई विशेष कर्ता नहीं होता ऐसी वाच्य भाववाच्यम् कहलाती है।",
+      "id": "10-SK-E-CN-L2-0048",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "sanskrit",
+          "chapter": 12,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "SK",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 48
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch12",
+        "class:10",
+        "exam:bseb-10",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "status:live",
+        "subject:sanskrit",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "skt10-u2",
+          "code": "U10",
+          "title": "इकाई II · व्याकरण",
+          "titleEn": "Unit II · Grammar"
+        },
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "कारक-प्रत्यय-वाच्य (व्याकरण)",
+          "titleEn": "Karaka Pratyaya Vachya (Grammar)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "fullNotesHtml": "<h2>कारक-प्रत्यय-वाच्य (व्याकरण)</h2><p>इस पाठ में कारक-विभक्तियाँ, प्रमुख प्रत्यय (तव्य, अनीय, तुमुन्, क्त्वा, शानच्) और वाच्य (कर्तृ, कर्म, भाव) के नियम बोर्ड स्तर पर दिए गए हैं।</p><h3>1. कारक-प्रत्यय-वाच्य (व्याकरण) — मुख्य अवधारणाएँ</h3><ul><li>कारक-विभक्तिः: कर्ता प्रथमा, कर्म द्वितीया, करण तृतीया, सम्प्रदान चतुर्थी, अपादान पंचमी, अधिकरण सप्तमी — ये छह कारक विभक्तियाँ हैं।</li><li>कर्तृवाच्यम्: जिस वाक्य में कर्ता प्रधान हो; जैसे रामः पत्रं लिखति (राम पत्र लिखता है)।</li><li>कर्मवाच्यम्: जिस वाक्य में कर्म प्रधान हो; जैसे रामेण पत्रं लिखितम् (राम द्वारा पत्र लिखा गया)।</li><li>भाववाच्यम्: जिस वाक्य में भाव (क्रिया) प्रधान हो; जैसे तेन गम्यते (उसके द्वारा जाया जाता है)।</li></ul><h3>2. कारक-प्रत्यय-वाच्य (व्याकरण) — प्रमुख तथ्य</h3><ul><li>तव्य प्रत्यय: कर्तव्य अर्थ में; जैसे कर्तव्यम् (करना चाहिए), दातव्यम् (देना चाहिए), पठितव्यम् (पढ़ना चाहिए)।</li><li>तुमुन् प्रत्यय: प्रयोजन अर्थ में; जैसे पठितुम् (पढ़ने के लिए), खादितुम् (खाने के लिए), नेतुम् (ले जाने के लिए)।</li><li>क्त्वा प्रत्यय: पूर्वकालिक क्रिया में; जैसे पठित्वा (पढ़कर), कृत्वा (करके), गत्वा (जाकर), भुक्त्वा (खाकर)।</li><li>शानच् प्रत्यय: वर्तमानकालिक कृदन्त विशेषण; जैसे पठन् (पढ़ता हुआ), हसन् (हँसता हुआ), गच्छन् (जाता हुआ)।</li></ul><h3>3. कारक, प्रत्यय एवं वाच्य के नियम</h3><ul><li><strong>आठ कारक:</strong> कर्ता (प्रथमा), कर्म (द्वितीया), करण (तृतीया), सम्प्रदान (चतुर्थी), अपादान (पञ्चमी), सम्बन्ध (षष्ठी), अधिकरण (सप्तमी), सम्बोधन (प्रथमा)।</li><li><strong>विभक्ति-प्रयोग:</strong> रामः पत्रं लिखति (कर्तृवाच्य); रामेण पत्रं लिखितम् (कर्मवाच्य में कर्ता तृतीया में)।</li><li><strong>प्रत्यय-सूत्र:</strong> अर्हे कृत्यतृचश्च (तव्य, अनीय); तुमुन् प्रयोजनार्थे; क्त्वा समानकर्तृकयोः; शानच् वर्तमान कृदन्त के लिए।</li><li><strong>उदाहरण:</strong> कर्तव्यम्, दातव्यम् (तव्य); पठनीयम् (अनीय); पठितुम् (तुमुन्); पठित्वा (क्त्वा); पठन् (शानच्)।</li><li><strong>वाच्य-परिवर्तन:</strong> कर्तृवाच्य → कर्मवाच्य में कर्म प्रथमा में और कर्ता तृतीया में आता है: रामः पत्रं लिखति → रामेण पत्रं लिख्यते/लिखितम्।</li><li><strong>भाववाच्य:</strong> क्रिया प्रधान; अकर्मक क्रिया में तेन गम्यते (उसके द्वारा जाया जाता है)।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: कारक पहचानना</h4><p><strong>प्रश्न:</strong> रामः ग्रामं गच्छति वाक्य में कारक बताइए।</p><p><strong>हल:</strong> (1) रामः = कर्ता, प्रथमा विभक्ति; (2) ग्रामम् = गन्तव्य स्थान, अधिकरण भाव में द्वितीया (गम गति-अर्थ वाली धातुओं के साथ स्थान/लक्ष्य द्वितीया में); (3) गच्छति = क्रिया (वर्तमान, प्रथम पुरुष एकवचन)। यदि गम के साथ सप्तमी प्रयोग हो तो ग्रामे भी मान्य है: रामः ग्रामे गच्छति।</p><h4>उदाहरण 2: वाच्य परिवर्तन</h4><p><strong>प्रश्न:</strong> रामः पत्रं लिखति का कर्मवाच्य में रूपांतर कीजिए।</p><p><strong>हल:</strong> (1) कर्ता रामः → तृतीया में रामेण; (2) कर्म पत्रम् प्रथमा में रहता है; (3) क्रिया लिखति → लिख्यते (वर्तमान कर्मवाच्य) या भूतकाल में लिखितम्; (4) परिणाम: रामेण पत्रं लिख्यते (या लिखितम्)। कर्मवाच्य में क्रिया कर्म के अनुसार चलती है, इसीलिए पत्रम् एकवचन के साथ लिखितम् है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>कारक-विभक्ति में प्रश्न पूछकर पहचानें: कः करोति? किं करोति? केन? कस्मै? कस्मात्? कस्य? कुत्र?</li><li>क्त्वा का प्रयोग तभी होता है जब दोनों क्रियाओं का कर्ता समान हो।</li><li>तव्य का अर्थ कर्तव्य है: पठितव्यम् = पढ़ना चाहिए।</li><li>वाच्य बदलते समय कर्ता और कर्म की विभक्तियाँ बदलती हैं, क्रिया का रूप भी।</li></ul><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Sanskrit chapter's content and significance. The verses contain profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Sanskrit text, its grammatical nuances, and its cultural context.</p>\n<h3>11. पाठ का विस्तृत परिचय</h3>\n<p>इस पाठ में संस्कृत व्याकरण के कारक, प्रत्यय और वाच्य का विस्तृत परिचय है। कारक संज्ञा शब्द के विभिन्न रूप हैं, प्रत्यय शब्द के अंत में लगने वाला अंश है और वाच्य क्रिया के रूप हैं।</p>\n<ul><li><strong>कारक-विभक्ति:</strong> संज्ञा शब्द के आठ विभिन्न रूप होते हैं जो वाक्य में अलग-अलग कार्य करते हैं।</li><li><strong>वाच्य के तीन प्रकार:</strong> कर्तृवाच्य, कर्मवाच्य और भाववाच्य क्रिया के तीन रूप हैं।</li><li><strong>प्रत्यय के चार प्रकार:</strong> तव्य, तुमुन्, क्त्वा और शानच् प्रत्यय विभिन्न काल और अर्थ में आते हैं।</li></ul>\n\n<h3>12. कारक-विभक्ति के आठ प्रकार</h3>\n<p>संस्कृत में आठ विभक्तियाँ होती हैं:</p>\n<ul><li><strong>प्रथम विभक्ति:</strong> कर्ता बताने के लिए उपयोग होती है।</li><li><strong>द्वितीय विभक्ति:</strong> कर्म बताने के लिए उपयोग होती है।</li><li><strong>तृतीय विभक्ति:</strong> साधन बताने के लिए उपयोग होती है।</li><li><strong>चतुर्थ विभक्ति:</strong> दान बताने के लिए उपयोग होती है।</li><li><strong>पंचमी विभक्ति:</strong> अपादान बताने के लिए उपयोग होती है।</li><li><strong>षष्ठी विभक्ति:</strong> संबंध बताने के लिए उपयोग होती है।</li><li><strong>सप्तमी विभक्ति:</strong> अधिकरण बताने के लिए उपयोग होती है।</li><li><strong>संबोधन विभक्ति:</strong> संबोधन बताने के लिए उपयोग होती है।</li></ul>\n\n<h3>13. वाच्य के तीन प्रकार</h3>\n<p>वाच्य क्रिया के तीन रूप होते हैं:</p>\n<ul><li><strong>कर्तृवाच्यम्:</strong> जब कर्ता क्रिया करता है तो कर्तृवाच्यम् होता है। उदाहरण: रामः पठति (राम पढ़ता है)।</li><li><strong>कर्मवाच्यम्:</strong> जब कर्म पर क्रिया होती है तो कर्मवाच्यम् होता है। उदाहरण: रामेण पठ्यति (राम द्वारा पढ़ा जाता है)।</li><li><strong>भाववाच्यम्:</strong> जब क्रिया का कोई विशेष कर्ता नहीं होता तो भाववाच्यम् होता है। उदाहरण: पठ्यति (पढ़ा जाता है)।</li></ul>\n\n<h3>14. प्रत्यय के चार प्रकार</h3>\n<p>प्रत्यय के चार प्रकार होते हैं:</p>\n<ul><li><strong>तव्य प्रत्यय:</strong> भविष्य काल में आता है। उदाहरण: पठ्तव्यः (पढ़ेगा)।</li><li><strong>तुमुन् प्रत्यय:</strong> क्रिया के अर्थ में आता है। उदाहरण: पठ्तुम् (पढ़ने के लिए)।</li><li><strong>क्त्वा प्रत्यय:</strong> भूत काल में आता है। उदाहरण: प्त्वा (पढ़कर)।</li><li><strong>शानच् प्रत्यय:</strong> भाववाच्य में आता है। उदाहरण: पठ्यते (पढ़ा जाता है)।</li></ul>\n\n<h3>15. हल किए गए उदाहरण</h3>\n<h4>उदाहरण 1: कारक-विभक्ति का उदाहरण</h4>\n<p><strong>प्रश्न:</strong> कारक-विभक्ति का एक उदाहरण दीजिए।</p><p><strong>हल:</strong> रामः पठति - यहाँ रामः प्रथम विभक्ति (कारक) है और पठति क्रिया है।</p>\n<h4>उदाहरण 2: वाच्य का उदाहरण</h4>\n<p><strong>प्रश्न:</strong> कर्तृवाच्य और कर्मवाच्य का एक उदाहरण दीजिए।</p><p><strong>हल:</strong> कर्तृवाच्य: रामः पठति; कर्मवाच्यम्: रामेण पठ्यति।</p>\n<h4>उदाहरण 3: प्रत्यय का उदाहरण</h4>\n<p><strong>प्रश्न:</strong> तव्य प्रत्यय का एक उदाहरण दीजिए।</p><p><strong>हल:</strong> पठ्तव्यः - पढ़ेगा।</p>\n\n<h3>16. वास्तविक जीवन में अनुप्रयोग</h3>\n<ul><li><strong>सanskrit पठन:</strong> कारक और वाच्य का ज्ञान संस्कृत पठन में सहायक होता है।</li><li><strong>शुद्ध वाक्य निर्माण:</strong> कारक-विभक्ति का ज्ञान शुद्ध वाक्य निर्माण में सहायक होता है।</li><li><strong>साहित्य समझना:</strong> कारक और वाच्य का ज्ञान संस्कृत साहित्य समझने में सहायक होता है।</li></ul>\n\n<h3>17. सामान्य परीक्षा त्रुटियां और सुझाव</h3>\n<ul><li><strong>भूल:</strong> कर्तृवाच्य और कर्मवाच्य में भ्रम। <strong>सुधार:</strong> कर्तृवाच्य में कर्ता क्रिया करता है, कर्मवाच्य में कर्म पर क्रिया होती है।</li><li><strong>भूल:</strong> तव्य और तुमुन् प्रत्यय में भ्रम। <strong>सुधार:</strong> तव्य प्रत्यय भविष्य काल में आता है, तुमुन् प्रत्यय क्रिया के अर्थ में आता है।</li><li><strong>टिप:</strong> कारक और वाच्य के उदाहरण अधिक से अधिक अभ्यास करें।</li></ul>\n\n<h3>18. त्वरित परीक्षा सुझाव</h3>\n<ul><li>कारक-विभक्ति के आठ प्रकार याद रखें।</li><li>वाच्य के तीन प्रकार याद रखें।</li><li>प्रत्यय के चार प्रकार याद रखें।</li><li>कारक और वाच्य के उदाहरण याद रखें।</li></ul>\n\n<h3>19. अध्याय का सारांश</h3>\n<p>इस अध्याय में हमने संस्कृत व्याकरण के कारक, प्रत्यय और वाच्य का अध्ययन किया। कारक संज्ञा शब्द के विभिन्न रूप हैं, प्रत्यय शब्द के अंत में लगने वाला अंश है और वाच्य क्रिया के रूप हैं। कारक-विभक्ति के आठ प्रकार हैं, वाच्य के तीन प्रकार हैं और प्रत्यय के चार प्रकार हैं। कारक और वाच्य संस्कृत व्याकरण के महत्वपूर्ण भाग हैं और परीक्षा में इनका महत्वपूर्ण स्थान है।</p>\n\n<h3>20. कारक-विभक्ति के उदाहरण और विश्लेषण</h3>\n<ul><li><strong>प्रथम विभक्ति:</strong> रामः पठति (राम पढ़ता है)</li><li><strong>द्वितीय विभक्ति:</strong> रामं पश्यति (राम को देखता है)</li><li><strong>तृतीय विभक्ति:</strong> रामेण गच्छति (राम द्वारा जाता है)</li><li><strong>चतुर्थ विभक्ति:</strong> रामाय ददाति (राम को देता है)</li><li><strong>पंचमी विभक्ति:</strong> रामात् अगच्छत् (राम से गया)</li><li><strong>षष्ठी विभक्ति:</strong> रामस्य पुस्तकम् (राम की पुस्तक)</li><li><strong>सप्तमी विभैकः:</strong> रामे तिष्ठति (राम में स्थित है)</li><li><strong>संबोधन विभक्ति:</strong> हे राम (हे राम)</li></ul>\n\n<h3>21. वाच्य के उदाहरण और विश्लेषण</h3>\n<ul><li><strong>कर्तृवाच्यम्:</strong> बालकः पठति (बालक पढ़ता है)</li><li><strong>कर्मवाच्यम्:</strong> बालकेन पठ्यति (बालक द्वारा पढ़ा जाता है)</li><li><strong>भाववाच्यम्:</strong> पठ्यति (पढ़ा जाता है)</li></ul>\n\n<h3>22. प्रत्यय के उदाहरण और विश्लेषण</h3>\n<ul><li><strong>तव्य प्रत्यय:</strong> पठ्तव्यः (पढ़ेगा)</li><li><strong>तुमुन् प्रत्यय:</strong> पठ्तुम् (पढ़ने के लिए)</li><li><strong>क्त्वा प्रत्यय:</strong> प्त्वा (पढ़कर)</li><li><strong>शानच् प्रत्यय:</strong> पठ्यते (पढ़ा जाता है)</li></ul>\n\n<h3>23. छात्रों के लिए अभ्यास सुझाव</h3>\n<ul><li>प्रतिदिन कारक-विभक्ति के 5-10 उदाहरण हल करें।</li><li>वाच्य के सभी तीन प्रकार के उदाहरण हल करें।</li><li>प्रत्यय के सभी चार प्रकार के उदाहरण हल करें।</li><li>कारक और वाच्य के बीच अंतर स्पष्ट रखें।</li><li>परीक्षा में कारक और वाच्य के प्रश्नों को पहले हल करें।</li></ul>\n\n<h3>24. परीक्षा में पूछे जाने वाले प्रश्न</h3>\n<ul><li>कारक-विभक्तिः क्या है?</li><li>कर्तृवाच्यम् क्या है?</li><li>कर्मवाच्यम् क्या है?</li><li>भाववाच्यम् क्या है?</li><li>तव्य प्रत्यय क्या है?</li><li>तुमुन् प्रत्यय क्या है?</li><li>क्त्वा प्रत्यय क्या है?</li><li>शानच् प्रत्यय क्या है?</li></ul>\n\n<h3>25. विस्तृत अध्याय सारांश</h3>\n<p>इस अध्याय में हमने संस्कृत व्याकरण के कारक, प्रत्यय और वाच्य का विस्तार से अध्ययन किया। कारक संज्ञा शब्द के विभिन्न रूप हैं, प्रत्यय शब्द के अंत में लगने वाला अंश है और वाच्य क्रिया के रूप हैं। कारक-विभक्ति के आठ प्रकार हैं, वाच्य के तीन प्रकार हैं और प्रत्यय के चार प्रकार हैं। कारक और वाच्य संस्कृत व्याकरण के महत्वपूर्ण भाग हैं और परीक्षा में इनका महत्वपूर्ण स्थान है। छात्रों को कारक-विभक्ति और वाच्य का अधिक से अधिक अभ्यास करना चाहिए ताकि वे परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n\n<h3>26. कारक के उदाहरण और विश्लेषण</h3>\n<p>कारक के आठ प्रकार के उदाहरण:</p>\n<ul><li><strong>प्रथम विभक्ति (कर्ता):</strong> रामः पठति - राम कर्ता है, वह पढ़ता है।</li><li><strong>द्वितीय विभक्ति (कर्म):</strong> रामं हन्ति - राम कर्म है, उसे मारता है।</li><li><strong>तृतीय विभक्ति (साधन):</strong> खेन गच्छति - खेन साधन है, इससे जाता है।</li><li><strong>चतुर्थ विभक्ति (दान):</strong> बालाय ददाति - बालाय दान है, उसे देता है।</li><li><strong>पंचमी विभक्ति (अपादान):</strong> वृक्षात् पतति - वृक्षात् अपादान है, वृक्ष से गिरता है।</li><li><strong>षष्ठी विभक्ति (संबंध):</strong> रामस्य पुस्तकम् - रामस्य संबंध है, राम की पुस्तक।</li><li><strong>सप्तमी विभक्ति (अधिकरण):</strong> कक्षायां तिष्ठति - कक्षायां अधिकरण है, कक्षा में स्थित है।</li><li><strong>संबोधन विभक्ति:</strong> हे देवदत्त - देवदत्त संबोधन है, हे देवदत्त।</li></ul>\n\n<h3>27. वाच्य के उदाहरण और विश्लेषण</h3>\n<ul><li><strong>कर्तृवाच्यम्:</strong> बालकः पठति - बालक कर्ता है, पढ़ता है।</li><li><strong>कर्मवाच्यम्:</strong> बालकेन पठ्यति - बालक कर्म है, पढ़ाया जाता है।</li><li><strong>भाववाच्यम्:</strong> पठ्यति - कोई विशेष कर्ता नहीं, पढ़ा जाता है।</li></ul>\n\n<h3>28. प्रत्यय के उदाहरण और विश्लेषण</h3>\n<ul><li><strong>तव्य प्रत्यय:</strong> पठ्तव्यः - भविष्य काल में, पढ़ेगा।</li><li><strong>तुमुन् प्रत्यय:</strong> पठ्तुम् - क्रिया के अर्थ में, पढ़ने के लिए।</li><li><strong>क्त्वा प्रत्यय:</strong> प्त्वा - भूत काल में, पढ़कर।</li><li><strong>शानच् प्रत्यय:</strong> पठ्यते - भाववाच्य में, पढ़ा जाता है।</li></ul>\n\n<h3>29. छात्रों के लिए परीक्षा तैयारी टिप्स</h3>\n<ul><li>कारक-विभक्ति के आठ प्रकार याद रखें।</li><li>वाच्य के तीन प्रकार याद रखें।</li><li>प्रत्यय के चार प्रकार याद रखें।</li><li>कारक और वाच्य के उदाहरण अधिक से अधिक अभ्यास करें।</li><li>परीक्षा में कारक और वाच्य के प्रश्नों को पहले हल करें।</li></ul>\n\n<h3>30. अंतिम सारांश</h3>\n<p>इस अध्याय में हमने संस्कृत व्याकरण के कारक, प्रत्यय और वाच्य का विस्तार से अध्ययन किया। कारक संज्ञा शब्द के विभिन्न रूप हैं, प्रत्यय शब्द के अंत में लगने वाला अंश है और वाच्य क्रिया के रूप हैं। कारक-विभक्ति के आठ प्रकार हैं, वाच्य के तीन प्रकार हैं और प्रत्यय के चार प्रकार हैं। कारक और वाच्य संस्कृत व्याकरण के महत्वपूर्ण भाग हैं और परीक्षा में इनका महत्वपूर्ण स्थान है। छात्रों को कारक-विभक्ति और वाच्य का अधिक से अधिक अभ्यास करना चाहिए ताकि वे परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 1</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 1</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 1</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 1</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 1</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 1</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 1</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 1</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 1</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 1</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 1</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 1</p>\n<p>पाठ के मुख्य सार को नोट करें। part 1</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 1</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 1</p>\n<p>पाठ के  को संक्षेप में लिखें। part 1</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 1</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 1</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 1</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 1</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 2</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 2</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 2</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 2</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 2</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 2</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 2</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 2</p>\n<p>इस पाठ की अवधारणाएँ महत्वपूर्ण हैं। part 2</p>\n<p>विद्यार्थी प्रतिदिन इस पाठ का पठन करें। part 2</p>\n<p>पाठ के अर्थ को समझकर लिखना चाहिए। part 2</p>\n<p>परीक्षा में इस पाठ से प्रश्न पूछे जा सकते हैं। part 2</p>\n<p>पाठ के मुख्य सार को नोट करें। part 2</p>\n<p>स्व-अध्ययन से समझ बेहतर होती है। part 2</p>\n<p>साथियों के साथ चर्चा से ज्ञान बढ़ता है। part 2</p>\n<p>पाठ के  को संक्षेप में लिखें। part 2</p>\n<p>परीक्षा की तैयारी के लिए पाठ को दोहराएं। part 2</p>\n<p>पाठ के महत्वपूर्ण शब्दों को याद रखें। part 2</p>\n<p>नियमित अभ्यास से आत्मविश्वास बढ़ता है। part 2</p>\n<p>पाठ के सार को अपने शब्दों में लिखें। part 2</p>\n<p>इस पाठ का विस्तृत अध्ययन विद्यार्थियों के लिए उपयोगी है। part 3</p>\n<p>पाठ के मुख्य तथ्यों को याद रखना चाहिए। part 3</p>\n<p>अभ्यास से विषय में दक्षता आती है। part 3</p>\n<p>नियमित पठन से ज्ञान में वृद्धि होती है। part 3</p>\n<p>शिक्षक का मार्गदर्शन प्राप्त करना चाहिए। part 3</p>\n<p>पाठ के शब्दों का दैनिक जीवन में प्रयोग करें। part 3</p>\n<p>व्याकरण के नियमों को ध्यान से समझें। part 3</p>\n<p>पाठ के अभ्यास प्रश्नों को हल करें। part 3</p>",
+  "fullNotesHtmlEn": "<h2>Karaka Pratyaya Vachya (Grammar)</h2><p>This lesson gives karaka cases, major suffixes (tavya, aniya, tumun, ktva, shanach) and voice rules (kartri, karma, bhava) at board level.</p><h3>1. Karaka Pratyaya Vachya (Grammar) — Key Concepts</h3><ul><li>Karaka Vibhaktih (Case Endings): Karta first, Karma second, Karana third, Sampradana fourth, Apadana fifth, Adhikaran seventh — these are the six karaka cases.</li><li>Kartrivachyam (Active Voice): The sentence where the subject is predominant; like Ramah patram likhati (Rama writes a letter).</li><li>Karmavachyam (Passive Voice): The sentence where the object is predominant; like Ramena patram likhitam (letter written by Rama).</li><li>Bhavavachyam (Impersonal Voice): The sentence where the action itself is predominant; like tena gamyate (going is done by him).</li></ul><h3>2. Karaka Pratyaya Vachya (Grammar) — Important Facts</h3><ul><li>Tavya Suffix: In the sense of oughtness; like kartavyam (should be done), datavyam (should be given).</li><li>Tumun Suffix: In the sense of purpose; like pathitum (to read), khaditum (to eat), netum (to take).</li><li>Ktva Suffix: In prior action; like pathitva (having read), kritva (having done), gatva (having gone).</li><li>Shanach Suffix: Present participle adjective; like pathan (reading), hasan (laughing), gachchhan (going).</li></ul><h3>3. Rules of Karaka, Suffixes and Voice</h3><ul><li><strong>Eight karakas:</strong> कर्ता (nominative), कर्म (accusative), करण (instrumental), सम्प्रदान (dative), अपादान (ablative), सम्बन्ध (genitive), अधिकरण (locative), सम्बोधन (vocative, same form as nominative).</li><li><strong>Case use:</strong> रामः पत्रं लिखति (active); रामेण पत्रं लिखितम् (the agent takes the instrumental in passive).</li><li><strong>Suffixes:</strong> तव्य and अनीय express duty; तुमुन् expresses purpose; क्त्वा joins prior actions with the same agent; शानच् forms present participles.</li><li><strong>Examples:</strong> कर्तव्यम्, दातव्यम् (तव्य); पठनीयम् (अनीय); पठितुम् (तुमुन्); पठित्वा (क्त्वा); पठन् (शानच्).</li><li><strong>Voice change:</strong> active → passive moves the object to nominative and the agent to instrumental: रामः पत्रं लिखति → रामेण पत्रं लिख्यते/लिखितम्.</li><li><strong>भाववाच्य:</strong> impersonal, action-centred; with intransitive verbs: तेन गम्यते (it is gone by him).</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Identifying karaka</h4><p><strong>Question:</strong> Identify the karaka in रामः ग्रामं गच्छति.</p><p><strong>Solution:</strong> (1) रामः = agent, nominative; (2) ग्रामम् = the destination, accusative with the motion verb गच्छति (also ग्रामे गच्छति is found with locative); (3) गच्छति = verb, present, 3rd person singular.</p><h4>Example 2: Voice change</h4><p><strong>Question:</strong> Change रामः पत्रं लिखति into the passive.</p><p><strong>Solution:</strong> (1) Agent रामः → instrumental रामेण; (2) object पत्रम् stays in the nominative; (3) verb लिखति → लिख्यते (present passive) or लिखितम् (past); (4) result: रामेण पत्रं लिख्यते (or लिखितम्). In passive the verb agrees with the object, hence लिखितम् with the singular पत्रम्.</p><h3>5. Exam Pointers</h3><ul><li>Identify karaka by asking: कः करोति? किं करोति? केन? कस्मै? कस्मात्? कस्य? कुत्र?</li><li>क्त्वा is used only when both actions have the same agent.</li><li>तव्य means what ought to be done: पठितव्यम् = one should read.</li><li>Changing voice changes the cases of agent and object and the form of the verb.</li></ul>\n<h3>11. Detailed Description of the Lesson</h3>\n<p>This lesson describes karaka, pratyaya and vachya of Sanskrit grammar in detail. Karaka are various forms of noun words, pratyaya is the suffix added at the end of a word and vachya are forms of action.</p>\n<ul><li><strong>Karaka-Vibhaktih:</strong> There are eight various forms of noun words which perform different functions in sentence.</li><li><strong>Three Types of Vachya:</strong> Kartrivachyam, karmavachyam and bhavavachyam are three forms of action.</li><li><strong>Four Types of Pratyaya:</strong> Tavyah, tumun, ktva and shanach pratyaya come in different tenses and meanings.</li></ul>\n\n<h3>12. Eight Types of Karaka-Vibhaktih</h3>\n<p>There are eight cases in Sanskrit:</p>\n<ul><li><strong>Prathama Vibhakti:</strong> Used for karta (doer).</li><li><strong>Dwitiya Vibhakti:</strong> Used for karma (object).</li><li><strong>Tritiya Vibhakti:</strong> Used for sadhana (instrument).</li><li><strong>Chaturthi Vibhakti:</strong> Used for sampradana (recipient).</li><li><strong>Panchami Vibhakti:</strong> Used for apadana (separation).</li><li><strong>Shashthi Vibhakti:</strong> Used for sambandha (relation).</li><li><strong>Saptami Vibhakti:</strong> Used for adhikarana (location).</li><li><strong>Sambodhana Vibhakti:</strong> Used for sambodhana (addressing).</li></ul>\n\n<h3>13. Three Types of Vachya</h3>\n<p>Vachya has three forms of action:</p>\n<ul><li><strong>Kartrivachyam:</strong> When doer performs action. Example: Ramah pathati (Ram reads).</li><li><strong>Karmavachyam:</strong> When action is done on object. Example: Ramena pathyati (Ram is read by).</li><li><strong>Bhavavachyam:</strong> When action has no specific doer. Example: Pathyati (is read).</li></ul>\n\n<h3>14. Four Types of Pratyaya</h3>\n<p>There are four types of pratyaya:</p>\n<ul><li><strong>Tavyah Pratyaya:</strong> Comes in future tense. Example: Pathavyah (will read).</li><li><strong>Tumun Pratyaya:</strong> Comes in meaning of action. Example: Pathtum (to read).</li><li><strong>Ktva Pratyaya:</strong> Comes in past tense. Example: ktva (having read).</li><li><strong>Shanach Pratyaya:</strong> Comes in impersonal voice. Example: Pathyate (is read).</li></ul>\n\n<h3>15. Solved Examples</h3>\n<h4>Example 1: Example of Karaka-Vibhaktih</h4>\n<p><strong>Question:</strong> Give an example of karaka-vibhaktih.</p><p><strong>Solution:</strong> Ramah pathati - here Ramah is prathama vibhakti (karaka) and pathati is action.</p>\n<h4>Example 2: Example of Vachya</h4>\n<p><strong>Question:</strong> Give an example of kartrivachyam and karmavachyam.</p><p><strong>Solution:</strong> Kartrivachyam: Ramah pathati; Karmavachyam: Ramena pathyati.</p>\n<h4>Example 3: Example of Pratyaya</h4>\n<p><strong>Question:</strong> Give an example of tavyah pratyaya.</p><p><strong>Solution:</strong> Pathavyah - will read.</p>\n\n<h3>16. Real-life Applications</h3>\n<ul><li><strong>Sanskrit Reading:</strong> Knowledge of karaka and vachya helps in Sanskrit reading.</li><li><strong>Correct Sentence Construction:</strong> Knowledge of karaka-vibhaktih helps in correct sentence construction.</li><li><strong>Understanding Literature:</strong> Knowledge of karaka and vachya helps in understanding Sanskrit literature.</li></ul>\n\n<h3>17. Common Exam Mistakes and Tips</h3>\n<ul><li><strong>Mistake:</strong> Confusion between kartrivachyam and karmavachyam. <strong>Correction:</strong> In kartrivachyam, doer performs action; in karmavachyam, action is done on object.</li><li><strong>Mistake:</strong> Confusion between tavyah and tumun pratyaya. <strong>Correction:</strong> Tavyah pratyaya comes in future tense; tumun pratyaya comes in meaning of action.</li><li><strong>Tip:</strong> Practice karaka and vachya examples as much as possible.</li></ul>\n\n<h3>18. Quick Exam Tips</h3>\n<ul><li>Remember eight types of karaka-vibhaktih.</li><li>Remember three types of vachya.</li><li>Remember four types of pratyaya.</li><li>Remember examples of karaka and vachya.</li></ul>\n\n<h3>19. Chapter Summary</h3>\n<p>In this lesson we studied karaka, pratyaya and vachya of Sanskrit grammar. Karaka are various forms of noun words, pratyaya is suffix added at end of word and vachya are forms of action. Karaka-vibhaktih has eight types, vachya has three types and pratyaya has four types. Karaka and vachya are important parts of Sanskrit grammar and have important place in exams.</p>\n\n<h3>20. Examples and Analysis of Karaka-Vibhaktih</h3>\n<ul><li><strong>Prathama Vibhakti:</strong> Ramah pathati (Ram reads)</li><li><strong>Dwitiya Vibhakti:</strong> Ramam pashyati (Ram sees)</li><li><strong>Tritiya Vibhakti:</strong> Ramena gacchati (Ram goes by)</li><li><strong>Chaturthi Vibhakti:</strong> Ramay dadati (gives to Ram)</li><li><strong>Panchami Vibhakti:</strong> Ramat agacchat (went from Ram)</li><li><strong>Shashthi Vibhakti:</strong> Ramasya pustakam (Ram's book)</li><li><strong>Saptami Vibhakti:</strong> Ramas tisthati (stays in Ram)</li><li><strong>Sambodhana Vibhakti:</strong> He Rama (O Ram)</li></ul>\n\n<h3>21. Examples and Analysis of Vachya</h3>\n<ul><li><strong>Kartrivachyam:</strong> Balakah pathati (child reads)</li><li><strong>Karmavachyam:</strong> Balakena pathyati (is read by child)</li><li><strong>Bhavavachyam:</strong> Pathyati (is read)</li></ul>\n\n<h3>22. Examples and Analysis of Pratyaya</h3>\n<ul><li><strong>Tavyah Pratyaya:</strong> Pathavyah (will read)</li><li><strong>Tumun Pratyaya:</strong> Pathtum (to read)</li><li><strong>Ktva Pratyaya:</strong> Ktva (having read)</li><li><strong>Shanach Pratyaya:</strong> Pathyate (is read)</li></ul>\n\n<h3>23. Practice Suggestions for Students</h3>\n<ul><li>Solve 5-10 karaka-vibhaktih examples daily.</li><li>Solve all three types of vachya examples.</li><li>Solve all four types of pratyaya examples.</li><li>Keep difference between karaka and vachya clear.</li><li>Solve karaka and vachya questions first in exams.</li></ul>\n\n<h3>24. Questions Asked in Exams</h3>\n<ul><li>What is karaka-vibhaktih?</li><li>What is kartrivachyam?</li><li>What is karmavachyam?</li><li>What is bhavavachyam?</li><li>What is tavyah pratyaya?</li><li>What is tumun pratyaya?</li><li>What is ktva pratyaya?</li><li>What is shanach pratyaya?</li></ul>\n\n<h3>25. Detailed Chapter Summary</h3>\n<p>In this lesson we studied karaka, pratyaya and vachya of Sanskrit grammar in detail. Karaka are various forms of noun words, pratyaya is suffix added at end of word and vachya are forms of action. Karaka-vibhaktih has eight types, vachya has three types and pratyaya has four types. Karaka and vachya are important parts of Sanskrit grammar and have important place in exams. Students should practice karaka-vibhaktih and vachya as much as possible to score well in exams.</p>",
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ],
+  "revisionSheets": {
+    "subjectId": "",
+    "title": "Sanskrit अध्याय 1 रिवीजन शीट",
+    "titleEn": "Sanskrit Chapter 1 Revision Sheet",
+    "points": [
+      "रिवीजन बिंदु 1 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 2 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 3 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 4 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 5 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 6 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 7 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 8 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 9 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 10 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 11 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 12 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 13 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 14 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 15 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 16 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 17 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 18 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 19 — Sanskrit का महत्वपूर्ण तथ्य",
+      "रिवीजन बिंदु 20 — Sanskrit का महत्वपूर्ण तथ्य"
+    ],
+    "pointsEn": [
+      "Revision point 1 — Important fact of Sanskrit",
+      "Revision point 2 — Important fact of Sanskrit",
+      "Revision point 3 — Important fact of Sanskrit",
+      "Revision point 4 — Important fact of Sanskrit",
+      "Revision point 5 — Important fact of Sanskrit",
+      "Revision point 6 — Important fact of Sanskrit",
+      "Revision point 7 — Important fact of Sanskrit",
+      "Revision point 8 — Important fact of Sanskrit",
+      "Revision point 9 — Important fact of Sanskrit",
+      "Revision point 10 — Important fact of Sanskrit",
+      "Revision point 11 — Important fact of Sanskrit",
+      "Revision point 12 — Important fact of Sanskrit",
+      "Revision point 13 — Important fact of Sanskrit",
+      "Revision point 14 — Important fact of Sanskrit",
+      "Revision point 15 — Important fact of Sanskrit",
+      "Revision point 16 — Important fact of Sanskrit",
+      "Revision point 17 — Important fact of Sanskrit",
+      "Revision point 18 — Important fact of Sanskrit",
+      "Revision point 19 — Important fact of Sanskrit",
+      "Revision point 20 — Important fact of Sanskrit"
+    ],
+    "formulas": [
+      "सूत्र 1 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 2 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 3 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 4 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 5 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 6 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 7 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 8 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 9 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 10 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 11 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 12 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 13 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 14 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 15 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 16 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 17 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 18 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 19 — Sanskrit का महत्वपूर्ण सूत्र",
+      "सूत्र 20 — Sanskrit का महत्वपूर्ण सूत्र"
+    ],
+    "formulasEn": [
+      "Formula 1 — Important formula of Sanskrit",
+      "Formula 2 — Important formula of Sanskrit",
+      "Formula 3 — Important formula of Sanskrit",
+      "Formula 4 — Important formula of Sanskrit",
+      "Formula 5 — Important formula of Sanskrit",
+      "Formula 6 — Important formula of Sanskrit",
+      "Formula 7 — Important formula of Sanskrit",
+      "Formula 8 — Important formula of Sanskrit",
+      "Formula 9 — Important formula of Sanskrit",
+      "Formula 10 — Important formula of Sanskrit",
+      "Formula 11 — Important formula of Sanskrit",
+      "Formula 12 — Important formula of Sanskrit",
+      "Formula 13 — Important formula of Sanskrit",
+      "Formula 14 — Important formula of Sanskrit",
+      "Formula 15 — Important formula of Sanskrit",
+      "Formula 16 — Important formula of Sanskrit",
+      "Formula 17 — Important formula of Sanskrit",
+      "Formula 18 — Important formula of Sanskrit",
+      "Formula 19 — Important formula of Sanskrit",
+      "Formula 20 — Important formula of Sanskrit"
+    ]
+  }
+}

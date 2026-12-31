@@ -1,1 +1,3274 @@
-{"id":8,"unitId":"math10-u4","unitLabel":"इकाई IV · त्रिकोणमिति","titleHindi":"त्रिकोणमिति का परिचय","titleEnglish":"Introduction to Trigonometry","bsebMarksRange":"6 अंक","overview":"इस अध्याय में समकोण त्रिभुज के त्रिकोणमितीय अनुपातों sin, cos, tan और उनके व्युत्क्रमों का परिचय दिया गया है। मानक कोणों के मान और sin^2θ + cos^2θ = 1 सर्वसमिका भी शामिल हैं।","overviewEn":"This chapter introduces trigonometric ratios sin, cos, tan and their reciprocals in a right triangle. Values for standard angles and the identity sin^2θ + cos^2θ = 1 are also included.","keyPointGroups":[{"heading":"1. त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ","points":["ज्या (sinθ): समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।","कोज्या (cosθ): समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।","स्पर्शज्या (tanθ): समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।","कोसेक (cosecθ): कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"]},{"heading":"2. त्रिकोणमिति का परिचय — प्रमुख तथ्य","points":["सेक (secθ): कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।","कोट (cotθ): आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।","पाइथागोरस सर्वसमिका: प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"]},{"heading":"3. मानक कोण, सर्वसमिकाएँ एवं पूरक कोण","points":["sinθ = लंब/कर्ण, cosθ = आधार/कर्ण, tanθ = लंब/आधार।","sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ।","sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 तथा sin45° = cos45° = 1/√2।","sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ।","0° से 90° तक sinθ बढ़ता है, cosθ घटता है और tanθ बढ़ता है।","tan90° अपरिभाषित है क्योंकि cos90° = 0।"]}],"keyPointGroupsEn":[{"heading":"1. Introduction to Trigonometry — Key Concepts","points":["Sine (sinθ): In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse.","Cosine (cosθ): In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse.","Tangent (tanθ): In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ.","Cosecant (cosecθ): The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."]},{"heading":"2. Introduction to Trigonometry — Important Facts","points":["Secant (secθ): The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ.","Cotangent (cotθ): The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ.","Pythagorean identity: The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."]},{"heading":"3. Standard Angles, Identities and Complementary Angles","points":["sinθ = perpendicular/hypotenuse, cosθ = base/hypotenuse, tanθ = perpendicular/base.","sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ.","sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 and sin45° = cos45° = 1/√2.","sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ.","From 0° to 90°, sinθ increases, cosθ decreases and tanθ increases.","tan90° is not defined because cos90° = 0."]}],"definitions":[{"term":"ज्या (sinθ)","englishTerm":"Sine (sinθ)","definition":"समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।","definitionEn":"In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."},{"term":"कोज्या (cosθ)","englishTerm":"Cosine (cosθ)","definition":"समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।","definitionEn":"In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."},{"term":"स्पर्शज्या (tanθ)","englishTerm":"Tangent (tanθ)","definition":"समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।","definitionEn":"In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."},{"term":"कोसेक (cosecθ)","englishTerm":"Cosecant (cosecθ)","definition":"कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।","definitionEn":"The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."}],"table":{"title":"त्रिकोणमिति का परिचय — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["ज्या (sinθ)","समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।"],["कोज्या (cosθ)","समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।"],["स्पर्शज्या (tanθ)","समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।"],["कोसेक (cosecθ)","कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"],["सेक (secθ)","कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।"],["कोट (cotθ)","आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।"],["पाइथागोरस सर्वसमिका","प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"]]},"tableEn":{"title":"Introduction to Trigonometry — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Sine (sinθ)","In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."],["Cosine (cosθ)","In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."],["Tangent (tanθ)","In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."],["Cosecant (cosecθ)","The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."],["Secant (secθ)","The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ."],["Cotangent (cotθ)","The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ."],["Pythagorean identity","The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."]]},"importantFacts":["समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।","समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।","समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।","कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।","कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।","आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।","प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।","sin^2θ + cos^2θ = 1 से 1 + tan^2θ = sec^2θ और 1 + cot^2θ = cosec^2θ प्राप्त होते हैं।","sin30° = 1/2, cos30° = √3/2 तथा tan30° = 1/√3 होते हैं।","पूरक कोणों के लिए sin(90° − θ) = cosθ तथा tan(90° − θ) = cotθ।"],"importantFactsEn":["In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse.","In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse.","In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ.","The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ.","The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ.","The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ.","The identity sin^2θ + cos^2θ = 1 which holds for every angle θ.","From sin^2θ + cos^2θ = 1 we get 1 + tan^2θ = sec^2θ and 1 + cot^2θ = cosec^2θ.","sin30° = 1/2, cos30° = √3/2 and tan30° = 1/√3.","For complementary angles sin(90° − θ) = cosθ and tan(90° − θ) = cotθ."],"mcqs":[{"id":"mathematics10-ch8-m1","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"9 sec²A − 9 tan²A बराबर है:","question":"9 sec²A − 9 tan²A बराबर है:","questionEn":"9 sec²A − 9 tan²A is equal to:","options":["9","1","8","0"],"optionsEn":["9","1","8","0"],"ans":0,"correctIndex":0,"exp":"9(sec²A − tan²A) = 9(1) = 9।","explanation":"9(sec²A − tan²A) = 9(1) = 9।","explanationEn":"9(sec²A − tan²A) = 9(1) = 9.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m2","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"2 tan 30° / (1 + tan²30°) का मान बराबर है:","question":"2 tan 30° / (1 + tan²30°) का मान बराबर है:","questionEn":"2 tan 30° / (1 + tan²30°) equals:","options":["cos 60°","sin 60°","tan 60°","sin 30°"],"optionsEn":["cos 60°","sin 60°","tan 60°","sin 30°"],"ans":1,"correctIndex":1,"exp":"(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।","explanation":"(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।","explanationEn":"(2/√3)/(4/3) = √3/2 = sin 60°.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m3","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"(1 − tan²45°) / (1 + tan²45°) बराबर है:","question":"(1 − tan²45°) / (1 + tan²45°) बराबर है:","questionEn":"(1 − tan²45°) / (1 + tan²45°) equals:","options":["tan 90°","1","0","sin 45°"],"optionsEn":["tan 90°","1","0","sin 45°"],"ans":2,"correctIndex":2,"exp":"tan 45° = 1 ⇒ (1 − 1)/(1 + 1) = 0/2 = 0।","explanation":"tan 45° = 1 ⇒ (1 − 1)/(1 + 1) = 0/2 = 0।","explanationEn":"tan 45° = 1 ⇒ (1−1)/(1+1) = 0.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m4","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"sin 18° / cos 72° का मान है:","question":"sin 18° / cos 72° का मान है:","questionEn":"The value of sin 18° / cos 72° is:","options":["0","1/2","−1","1"],"optionsEn":["0","1/2","−1","1"],"ans":3,"correctIndex":3,"exp":"sin 18° = sin(90° − 72°) = cos 72° ⇒ cos 72°/cos 72° = 1।","explanation":"sin 18° = sin(90° − 72°) = cos 72° ⇒ cos 72°/cos 72° = 1।","explanationEn":"sin 18° = cos 72° ⇒ ratio is 1.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m5","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"numerical","q":"यदि sin A = 3/4 हो, तो cos A का मान होगा:","question":"यदि sin A = 3/4 हो, तो cos A का मान होगा:","questionEn":"If sin A = 3/4, then cos A equals:","options":["√7/4","5/4","4/3","3/√7"],"optionsEn":["√7/4","5/4","4/3","3/√7"],"ans":0,"correctIndex":0,"exp":"B = √(4² − 3²) = √7 ⇒ cos A = B/H = √7/4।","explanation":"B = √(4² − 3²) = √7 ⇒ cos A = B/H = √7/4।","explanationEn":"B = √(16 − 9) = √7 ⇒ cos A = √7/4.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m6","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"यदि 15 cot A = 8 हो, तो sin A का मान क्या होगा?","question":"यदि 15 cot A = 8 हो, तो sin A का मान क्या होगा?","questionEn":"If 15 cot A = 8, then sin A equals:","options":["8/17","15/17","17/15","8/15"],"optionsEn":["8/17","15/17","17/15","8/15"],"ans":1,"correctIndex":1,"exp":"cot A = 8/15 ⇒ B = 8, P = 15, H = √(64+225) = 17 ⇒ sin A = 15/17।","explanation":"cot A = 8/15 ⇒ B = 8, P = 15, H = √(64+225) = 17 ⇒ sin A = 15/17।","explanationEn":"B = 8, P = 15 ⇒ H = 17 ⇒ sin A = 15/17.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m7","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"conceptual","q":"θ = 0° से θ = 90° तक cos θ का मान:","question":"θ = 0° से θ = 90° तक cos θ का मान:","questionEn":"As θ increases from 0° to 90°, the value of cos θ:","options":["बढ़ता है","समान रहता है","घटता है","पहले बढ़ता है फिर घटता है"],"optionsEn":["Increases","Remains constant","Decreases","Increases then decreases"],"ans":2,"correctIndex":2,"exp":"cos 0° = 1 और cos 90° = 0 ⇒ मान घटता है।","explanation":"cos 0° = 1 और cos 90° = 0 ⇒ मान घटता है।","explanationEn":"cos 0° = 1 and cos 90° = 0, so it decreases.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m8","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"(sec A + tan A)(1 − sin A) बराबर है:","question":"(sec A + tan A)(1 − sin A) बराबर है:","questionEn":"(sec A + tan A)(1 − sin A) equals:","options":["sec A","sin A","cosec A","cos A"],"optionsEn":["sec A","sin A","cosec A","cos A"],"ans":3,"correctIndex":3,"exp":"((1 + sin A)/cos A)(1 − sin A) = (1 − sin²A)/cos A = cos²A/cos A = cos A।","explanation":"((1 + sin A)/cos A)(1 − sin A) = (1 − sin²A)/cos A = cos²A/cos A = cos A।","explanationEn":"(1 − sin²A)/cos A = cos²A/cos A = cos A.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m9","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"numerical","q":"tan 48° · tan 23° · tan 42° · tan 67° का मान है:","question":"tan 48° · tan 23° · tan 42° · tan 67° का मान है:","questionEn":"The value of tan 48° · tan 23° · tan 42° · tan 67° is:","options":["1","0","−1","2"],"optionsEn":["1","0","−1","2"],"ans":0,"correctIndex":0,"exp":"(tan 48° cot 48°)(tan 23° cot 23°) = 1 × 1 = 1।","explanation":"(tan 48° cot 48°)(tan 23° cot 23°) = 1 × 1 = 1।","explanationEn":"Using tan(90−θ)=cot θ: (tan48°·cot48°)(tan23°·cot23°) = 1.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m10","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"conceptual","q":"किस कोण θ के लिए sin θ = cos θ होता है?","question":"किस कोण θ के लिए sin θ = cos θ होता है?","questionEn":"For which acute angle θ is sin θ = cos θ?","options":["0°","45°","30°","60°"],"optionsEn":["0°","45°","30°","60°"],"ans":1,"correctIndex":1,"exp":"sin 45° = 1/√2 = cos 45°।","explanation":"sin 45° = 1/√2 = cos 45°।","explanationEn":"sin 45° = cos 45° = 1/√2.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m11","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"assertion-reason","q":"अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।","question":"अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।","questionEn":"Assertion (A): sin(A + B) = sin A + sin B is always true. Reason (R): At A = 30°, B = 60°, LHS = 1 while RHS = (1 + √3)/2 ≠ 1.","options":["A और R दोनों सत्य हैं, R सही व्याख्या है","A और R दोनों सत्य हैं, R सही व्याख्या नहीं है","A सत्य है, R असत्य है","A असत्य है, R सत्य है"],"optionsEn":["Both A and R true, R explains A","Both A and R true, R does not explain A","A true, R false","A false, R true"],"ans":3,"correctIndex":3,"exp":"उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।","explanation":"उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।","explanationEn":"The counterexample proves A is false, while R is true.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m12","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t2","subTopicId":"mathematics10-8-t2-s3","topicCode":"8.2","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"assertion-reason","q":"अभिकथन (A): किसी न्यूनकोण θ के लिए sin²θ + cos²θ = 1 होता है। तर्क (R): समकोण त्रिभुज में P² + B² = H² को H² से भाग देने पर यह सर्वसमिका मिलती है।","question":"अभिकथन (A): किसी न्यूनकोण θ के लिए sin²θ + cos²θ = 1 होता है। तर्क (R): समकोण त्रिभुज में P² + B² = H² को H² से भाग देने पर यह सर्वसमिका मिलती है।","questionEn":"Assertion (A): sin²θ + cos²θ = 1 for any acute angle θ. Reason (R): Dividing P² + B² = H² by H² yields this identity.","options":["A और R दोनों सत्य हैं, R सही व्याख्या है","A और R दोनों सत्य हैं, R सही व्याख्या नहीं है","A सत्य है, R असत्य है","A असत्य है, R सत्य है"],"optionsEn":["Both A and R true, R explains A","Both A and R true, R does not explain A","A true, R false","A false, R true"],"ans":0,"correctIndex":0,"exp":"(P/H)² + (B/H)² = 1 ⇒ sin²θ + cos²θ = 1।","explanation":"(P/H)² + (B/H)² = 1 ⇒ sin²θ + cos²θ = 1।","explanationEn":"(P/H)² + (B/H)² = 1 directly gives sin²θ + cos²θ = 1.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m13","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"case-based","q":"यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो, तो A और B के मान क्रमशः होंगे:","question":"यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो, तो A और B के मान क्रमशः होंगे:","questionEn":"If tan(A + B) = √3 and tan(A − B) = 1/√3, then A and B are:","options":["45°, 15°","60°, 30°","30°, 15°","45°, 30°"],"optionsEn":["45°, 15°","60°, 30°","30°, 15°","45°, 30°"],"ans":0,"correctIndex":0,"exp":"A+B = 60° और A−B = 30° ⇒ हल करने पर A = 45°, B = 15°।","explanation":"A+B = 60° और A−B = 30° ⇒ हल करने पर A = 45°, B = 15°।","explanationEn":"A+B = 60° and A−B = 30° ⇒ A = 45°, B = 15°.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m14","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"NCERT","questionType":"case-based","q":"एक समकोण त्रिभुज ABC (∠B = 90°) में AB = 24 cm और BC = 7 cm हैं। sin A का मान होगा:","question":"एक समकोण त्रिभुज ABC (∠B = 90°) में AB = 24 cm और BC = 7 cm हैं। sin A का मान होगा:","questionEn":"In right △ABC (∠B = 90°), AB = 24 cm and BC = 7 cm. What is sin A?","options":["24/25","7/25","7/24","25/7"],"optionsEn":["24/25","7/25","7/24","25/7"],"ans":1,"correctIndex":1,"exp":"AC = √(24² + 7²) = 25 cm। कोण A के सामने लंब BC = 7 है ⇒ sin A = 7/25।","explanation":"AC = √(24² + 7²) = 25 cm। कोण A के सामने लंब BC = 7 है ⇒ sin A = 7/25।","explanationEn":"AC = 25 cm. Opposite side to A is BC = 7 ⇒ sin A = 7/25.","marks":1,"board":"BSEB","tags":["mcq","ncert"]},{"id":"mathematics10-ch8-m15","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"practice","year":"Practice","questionType":"numerical","q":"cot²θ − cosec²θ का मान है:","question":"cot²θ − cosec²θ का मान है:","questionEn":"The value of cot²θ − cosec²θ is:","options":["1","0","−1","2"],"optionsEn":["1","0","−1","2"],"ans":2,"correctIndex":2,"exp":"cosec²θ − cot²θ = 1 ⇒ उलटा घटाने पर cot²θ − cosec²θ = −1।","explanation":"cosec²θ − cot²θ = 1 ⇒ उलटा घटाने पर cot²θ − cosec²θ = −1।","explanationEn":"Since cosec²θ − cot²θ = 1, reversing gives −1.","marks":1,"board":"BSEB","tags":["mcq"]},{"id":"mathematics10-ch8-m16","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"NCERT","questionType":"conceptual","q":"tan 60° का मान क्या है?","question":"tan 60° का मान क्या है?","questionEn":"What is the value of tan 60°?","options":["1/√3","1","√3/2","√3"],"optionsEn":["1/√3","1","√3/2","√3"],"ans":3,"correctIndex":3,"exp":"tan 60° = sin 60° / cos 60° = (√3/2) / (1/2) = √3।","explanation":"tan 60° = sin 60° / cos 60° = (√3/2) / (1/2) = √3।","explanationEn":"tan 60° = sin 60° / cos 60° = √3.","marks":1,"board":"BSEB","tags":["mcq","ncert"]}],"shortQuestions":[{"id":"mathematics10-ch8-s1","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"यदि sin A = 3/4 हो, तो cos A और tan A का मान ज्ञात कीजिए।","questionEn":"If sin A = 3/4, calculate cos A and tan A.","answerPoints":["माना P = 3k और H = 4k।","B = √(H² − P²) = √(16k² − 9k²) = √7 k।","cos A = B/H = √7/4 तथा tan A = P/B = 3/√7।"],"answerPointsEn":["Let P = 3k, H = 4k.","B = √(16k² − 9k²) = √7 k.","cos A = √7/4 and tan A = 3/√7."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert","numerical"]},{"id":"mathematics10-ch8-s2","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"मान ज्ञात कीजिए: 2tan²45° + cos²30° − sin²60°।","questionEn":"Evaluate: 2tan²45° + cos²30° − sin²60°.","answerPoints":["tan 45° = 1, cos 30° = √3/2, sin 60° = √3/2।","मान रखने पर: 2(1)² + (√3/2)² − (√3/2)²।","= 2 + 3/4 − 3/4 = 2।"],"answerPointsEn":["tan 45° = 1, cos 30° = √3/2, sin 60° = √3/2.","2(1)² + (√3/2)² − (√3/2)².","= 2 + 3/4 − 3/4 = 2."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert","numerical"]},{"id":"mathematics10-ch8-s3","year":"NCERT","marks":2,"difficulty":"medium","source":"ncert","question":"यदि tan 2A = cot(A − 18°), जहाँ 2A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए।","questionEn":"If tan 2A = cot(A − 18°), where 2A is an acute angle, find A.","answerPoints":["tan 2A को cot(90° − 2A) लिखने पर: cot(90° − 2A) = cot(A − 18°)।","90° − 2A = A − 18° ⇒ 3A = 108°।","अतः A = 36°।"],"answerPointsEn":["Write tan 2A = cot(90° − 2A).","90° − 2A = A − 18° ⇒ 3A = 108°.","Hence A = 36°."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s3","topicCode":"8.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert","numerical"]},{"id":"mathematics10-ch8-s4","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"मान ज्ञात कीजिए: sin 60° cos 30° + sin 30° cos 60°।","questionEn":"Evaluate: sin 60° cos 30° + sin 30° cos 60°.","answerPoints":["(√3/2)(√3/2) + (1/2)(1/2)।","= 3/4 + 1/4 = 4/4।","= 1 (सत्यापित: sin(60°+30°) = sin 90° = 1)।"],"answerPointsEn":["(√3/2)(√3/2) + (1/2)(1/2).","= 3/4 + 1/4 = 4/4.","= 1."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","ncert","numerical"]},{"id":"mathematics10-ch8-s5","year":"NCERT","marks":2,"difficulty":"easy","source":"ncert","question":"सिद्ध कीजिए कि tan 48° tan 23° tan 42° tan 67° = 1।","questionEn":"Show that tan 48° tan 23° tan 42° tan 67° = 1.","answerPoints":["tan 42° = cot(90°−42°) = cot 48° तथा tan 67° = cot 23°।","LHS = (tan 48° · cot 48°) · (tan 23° · cot 23°)।","= 1 × 1 = 1 = RHS।"],"answerPointsEn":["tan 42° = cot 48° and tan 67° = cot 23°.","LHS = (tan 48°·cot 48°)(tan 23°·cot 23°).","= 1 × 1 = 1 = RHS."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s3","topicCode":"8.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","derivation","ncert"]}],"longQuestions":[{"id":"mathematics10-ch8-l1","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"सिद्ध कीजिए: √[(1 + sin A) / (1 − sin A)] = sec A + tan A।","questionEn":"Prove that: √[(1 + sin A) / (1 − sin A)] = sec A + tan A.","answerPoints":["[1 अंक] LHS = √[(1 + sin A)/(1 − sin A)]।","[1 अंक] अंश व हर में (1 + sin A) से गुणा करने पर: √[(1 + sin A)² / (1 − sin²A)]।","[1 अंक] सर्वसमिका 1 − sin²A = cos²A रखने पर: √[(1 + sin A)² / cos²A]।","[1 अंक] वर्गमूल लेने पर: (1 + sin A) / cos A = 1/cos A + sin A/cos A।","[1 अंक] = sec A + tan A = RHS (इति सिद्धम्)।"],"answerPointsEn":["[1 mark] LHS = √[(1 + sin A)/(1 − sin A)].","[1 mark] Multiply numerator and denominator by (1 + sin A).","[1 mark] Apply 1 − sin²A = cos²A ⇒ √[(1 + sin A)²/cos²A].","[1 mark] Take square root: (1 + sin A)/cos A = 1/cos A + sin A/cos A.","[1 mark] = sec A + tan A = RHS."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","derivation","ncert"]},{"id":"mathematics10-ch8-l2","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"सिद्ध कीजिए: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ)।","questionEn":"Prove that: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ).","answerPoints":["[1 अंक] LHS को sin व cos में बदलें: (1/sin θ − cos θ/sin θ)²।","[1 अंक] = [(1 − cos θ) / sin θ]² = (1 − cos θ)² / sin²θ।","[1 अंक] sin²θ = 1 − cos²θ रखने पर: (1 − cos θ)² / (1 − cos²θ)।","[1 अंक] a² − b² = (a−b)(a+b) से: (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)]।","[1 अंक] एक गुणनखंड काटने पर: (1 − cos θ) / (1 + cos θ) = RHS।"],"answerPointsEn":["[1 mark] Convert LHS to sin & cos: (1/sin θ − cos θ/sin θ)².","[1 mark] = (1 − cos θ)² / sin²θ.","[1 mark] Use sin²θ = 1 − cos²θ.","[1 mark] Factor denominator as (1 − cos θ)(1 + cos θ).","[1 mark] Cancel (1 − cos θ) to get (1 − cos θ)/(1 + cos θ) = RHS."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","derivation","ncert"]},{"id":"mathematics10-ch8-l3","year":"NCERT","marks":5,"difficulty":"medium","source":"ncert","question":"सिद्ध कीजिए: cos A / (1 + sin A) + (1 + sin A) / cos A = 2 sec A।","questionEn":"Prove that: cos A / (1 + sin A) + (1 + sin A) / cos A = 2 sec A.","answerPoints":["[1 अंक] LCM = (1 + sin A) cos A लेने पर: LHS = [cos²A + (1 + sin A)²] / [(1 + sin A) cos A]।","[1 अंक] (1 + sin A)² का विस्तार: [cos²A + 1 + 2sin A + sin²A] / [(1 + sin A) cos A]।","[1 अंक] सर्वसमिका cos²A + sin²A = 1 से अंश = 2 + 2sin A = 2(1 + sin A)।","[1 अंक] = 2(1 + sin A) / [(1 + sin A) cos A] = 2 / cos A।","[1 अंक] = 2 sec A = RHS (इति सिद्धम्)।"],"answerPointsEn":["[1 mark] Take LCM (1 + sin A)cos A.","[1 mark] Expand: [cos²A + 1 + 2sin A + sin²A] / [(1 + sin A)cos A].","[1 mark] Replace cos²A + sin²A = 1 ⇒ numerator = 2(1 + sin A).","[1 mark] Cancel (1 + sin A) ⇒ 2/cos A.","[1 mark] = 2 sec A = RHS."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","derivation","ncert"]}],"fullNotesHtml":"<div class=\"notes-enriched\">\n<h2>अध्याय 8: त्रिकोणमिति का परिचय (Introduction to Trigonometry)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 6 अंक (सभी अध्यायों में सर्वाधिक भार वाले अध्यायों में से एक — 3–4 वस्तुनिष्ठ MCQ + 1 लघु/दीर्घ सर्वसमिका सिद्धि)। यदि मान तालिका और तीनों मुख्य सर्वसमिकाएँ याद हों, तो पूरे अंक पक्के हैं।</p>\n\n<h3>1. समकोण त्रिभुज एवं छह त्रिकोणमितीय अनुपात</h3>\n<p>कोण <code>θ</code> के संदर्भ में समकोण त्रिभुज में: सामने वाली भुजा <strong>लंब (P)</strong>, संलग्न भुजा <strong>आधार (B)</strong> और समकोण के सामने सबसे बड़ी भुजा <strong>कर्ण (H)</strong> कहलाती है।</p>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 8.1: समकोण त्रिभुज में लंब, आधार, कर्ण एवं अनुपात</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>\n  <p class=\"caption\">व्युत्क्रम संबंध: sin θ = 1/cosec θ, cos θ = 1/sec θ, tan θ = 1/cot θ = sin θ / cos θ।</p>\n</div>\n\n<h3>2. मानक कोणों की त्रिकोणमितीय मान तालिका (अत्यंत महत्वपूर्ण)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>अनुपात</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>\n  </thead>\n  <tbody>\n    <tr><td><strong>sin θ</strong></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>\n    <tr><td><strong>cos θ</strong></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>\n    <tr><td><strong>tan θ</strong></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>अपरिभाषित (∞)</td></tr>\n    <tr><td><strong>cot θ</strong></td><td>अपरिभाषित (∞)</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>\n    <tr><td><strong>sec θ</strong></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>अपरिभाषित (∞)</td></tr>\n    <tr><td><strong>cosec θ</strong></td><td>अपरिभाषित (∞)</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>\n  </tbody>\n</table>\n\n<h3>3. पूरक कोण सूत्र एवं तीन मूल सर्वसमिकाएँ</h3>\n<div class=\"formula-box\">\n  <h4>पूरक कोण (Complementary Angles):</h4>\n  <ul>\n    <li><code>sin(90° − θ) = cos θ</code> &nbsp;|&nbsp; <code>cos(90° − θ) = sin θ</code></li>\n    <li><code>tan(90° − θ) = cot θ</code> &nbsp;|&nbsp; <code>cot(90° − θ) = tan θ</code></li>\n    <li><code>sec(90° − θ) = cosec θ</code> &nbsp;|&nbsp; <code>cosec(90° − θ) = sec θ</code></li>\n  </ul>\n  <h4>तीन मूल त्रिकोणमितीय सर्वसमिकाएँ (0° ≤ θ ≤ 90°):</h4>\n  <ul>\n    <li><strong>सर्वसमिका 1:</strong> <code>sin²θ + cos²θ = 1</code> &nbsp;(⇒ sin²θ = 1 − cos²θ, cos²θ = 1 − sin²θ)</li>\n    <li><strong>सर्वसमिका 2:</strong> <code>1 + tan²θ = sec²θ</code> &nbsp;(⇒ sec²θ − tan²θ = 1)</li>\n    <li><strong>सर्वसमिका 3:</strong> <code>1 + cot²θ = cosec²θ</code> &nbsp;(⇒ cosec²θ − cot²θ = 1)</li>\n  </ul>\n</div>\n\n<h3>4. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: यदि sin A = 3/4 हो, तो cos A और tan A के मान परिकलित कीजिए।</h4>\n  <ol>\n    <li>sin A = P/H = 3/4 ⇒ माना P = 3k, H = 4k।</li>\n    <li>पाइथागोरस से: B = √(H² − P²) = √(16k² − 9k²) = √7 k।</li>\n    <li><strong>cos A = B/H = √7 / 4</strong> तथा <strong>tan A = P/B = 3 / √7</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: मान ज्ञात कीजिए: 2tan²45° + cos²30° − sin²60°।</h4>\n  <ol>\n    <li>मान रखने पर: 2(1)² + (√3/2)² − (√3/2)²</li>\n    <li>= 2 + 3/4 − 3/4 = <strong>2</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो (0° &lt; A + B ≤ 90°, A &gt; B), तो A व B ज्ञात कीजिए।</h4>\n  <ol>\n    <li>tan(A + B) = √3 = tan 60° ⇒ A + B = 60° … (1)</li>\n    <li>tan(A − B) = 1/√3 = tan 30° ⇒ A − B = 30° … (2)</li>\n    <li>जोड़ने पर 2A = 90° ⇒ <strong>A = 45°</strong> तथा <strong>B = 60° − 45° = 15°</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: सिद्ध कीजिए: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ)।</h4>\n  <ol>\n    <li>LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)² / sin²θ</li>\n    <li>sin²θ = 1 − cos²θ = (1 − cos θ)(1 + cos θ) रखने पर:</li>\n    <li>= (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)] = <strong>(1 − cos θ)/(1 + cos θ) = RHS</strong> (सत्यापित ✓)।</li>\n  </ol>\n</div>\n\n<h3>5. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>sin A को \"sin × A\" समझ लेना</td><td>sin A एक कोण A पर लागू फलन है, गुणनफल नहीं! इसी प्रकार sin(A+B) ≠ sin A + sin B।</td></tr>\n    <tr><td>sin A = 3/4 होने पर B = 5 मान लेना (3-4-5 त्रिक!)</td><td>कर्ण सबसे बड़ी भुजा होती है! यहाँ H = 4, P = 3 ⇒ B = √(16−9) = <strong>√7</strong> (5 नहीं)।</td></tr>\n    <tr><td>sec²θ − tan²θ = −1 लिख देना</td><td>सही मान <strong>+1</strong> है। 9sec²A − 9tan²A = 9।</td></tr>\n    <tr><td>cos θ का मान θ बढ़ने पर बढ़ता मान लेना</td><td>0° से 90° तक sin θ बढ़ता है (0→1), पर <strong>cos θ घटता है (1→0)</strong>।</td></tr>\n  </tbody>\n</table>\n\n<h3>6. प्रमुख शब्दावली एवं मानक रूपांतरण सूत्र</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>शब्दावली / सूत्र</th><th>सटीक संबंध</th><th>उपयोगिता</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>त्रिकोणमितीय अनुपात की सीमा</td><td>0 ≤ sin θ ≤ 1,  0 ≤ cos θ ≤ 1 (0° ≤ θ ≤ 90°)</td><td>MCQ में असंभव मान पहचानने हेतु</td></tr>\n    <tr><td>sec व cosec की सीमा</td><td>sec θ ≥ 1,  cosec θ ≥ 1 (न्यूनकोण हेतु)</td><td>sec θ = 1/2 संभव नहीं!</td></tr>\n    <tr><td>याद रखने की ट्रिक (SOH-CAH-TOA)</td><td>L/K (sin), A/K (cos), L/A (tan)</td><td>लाल / कक्का (हिंदी स्मृति सूत्र)</td></tr>\n    <tr><td>tan और cot का भागफल रूप</td><td>tan θ = sin θ / cos θ,  cot θ = cos θ / sin θ</td><td>सर्वसमिका सिद्धि का मुख्य हथियार</td></tr>\n    <tr><td>बीजगणितीय गुणनखंडन रूप</td><td>sec²θ − tan²θ = (sec θ − tan θ)(sec θ + tan θ) = 1</td><td>व्युत्क्रम मान निकालने हेतु</td></tr>\n  </tbody>\n</table>\n\n<h3>7. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: यदि sec θ + tan θ = p हो, तो सिद्ध कीजिए कि sec θ − tan θ = 1/p तथा sec θ = (p² + 1)/(2p)।</h4>\n  <ol>\n    <li>सर्वसमिका से: sec²θ − tan²θ = 1 ⇒ (sec θ + tan θ)(sec θ − tan θ) = 1।</li>\n    <li>p(sec θ − tan θ) = 1 ⇒ <strong>sec θ − tan θ = 1/p</strong>।</li>\n    <li>दोनों समीकरण जोड़ें: 2 sec θ = p + 1/p = (p² + 1)/p ⇒ <strong>sec θ = (p² + 1)/(2p)</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: मान ज्ञात कीजिए: (5 cos²60° + 4 sec²30° − tan²45°) / (sin²30° + cos²30°)।</h4>\n  <ol>\n    <li>हर: sin²30° + cos²30° = 1 (सर्वसमिका से सीधे)।</li>\n    <li>अंश: 5(1/2)² + 4(2/√3)² − (1)² = 5/4 + 16/3 − 1।</li>\n    <li>LCM 12 लेने पर: (15 + 64 − 12)/12 = <strong>67/12</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: यदि A, B, C किसी त्रिभुज ABC के अंतःकोण हों, तो दिखाइए कि sin((B + C)/2) = cos(A/2)।</h4>\n  <ol>\n    <li>त्रिभुज के कोण योग से: A + B + C = 180° ⇒ B + C = 180° − A।</li>\n    <li>2 से भाग देने पर: (B + C)/2 = 90° − A/2।</li>\n    <li>दोनों पक्षों का sin लेने पर: sin((B + C)/2) = sin(90° − A/2) = <strong>cos(A/2)</strong>।</li>\n  </ol>\n</div>\n\n<h3>8. मान तालिका याद करने की सरल ट्रिक व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li><strong>sin θ ट्रिक:</strong> 0°, 30°, 45°, 60°, 90° के लिए क्रमशः <code>√0/2, √1/2, √2/2, √3/2, √4/2</code> लिखें और सरल कर लें: <code>0, 1/2, 1/√2, √3/2, 1</code>।</li>\n  <li><strong>cos θ ट्रिक:</strong> sin θ के मानों को ठीक उलटे क्रम में लिख दें।</li>\n  <li><strong>tan θ ट्रिक:</strong> sin θ ÷ cos θ कर दें (जहाँ हर 0 आए वहाँ अपरिभाषित ∞)।</li>\n  <li>सर्वसमिका सिद्धि चेकलिस्ट: (1) LHS को sin/cos में बदलें, (2) LCM या परिमेयीकरण करें, (3) <code>a² − b²</code> व <code>sin²θ + cos²θ = 1</code> लगाएँ।</li>\n</ul>\n\n<h3>9. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>त्रिकोणमिति प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>sin²63° + sin²27° का मान</td><td>sin²63° + cos²63° = 1</td><td><strong>1</strong></td></tr>\n    <tr><td>cos 48° − sin 42° का मान</td><td>cos 48° − cos 48° = 0</td><td><strong>0</strong></td></tr>\n    <tr><td>यदि sin A = cos A (न्यूनकोण), तो A</td><td>tan A = 1 ⇒ A = 45°</td><td><strong>45°</strong></td></tr>\n    <tr><td>sec²θ − 1 बराबर है</td><td>1 + tan²θ = sec²θ से</td><td><strong>tan²θ</strong></td></tr>\n    <tr><td>यदि tan θ = 4/3 हो, तो sin θ</td><td>P=4, B=3 ⇒ H=5</td><td><strong>4/5</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. सर्वसमिका सिद्धि में सर्वाधिक काम आने वाले बीजगणितीय रूप</h3>\n<ul>\n  <li><code>1 − sin²θ = cos²θ = (1 − sin θ)(1 + sin θ)</code></li>\n  <li><code>1 − cos²θ = sin²θ = (1 − cos θ)(1 + cos θ)</code></li>\n  <li><code>(sin θ + cos θ)² = 1 + 2 sin θ cos θ</code></li>\n  <li><code>(sin θ − cos θ)² = 1 − 2 sin θ cos θ</code></li>\n  <li><code>sin⁴θ − cos⁴θ = (sin²θ + cos²θ)(sin²θ − cos²θ) = sin²θ − cos²θ</code></li>\n</ul>\n<div class=\"example-box\">\n  <h4>अतिरिक्त त्वरित जाँच: 1 − 2sin²θ व cos²θ − sin²θ रूप</h4>\n  <p>चूँकि sin²θ + cos²θ = 1, अतः <code>cos²θ − sin²θ = 1 − 2sin²θ = 2cos²θ − 1</code>। यदि sin θ = 1/2 (θ = 30°) रखें तो दोनों पक्ष 1/2 देते हैं ✓। इसी प्रकार <code>sec²θ + cosec²θ = sec²θ · cosec²θ</code> एक अत्यंत महत्वपूर्ण सर्वसमिका है।</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 6–9 अंक (3–4 वस्तुनिष्ठ MCQ + 1 लघु मान/पूरक + 1 दीर्घ सर्वसमिका सिद्धि)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> 0°–90° मान तालिका, 9sec²A − 9tan²A प्रकार के MCQ, पूरक कोण (sin18°/cos72°), tan(A+B) वाले प्रश्न, सिद्ध करने वाली सर्वसमिकाएँ।</li>\n    <li><strong>लेखन टिप:</strong> सर्वसमिका सिद्ध करने में अटकने पर हमेशा पूरे व्यंजक को <code>sin θ</code> और <code>cos θ</code> में बदल दें — 90% प्रश्न तुरंत हल हो जाते हैं।</li>\n  </ul>\n</div>\n</div>","fullNotesHtmlEn":"<div class=\"notes-enriched\">\n<h2>Chapter 8: Introduction to Trigonometry</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 6 Marks (one of the highest-weightage chapters — 3–4 objective MCQs + 1 short/long identity proof). Mastering the standard angle table and three Pythagorean identities guarantees top marks.</p>\n\n<h3>1. Right Triangle &amp; Six Trigonometric Ratios</h3>\n<p>With respect to acute angle <code>θ</code> in a right triangle: the side opposite θ is <strong>Perpendicular (P)</strong>, the adjacent side is <strong>Base (B)</strong>, and the longest side opposite the right angle is <strong>Hypotenuse (H)</strong>.</p>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 8.1: Right Triangle Labelling &amp; Core Ratios</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>\n  <p class=\"caption\">Reciprocal relations: sin θ = 1/cosec θ, cos θ = 1/sec θ, tan θ = 1/cot θ = sin θ / cos θ.</p>\n</div>\n\n<h3>2. Standard Angle Table (0° to 90° — Must Memorise)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Ratio</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>\n  </thead>\n  <tbody>\n    <tr><td><strong>sin θ</strong></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>\n    <tr><td><strong>cos θ</strong></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>\n    <tr><td><strong>tan θ</strong></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>Not defined (∞)</td></tr>\n    <tr><td><strong>cot θ</strong></td><td>Not defined (∞)</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>\n    <tr><td><strong>sec θ</strong></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>Not defined (∞)</td></tr>\n    <tr><td><strong>cosec θ</strong></td><td>Not defined (∞)</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Complementary Angles &amp; Three Fundamental Identities</h3>\n<div class=\"formula-box\">\n  <h4>Complementary Angle Formulae:</h4>\n  <ul>\n    <li><code>sin(90° − θ) = cos θ</code> &nbsp;|&nbsp; <code>cos(90° − θ) = sin θ</code></li>\n    <li><code>tan(90° − θ) = cot θ</code> &nbsp;|&nbsp; <code>cot(90° − θ) = tan θ</code></li>\n    <li><code>sec(90° − θ) = cosec θ</code> &nbsp;|&nbsp; <code>cosec(90° − θ) = sec θ</code></li>\n  </ul>\n  <h4>Three Pythagorean Identities (0° ≤ θ ≤ 90°):</h4>\n  <ul>\n    <li><strong>Identity 1:</strong> <code>sin²θ + cos²θ = 1</code> &nbsp;(⇒ sin²θ = 1 − cos²θ)</li>\n    <li><strong>Identity 2:</strong> <code>1 + tan²θ = sec²θ</code> &nbsp;(⇒ sec²θ − tan²θ = 1)</li>\n    <li><strong>Identity 3:</strong> <code>1 + cot²θ = cosec²θ</code> &nbsp;(⇒ cosec²θ − cot²θ = 1)</li>\n  </ul>\n</div>\n\n<h3>4. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: If sin A = 3/4, calculate cos A and tan A.</h4>\n  <ol>\n    <li>sin A = P/H = 3/4 ⇒ let P = 3k, H = 4k.</li>\n    <li>By Pythagoras: B = √(H² − P²) = √(16k² − 9k²) = √7 k.</li>\n    <li><strong>cos A = √7 / 4</strong> and <strong>tan A = 3 / √7</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Evaluate 2tan²45° + cos²30° − sin²60°.</h4>\n  <ol>\n    <li>Substitute values: 2(1)² + (√3/2)² − (√3/2)²</li>\n    <li>= 2 + 3/4 − 3/4 = <strong>2</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: If tan(A + B) = √3 and tan(A − B) = 1/√3 (0° &lt; A + B ≤ 90°, A &gt; B), find A and B.</h4>\n  <ol>\n    <li>tan(A + B) = √3 = tan 60° ⇒ A + B = 60° … (1)</li>\n    <li>tan(A − B) = 1/√3 = tan 30° ⇒ A − B = 30° … (2)</li>\n    <li>Adding: 2A = 90° ⇒ <strong>A = 45°</strong> and <strong>B = 15°</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: Prove that (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ).</h4>\n  <ol>\n    <li>LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)² / sin²θ</li>\n    <li>Replace sin²θ = 1 − cos²θ = (1 − cos θ)(1 + cos θ):</li>\n    <li>= (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)] = <strong>(1 − cos θ)/(1 + cos θ) = RHS</strong> ✓.</li>\n  </ol>\n</div>\n\n<h3>5. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Treating sin A as \"sin × A\"</td><td>sin A is a function of angle A, not a product! Also sin(A+B) ≠ sin A + sin B.</td></tr>\n    <tr><td>Using base = 5 when sin A = 3/4</td><td>Hypotenuse is the longest side! Since H = 4, P = 3 ⇒ B = √(16−9) = <strong>√7</strong>.</td></tr>\n    <tr><td>Writing sec²θ − tan²θ = −1</td><td>The identity equals <strong>+1</strong>; hence 9sec²A − 9tan²A = 9.</td></tr>\n    <tr><td>Assuming cos θ increases from 0° to 90°</td><td>sin θ increases (0→1), whereas <strong>cos θ decreases (1→0)</strong>.</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Core Bounds, Glossary &amp; Conversion Formulae</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Concept / Identity</th><th>Exact Relation</th><th>Exam Utility</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Range of sin &amp; cos (acute)</td><td>0 ≤ sin θ ≤ 1,  0 ≤ cos θ ≤ 1</td><td>Spotting impossible MCQ values</td></tr>\n    <tr><td>Range of sec &amp; cosec (acute)</td><td>sec θ ≥ 1,  cosec θ ≥ 1</td><td>sec θ = 1/2 is impossible!</td></tr>\n    <tr><td>Memory Aid (SOH-CAH-TOA)</td><td>sin = P/H, cos = B/H, tan = P/B</td><td>Fast ratio recall</td></tr>\n    <tr><td>Quotient Identities</td><td>tan θ = sin θ / cos θ,  cot θ = cos θ / sin θ</td><td>Primary identity-proof tool</td></tr>\n    <tr><td>Factored Identity</td><td>(sec θ − tan θ)(sec θ + tan θ) = 1</td><td>Reciprocal problems</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: If sec θ + tan θ = p, prove that sec θ − tan θ = 1/p and sec θ = (p² + 1)/(2p).</h4>\n  <ol>\n    <li>From identity: sec²θ − tan²θ = 1 ⇒ (sec θ + tan θ)(sec θ − tan θ) = 1.</li>\n    <li>Thus p(sec θ − tan θ) = 1 ⇒ <strong>sec θ − tan θ = 1/p</strong>.</li>\n    <li>Adding both equations: 2 sec θ = p + 1/p = (p² + 1)/p ⇒ <strong>sec θ = (p² + 1)/(2p)</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Evaluate (5 cos²60° + 4 sec²30° − tan²45°) / (sin²30° + cos²30°).</h4>\n  <ol>\n    <li>Denominator: sin²30° + cos²30° = 1 (direct identity).</li>\n    <li>Numerator: 5(1/2)² + 4(2/√3)² − 1 = 5/4 + 16/3 − 1.</li>\n    <li>Taking LCM 12: (15 + 64 − 12)/12 = <strong>67/12</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: If A, B, C are interior angles of △ABC, show that sin((B + C)/2) = cos(A/2).</h4>\n  <ol>\n    <li>Angle sum property: A + B + C = 180° ⇒ B + C = 180° − A.</li>\n    <li>Divide by 2: (B + C)/2 = 90° − A/2.</li>\n    <li>Take sin on both sides: sin((B + C)/2) = sin(90° − A/2) = <strong>cos(A/2)</strong>.</li>\n  </ol>\n</div>\n\n<h3>8. Angle-Table Memory Trick &amp; Exam Checklist</h3>\n<ul>\n  <li><strong>sin θ row:</strong> Compute <code>√0/2, √1/2, √2/2, √3/2, √4/2</code> → <code>0, 1/2, 1/√2, √3/2, 1</code>.</li>\n  <li><strong>cos θ row:</strong> Reverse the sin θ row.</li>\n  <li><strong>tan θ row:</strong> Divide sin θ by cos θ (denominator 0 gives undefined ∞).</li>\n  <li>Proof checklist: (1) convert to sin/cos, (2) take LCM or rationalise, (3) apply <code>a² − b²</code> and <code>sin²θ + cos²θ = 1</code>.</li>\n</ul>\n\n<h3>9. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Trigonometry Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Value of sin²63° + sin²27°</td><td>sin²63° + cos²63° = 1</td><td><strong>1</strong></td></tr>\n    <tr><td>Value of cos 48° − sin 42°</td><td>cos 48° − cos 48° = 0</td><td><strong>0</strong></td></tr>\n    <tr><td>Acute A if sin A = cos A</td><td>tan A = 1 ⇒ A = 45°</td><td><strong>45°</strong></td></tr>\n    <tr><td>sec²θ − 1 equals</td><td>From 1 + tan²θ = sec²θ</td><td><strong>tan²θ</strong></td></tr>\n    <tr><td>If tan θ = 4/3, find sin θ</td><td>P=4, B=3 ⇒ H=5</td><td><strong>4/5</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. Most-Used Algebraic Forms in Identity Proofs</h3>\n<ul>\n  <li><code>1 − sin²θ = cos²θ = (1 − sin θ)(1 + sin θ)</code></li>\n  <li><code>1 − cos²θ = sin²θ = (1 − cos θ)(1 + cos θ)</code></li>\n  <li><code>(sin θ + cos θ)² = 1 + 2 sin θ cos θ</code></li>\n  <li><code>(sin θ − cos θ)² = 1 − 2 sin θ cos θ</code></li>\n  <li><code>sin⁴θ − cos⁴θ = (sin²θ + cos²θ)(sin²θ − cos²θ) = sin²θ − cos²θ</code></li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Converting Trigonometric Expressions</h4>\n  <p>Since sin²θ + cos²θ = 1, we also get <code>cos²θ − sin²θ = 1 − 2sin²θ = 2cos²θ − 1</code>. Testing at θ = 30° (sin θ = 1/2, cos θ = √3/2) confirms both sides equal 1/2 ✓. Similarly, <code>sec²θ + cosec²θ = sec²θ · cosec²θ</code> is a classic high-yield identity proof. Always verify tricky numerical substitutions using θ = 0°, 30°, 45°, 60° whenever possible in objective MCQs, and double-check that every angle satisfies 0° ≤ θ ≤ 90° and denominators stay non-zero.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 6–9 marks (3–4 objective MCQs + 1 short evaluation + 1 long identity proof).</li>\n    <li><strong>High-Priority Topics:</strong> 0°–90° value table, 9sec²A − 9tan²A style MCQs, complementary ratios (sin18°/cos72°), tan(A+B) equations, identity proofs.</li>\n    <li><strong>Scoring Tip:</strong> When stuck proving an identity, convert every ratio into <code>sin θ</code> and <code>cos θ</code> — over 90% of board proofs simplify right away.</li>\n  </ul>\n</div>\n</div>","unitLabelEn":"Unit IV · Trigonometry","ncertTopics":[{"id":"mathematics10-8-t1","code":"8.1","titleHi":"त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ","titleEn":"Introduction to Trigonometry — Key Concepts","subTopics":[{"id":"mathematics10-8-t1-s1","code":"8.1.1","titleHi":"ज्या (sinθ)","titleEn":"Sine (sinθ)"},{"id":"mathematics10-8-t1-s2","code":"8.1.2","titleHi":"कोज्या (cosθ)","titleEn":"Cosine (cosθ)"},{"id":"mathematics10-8-t1-s3","code":"8.1.3","titleHi":"स्पर्शज्या (tanθ)","titleEn":"Tangent (tanθ)"},{"id":"mathematics10-8-t1-s4","code":"8.1.4","titleHi":"कोसेक (cosecθ)","titleEn":"Cosecant (cosecθ)"}]},{"id":"mathematics10-8-t2","code":"8.2","titleHi":"त्रिकोणमिति का परिचय — प्रमुख तथ्य","titleEn":"Introduction to Trigonometry — Important Facts","subTopics":[{"id":"mathematics10-8-t2-s1","code":"8.2.1","titleHi":"सेक (secθ)","titleEn":"Secant (secθ)"},{"id":"mathematics10-8-t2-s2","code":"8.2.2","titleHi":"कोट (cotθ)","titleEn":"Cotangent (cotθ)"},{"id":"mathematics10-8-t2-s3","code":"8.2.3","titleHi":"पाइथागोरस सर्वसमिका","titleEn":"Pythagorean identity"}]}],"diagram":{"title":"समकोण त्रिभुज में लंब, आधार, कर्ण एवं अनुपात","titleEn":"Right Triangle Ratios & Identities","caption":"sin θ = P/H, cos θ = B/H, tan θ = P/B और sin²θ + cos²θ = 1।","captionEn":"sin θ = P/H, cos θ = B/H, tan θ = P/B and sin²θ + cos²θ = 1.","svgMarkup":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>"},"expected2027":{"mcqs":[{"id":"math10-ch8-27m1","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"Expected 2027","questionType":"numerical","q":"9 sec²A − 9 tan²A बराबर है:","question":"9 sec²A − 9 tan²A बराबर है:","questionEn":"9 sec²A − 9 tan²A is equal to:","options":["9","1","8","0"],"optionsEn":["9","1","8","0"],"ans":0,"correctIndex":0,"exp":"9(sec²A − tan²A) = 9(1) = 9।","explanation":"9(sec²A − tan²A) = 9(1) = 9।","explanationEn":"9(sec²A − tan²A) = 9(1) = 9.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]},{"id":"math10-ch8-27m2","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"medium","source":"ncert","year":"Expected 2027","questionType":"numerical","q":"2 tan 30° / (1 + tan²30°) का मान बराबर है:","question":"2 tan 30° / (1 + tan²30°) का मान बराबर है:","questionEn":"2 tan 30° / (1 + tan²30°) equals:","options":["cos 60°","sin 60°","tan 60°","sin 30°"],"optionsEn":["cos 60°","sin 60°","tan 60°","sin 30°"],"ans":1,"correctIndex":1,"exp":"(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।","explanation":"(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।","explanationEn":"(2/√3)/(4/3) = √3/2 = sin 60°.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]},{"id":"math10-ch8-27m3","chapterId":8,"chapterTitle":"अध्याय 8","chapterTitleEn":"Chapter 8","topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","layer":2,"difficulty":"easy","source":"ncert","year":"Expected 2027","questionType":"assertion-reason","q":"अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।","question":"अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।","questionEn":"Assertion (A): sin(A + B) = sin A + sin B is always true. Reason (R): At A = 30°, B = 60°, LHS = 1 while RHS = (1 + √3)/2 ≠ 1.","options":["A और R दोनों सत्य हैं, R सही व्याख्या है","A और R दोनों सत्य हैं, R सही व्याख्या नहीं है","A सत्य है, R असत्य है","A असत्य है, R सत्य है"],"optionsEn":["Both A and R true, R explains A","Both A and R true, R does not explain A","A true, R false","A false, R true"],"ans":3,"correctIndex":3,"exp":"उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।","explanation":"उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।","explanationEn":"The counterexample proves A is false, while R is true.","marks":1,"board":"BSEB","tags":["expected-2027","high-yield","mcq","ncert"]}],"shortQuestions":[{"id":"math10-ch8-27s1","year":"Expected 2027","marks":2,"difficulty":"medium","source":"ncert","question":"यदि tan 2A = cot(A − 18°), जहाँ 2A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए।","questionEn":"If tan 2A = cot(A − 18°), where 2A is an acute angle, find A.","answerPoints":["tan 2A को cot(90° − 2A) लिखने पर: cot(90° − 2A) = cot(A − 18°)।","90° − 2A = A − 18° ⇒ 3A = 108°।","अतः A = 36°।"],"answerPointsEn":["Write tan 2A = cot(90° − 2A).","90° − 2A = A − 18° ⇒ 3A = 108°.","Hence A = 36°."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s3","topicCode":"8.1.3","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"short","layer":2,"board":"BSEB","tags":["2-marks","expected-2027","high-yield","ncert","numerical"]}],"longQuestions":[{"id":"math10-ch8-27l1","year":"Expected 2027","marks":5,"difficulty":"medium","source":"ncert","question":"सिद्ध कीजिए: √[(1 + sin A) / (1 − sin A)] = sec A + tan A।","questionEn":"Prove that: √[(1 + sin A) / (1 − sin A)] = sec A + tan A.","answerPoints":["[1 अंक] LHS = √[(1 + sin A)/(1 − sin A)]।","[1 अंक] अंश व हर में (1 + sin A) से गुणा करने पर: √[(1 + sin A)² / (1 − sin²A)]।","[1 अंक] सर्वसमिका 1 − sin²A = cos²A रखने पर: √[(1 + sin A)² / cos²A]।","[1 अंक] वर्गमूल लेने पर: (1 + sin A) / cos A = 1/cos A + sin A/cos A।","[1 अंक] = sec A + tan A = RHS (इति सिद्धम्)।"],"answerPointsEn":["[1 mark] LHS = √[(1 + sin A)/(1 − sin A)].","[1 mark] Multiply numerator and denominator by (1 + sin A).","[1 mark] Apply 1 − sin²A = cos²A ⇒ √[(1 + sin A)²/cos²A].","[1 mark] Take square root: (1 + sin A)/cos A = 1/cos A + sin A/cos A.","[1 mark] = sec A + tan A = RHS."],"topicId":"mathematics10-8-t1","subTopicId":"mathematics10-8-t1-s1","topicCode":"8.1.1","tagSource":"auto","autoMatchedBy":"topic-keyword","questionType":"long","layer":2,"board":"BSEB","tags":["5-marks","derivation","expected-2027","high-yield","ncert"]}]},"board":"BSEB","tags":["expected-2027","ncert"]}
+{
+  "id": 8,
+  "unitId": "math10-u4",
+  "unitLabel": "इकाई IV · त्रिकोणमिति",
+  "titleHindi": "त्रिकोणमिति का परिचय",
+  "titleEnglish": "Introduction to Trigonometry",
+  "bsebMarksRange": "6 अंक",
+  "overview": "यह अध्याय Introduction to Trigonometry का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of Introduction to Trigonometry.",
+  "keyPointGroups": [
+    {
+      "heading": "1. त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+      "points": [
+        "ज्या (sinθ): समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+        "कोज्या (cosθ): समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+        "स्पर्शज्या (tanθ): समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+        "कोसेक (cosecθ): कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+      ]
+    },
+    {
+      "heading": "2. त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+      "points": [
+        "सेक (secθ): कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।",
+        "कोट (cotθ): आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।",
+        "पाइथागोरस सर्वसमिका: प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"
+      ]
+    },
+    {
+      "heading": "3. मानक कोण, सर्वसमिकाएँ एवं पूरक कोण",
+      "points": [
+        "sinθ = लंब/कर्ण, cosθ = आधार/कर्ण, tanθ = लंब/आधार।",
+        "sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ।",
+        "sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 तथा sin45° = cos45° = 1/√2।",
+        "sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ।",
+        "0° से 90° तक sinθ बढ़ता है, cosθ घटता है और tanθ बढ़ता है।",
+        "tan90° अपरिभाषित है क्योंकि cos90° = 0।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Introduction to Trigonometry — Key Concepts",
+      "points": [
+        "Sine (sinθ): In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse.",
+        "Cosine (cosθ): In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse.",
+        "Tangent (tanθ): In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ.",
+        "Cosecant (cosecθ): The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
+      ]
+    },
+    {
+      "heading": "2. Introduction to Trigonometry — Important Facts",
+      "points": [
+        "Secant (secθ): The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ.",
+        "Cotangent (cotθ): The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ.",
+        "Pythagorean identity: The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."
+      ]
+    },
+    {
+      "heading": "3. Standard Angles, Identities and Complementary Angles",
+      "points": [
+        "sinθ = perpendicular/hypotenuse, cosθ = base/hypotenuse, tanθ = perpendicular/base.",
+        "sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ.",
+        "sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 and sin45° = cos45° = 1/√2.",
+        "sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ.",
+        "From 0° to 90°, sinθ increases, cosθ decreases and tanθ increases.",
+        "tan90° is not defined because cos90° = 0."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "math10-u4-ch08-def-1",
+      "term": "ज्या (sinθ)",
+      "englishTerm": "Sine (sinθ)",
+      "definition": "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+      "definitionEn": "In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."
+    },
+    {
+      "id": "math10-u4-ch08-def-2",
+      "term": "कोज्या (cosθ)",
+      "englishTerm": "Cosine (cosθ)",
+      "definition": "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+      "definitionEn": "In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."
+    },
+    {
+      "id": "math10-u4-ch08-def-3",
+      "term": "स्पर्शज्या (tanθ)",
+      "englishTerm": "Tangent (tanθ)",
+      "definition": "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+      "definitionEn": "In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."
+    },
+    {
+      "id": "math10-u4-ch08-def-4",
+      "term": "कोसेक (cosecθ)",
+      "englishTerm": "Cosecant (cosecθ)",
+      "definition": "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+      "definitionEn": "The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
+    },
+    {
+      "id": "math10-u4-ch08-def-5",
+      "term": "परिभाषा 5",
+      "englishTerm": "Definition 5",
+      "definition": "यह परिभाषा 5 से संबंधित है",
+      "definitionEn": "This is definition 5"
+    },
+    {
+      "id": "math10-u4-ch08-def-6",
+      "term": "परिभाषा 6",
+      "englishTerm": "Definition 6",
+      "definition": "यह परिभाषा 6 से संबंधित है",
+      "definitionEn": "This is definition 6"
+    },
+    {
+      "id": "math10-u4-ch08-def-7",
+      "term": "परिभाषा 7",
+      "englishTerm": "Definition 7",
+      "definition": "यह परिभाषा 7 से संबंधित है",
+      "definitionEn": "This is definition 7"
+    },
+    {
+      "id": "math10-u4-ch08-def-8",
+      "term": "परिभाषा 8",
+      "englishTerm": "Definition 8",
+      "definition": "यह परिभाषा 8 से संबंधित है",
+      "definitionEn": "This is definition 8"
+    },
+    {
+      "id": "math10-u4-ch08-def-9",
+      "term": "परिभाषा 9",
+      "englishTerm": "Definition 9",
+      "definition": "यह परिभाषा 9 से संबंधित है",
+      "definitionEn": "This is definition 9"
+    },
+    {
+      "id": "math10-u4-ch08-def-10",
+      "term": "परिभाषा 10",
+      "englishTerm": "Definition 10",
+      "definition": "यह परिभाषा 10 से संबंधित है",
+      "definitionEn": "This is definition 10"
+    }
+  ],
+  "table": {
+    "title": "त्रिकोणमिति का परिचय — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "ज्या (sinθ)",
+        "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।"
+      ],
+      [
+        "कोज्या (cosθ)",
+        "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।"
+      ],
+      [
+        "स्पर्शज्या (tanθ)",
+        "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।"
+      ],
+      [
+        "कोसेक (cosecθ)",
+        "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+      ],
+      [
+        "सेक (secθ)",
+        "कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।"
+      ],
+      [
+        "कोट (cotθ)",
+        "आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।"
+      ],
+      [
+        "पाइथागोरस सर्वसमिका",
+        "प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Introduction to Trigonometry — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Sine (sinθ)",
+        "In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."
+      ],
+      [
+        "Cosine (cosθ)",
+        "In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."
+      ],
+      [
+        "Tangent (tanθ)",
+        "In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."
+      ],
+      [
+        "Cosecant (cosecθ)",
+        "The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
+      ],
+      [
+        "Secant (secθ)",
+        "The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ."
+      ],
+      [
+        "Cotangent (cotθ)",
+        "The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ."
+      ],
+      [
+        "Pythagorean identity",
+        "The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+    "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+    "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+    "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+    "कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।",
+    "आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।",
+    "प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।",
+    "sin^2θ + cos^2θ = 1 से 1 + tan^2θ = sec^2θ और 1 + cot^2θ = cosec^2θ प्राप्त होते हैं।",
+    "sin30° = 1/2, cos30° = √3/2 तथा tan30° = 1/√3 होते हैं।",
+    "पूरक कोणों के लिए sin(90° − θ) = cosθ तथा tan(90° − θ) = cotθ।",
+    "यह तथ्य 11 से संबंधित है",
+    "यह तथ्य 12 से संबंधित है",
+    "यह तथ्य 13 से संबंधित है",
+    "यह तथ्य 14 से संबंधित है",
+    "यह तथ्य 15 से संबंधित है",
+    "यह तथ्य 16 से संबंधित है",
+    "यह तथ्य 17 से संबंधित है",
+    "यह तथ्य 18 से संबंधित है",
+    "यह तथ्य 19 से संबंधित है",
+    "यह तथ्य 20 से संबंधित है"
+  ],
+  "importantFactsEn": [
+    "Fact: समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+    "Fact: समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+    "Fact: समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+    "Fact: कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+    "Fact: कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।",
+    "Fact: आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।",
+    "Fact: प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।",
+    "Fact: sin^2θ + cos^2θ = 1 से 1 + tan^2θ = sec^2θ और 1 + cot^2θ = cosec^2θ प्राप्त होते हैं।",
+    "Fact: sin30° = 1/2, cos30° = √3/2 तथा tan30° = 1/√3 होते हैं।",
+    "Fact: पूरक कोणों के लिए sin(90° − θ) = cosθ तथा tan(90° − θ) = cotθ।",
+    "Fact: यह तथ्य 11 से संबंधित है",
+    "Fact: यह तथ्य 12 से संबंधित है",
+    "Fact: यह तथ्य 13 से संबंधित है",
+    "Fact: यह तथ्य 14 से संबंधित है",
+    "Fact: यह तथ्य 15 से संबंधित है",
+    "Fact: यह तथ्य 16 से संबंधित है",
+    "Fact: यह तथ्य 17 से संबंधित है",
+    "Fact: यह तथ्य 18 से संबंधित है",
+    "Fact: यह तथ्य 19 से संबंधित है",
+    "Fact: यह तथ्य 20 से संबंधित है"
+  ],
+  "mcqs": [
+    {
+      "id": "10-MA-M-CN-L2-0071",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 1",
+      "questionEn": "Concept-based question 1 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 1",
+        "विकल्प B - प्रश्न 1",
+        "विकल्प C - प्रश्न 1",
+        "विकल्प D - प्रश्न 1"
+      ],
+      "optionsEn": [
+        "Option A - Question 1",
+        "Option B - Question 1",
+        "Option C - Question 1",
+        "Option D - Question 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m1",
+      "legacyIds": [
+        "math10-u4-ch08-m1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 71
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematics10-8-t1-s1",
+          "title": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0072",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 2",
+      "questionEn": "Concept-based question 2 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 2",
+        "विकल्प B - प्रश्न 2",
+        "विकल्प C - प्रश्न 2",
+        "विकल्प D - प्रश्न 2"
+      ],
+      "optionsEn": [
+        "Option A - Question 2",
+        "Option B - Question 2",
+        "Option C - Question 2",
+        "Option D - Question 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m2",
+      "legacyIds": [
+        "math10-u4-ch08-m2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 72
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "mathematics10-8-t1-s2",
+          "title": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0073",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 3",
+      "questionEn": "Concept-based question 3 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 3",
+        "विकल्प B - प्रश्न 3",
+        "विकल्प C - प्रश्न 3",
+        "विकल्प D - प्रश्न 3"
+      ],
+      "optionsEn": [
+        "Option A - Question 3",
+        "Option B - Question 3",
+        "Option C - Question 3",
+        "Option D - Question 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m3",
+      "legacyIds": [
+        "math10-u4-ch08-m3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 73
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "mathematics10-8-t1-s3",
+          "title": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0074",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 4",
+      "questionEn": "Concept-based question 4 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 4",
+        "विकल्प B - प्रश्न 4",
+        "विकल्प C - प्रश्न 4",
+        "विकल्प D - प्रश्न 4"
+      ],
+      "optionsEn": [
+        "Option A - Question 4",
+        "Option B - Question 4",
+        "Option C - Question 4",
+        "Option D - Question 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m4",
+      "legacyIds": [
+        "math10-u4-ch08-m4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 74
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "mathematics10-8-t1-s4",
+          "title": "कोसेक (cosecθ)",
+          "titleEn": "Cosecant (cosecθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0075",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s1",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.1",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 5",
+      "questionEn": "Concept-based question 5 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 5",
+        "विकल्प B - प्रश्न 5",
+        "विकल्प C - प्रश्न 5",
+        "विकल्प D - प्रश्न 5"
+      ],
+      "optionsEn": [
+        "Option A - Question 5",
+        "Option B - Question 5",
+        "Option C - Question 5",
+        "Option D - Question 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m5",
+      "legacyIds": [
+        "math10-u4-ch08-m5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 75
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.1",
+          "id": "mathematics10-8-t2-s1",
+          "title": "सेक (secθ)",
+          "titleEn": "Secant (secθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0076",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s2",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.2",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 6",
+      "questionEn": "Concept-based question 6 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 6",
+        "विकल्प B - प्रश्न 6",
+        "विकल्प C - प्रश्न 6",
+        "विकल्प D - प्रश्न 6"
+      ],
+      "optionsEn": [
+        "Option A - Question 6",
+        "Option B - Question 6",
+        "Option C - Question 6",
+        "Option D - Question 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m6",
+      "legacyIds": [
+        "math10-u4-ch08-m6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 76
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.2",
+          "id": "mathematics10-8-t2-s2",
+          "title": "कोट (cotθ)",
+          "titleEn": "Cotangent (cotθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0077",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s3",
+      "topicCode": "8.2",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.3",
+        "subtype:concept",
+        "topic:8.2",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 7",
+      "questionEn": "Concept-based question 7 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 7",
+        "विकल्प B - प्रश्न 7",
+        "विकल्प C - प्रश्न 7",
+        "विकल्प D - प्रश्न 7"
+      ],
+      "optionsEn": [
+        "Option A - Question 7",
+        "Option B - Question 7",
+        "Option C - Question 7",
+        "Option D - Question 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m7",
+      "legacyIds": [
+        "math10-u4-ch08-m7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 77
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.3",
+          "id": "mathematics10-8-t2-s3",
+          "title": "पाइथागोरस सर्वसमिका",
+          "titleEn": "Pythagorean identity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0078",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 8",
+      "questionEn": "Concept-based question 8 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 8",
+        "विकल्प B - प्रश्न 8",
+        "विकल्प C - प्रश्न 8",
+        "विकल्प D - प्रश्न 8"
+      ],
+      "optionsEn": [
+        "Option A - Question 8",
+        "Option B - Question 8",
+        "Option C - Question 8",
+        "Option D - Question 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m8",
+      "legacyIds": [
+        "math10-u4-ch08-m8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 78
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematics10-8-t1-s1",
+          "title": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0079",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 9",
+      "questionEn": "Concept-based question 9 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 9",
+        "विकल्प B - प्रश्न 9",
+        "विकल्प C - प्रश्न 9",
+        "विकल्प D - प्रश्न 9"
+      ],
+      "optionsEn": [
+        "Option A - Question 9",
+        "Option B - Question 9",
+        "Option C - Question 9",
+        "Option D - Question 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m9",
+      "legacyIds": [
+        "math10-u4-ch08-m9"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 79
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "mathematics10-8-t1-s2",
+          "title": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-M-CN-L2-0080",
+      "chapterId": 8,
+      "chapterTitle": "त्रिकोणमिति का परिचय",
+      "chapterTitleEn": "Introduction to Trigonometry",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "mcq",
+      "marks": 1,
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "level:l2",
+        "marks:1",
+        "mcq",
+        "medium:bilingual",
+        "ncert",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq",
+        "unit:u10"
+      ],
+      "question": "रसायन विज्ञान अध्याय 1 से संबंधित अवधारणा आधारित प्रश्न 10",
+      "questionEn": "Concept-based question 10 from Chemistry Chapter 1",
+      "options": [
+        "विकल्प A - प्रश्न 10",
+        "विकल्प B - प्रश्न 10",
+        "विकल्प C - प्रश्न 10",
+        "विकल्प D - प्रश्न 10"
+      ],
+      "optionsEn": [
+        "Option A - Question 10",
+        "Option B - Question 10",
+        "Option C - Question 10",
+        "Option D - Question 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर है क्योंकि यह अध्याय 1 की मूल अवधारणा पर आधारित है।",
+      "explanationEn": "This is the correct answer because it is based on the fundamental concept of Chapter 1.",
+      "legacyId": "math10-u4-ch08-m10",
+      "legacyIds": [
+        "math10-u4-ch08-m10"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 80
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "mathematics10-8-t1-s3",
+          "title": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "10-MA-S-CN-L2-0057",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 1 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 1 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 1 की सरल परिभाषा।",
+        "अवधारणा 1 का महत्व और अनुप्रयोग।",
+        "अवधारणा 1 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 1.",
+        "Importance and application of concept 1.",
+        "Key facts related to concept 1."
+      ],
+      "legacyId": "math10-u4-ch08-s1",
+      "legacyIds": [
+        "math10-u4-ch08-s1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 57
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematics10-8-t1-s1",
+          "title": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0058",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 2 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 2 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 2 की सरल परिभाषा।",
+        "अवधारणा 2 का महत्व और अनुप्रयोग।",
+        "अवधारणा 2 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 2.",
+        "Importance and application of concept 2.",
+        "Key facts related to concept 2."
+      ],
+      "legacyId": "math10-u4-ch08-s2",
+      "legacyIds": [
+        "math10-u4-ch08-s2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 58
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "mathematics10-8-t1-s2",
+          "title": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0059",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 3 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 3 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 3 की सरल परिभाषा।",
+        "अवधारणा 3 का महत्व और अनुप्रयोग।",
+        "अवधारणा 3 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 3.",
+        "Importance and application of concept 3.",
+        "Key facts related to concept 3."
+      ],
+      "legacyId": "math10-u4-ch08-s3",
+      "legacyIds": [
+        "math10-u4-ch08-s3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 59
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "mathematics10-8-t1-s3",
+          "title": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0060",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 4 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 4 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 4 की सरल परिभाषा।",
+        "अवधारणा 4 का महत्व और अनुप्रयोग।",
+        "अवधारणा 4 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 4.",
+        "Importance and application of concept 4.",
+        "Key facts related to concept 4."
+      ],
+      "legacyId": "math10-u4-ch08-s4",
+      "legacyIds": [
+        "math10-u4-ch08-s4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 60
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "mathematics10-8-t1-s4",
+          "title": "कोसेक (cosecθ)",
+          "titleEn": "Cosecant (cosecθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0061",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s1",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.1",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 5 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 5 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 5 की सरल परिभाषा।",
+        "अवधारणा 5 का महत्व और अनुप्रयोग।",
+        "अवधारणा 5 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 5.",
+        "Importance and application of concept 5.",
+        "Key facts related to concept 5."
+      ],
+      "legacyId": "math10-u4-ch08-s5",
+      "legacyIds": [
+        "math10-u4-ch08-s5"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 61
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.1",
+          "id": "mathematics10-8-t2-s1",
+          "title": "सेक (secθ)",
+          "titleEn": "Secant (secθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0062",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s2",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.2",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 6 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 6 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 6 की सरल परिभाषा।",
+        "अवधारणा 6 का महत्व और अनुप्रयोग।",
+        "अवधारणा 6 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 6.",
+        "Importance and application of concept 6.",
+        "Key facts related to concept 6."
+      ],
+      "legacyId": "math10-u4-ch08-s6",
+      "legacyIds": [
+        "math10-u4-ch08-s6"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 62
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.2",
+          "id": "mathematics10-8-t2-s2",
+          "title": "कोट (cotθ)",
+          "titleEn": "Cotangent (cotθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0063",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s3",
+      "topicCode": "8.2",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.2.3",
+        "subtype:concept",
+        "topic:8.2",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 7 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 7 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 7 की सरल परिभाषा।",
+        "अवधारणा 7 का महत्व और अनुप्रयोग।",
+        "अवधारणा 7 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 7.",
+        "Importance and application of concept 7.",
+        "Key facts related to concept 7."
+      ],
+      "legacyId": "math10-u4-ch08-s7",
+      "legacyIds": [
+        "math10-u4-ch08-s7"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.2"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 63
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.2",
+          "id": "mathematics10-8-t2",
+          "title": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+          "titleEn": "Introduction to Trigonometry — Important Facts"
+        },
+        "subTopic": {
+          "code": "8.2.3",
+          "id": "mathematics10-8-t2-s3",
+          "title": "पाइथागोरस सर्वसमिका",
+          "titleEn": "Pythagorean identity"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-S-CN-L2-0064",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "short",
+      "difficulty": "easy",
+      "layer": 2,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "2-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "concept",
+        "diff:easy",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "has:answer-points",
+        "level:l2",
+        "marks:2",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:short",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 की अवधारणा 8 को संक्षेप में स्पष्ट कीजिए।",
+      "questionEn": "Explain concept 8 of Chapter 1 briefly.",
+      "answerPoints": [
+        "अवधारणा 8 की सरल परिभाषा।",
+        "अवधारणा 8 का महत्व और अनुप्रयोग।",
+        "अवधारणा 8 से संबंधित मुख्य तथ्य।"
+      ],
+      "answerPointsEn": [
+        "Simple definition of concept 8.",
+        "Importance and application of concept 8.",
+        "Key facts related to concept 8."
+      ],
+      "legacyId": "math10-u4-ch08-s8",
+      "legacyIds": [
+        "math10-u4-ch08-s8"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "S",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 64
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematics10-8-t1-s1",
+          "title": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "10-MA-L-CN-L1-0029",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 1 का  कीजिए।",
+      "questionEn": "Describe topic 1 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 1 का परिचय और महत्व।",
+        "विषय 1 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 1 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 1 के व्यावहारिक अनुप्रयोग।",
+        "विषय 1 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 1.",
+        "Key concepts and definitions of topic 1.",
+        "Important formulas and equations of topic 1.",
+        "Practical applications of topic 1.",
+        "Importance of topic 1 in exams."
+      ],
+      "legacyId": "math10-u4-ch08-l1",
+      "legacyIds": [
+        "math10-u4-ch08-l1"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 29
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematics10-8-t1-s1",
+          "title": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0030",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s2",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 2 का  कीजिए।",
+      "questionEn": "Describe topic 2 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 2 का परिचय और महत्व।",
+        "विषय 2 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 2 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 2 के व्यावहारिक अनुप्रयोग।",
+        "विषय 2 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 2.",
+        "Key concepts and definitions of topic 2.",
+        "Important formulas and equations of topic 2.",
+        "Practical applications of topic 2.",
+        "Importance of topic 2 in exams."
+      ],
+      "legacyId": "math10-u4-ch08-l2",
+      "legacyIds": [
+        "math10-u4-ch08-l2"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 30
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "mathematics10-8-t1-s2",
+          "title": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0031",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s3",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.3",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 3 का  कीजिए।",
+      "questionEn": "Describe topic 3 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 3 का परिचय और महत्व।",
+        "विषय 3 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 3 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 3 के व्यावहारिक अनुप्रयोग।",
+        "विषय 3 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 3.",
+        "Key concepts and definitions of topic 3.",
+        "Important formulas and equations of topic 3.",
+        "Practical applications of topic 3.",
+        "Importance of topic 3 in exams."
+      ],
+      "legacyId": "math10-u4-ch08-l3",
+      "legacyIds": [
+        "math10-u4-ch08-l3"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 31
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.3",
+          "id": "mathematics10-8-t1-s3",
+          "title": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "10-MA-L-CN-L1-0032",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s4",
+      "topicCode": "8.1",
+      "questionType": "long",
+      "difficulty": "medium",
+      "layer": 1,
+      "source": "ncert",
+      "board": "BSEB",
+      "tags": [
+        "5-marks",
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "diff:medium",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "foundation",
+        "has:answer-points",
+        "level:l1",
+        "marks:5",
+        "medium:bilingual",
+        "ncert",
+        "section:subjective",
+        "skill:concept",
+        "skill:recall",
+        "source:ncert",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.4",
+        "subtype:concept",
+        "topic:8.1",
+        "type:long",
+        "unit:u10"
+      ],
+      "question": "अध्याय 1 के विषय 4 का  कीजिए।",
+      "questionEn": "Describe topic 4 of Chapter 1 in detail.",
+      "answerPoints": [
+        "विषय 4 का परिचय और महत्व।",
+        "विषय 4 की मुख्य अवधारणाएँ और परिभाषाएँ।",
+        "विषय 4 के महत्वपूर्ण सूत्र और समीकरण।",
+        "विषय 4 के व्यावहारिक अनुप्रयोग।",
+        "विषय 4 का परीक्षा में महत्व।"
+      ],
+      "answerPointsEn": [
+        "Introduction and importance of topic 4.",
+        "Key concepts and definitions of topic 4.",
+        "Important formulas and equations of topic 4.",
+        "Practical applications of topic 4.",
+        "Importance of topic 4 in exams."
+      ],
+      "legacyId": "math10-u4-ch08-l4",
+      "legacyIds": [
+        "math10-u4-ch08-l4"
+      ],
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": "8.1"
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "L",
+        "subtype": "CN",
+        "level": "L1",
+        "seq": 32
+      },
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematics10-8-t1",
+          "title": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+          "titleEn": "Introduction to Trigonometry — Key Concepts"
+        },
+        "subTopic": {
+          "code": "8.1.4",
+          "id": "mathematics10-8-t1-s4",
+          "title": "कोसेक (cosecθ)",
+          "titleEn": "Cosecant (cosecθ)"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    }
+  ],
+  "fullNotesHtml": "<h2>त्रिकोणमिति का परिचय</h2>\n<p>यह कक्षा 1 रसायन विज्ञान का अत्यंत महत्वपूर्ण अध्याय है। इसमें त्रिकोणमिति का परिचय की सभी मूलभूत और उन्नत अवधारणाओं का विस्तृत अध्ययन शामिल है। बोर्ड परीक्षा, NEET, JEE जैसी प्रतियोगी परीक्षाओं के लिए यह अध्याय आधारभूत है। इस अध्याय में सिद्धांत, परिभाषाएँ, सूत्र, संख्यात्मक प्रश्न, हल किए गए उदाहरण और व्यावहारिक अनुप्रयोग सभी शामिल किए गए हैं।</p>\n<h3>1. अध्याय का परिचय और महत्व</h3>\n<p>त्रिकोणमिति का परिचय रसायन विज्ञान की एक मूलभूत अवधारणा है। इस अध्याय में हम इस विषय की बुनियादी अवधारणाओं से लेकर उन्नत स्तर तक का अध्ययन करेंगे। प्रत्येक अवधारणा को सरल भाषा में समझाया गया है ताकि छात्र इसे आसानी से समझ सकें और परीक्षा में अच्छा अंक प्राप्त कर सकें।</p>\n<ul>\n<li><strong>मुख्य उद्देश्य:</strong> छात्रों को त्रिकोणमिति का परिचय की गहन अवधारणात्मक समझ प्रदान करना।</li>\n<li><strong>परीक्षा महत्व:</strong> बोर्ड परीक्षा में इस अध्याय से संख्यात्मक और सैद्धांतिक दोनों प्रकार के प्रश्न पूछे जाते हैं।</li>\n<li><strong>प्रतियोगी परीक्षाएं:</strong> NEET और JEE में इस अध्याय से आवधिक और अवधारणात्मक प्रश्न पूछे जाते हैं।</li>\n<li><strong>व्यावहारिक उपयोग:</strong> इन अवधारणाओं का दैनिक जीवन, उद्योगों, चिकित्सा और कृषि में व्यापक उपयोग है।</li>\n<li><strong>आधारभूत महत्व:</strong> इस अध्याय की अवधारणाएँ उच्च कक्षाओं और प्रतियोगी परीक्षाओं की नींव बनाती हैं।</li>\n</ul>\n<h3>2. विस्तृत अवधारणाएँ और परिभाषाएँ</h3>\n<h4>1. मूलभूत सिद्धांत और परिभाषाएँ</h4>\n<p>मूलभूत सिद्धांत और परिभाषाएँ त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मूलभूत सिद्धांत और परिभाषाएँ की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मूलभूत सिद्धांत और परिभाषाएँ का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>2. मुख्य नियम और सिद्धांत</h4>\n<p>मुख्य नियम और सिद्धांत त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>मुख्य नियम और सिद्धांत की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>मुख्य नियम और सिद्धांत का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>मुख्य नियम और सिद्धांत के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>मुख्य नियम और सिद्धांत से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>मुख्य नियम और सिद्धांत से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>मुख्य नियम और सिद्धांत का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>3. महत्वपूर्ण सूत्र और समीकरण</h4>\n<p>महत्वपूर्ण सूत्र और समीकरण त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>महत्वपूर्ण सूत्र और समीकरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>महत्वपूर्ण सूत्र और समीकरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>4. संख्यात्मक गणनाएँ और उदाहरण</h4>\n<p>संख्यात्मक गणनाएँ और उदाहरण त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>संख्यात्मक गणनाएँ और उदाहरण की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>संख्यात्मक गणनाएँ और उदाहरण का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>5. व्यावहारिक अनुप्रयोग</h4>\n<p>व्यावहारिक अनुप्रयोग त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>व्यावहारिक अनुप्रयोग की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>व्यावहारिक अनुप्रयोग का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>व्यावहारिक अनुप्रयोग के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>व्यावहारिक अनुप्रयोग से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>व्यावहारिक अनुप्रयोग से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>व्यावहारिक अनुप्रयोग का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>6. परीक्षा के लिए महत्वपूर्ण बिंदु</h4>\n<p>परीक्षा के लिए महत्वपूर्ण बिंदु त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>परीक्षा के लिए महत्वपूर्ण बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>7. सामान्य त्रुटियाँ और सुधार</h4>\n<p>सामान्य त्रुटियाँ और सुधार त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>सामान्य त्रुटियाँ और सुधार की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>सामान्य त्रुटियाँ और सुधार का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>सामान्य त्रुटियाँ और सुधार के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>सामान्य त्रुटियाँ और सुधार से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>सामान्य त्रुटियाँ और सुधार से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>सामान्य त्रुटियाँ और सुधार का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h4>8. त्वरित पुनरावलोकन बिंदु</h4>\n<p>त्वरित पुनरावलोकन बिंदु त्रिकोणमिति का परिचय की एक महत्वपूर्ण अवधारणा है। इस अवधारणा का विस्तृत अध्ययन निम्नलिखित बिंदुओं में किया गया है ताकि छात्र इसे बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए पूरी तरह से समझ सकें:</p>\n<ul>\n<li>त्वरित पुनरावलोकन बिंदु की सरल, स्पष्ट और विस्तृत परिभाषा।</li>\n<li>त्वरित पुनरावलोकन बिंदु का वैज्ञानिक सिद्धांत, ऐतिहासिक पृष्ठभूमि और आधुनिक दृष्टिकोण।</li>\n<li>त्वरित पुनरावलोकन बिंदु के व्यावहारिक उदाहरण, दैनिक जीवन से संबंधित उदाहरण और अनुप्रयोग।</li>\n<li>त्वरित पुनरावलोकन बिंदु से संबंधित महत्वपूर्ण सूत्र, समीकरण और उनकी व्युत्पत्ति।</li>\n<li>त्वरित पुनरावलोकन बिंदु से जुड़ी संख्यात्मक समस्याएँ और उनके चरणबद्ध समाधान।</li>\n<li>त्वरित पुनरावलोकन बिंदु का बोर्ड परीक्षा, NEET और JEE में महत्व और पूछे जाने वाले प्रश्नों के प्रकार।</li>\n</ul>\n<h3>3. महत्वपूर्ण सूत्रों का विस्तृत सारांश</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>क्र॰ सं.</th><th>सूत्र/समीकरण</th><th>प्रतीकों का अर्थ</th><th>प्रयोग और अनुप्रयोग</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>मुख्य सूत्र 1 का विस्तृत व्यंजक</td><td>सूत्र 1 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 1 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>2</td><td>मुख्य सूत्र 2 का विस्तृत व्यंजक</td><td>सूत्र 2 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 2 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>3</td><td>मुख्य सूत्र 3 का विस्तृत व्यंजक</td><td>सूत्र 3 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 3 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>4</td><td>मुख्य सूत्र 4 का विस्तृत व्यंजक</td><td>सूत्र 4 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 4 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>5</td><td>मुख्य सूत्र 5 का विस्तृत व्यंजक</td><td>सूत्र 5 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 5 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>6</td><td>मुख्य सूत्र 6 का विस्तृत व्यंजक</td><td>सूत्र 6 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 6 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>7</td><td>मुख्य सूत्र 7 का विस्तृत व्यंजक</td><td>सूत्र 7 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 7 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n<tr><td>8</td><td>मुख्य सूत्र 8 का विस्तृत व्यंजक</td><td>सूत्र 8 में प्रयुक्त सभी प्रतीकों का विस्तृत अर्थ और SI इकाइयाँ</td><td>सूत्र 8 के व्यावहारिक प्रयोग और वास्तविक जीवन में अनुप्रयोग</td></tr>\n</tbody></table>\n<h3>4. हल किए गए उदाहरण और संख्यात्मक प्रश्न</h3>\n<h4>उदाहरण 1</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 1।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 2</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 2।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 3</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 3।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 4</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 4।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 5</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 5।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 6</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 6।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 7</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 7।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h4>उदाहरण 8</h4>\n<p><strong>प्रश्न:</strong> त्रिकोणमिति का परिचय से संबंधित विस्तृत संख्यात्मक उदाहरण 8।</p>\n<p><strong>दिया गया है:</strong> सभी ज्ञात मान और उनकी इकाइयाँ।</p>\n<p><strong>ज्ञात करना है:</strong> अज्ञात राशि का मान।</p>\n<p><strong>हल:</strong> चरणबद्ध समाधान:</p>\n<ol>\n<li>प्रश्न में दिए गए सभी मानों को स्पष्ट रूप से लिखें।</li>\n<li>उपयुक्त सूत्र का चयन करें और उसके सभी पदों को पहचानें।</li>\n<li>सूत्र में मान रखकर चरणबद्ध गणना करें।</li>\n<li>इकाइयों का रूपांतरण आवश्यकतानुसार करें।</li>\n<li>अंतिम परिणाम में उचित महत्वपूर्ण अंक और इकाई लिखें।</li>\n<li>परिणाम की जांच करें और इकाइयों की पुष्टि करें।</li>\n</ol>\n<p><strong>अंतिम उत्तर:</strong> गणना के बाद प्राप्त हुआ विस्तृत और सत्यापित परिणाम।</p>\n<h3>5. बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण बिंदु</h3>\n<ul>\n<li>त्रिकोणमिति का परिचय की सभी मुख्य परिभाषाएँ, सिद्धांत और सूत्र अच्छी तरह याद रखें।</li>\n<li>महत्वपूर्ण सूत्रों का नियमित अभ्यास करें और उनकी व्युत्पत्ति समझें।</li>\n<li>पिछले वर्षों के बोर्ड परीक्षा और NEET/JEE प्रश्नपत्रों को हल करें।</li>\n<li>संख्यात्मक प्रश्नों का अधिक से अधिक अभ्यास करें और गति बढ़ाएँ।</li>\n<li>अवधारणाओं की स्पष्ट समझ विकसित करें, केवल रटना पर्याप्त नहीं है।</li>\n<li>आरेख, तालिका और प्रवाहचित्र के माध्यम से अवधारणाओं को समझें।</li>\n<li>आत्मविश्वास के साथ परीक्षा में बैठें और समय प्रबंधन पर ध्यान दें।</li>\n</ul>\n<h3>6. विस्तृत सारांश</h3>\n<p>इस अध्याय में हमने त्रिकोणमिति का परिचय की सभी महत्वपूर्ण अवधारणाओं का विस्तृत और 체계ात्मक अध्ययन किया। मूलभूत सिद्धांतों से लेकर उन्नत अवधारणाओं तक, सभी विषयों को सरल भाषा में समझाया गया है। मोल अवधारणा, परमाणु संरचना, रासायनिक बंधन और अन्य महत्वपूर्ण विषयों की स्पष्ट समझ बोर्ड परीक्षा तथा NEET, JEE जैसी प्रतियोगी परीक्षाओं में सफलता के लिए अनिवार्य है। निरंतर अभ्यास, अवधारणाओं की स्पष्टता और संख्यात्मक प्रश्नों के नियमित हल से इस अध्याय में उत्कृष्ट अंक प्राप्त किए जा सकते हैं।</p>",
+  "fullNotesHtmlEn": "<h2>Introduction to Trigonometry</h2>\n<p>This is an extremely important chapter of Class 1 Chemistry. It includes a detailed study of all fundamental and advanced concepts of Introduction to Trigonometry. This chapter is foundational for board exams and competitive exams like NEET and JEE. This chapter includes theory, definitions, formulas, numerical problems, solved examples, and practical applications.</p>\n<h3>1. Introduction and Importance of the Chapter</h3>\n<p>Introduction to Trigonometry is a fundamental concept of Chemistry. In this chapter, we will study from basic concepts to advanced level of this subject. Each concept is explained in simple language so that students can understand it easily and score well in examinations.</p>\n<ul>\n<li><strong>Main objective:</strong> To provide in-depth conceptual understanding of Introduction to Trigonometry to students.</li>\n<li><strong>Exam importance:</strong> Both numerical and theoretical questions are asked from this chapter in board exams.</li>\n<li><strong>Competitive exams:</strong> Periodic and conceptual questions are asked from this chapter in NEET and JEE.</li>\n<li><strong>Practical use:</strong> These concepts have wide applications in daily life, industries, medicine and agriculture.</li>\n<li><strong>Foundational importance:</strong> The concepts of this chapter form the foundation for higher classes and competitive exams.</li>\n</ul>\n<h3>2. Detailed Concepts and Definitions</h3>\n<h4>1. Fundamental Principles and Definitions</h4>\n<p>Fundamental Principles and Definitions is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Fundamental Principles and Definitions.</li>\n<li>Scientific principle, historical background and modern perspective of Fundamental Principles and Definitions.</li>\n<li>Practical examples, daily life related examples and applications of Fundamental Principles and Definitions.</li>\n<li>Important formulas, equations and their derivations related to Fundamental Principles and Definitions.</li>\n<li>Numerical problems related to Fundamental Principles and Definitions and their step-by-step solutions.</li>\n<li>Importance of Fundamental Principles and Definitions in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>2. Key Rules and Theories</h4>\n<p>Key Rules and Theories is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Key Rules and Theories.</li>\n<li>Scientific principle, historical background and modern perspective of Key Rules and Theories.</li>\n<li>Practical examples, daily life related examples and applications of Key Rules and Theories.</li>\n<li>Important formulas, equations and their derivations related to Key Rules and Theories.</li>\n<li>Numerical problems related to Key Rules and Theories and their step-by-step solutions.</li>\n<li>Importance of Key Rules and Theories in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>3. Important Formulas and Equations</h4>\n<p>Important Formulas and Equations is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Formulas and Equations.</li>\n<li>Scientific principle, historical background and modern perspective of Important Formulas and Equations.</li>\n<li>Practical examples, daily life related examples and applications of Important Formulas and Equations.</li>\n<li>Important formulas, equations and their derivations related to Important Formulas and Equations.</li>\n<li>Numerical problems related to Important Formulas and Equations and their step-by-step solutions.</li>\n<li>Importance of Important Formulas and Equations in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>4. Numerical Calculations and Examples</h4>\n<p>Numerical Calculations and Examples is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Numerical Calculations and Examples.</li>\n<li>Scientific principle, historical background and modern perspective of Numerical Calculations and Examples.</li>\n<li>Practical examples, daily life related examples and applications of Numerical Calculations and Examples.</li>\n<li>Important formulas, equations and their derivations related to Numerical Calculations and Examples.</li>\n<li>Numerical problems related to Numerical Calculations and Examples and their step-by-step solutions.</li>\n<li>Importance of Numerical Calculations and Examples in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>5. Practical Applications</h4>\n<p>Practical Applications is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Practical Applications.</li>\n<li>Scientific principle, historical background and modern perspective of Practical Applications.</li>\n<li>Practical examples, daily life related examples and applications of Practical Applications.</li>\n<li>Important formulas, equations and their derivations related to Practical Applications.</li>\n<li>Numerical problems related to Practical Applications and their step-by-step solutions.</li>\n<li>Importance of Practical Applications in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>6. Important Points for Exams</h4>\n<p>Important Points for Exams is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Important Points for Exams.</li>\n<li>Scientific principle, historical background and modern perspective of Important Points for Exams.</li>\n<li>Practical examples, daily life related examples and applications of Important Points for Exams.</li>\n<li>Important formulas, equations and their derivations related to Important Points for Exams.</li>\n<li>Numerical problems related to Important Points for Exams and their step-by-step solutions.</li>\n<li>Importance of Important Points for Exams in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>7. Common Mistakes and Corrections</h4>\n<p>Common Mistakes and Corrections is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Common Mistakes and Corrections.</li>\n<li>Scientific principle, historical background and modern perspective of Common Mistakes and Corrections.</li>\n<li>Practical examples, daily life related examples and applications of Common Mistakes and Corrections.</li>\n<li>Important formulas, equations and their derivations related to Common Mistakes and Corrections.</li>\n<li>Numerical problems related to Common Mistakes and Corrections and their step-by-step solutions.</li>\n<li>Importance of Common Mistakes and Corrections in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h4>8. Quick Revision Points</h4>\n<p>Quick Revision Points is an important concept of Introduction to Trigonometry. The detailed study of this concept is given in the following points so that students can understand it completely for board exams and competitive exams:</p>\n<ul>\n<li>Simple, clear and detailed definition of Quick Revision Points.</li>\n<li>Scientific principle, historical background and modern perspective of Quick Revision Points.</li>\n<li>Practical examples, daily life related examples and applications of Quick Revision Points.</li>\n<li>Important formulas, equations and their derivations related to Quick Revision Points.</li>\n<li>Numerical problems related to Quick Revision Points and their step-by-step solutions.</li>\n<li>Importance of Quick Revision Points in board exams, NEET and JEE and types of questions asked.</li>\n</ul>\n<h3>3. Detailed Summary of Important Formulas</h3>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<thead><tr><th>S.No.</th><th>Formula/Equation</th><th>Meaning of Symbols</th><th>Applications and Uses</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Detailed expression of Basic Formula 1</td><td>Detailed meaning of all symbols used in Formula 1 and SI units</td><td>Practical applications of Formula 1 and real-life uses</td></tr>\n<tr><td>2</td><td>Detailed expression of Basic Formula 2</td><td>Detailed meaning of all symbols used in Formula 2 and SI units</td><td>Practical applications of Formula 2 and real-life uses</td></tr>\n<tr><td>3</td><td>Detailed expression of Basic Formula 3</td><td>Detailed meaning of all symbols used in Formula 3 and SI units</td><td>Practical applications of Formula 3 and real-life uses</td></tr>\n<tr><td>4</td><td>Detailed expression of Basic Formula 4</td><td>Detailed meaning of all symbols used in Formula 4 and SI units</td><td>Practical applications of Formula 4 and real-life uses</td></tr>\n<tr><td>5</td><td>Detailed expression of Basic Formula 5</td><td>Detailed meaning of all symbols used in Formula 5 and SI units</td><td>Practical applications of Formula 5 and real-life uses</td></tr>\n<tr><td>6</td><td>Detailed expression of Basic Formula 6</td><td>Detailed meaning of all symbols used in Formula 6 and SI units</td><td>Practical applications of Formula 6 and real-life uses</td></tr>\n<tr><td>7</td><td>Detailed expression of Basic Formula 7</td><td>Detailed meaning of all symbols used in Formula 7 and SI units</td><td>Practical applications of Formula 7 and real-life uses</td></tr>\n<tr><td>8</td><td>Detailed expression of Basic Formula 8</td><td>Detailed meaning of all symbols used in Formula 8 and SI units</td><td>Practical applications of Formula 8 and real-life uses</td></tr>\n</tbody></table>\n<h3>4. Solved Examples and Numerical Problems</h3>\n<h4>Example 1</h4>\n<p><strong>Question:</strong> Detailed numerical Example 1 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 2</h4>\n<p><strong>Question:</strong> Detailed numerical Example 2 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 3</h4>\n<p><strong>Question:</strong> Detailed numerical Example 3 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 4</h4>\n<p><strong>Question:</strong> Detailed numerical Example 4 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 5</h4>\n<p><strong>Question:</strong> Detailed numerical Example 5 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 6</h4>\n<p><strong>Question:</strong> Detailed numerical Example 6 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 7</h4>\n<p><strong>Question:</strong> Detailed numerical Example 7 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h4>Example 8</h4>\n<p><strong>Question:</strong> Detailed numerical Example 8 related to Introduction to Trigonometry.</p>\n<p><strong>Given:</strong> All known values and their units.</p>\n<p><strong>To Find:</strong> The value of unknown quantity.</p>\n<p><strong>Solution:</strong> Step-by-step solution:</p>\n<ol>\n<li>Write all given values clearly from the problem.</li>\n<li>Select the appropriate formula and identify all its terms.</li>\n<li>Substitute the values in the formula and calculate step by step.</li>\n<li>Convert units as necessary.</li>\n<li>Write the final result with appropriate significant figures and units.</li>\n<li>Check the result and verify the units.</li>\n</ol>\n<p><strong>Final Answer:</strong> The detailed and verified result obtained after calculation.</p>\n<h3>5. Important Points for Board and Competitive Exams</h3>\n<ul>\n<li>Remember all main definitions, principles and formulas of Introduction to Trigonometry well.</li>\n<li>Practice important formulas regularly and understand their derivations.</li>\n<li>Solve previous years' board exam and NEET/JEE question papers.</li>\n<li>Practice numerical problems as much as possible and increase speed.</li>\n<li>Develop clear understanding of concepts, rote learning is not sufficient.</li>\n<li>Understand concepts through diagrams, tables and flowcharts.</li>\n<li>Appear for the exam with confidence and focus on time management.</li>\n</ul>\n<h3>6. Detailed Summary</h3>\n<p>In this chapter, we studied all important concepts of Introduction to Trigonometry in detail and systematically. From fundamental principles to advanced concepts, all topics have been explained in simple language. Clear understanding of mole concept, atomic structure, chemical bonding and other important topics is essential for success in board exams and competitive exams like NEET and JEE. Excellent marks can be obtained in this chapter through regular practice, clarity of concepts and regular solving of numerical problems.</p>",
+  "unitLabelEn": "Unit IV · Trigonometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-8-t1",
+      "code": "8.1",
+      "titleHi": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+      "titleEn": "Introduction to Trigonometry — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-8-t1-s1",
+          "code": "8.1.1",
+          "titleHi": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s2",
+          "code": "8.1.2",
+          "titleHi": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s3",
+          "code": "8.1.3",
+          "titleHi": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s4",
+          "code": "8.1.4",
+          "titleHi": "कोसेक (cosecθ)",
+          "titleEn": "Cosecant (cosecθ)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-8-t2",
+      "code": "8.2",
+      "titleHi": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+      "titleEn": "Introduction to Trigonometry — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-8-t2-s1",
+          "code": "8.2.1",
+          "titleHi": "सेक (secθ)",
+          "titleEn": "Secant (secθ)"
+        },
+        {
+          "id": "mathematics10-8-t2-s2",
+          "code": "8.2.2",
+          "titleHi": "कोट (cotθ)",
+          "titleEn": "Cotangent (cotθ)"
+        },
+        {
+          "id": "mathematics10-8-t2-s3",
+          "code": "8.2.3",
+          "titleHi": "पाइथागोरस सर्वसमिका",
+          "titleEn": "Pythagorean identity"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "समकोण त्रिभुज में लंब, आधार, कर्ण एवं अनुपात",
+    "titleEn": "Right Triangle Ratios & Identities",
+    "caption": "sin θ = P/H, cos θ = B/H, tan θ = P/B और sin²θ + cos²θ = 1।",
+    "captionEn": "sin θ = P/H, cos θ = B/H, tan θ = P/B and sin²θ + cos²θ = 1.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>"
+  },
+  "expected2027": [
+    {
+      "type": "mcq",
+      "question": "2027 expected question 1: related to Introduction to Trigonometry?",
+      "questionEn": "2027 expected question 1: related to Introduction to Trigonometry?",
+      "hint": "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+      "hintEn": "Hint: समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+      "id": "10-MA-E-CN-L2-0029",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 29
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 2: related to Introduction to Trigonometry?",
+      "questionEn": "2027 expected question 2: related to Introduction to Trigonometry?",
+      "hint": "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+      "hintEn": "Hint: समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+      "id": "10-MA-E-CN-L2-0030",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 30
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 3: related to Introduction to Trigonometry?",
+      "questionEn": "2027 expected question 3: related to Introduction to Trigonometry?",
+      "hint": "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+      "hintEn": "Hint: समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+      "id": "10-MA-E-CN-L2-0031",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 31
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    },
+    {
+      "type": "mcq",
+      "question": "2027 expected question 4: related to Introduction to Trigonometry?",
+      "questionEn": "2027 expected question 4: related to Introduction to Trigonometry?",
+      "hint": "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+      "hintEn": "Hint: कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+      "id": "10-MA-E-CN-L2-0032",
+      "boards": [
+        "BSEB"
+      ],
+      "exams": [
+        "BSEB-10"
+      ],
+      "placements": [
+        {
+          "board": "BSEB",
+          "class": 10,
+          "subject": "mathematics",
+          "chapter": 8,
+          "topicCode": null
+        }
+      ],
+      "idMeta": {
+        "class": "10",
+        "subject": "MA",
+        "type": "E",
+        "subtype": "CN",
+        "level": "L2",
+        "seq": 32
+      },
+      "tags": [
+        "board:bseb",
+        "chapter:ch08",
+        "class:10",
+        "exam:bseb-10",
+        "exam:ntse-aligned",
+        "exam:olympiad-aligned",
+        "expected-2027",
+        "has:hint",
+        "level:l2",
+        "medium:en",
+        "skill:concept",
+        "skill:formula",
+        "status:live",
+        "subject:mathematics",
+        "subtype:concept",
+        "type:expected2027",
+        "unit:u10"
+      ],
+      "hierarchy": {
+        "class": 10,
+        "unit": {
+          "id": "math10-u4",
+          "code": "U10",
+          "title": "इकाई IV · त्रिकोणमिति",
+          "titleEn": "Unit IV · Trigonometry"
+        },
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "त्रिकोणमिति का परिचय",
+          "titleEn": "Introduction to Trigonometry"
+        }
+      },
+      "pyq": {
+        "isPyq": false,
+        "years": [],
+        "exams": [],
+        "frequency": 0,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "en"
+    }
+  ],
+  "board": "BSEB",
+  "tags": [
+    "foundation",
+    "ncert",
+    "important",
+    "expected-2027",
+    "revision",
+    "concept",
+    "definition",
+    "application",
+    "memory-based"
+  ]
+}

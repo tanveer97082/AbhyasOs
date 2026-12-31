@@ -2,7 +2,7 @@
 <html lang="en" data-theme="abhyas-dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <title>AbhyasOS — Science &amp; Entrance Portal</title>
   <meta name="description" content="AbhyasOS Android App — Dashboard, A4 Notes &amp; NCERT/BSEB E-Books, Quick Revision, CBT Tests &amp; Sets, Community, Settings, Focus Shield, and Student Profile." />
@@ -73,12 +73,12 @@
         <!-- A4 Notes Landing (include_notes_subjects_landing.xml) -->
         <div class="scroll-view" id="viewNotesSubjects">
           <div class="container">
-            <h1 class="page-title">A4 Notes &amp; PDF Studio</h1>
-            <p class="page-sub" id="notesSubjectsMeta">Select a subject to browse units and chapters.</p>
-            <div class="filter-bar">
-              <input type="search" class="search-input" id="inputNotesSearch" placeholder="Search subjects (Physics, Biology, Urdu, Class 10...)" aria-label="Search subjects" />
+            <h1 class="page-title" hidden>A4 Notes &amp; PDF Studio</h1>
+            <p class="page-sub" id="notesSubjectsMeta" hidden>Select a subject to browse units and chapters.</p>
+            <div class="filter-bar" hidden>
+              <input type="search" class="search-input" id="inputNotesSearch" placeholder="Search subjects (Science, Maths, Hindi, English...)" aria-label="Search subjects" />
               <div class="seg-row" id="notesClassFilter" role="tablist" aria-label="Filter by class">
-                <button type="button" class="seg-btn active" data-cls="12">12</button>
+                <button type="button" class="seg-btn" data-cls="12">12</button>
                 <button type="button" class="seg-btn" data-cls="11">11</button>
                 <button type="button" class="seg-btn" data-cls="10">10</button>
                 <button type="button" class="seg-btn" data-cls="9">9</button>
@@ -137,9 +137,9 @@
         <!-- NCERT / BSEB E-Books Subjects (include_ebooks_subjects.xml) -->
         <div class="scroll-view" id="viewEbooksSubjects" hidden>
           <div class="container">
-            <h1 class="page-title">NCERT / BSEB E-Books</h1>
-            <p class="page-sub">Official NCERT + BSEB rationalized chapters with direct Hindi and English PDF links.</p>
-            <div class="filter-bar">
+            <h1 class="page-title" hidden>NCERT / BSEB E-Books</h1>
+            <p class="page-sub" hidden>Official NCERT + BSEB rationalized chapters with direct Hindi and English PDF links.</p>
+            <div class="filter-bar" hidden>
               <input type="search" class="search-input" id="inputEbooksSearch" placeholder="Search e-book subjects..." aria-label="Search e-book subjects" />
             </div>
             <div class="cards-grid" id="ebooksSubjectsGrid"></div>
@@ -170,10 +170,10 @@
 
       <!-- Tab 5: Community -->
       <section class="tab-pane" id="tabCommunity" aria-label="Community">
-        <div class="sub-bar" id="communitySubBar">
+        <div class="sub-bar" id="communitySubBar" hidden>
           <button type="button" class="back-btn" id="btnCommBack" hidden aria-label="Back to groups">‹</button>
           <div class="sub-bar-title" id="tvCommTitle">Community Groups</div>
-          <button type="button" class="btn btn-sm btn-primary" id="btnCommNewRoom">+ Room</button>
+          <button type="button" class="btn btn-sm btn-primary" id="btnCommNewRoom" hidden>+ Room</button>
           <div class="seg-row" id="commScopeBar" hidden>
             <button type="button" class="seg-btn active" data-scope="all">All</button>
             <button type="button" class="seg-btn" data-scope="district">My District</button>
@@ -182,7 +182,17 @@
         <div class="scroll-view">
           <div class="container" id="communityContainer"></div>
         </div>
+        <div id="commImgPreviewBar" class="comm-img-preview" hidden>
+          <img id="commImgPreviewEl" alt="Selected doubt image preview" />
+          <div class="comm-img-preview-meta">
+            <strong id="commImgPreviewLabel">Image ready</strong>
+            <span id="commImgSafetyBadge" class="comm-safety-pill">✓ Safe check passed</span>
+          </div>
+          <button type="button" class="btn btn-sm" id="btnCommClearImg" aria-label="Remove image">✕</button>
+        </div>
         <form class="composer" id="commComposer" hidden>
+          <input type="file" id="commImageInput" accept="image/jpeg,image/png,image/webp" hidden />
+          <button type="button" class="btn btn-sm comm-attach-btn" id="btnCommAttachImg" aria-label="Attach question image" title="Attach notes/question image">📷</button>
           <input type="text" id="commInput" maxlength="1000" placeholder="Write a doubt or reply anonymously..." aria-label="Message" />
           <button type="submit" class="btn btn-primary">Send</button>
         </form>

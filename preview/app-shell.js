@@ -596,7 +596,12 @@
     var bottomNav = $("bottomNav");
     if (bottomNav) bottomNav.style.display = hideBottom ? "none" : "";
     var topBar = $("topAppBar");
-    if (topBar) topBar.style.display = fs ? "none" : "";
+    if (topBar) topBar.style.display = (fs || runtime.activeTab !== "dashboard") ? "none" : "";
+    if (runtime.activeTab === "community" && runtime.activeCommGroup) {
+      rootEl.setAttribute("data-comm-chat", "1");
+    } else {
+      rootEl.removeAttribute("data-comm-chat");
+    }
     var aiFab = $("aiTutorFab");
     if (aiFab) {
       aiFab.style.display = (fs || ov) ? "none" : "";
@@ -898,7 +903,8 @@
     var meta = $("notesSubjectsMeta");
     if (!grid) return;
     var q = runtime.notesSearch.trim().toLowerCase();
-    var profileCls = String((state.profile && state.profile.classLevel) || "12").replace(/\D/g, "") || "12";
+    var profileCls = String(state.classLevel || "10").replace(/\D/g, "") || "10";
+    var profileBoard = /cbse/i.test(String(state.board || "")) ? "CBSE" : "BSEB";
     var cls = runtime.notesClassFilter && runtime.notesClassFilter !== "all" ? runtime.notesClassFilter : profileCls;
     runtime.notesClassFilter = cls;
     var fWrap = $("notesClassFilter");
@@ -908,9 +914,26 @@
       });
     }
 
-    var filtered = runtime.subjects.filter(function (s) {
+    var clsAll = runtime.subjects.filter(function (s) {
+      return parseSubjectInfo(s).cls === cls;
+    });
+    var boardMatches = clsAll.filter(function (s) {
+      return parseSubjectInfo(s).board === profileBoard;
+    });
+    // Use student's selected board strictly when subjects exist for that class+board;
+    // otherwise keep available class subjects (e.g., Class 6–10 BSEB-only or Class 11 CBSE fallback).
+    var pool = boardMatches.length ? boardMatches : clsAll;
+    // If CBSE Class 11 is selected, keep BSEB Class 11 PCM/PCB available alongside CBSE languages
+    if (profileBoard === "CBSE" && cls === "11" && boardMatches.length > 0 && boardMatches.length < clsAll.length) {
+      var cbseBases = {};
+      boardMatches.forEach(function (s) { cbseBases[parseSubjectInfo(s).base] = true; });
+      clsAll.forEach(function (s) {
+        if (!cbseBases[parseSubjectInfo(s).base]) pool.push(s);
+      });
+    }
+
+    var filtered = pool.filter(function (s) {
       var info = parseSubjectInfo(s);
-      if (info.cls !== cls) return false;
       if (q) {
         var hay = (s.e + " " + s.h + " " + s.i + " class " + info.cls + " " + info.board).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -918,25 +941,89 @@
       return true;
     });
 
-    if (meta) {
-      meta.textContent = filtered.length + " of " + runtime.subjects.length + " subjects · " + runtime.localChapters.length + " full chapter notes available locally";
+    var shownBoardLabel = boardMatches.length ? profileBoard : "BSEB";
+    // Class 6–10: unify Physics + Chemistry + Biology into ONE NCERT Science card
+    // and drop the empty `science10` stub (0 readable chapters).
+    var cards = [];
+    if (Number(cls) <= 10) {
+      var sciParts = [];
+      filtered.forEach(function (s) {
+        var info = parseSubjectInfo(s);
+        if (info.base === "physics" || info.base === "chemistry" || info.base === "biology") {
+          sciParts.push(s);
+        } else if (info.base === "science" && countLocalChaptersForSubject(s) === 0) {
+          return; // drop stale empty stub
+        } else {
+          cards.push(s);
+        }
+      });
+      if (sciParts.length) {
+        var orderMap = { physics: 1, chemistry: 2, biology: 3 };
+        sciParts.sort(function (a, b) {
+          return (orderMap[parseSubjectInfo(a).base] || 9) - (orderMap[parseSubjectInfo(b).base] || 9);
+        });
+        var totalSciCh = 0, localSciCh = 0;
+        sciParts.forEach(function (p) {
+          totalSciCh += (p.c || []).length;
+          localSciCh += countLocalChaptersForSubject(p);
+        });
+        var unifiedSci = {
+          i: "__unified_science_" + cls + "_" + profileBoard.toLowerCase(),
+          e: "Science",
+          h: "विज्ञान (NCERT Science)",
+          s: "Sci",
+          _isUnifiedScience: true,
+          _cls: cls,
+          _board: shownBoardLabel,
+          _parts: sciParts,
+          _totalChapters: totalSciCh,
+          _localChapters: localSciCh,
+          c: []
+        };
+        runtime.subjectMap[unifiedSci.i] = unifiedSci;
+        cards.unshift(unifiedSci);
+      }
+    } else {
+      cards = filtered;
     }
 
-    if (!filtered.length) {
-      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">No matching subjects found. Try clearing your filter.</div>';
+    var scopedLocalCount = 0;
+    cards.forEach(function (s) {
+      scopedLocalCount += s._isUnifiedScience ? s._localChapters : countLocalChaptersForSubject(s);
+    });
+    if (meta) {
+      meta.textContent = "Class " + cls + " · " + shownBoardLabel + " · " + cards.length + " subjects · " + scopedLocalCount + " readable chapters";
+    }
+
+    if (!cards.length) {
+      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">No matching subjects found.</div>';
       return;
     }
 
-    grid.innerHTML = filtered.map(function (s) {
+    grid.innerHTML = cards.map(function (s) {
+      if (s._isUnifiedScience) {
+        var sciMeta = ["Class " + s._cls, s._board, s._totalChapters + " chapters"];
+        if (s._localChapters > 0) sciMeta.push(s._localChapters + " readable");
+        sciMeta.push("Physics · Chemistry · Biology");
+        return '<button type="button" class="list-card" data-sub-id="' + esc(s.i) + '">' +
+          '<div class="sub-code">Sci</div>' +
+          '<div class="card-main">' +
+          '<div class="card-title">Science</div>' +
+          '<div class="card-meta">' + esc(sciMeta.join(" · ")) + '</div>' +
+          '</div>' +
+          '<span class="chevron">›</span></button>';
+      }
       var info = parseSubjectInfo(s);
       var total = (s.c || []).length;
       var local = countLocalChaptersForSubject(s);
+      var cleanTitle = String(s.e || s.h || "").replace(/\s*\(Class\s*\d+[^)]*\)\s*/ig, "").trim();
+      var shortCode = String(s.s || info.base.slice(0, 3)).replace(/\d+$/g, "").slice(0, 4);
       var metaParts = ["Class " + info.cls, info.board, total + " chapters"];
       if (local > 0) metaParts.push(local + " readable");
       return '<button type="button" class="list-card" data-sub-id="' + esc(s.i) + '">' +
-        '<div class="sub-code">' + esc((s.s || info.base.slice(0, 3)).slice(0, 4)) + '</div>' +
+        '<div class="sub-code">' + esc(shortCode) + '</div>' +
         '<div class="card-main">' +
-        '<div class="card-title">' + esc(s.e || s.h) + '</div>' +
+        '<div class="card-title">' + esc(cleanTitle) + '</div>' +
         '<div class="card-meta">' + esc(metaParts.join(" · ")) + '</div>' +
         '</div>' +
         '<span class="chevron">›</span></button>';
@@ -959,10 +1046,35 @@
     var titleEl = $("tvUnitsTitle");
     var cont = $("notesUnitsContainer");
     if (!cont || !sub) return;
-    var info = parseSubjectInfo(sub);
-    if (titleEl) titleEl.textContent = (sub.e || sub.h) + " · Class " + info.cls + " " + info.board;
-
     var doneMap = getCompletedMap();
+
+    if (sub._isUnifiedScience) {
+      if (titleEl) titleEl.textContent = "Science · Class " + sub._cls + " " + sub._board;
+      var sciHtml = "";
+      (sub._parts || []).forEach(function (partSub) {
+        var pInfo = parseSubjectInfo(partSub);
+        var pChs = partSub.c || [];
+        var pLabel = pInfo.base === "physics" ? "Physics" : pInfo.base === "chemistry" ? "Chemistry" : pInfo.base === "biology" ? "Biology" : (partSub.e || partSub.h);
+        sciHtml += '<div class="unit-group"><div class="unit-heading">' + esc(pLabel + " (" + pChs.length + ")") + '</div><div class="row-list">';
+        pChs.forEach(function (c) {
+          sciHtml += renderChapterRow(partSub, c, doneMap).replace('data-ch-id="', 'data-part-sub-id="' + esc(partSub.i) + '" data-ch-id="');
+        });
+        sciHtml += '</div></div>';
+      });
+      cont.innerHTML = sciHtml || '<div class="empty-state">No chapters indexed for Science.</div>';
+      cont.querySelectorAll("[data-ch-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var pSid = btn.getAttribute("data-part-sub-id");
+          var targetSub = (pSid && runtime.subjectMap[pSid]) || sub;
+          var cid = Number(btn.getAttribute("data-ch-id"));
+          openChapterReader(targetSub, cid);
+        });
+      });
+      return;
+    }
+
+    var info = parseSubjectInfo(sub);
+    if (titleEl) titleEl.textContent = (sub.e || sub.h).replace(/\s*\(Class\s*\d+[^)]*\)\s*/ig, "") + " · Class " + info.cls + " " + info.board;
     var chapters = sub.c || [];
     var chById = {};
     chapters.forEach(function (c) { chById[c.i] = c; });
@@ -1343,16 +1455,31 @@
   function renderEbooksSubjects() {
     var grid = $("ebooksSubjectsGrid");
     if (!grid) return;
+    var profileCls = String(state.classLevel || "10").replace(/\D/g, "") || "10";
+    var profileBoard = /cbse/i.test(String(state.board || "")) ? "CBSE" : "BSEB";
     var q = runtime.ebooksSearch.trim().toLowerCase();
-    var keys = Object.keys(runtime.ebooks).filter(function (id) {
+
+    var allIds = Object.keys(runtime.ebooks).filter(function (id) {
       var book = runtime.ebooks[id] || {};
-      if (!q) return true;
-      var hay = (id + " " + (book.bookTitleEn || "") + " " + (book.bookTitleHi || "")).toLowerCase();
-      return hay.indexOf(q) !== -1;
+      var info = parseSubjectInfo({ i: id });
+      var titleClsMatch = String(book.bookTitleEn || "").match(/Class\s*(\d+)/i);
+      var bookCls = titleClsMatch ? titleClsMatch[1] : info.cls;
+      if (bookCls !== profileCls) return false;
+      if (q) {
+        var hay = (id + " " + (book.bookTitleEn || "") + " " + (book.bookTitleHi || "")).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
     });
+    // Prefer matching board when class has separate BSEB/CBSE books (Classes 11–12)
+    var boardIds = allIds.filter(function (id) {
+      var info = parseSubjectInfo({ i: id });
+      return info.board === profileBoard;
+    });
+    var keys = boardIds.length ? boardIds : allIds;
 
     if (!keys.length) {
-      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">No matching e-books found.</div>';
+      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">No e-books found for Class ' + esc(profileCls) + ' ' + esc(profileBoard) + '.</div>';
       return;
     }
 
@@ -1360,11 +1487,12 @@
       var book = runtime.ebooks[id];
       var sub = runtime.subjectMap[id];
       var count = Array.isArray(book.chapters) ? book.chapters.length : 0;
+      var shortCode = String((sub && sub.s) || id.slice(0, 3)).replace(/\d+$/g, "").slice(0, 4).toUpperCase();
       return '<button type="button" class="list-card" data-eb-id="' + esc(id) + '">' +
-        '<div class="sub-code">' + esc((sub && sub.s) || id.slice(0, 3).toUpperCase()) + '</div>' +
+        '<div class="sub-code">' + esc(shortCode) + '</div>' +
         '<div class="card-main">' +
         '<div class="card-title">' + esc(book.bookTitleEn || book.bookTitleHi || id) + '</div>' +
-        '<div class="card-meta">' + esc(count + " official chapters · NCERT / BSEB") + '</div>' +
+        '<div class="card-meta">' + esc(count + " official chapters · Class " + profileCls + " " + profileBoard) + '</div>' +
         '</div><span class="chevron">›</span></button>';
     }).join("");
 
@@ -1428,6 +1556,302 @@
     try { localStorage.setItem(COMM_KEY, JSON.stringify(data)); } catch (_e) {}
   }
 
+  function readLocalChannelMsgs(channelKey) {
+    try {
+      var map = JSON.parse(localStorage.getItem("bseb_comm_subject_channels_v1") || "{}");
+      return Array.isArray(map[channelKey]) ? map[channelKey] : [];
+    } catch (_e) { return []; }
+  }
+  function saveLocalChannelMsgs(channelKey, list) {
+    try {
+      var map = JSON.parse(localStorage.getItem("bseb_comm_subject_channels_v1") || "{}");
+      map[channelKey] = list;
+      localStorage.setItem("bseb_comm_subject_channels_v1", JSON.stringify(map));
+    } catch (_e) {}
+  }
+  function buildSubjectCommunityChannels(apiGroups) {
+    var profileCls = String(state.classLevel || "10").replace(/\D/g, "") || "10";
+    var profileBoard = /cbse/i.test(String(state.board || "")) ? "CBSE" : "BSEB";
+    var clsKey = "class" + profileCls;
+    var clsAll = (runtime.subjects || []).filter(function (s) { return parseSubjectInfo(s).cls === profileCls; });
+    var boardMatches = clsAll.filter(function (s) { return parseSubjectInfo(s).board === profileBoard; });
+    var pool = boardMatches.length ? boardMatches.slice() : clsAll.slice();
+    if (profileBoard === "CBSE" && profileCls === "11" && boardMatches.length > 0 && boardMatches.length < clsAll.length) {
+      var cbseBases = {};
+      boardMatches.forEach(function (s) { cbseBases[parseSubjectInfo(s).base] = true; });
+      clsAll.forEach(function (s) { if (!cbseBases[parseSubjectInfo(s).base]) pool.push(s); });
+    }
+    var seenBase = {};
+    var channels = [];
+    if (Number(profileCls) <= 10) {
+      var hasSci = pool.some(function (s) {
+        var b = parseSubjectInfo(s).base;
+        return b === "physics" || b === "chemistry" || b === "biology" || b === "science";
+      });
+      if (hasSci) {
+        seenBase.science = true;
+        seenBase.physics = true;
+        seenBase.chemistry = true;
+        seenBase.biology = true;
+        var sciKey = "subj_" + clsKey + "_" + profileBoard.toLowerCase() + "_science";
+        var sciApi = (apiGroups || []).find(function (g) {
+          return String(g.classId || "").toLowerCase() === clsKey && /science/i.test(String(g.subjectId || g.name || ""));
+        });
+        channels.push(sciApi ? Object.assign({}, sciApi, { name: "Science", description: "Class " + profileCls + " " + profileBoard + " · Physics, Chemistry & Biology doubts", _subjBadge: "SCI", _isSubjectChannel: true }) : {
+          id: sciKey,
+          name: "Science",
+          description: "Class " + profileCls + " " + profileBoard + " · Physics, Chemistry & Biology doubts",
+          classId: clsKey,
+          subjectId: "science",
+          _subjBadge: "SCI",
+          _isSubjectChannel: true,
+          _isLocalChannel: true,
+          messageCount: readLocalChannelMsgs(sciKey).length
+        });
+      }
+    }
+    pool.forEach(function (s) {
+      var info = parseSubjectInfo(s);
+      if (seenBase[info.base]) return;
+      if (Number(profileCls) <= 10 && info.base === "science") return;
+      seenBase[info.base] = true;
+      var cleanTitle = String(s.e || s.h || info.base).replace(/\s*\(Class\s*\d+[^)]*\)\s*/ig, "").trim();
+      var shortCode = String(s.s || info.base.slice(0, 3)).replace(/\d+$/g, "").slice(0, 4).toUpperCase();
+      var chKey = "subj_" + clsKey + "_" + profileBoard.toLowerCase() + "_" + info.base;
+      var apiMatch = (apiGroups || []).find(function (g) {
+        return String(g.classId || "").toLowerCase() === clsKey && String(g.subjectId || "").toLowerCase() === info.base;
+      });
+      channels.push(apiMatch ? Object.assign({}, apiMatch, { _subjBadge: shortCode, _isSubjectChannel: true }) : {
+        id: chKey,
+        name: cleanTitle,
+        description: "Class " + profileCls + " " + profileBoard + " · " + cleanTitle + " doubts & notes",
+        classId: clsKey,
+        subjectId: info.base,
+        _subjBadge: shortCode,
+        _isSubjectChannel: true,
+        _isLocalChannel: true,
+        messageCount: readLocalChannelMsgs(chKey).length
+      });
+    });
+    return { cls: profileCls, board: profileBoard, channels: channels };
+  }
+
+  function checkClientTextSafety(text) {
+    var raw = String(text || "").toLowerCase();
+    if (/(?:(?:\+?91[\s\-]?)?[6-9]\d{9})\b/.test(raw)) {
+      return "Privacy rule: phone numbers are not allowed in anonymous chat.";
+    }
+    if (/(chat\.whatsapp\.com|wa\.me\/|t\.me\/|telegram\.me\/|bit\.ly\/|tinyurl\.com\/)/i.test(raw)) {
+      return "External invite or shortened spam links are blocked.";
+    }
+    var norm = raw.replace(/0/g, "o").replace(/1/g, "i").replace(/3/g, "e").replace(/4/g, "a").replace(/@/g, "a").replace(/\$/g, "s").replace(/!/g, "i")
+      .replace(/[^a-z\u0900-\u097F\s]/g, "");
+    var compact = norm.replace(/\s+/g, "");
+    var blockedEn = ["fuck","bitch","asshole","bastard","slut","whore","porn","nude","nudity","sexchat","madarchod","bhenchod","behenchod","chutiya","bhosdike","harami","kamina","gandu","randi","lauda","lund"];
+    for (var i = 0; i < blockedEn.length; i++) {
+      var w = blockedEn[i];
+      if (new RegExp("\\b" + w + "\\w*\\b").test(norm) || (w.length >= 5 && compact.indexOf(w) >= 0)) {
+        return "Blocked by safety filter: inappropriate language is not allowed.";
+      }
+    }
+    var blockedHi = ["मादरचोद","बहनचोद","चूतिया","भोसड़ी","रंडी","गांडू","हरामी","कमीना"];
+    for (var j = 0; j < blockedHi.length; j++) {
+      if (raw.indexOf(blockedHi[j]) >= 0) {
+        return "Blocked by safety filter: inappropriate language is not allowed.";
+      }
+    }
+    return null;
+  }
+
+  function openCommLightbox(url) {
+    if (!url) return;
+    var old = document.getElementById("commLightbox");
+    if (old) old.remove();
+    var ov = document.createElement("div");
+    ov.id = "commLightbox";
+    ov.className = "comm-lightbox";
+    var im = document.createElement("img");
+    im.src = url;
+    im.alt = "Doubt attachment";
+    ov.appendChild(im);
+    ov.addEventListener("click", function () { ov.remove(); });
+    document.body.appendChild(ov);
+  }
+
+  function getCommConfig() {
+    var def = {
+      allowImages: true,
+      maxPhotosPerDay: 5,
+      msgTimerHours: 24,
+      cooldownSec: 5,
+      editWindowMin: 15,
+      maxReportHide: 2,
+      skinFilterEnabled: true,
+      allowEditDelete: true,
+      readOnlyMode: false
+    };
+    try {
+      var saved = JSON.parse(localStorage.getItem("abhyasos.communityConfig.v1") || "{}");
+      return Object.assign({}, def, saved && typeof saved === "object" ? saved : {});
+    } catch (_e) { return def; }
+  }
+  function getTodayKey() {
+    var d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function getPhotoQuotaUsed() {
+    try {
+      var q = JSON.parse(localStorage.getItem("abhyasos.commPhotoQuota.v1") || "{}");
+      return q.date === getTodayKey() ? Number(q.count || 0) : 0;
+    } catch (_e) { return 0; }
+  }
+  function consumePhotoQuota() {
+    try {
+      var used = getPhotoQuotaUsed();
+      localStorage.setItem("abhyasos.commPhotoQuota.v1", JSON.stringify({ date: getTodayKey(), count: used + 1 }));
+    } catch (_e) {}
+  }
+  function formatRelTime(iso) {
+    var ts = Date.parse(String(iso || ""));
+    if (!Number.isFinite(ts)) return "";
+    var diff = Math.max(0, Math.floor((Date.now() - ts) / 1000));
+    if (diff < 60) return "just now";
+    if (diff < 3600) return Math.floor(diff / 60) + "m ago";
+    if (diff < 86400) return Math.floor(diff / 3600) + "h ago";
+    return Math.floor(diff / 86400) + "d ago";
+  }
+  function formatExpiryLeft(expiresAt) {
+    if (!expiresAt) return "";
+    var ms = Number(expiresAt) - Date.now();
+    if (ms <= 0) return "";
+    var min = Math.floor(ms / 60000);
+    if (min < 60) return min + "m left";
+    var hr = Math.floor(min / 60);
+    if (hr < 48) return hr + "h left";
+    return Math.floor(hr / 24) + "d left";
+  }
+  function updateCommAttachBadge() {
+    var btn = $("btnCommAttachImg");
+    var cfg = getCommConfig();
+    if (!btn) return;
+    if (!cfg.allowImages || Number(cfg.maxPhotosPerDay) === 0 || cfg.readOnlyMode) {
+      btn.hidden = true;
+      return;
+    }
+    btn.hidden = false;
+    var left = Math.max(0, Number(cfg.maxPhotosPerDay || 5) - getPhotoQuotaUsed());
+    var badge = btn.querySelector(".comm-quota-tag");
+    if (!badge) {
+      badge = document.createElement("span");
+      badge.className = "comm-quota-tag";
+      btn.appendChild(badge);
+    }
+    badge.textContent = String(left);
+    badge.style.background = left > 0 ? "#10b981" : "#ef4444";
+    badge.style.color = left > 0 ? "#052e1e" : "#fff";
+    btn.title = "Attach photo (" + left + "/" + cfg.maxPhotosPerDay + " left today)";
+  }
+
+  function inspectAndCompressImage(file) {
+    return new Promise(function (resolve, reject) {
+      if (!file || !/^image\/(jpeg|png|webp)$/i.test(file.type || "")) {
+        return reject(new Error("Only JPG, PNG, or WebP images are allowed."));
+      }
+      if (file.size > 5 * 1024 * 1024) {
+        return reject(new Error("Image must be under 5 MB."));
+      }
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        URL.revokeObjectURL(url);
+        // 1. Compress into <= 1200px JPEG for fast upload & local preview
+        var maxDim = 1200;
+        var w = img.naturalWidth || img.width || 600;
+        var h = img.naturalHeight || img.height || 600;
+        var scale = Math.min(1, maxDim / Math.max(w, h));
+        var cw = Math.max(1, Math.round(w * scale));
+        var ch = Math.max(1, Math.round(h * scale));
+        var c = document.createElement("canvas");
+        c.width = cw;
+        c.height = ch;
+        var ctx2 = c.getContext("2d");
+        ctx2.drawImage(img, 0, 0, cw, ch);
+
+        // 2. Fast YCbCr skin-tone heuristic on 160x160 sample (catches likely nudity / close-up face/body)
+        var sw = 160, sh = 160;
+        var sc = document.createElement("canvas");
+        sc.width = sw; sc.height = sh;
+        var sctx = sc.getContext("2d");
+        sctx.drawImage(img, 0, 0, sw, sh);
+        var data = sctx.getImageData(0, 0, sw, sh).data;
+        var skinAll = 0, totalAll = sw * sh, skinCenter = 0, totalCenter = 0;
+        for (var y = 0; y < sh; y++) {
+          for (var x = 0; x < sw; x++) {
+            var idx = (y * sw + x) * 4;
+            var r = data[idx], g = data[idx + 1], b = data[idx + 2];
+            var cb = 128 - 0.168736 * r - 0.331264 * g + 0.5 * b;
+            var cr = 128 + 0.5 * r - 0.418688 * g - 0.081312 * b;
+            var lum = 0.299 * r + 0.587 * g + 0.114 * b;
+            var isSkin = lum > 55 && lum < 235 && cb >= 77 && cb <= 127 && cr >= 133 && cr <= 173 && r > g && r > b;
+            if (isSkin) skinAll++;
+            if (x >= 32 && x < 128 && y >= 32 && y < 128) {
+              totalCenter++;
+              if (isSkin) skinCenter++;
+            }
+          }
+        }
+        var skinRatio = skinAll / totalAll;
+        var centerRatio = skinCenter / Math.max(1, totalCenter);
+        var cfgNow = getCommConfig();
+        if (cfgNow.skinFilterEnabled !== false && (skinRatio > 0.34 || centerRatio > 0.46)) {
+          return reject(new Error("Image blocked: only textbook/notebook/diagram photos allowed (no selfies or body photos)."));
+        }
+
+        // 3. Native FaceDetector API check (when supported by Android Chrome / WebView)
+        var finishOk = function () {
+          var dataUrl = c.toDataURL("image/jpeg", 0.80);
+          c.toBlob(function (blob) {
+            resolve({ dataUrl: dataUrl, blob: blob || file, skinPct: Math.round(skinRatio * 100), name: file.name || "doubt.jpg" });
+          }, "image/jpeg", 0.80);
+        };
+        if (cfgNow.skinFilterEnabled !== false && typeof window.FaceDetector === "function") {
+          try {
+            var fd = new window.FaceDetector({ fastMode: true, maxDetectedFaces: 2 });
+            fd.detect(sc).then(function (faces) {
+              if (faces && faces.length > 0) {
+                return reject(new Error("Face detected! For student privacy, selfies/faces are blocked. Upload only question/notes images."));
+              }
+              finishOk();
+            }).catch(finishOk);
+            return;
+          } catch (_e) {}
+        }
+        finishOk();
+      };
+      img.onerror = function () {
+        URL.revokeObjectURL(url);
+        reject(new Error("Could not read this image file."));
+      };
+      img.src = url;
+    });
+  }
+
+  function clearPendingCommImage() {
+    runtime.pendingCommImage = null;
+    var bar = $("commImgPreviewBar");
+    var inp = $("commImageInput");
+    var im = $("commImgPreviewEl");
+    if (bar) bar.hidden = true;
+    if (inp) inp.value = "";
+    if (im) im.removeAttribute("src");
+  }
+
+  function bindCommImages(root) {
+    root.querySelectorAll(".comm-msg-img").forEach(function (im) {
+      im.addEventListener("click", function () { openCommLightbox(im.getAttribute("src")); });
+    });
+  }
+
   function renderCommunity() {
     var cont = $("communityContainer");
     var back = $("btnCommBack");
@@ -1435,91 +1859,319 @@
     var composer = $("commComposer");
     var newRoomBtn = $("btnCommNewRoom");
     var titleEl = $("tvCommTitle");
+    var subBar = $("communitySubBar");
     if (!cont) return;
+    if (newRoomBtn) newRoomBtn.hidden = true;
 
     if (!runtime.activeCommGroup) {
+      document.documentElement.removeAttribute("data-comm-chat");
+      clearPendingCommImage();
+      if (subBar) subBar.hidden = true;
       back.hidden = true;
       scopeBar.hidden = true;
       composer.hidden = true;
-      if (newRoomBtn) newRoomBtn.hidden = false;
-      titleEl.textContent = "Community Groups";
-      cont.innerHTML = '<div class="empty-state">Loading live class doubt rooms…</div>';
+      titleEl.textContent = "Community";
 
+      var paintList = function (apiGroups) {
+        var built = buildSubjectCommunityChannels(apiGroups || []);
+        var cardHtml = function (g) {
+          var badge = g._subjBadge || String(g.tier || g.classId || "ROOM").toUpperCase();
+          var meta = (g.description || g.classId || "") + " · " + (g.messageCount || 0) + " posts";
+          return '<button type="button" class="list-card" data-grp-id="' + esc(g.id) + '">' +
+            '<div class="sub-code">' + esc(badge.slice(0, 5)) + '</div>' +
+            '<div class="card-main">' +
+            '<div class="card-title">' + esc(g.name) + '</div>' +
+            '<div class="card-meta">' + esc(meta) + '</div>' +
+            '</div><span class="chevron">›</span></button>';
+        };
+
+        var allChannels = built.channels;
+        cont.innerHTML = '<div class="unit-group"><div class="unit-heading">Subject Channels · Class ' + esc(built.cls) + ' ' + esc(built.board) + '</div>' +
+          '<div class="cards-grid">' + allChannels.map(cardHtml).join("") + '</div></div>';
+        cont.querySelectorAll("[data-grp-id]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var gid = b.getAttribute("data-grp-id");
+            runtime.activeCommGroup = allChannels.find(function (x) { return String(x.id) === String(gid); }) || null;
+            runtime.activeReplyParentId = null;
+            renderCommunity();
+          });
+        });
+      };
+
+      // Render subject channels immediately (zero flash), then enrich with live API rooms
+      paintList(runtime.commApiGroups || []);
       fetch("/api/v1/community/groups", { credentials: "same-origin" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) {
           var apiGroups = data && Array.isArray(data.groups) ? data.groups : [];
           runtime.commApiGroups = apiGroups;
-          if (!apiGroups.length) {
-            cont.innerHTML = '<div class="empty-state">No doubt rooms yet. Tap <strong>+ Room</strong> to create one.</div>';
-            return;
-          }
-          cont.innerHTML = '<p class="page-sub" style="margin-top:0;">Live class-wise anonymous doubt rooms shared between the Android preview and PHP Web Portal.</p>' +
-            '<div class="cards-grid">' + apiGroups.map(function (g) {
-              var badge = String(g.tier || g.classId || "ROOM").toUpperCase();
-              return '<button type="button" class="list-card" data-grp-id="' + esc(g.id) + '">' +
-                '<div class="sub-code">' + esc(badge.slice(0, 5)) + '</div>' +
-                '<div class="card-main">' +
-                '<div class="card-title">' + esc(g.name) + '</div>' +
-                '<div class="card-meta">' + esc((g.description || g.classId) + " · " + (g.messageCount || 0) + " posts" + (g.code ? " · Code " + g.code : "")) + '</div>' +
-                '</div><span class="chevron">›</span></button>';
-            }).join("") + '</div>';
-          cont.querySelectorAll("[data-grp-id]").forEach(function (b) {
-            b.addEventListener("click", function () {
-              var gid = Number(b.getAttribute("data-grp-id"));
-              runtime.activeCommGroup = apiGroups.find(function (x) { return Number(x.id) === gid; }) || null;
-              runtime.activeReplyParentId = null;
-              renderCommunity();
-            });
-          });
+          if (!runtime.activeCommGroup) paintList(apiGroups);
         })
-        .catch(function () {
-          cont.innerHTML = '<div class="empty-state">Could not reach live community API. Check connection and try again.</div>';
-        });
+        .catch(function () {});
       return;
     }
 
+    document.documentElement.setAttribute("data-comm-chat", "1");
+    if (subBar) subBar.hidden = false;
     back.hidden = false;
-    scopeBar.hidden = false;
+    scopeBar.hidden = !!runtime.activeCommGroup._isLocalChannel;
     composer.hidden = false;
-    if (newRoomBtn) newRoomBtn.hidden = true;
     var gActive = runtime.activeCommGroup;
-    titleEl.textContent = gActive.name || gActive.title || "Room";
+    titleEl.textContent = gActive.name || gActive.title || "Channel";
     scopeBar.querySelectorAll("[data-scope]").forEach(function (b) {
       b.classList.toggle("active", b.getAttribute("data-scope") === runtime.commScope);
     });
     $("commInput").placeholder = runtime.activeReplyParentId
-      ? "Write a reply to message #" + runtime.activeReplyParentId + "..."
-      : "Write an anonymous doubt (shared with PHP Portal)...";
+      ? "Write a reply in this thread..."
+      : "Ask a doubt in " + (gActive.name || "channel") + "...";
+
+    if (gActive._isLocalChannel) {
+      var cfg = getCommConfig();
+      updateCommAttachBadge();
+      var inpEl = $("commInput");
+      var sendBtn = composer.querySelector('button[type="submit"]');
+      if (inpEl) inpEl.disabled = !!cfg.readOnlyMode;
+      if (sendBtn) sendBtn.disabled = !!cfg.readOnlyMode;
+      if (inpEl && cfg.readOnlyMode) inpEl.placeholder = "Chat is locked (read-only mode by admin)";
+
+      // Auto-purge expired disappearing messages
+      var rawList = readLocalChannelMsgs(gActive.id);
+      var nowMs = Date.now();
+      var keptList = rawList.filter(function (m) { return !m.expiresAt || Number(m.expiresAt) > nowMs; });
+      if (keptList.length !== rawList.length) saveLocalChannelMsgs(gActive.id, keptList);
+
+      var allLocal = keptList.filter(function (m) { return !m.hidden; });
+      var topLocal = allLocal.filter(function (m) { return !m.parentId; });
+      var quotaLeft = Math.max(0, Number(cfg.maxPhotosPerDay || 0) - getPhotoQuotaUsed());
+      var statusStrip = '<div class="comm-status-strip">' +
+        '<span>' + (cfg.msgTimerHours > 0 ? '⏳ Auto-delete: <strong>' + esc(cfg.msgTimerHours) + 'h</strong>' : '⏳ Timer: <strong>Off</strong>') + '</span>' +
+        '<span>' + (cfg.allowImages && cfg.maxPhotosPerDay > 0 ? '📷 Photos left: <strong>' + quotaLeft + '/' + esc(cfg.maxPhotosPerDay) + '</strong>' : '📷 Photos: <strong>Off</strong>') + '</span>' +
+        (cfg.cooldownSec > 0 ? '<span>⏱ Slow: <strong>' + esc(cfg.cooldownSec) + 's</strong></span>' : '') +
+        (cfg.readOnlyMode ? '<span style="color:#fca5a5;">🔒 Read-Only</span>' : '') +
+        '</div>';
+
+      if (!topLocal.length) {
+        cont.innerHTML = statusStrip + '<div class="empty-state">No doubts yet in <strong>' + esc(gActive.name) + '</strong>. Ask your first question or attach a notebook photo below!</div>';
+        return;
+      }
+      var myAuthor = (state.auth && state.auth.signedIn && state.studentName) ? state.studentName : "Anonymous Student";
+      runtime.commOpenThreads = runtime.commOpenThreads || {};
+      var canEditNow = function (m) {
+        if (!cfg.allowEditDelete || cfg.readOnlyMode) return false;
+        if (m.author !== myAuthor && !m.isMine) return false;
+        var winMin = Number(cfg.editWindowMin || 0);
+        if (winMin <= 0) return true;
+        var createdTs = Date.parse(String(m.createdAt || ""));
+        return Number.isFinite(createdTs) && (Date.now() - createdTs) <= winMin * 60000;
+      };
+      var replyBanner = runtime.activeReplyParentId
+        ? '<div class="comm-status-strip" style="border-color:#10b981;">' +
+          '<span>↩ Replying in thread</span>' +
+          '<button type="button" class="comm-act-btn" id="btnCancelReply">Cancel ✕</button></div>'
+        : '';
+
+      cont.innerHTML = statusStrip + replyBanner + '<div class="tg-stream">' + topLocal.map(function (m) {
+        var rel = formatRelTime(m.createdAt);
+        var exp = formatExpiryLeft(m.expiresAt);
+        var isMine = !!(m.isMine || m.author === myAuthor);
+        var reps = allLocal.filter(function (r) { return String(r.parentId) === String(m.id); });
+        var threadOpen = !!runtime.commOpenThreads[String(m.id)];
+        var isEditing = String(runtime.editingCommMsgId || "") === String(m.id);
+        var likes = Number(m.likes || 0);
+        var editable = canEditNow(m);
+        return '<div class="tg-msg' + (isMine ? ' is-mine' : '') + '">' +
+          '<div class="tg-bubble">' +
+            (!isMine ? '<div class="tg-author">' + esc(m.author || "Anonymous") + '</div>' : '') +
+            (m.imageUrl ? '<img class="comm-msg-img" src="' + esc(m.imageUrl) + '" alt="Doubt photo" loading="lazy" />' : '') +
+            (isEditing
+              ? '<div class="comm-inline-edit-wrap"><input type="text" id="commEditInput" value="' + esc(m.content || "") + '" maxlength="1000" />' +
+                '<button type="button" class="tg-act is-active" id="btnCommSaveEdit" data-id="' + esc(m.id) + '">Save</button>' +
+                '<button type="button" class="tg-act" id="btnCommCancelEdit">✕</button></div>'
+              : '<div class="tg-text-row">' + (m.content ? '<span class="tg-text">' + esc(m.content) + '</span>' : '') +
+                '<span class="tg-time">' + (m.edited ? 'edited · ' : '') + (exp ? '⏳ ' + esc(exp) + ' · ' : '') + esc(rel) + '</span></div>') +
+          '</div>' +
+          '<div class="tg-actions">' +
+            '<button type="button" class="tg-act" data-lreply-id="' + esc(m.id) + '">↩' + (reps.length ? ' ' + reps.length : '') + '</button>' +
+            (reps.length ? '<button type="button" class="tg-act" data-ltoggle-thread="' + esc(m.id) + '">' + (threadOpen ? 'Hide' : reps.length + ' replies') + '</button>' : '') +
+            '<button type="button" class="tg-act' + (m.likedByMe ? ' is-active' : '') + '" data-llike-id="' + esc(m.id) + '">👍' + (likes ? ' ' + likes : '') + '</button>' +
+            (m.content ? '<button type="button" class="tg-act" data-lcopy-txt="' + esc(m.content) + '">⧉</button>' : '') +
+            (editable ? '<button type="button" class="tg-act" data-ledit-id="' + esc(m.id) + '">✎</button>' : '') +
+            (editable ? '<button type="button" class="tg-act is-danger" data-ldel-id="' + esc(m.id) + '">🗑</button>' : '') +
+            '<button type="button" class="tg-act is-danger" data-lreport-id="' + esc(m.id) + '">⚑</button>' +
+          '</div>' +
+          (reps.length && threadOpen ? '<div class="tg-replies">' + reps.map(function (rm) {
+            var rEditable = canEditNow(rm);
+            var rLikes = Number(rm.likes || 0);
+            return '<div class="tg-reply-bub">' +
+              '<div style="display:flex;justify-content:space-between;gap:6px;"><strong>' + esc(rm.author || "Student") + (rm.edited ? ' (edited)' : '') + '</strong>' +
+              '<span class="tg-time">' + esc(formatRelTime(rm.createdAt)) + '</span></div>' +
+              (rm.content ? '<div>' + esc(rm.content) + '</div>' : '') +
+              (rm.imageUrl ? '<img class="comm-msg-img" src="' + esc(rm.imageUrl) + '" alt="Reply photo" loading="lazy" />' : '') +
+              '<div class="tg-actions">' +
+                '<button type="button" class="tg-act' + (rm.likedByMe ? ' is-active' : '') + '" data-llike-id="' + esc(rm.id) + '">👍' + (rLikes ? ' ' + rLikes : '') + '</button>' +
+                (rEditable ? '<button type="button" class="tg-act is-danger" data-ldel-id="' + esc(rm.id) + '">🗑</button>' : '') +
+                '<button type="button" class="tg-act is-danger" data-lreport-id="' + esc(rm.id) + '">⚑</button>' +
+              '</div></div>';
+          }).join("") + '</div>' : '') +
+          '</div>';
+      }).join("") + '</div>';
+      bindCommImages(cont);
+      var cnl = cont.querySelector("#btnCancelReply");
+      if (cnl) cnl.addEventListener("click", function () { runtime.activeReplyParentId = null; renderCommunity(); });
+      var cEdSave = cont.querySelector("#btnCommSaveEdit");
+      if (cEdSave) {
+        cEdSave.addEventListener("click", function () {
+          var eid = cEdSave.getAttribute("data-id");
+          var nTxt = (cont.querySelector("#commEditInput") ? cont.querySelector("#commEditInput").value : "").trim();
+          if (!nTxt) return;
+          var err = checkClientTextSafety(nTxt);
+          if (err) { toast(err); return; }
+          var list = readLocalChannelMsgs(gActive.id);
+          var hit = list.find(function (x) { return String(x.id) === String(eid); });
+          if (hit) { hit.content = nTxt; hit.edited = true; saveLocalChannelMsgs(gActive.id, list); }
+          runtime.editingCommMsgId = null;
+          toast("Message updated");
+          renderCommunity();
+        });
+      }
+      var cEdCnl = cont.querySelector("#btnCommCancelEdit");
+      if (cEdCnl) cEdCnl.addEventListener("click", function () { runtime.editingCommMsgId = null; renderCommunity(); });
+      cont.querySelectorAll("[data-lreply-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (cfg.readOnlyMode) { toast("Chat is read-only right now."); return; }
+          runtime.activeReplyParentId = btn.getAttribute("data-lreply-id");
+          runtime.commOpenThreads[String(runtime.activeReplyParentId)] = true;
+          renderCommunity();
+          $("commInput").focus();
+        });
+      });
+      cont.querySelectorAll("[data-ltoggle-thread]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tid = String(btn.getAttribute("data-ltoggle-thread"));
+          runtime.commOpenThreads[tid] = !runtime.commOpenThreads[tid];
+          renderCommunity();
+        });
+      });
+      cont.querySelectorAll("[data-llike-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mid = btn.getAttribute("data-llike-id");
+          var list = readLocalChannelMsgs(gActive.id);
+          var hit = list.find(function (x) { return String(x.id) === String(mid); });
+          if (!hit) return;
+          hit.likedByMe = !hit.likedByMe;
+          hit.likes = Math.max(0, Number(hit.likes || 0) + (hit.likedByMe ? 1 : -1));
+          saveLocalChannelMsgs(gActive.id, list);
+          renderCommunity();
+        });
+      });
+      cont.querySelectorAll("[data-lcopy-txt]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          try { navigator.clipboard && navigator.clipboard.writeText(btn.getAttribute("data-lcopy-txt") || ""); } catch (_e) {}
+          toast("Copied text");
+        });
+      });
+      cont.querySelectorAll("[data-ledit-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          runtime.editingCommMsgId = btn.getAttribute("data-ledit-id");
+          renderCommunity();
+          var ei = cont.querySelector("#commEditInput"); if (ei) ei.focus();
+        });
+      });
+      cont.querySelectorAll("[data-ldel-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mid = btn.getAttribute("data-ldel-id");
+          var list = readLocalChannelMsgs(gActive.id).filter(function (x) {
+            return String(x.id) !== String(mid) && String(x.parentId) !== String(mid);
+          });
+          saveLocalChannelMsgs(gActive.id, list);
+          toast("Message deleted");
+          renderCommunity();
+        });
+      });
+      cont.querySelectorAll("[data-lreport-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mid = btn.getAttribute("data-lreport-id");
+          var thr = Math.max(1, Number(cfg.maxReportHide || 2));
+          var list = readLocalChannelMsgs(gActive.id);
+          var hit = list.find(function (x) { return String(x.id) === String(mid); });
+          if (!hit) return;
+          hit.reports = Number(hit.reports || 0) + 1;
+          if (hit.reports >= thr) {
+            hit.hidden = true;
+            toast("Message hidden after " + thr + " reports.");
+          } else {
+            toast("Reported (" + hit.reports + "/" + thr + " to auto-hide).");
+          }
+          saveLocalChannelMsgs(gActive.id, list);
+          renderCommunity();
+        });
+      });
+      return;
+    }
 
     cont.innerHTML = '<div class="empty-state">Loading doubts…</div>';
-    fetch("/api/v1/community/messages?group_id=" + encodeURIComponent(gActive.id) + "&limit=60", { credentials: "same-origin" })
+    fetch("/api/v1/community/messages?group=" + encodeURIComponent(gActive.id) + "&limit=60", { credentials: "same-origin" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         var msgs = data && Array.isArray(data.messages) ? data.messages : [];
+        updateCommAttachBadge();
         if (!msgs.length) {
-          cont.innerHTML = '<div class="empty-state">No messages yet in ' + esc(gActive.name || gActive.title) + '. Ask your first doubt below.</div>';
+          cont.innerHTML = '<div class="empty-state">No messages yet in ' + esc(gActive.name || gActive.title) + '. Ask your first doubt or attach a question photo below.</div>';
           return;
         }
         cont.innerHTML = (runtime.activeReplyParentId
-          ? '<div class="msg-card" style="border-color:var(--brand);display:flex;justify-content:space-between;align-items:center;">' +
-            '<span style="font-size:12px;">Replying to message #' + esc(runtime.activeReplyParentId) + '</span>' +
-            '<button type="button" class="btn btn-sm" id="btnCancelReply">Cancel</button></div>'
+          ? '<div class="comm-status-strip" style="border-color:#10b981;">' +
+            '<span>↩ Replying to #' + esc(runtime.activeReplyParentId) + '</span>' +
+            '<button type="button" class="tg-act" id="btnCancelReply">Cancel ✕</button></div>'
           : '') +
-          msgs.map(function (m) {
-            var when = "";
-            try { when = new Date(m.createdAt).toLocaleString(); } catch (_e) {}
-            return '<div class="msg-card">' +
-              '<div class="msg-meta"><span class="msg-author">Anonymous Student #' + esc(m.id) + '</span><span>' + esc(when) + '</span></div>' +
-              '<div style="font-size:13.5px;line-height:1.5;word-break:break-word;">' + esc(m.content) + '</div>' +
-              '<div class="comm-actions">' +
-              '<button type="button" class="btn btn-sm" data-reply-id="' + esc(m.id) + '">Reply' + (m.replyCount ? " (" + m.replyCount + ")" : "") + '</button>' +
-              '<button type="button" class="btn btn-sm" data-view-replies="' + esc(m.id) + '"' + (m.replyCount ? '' : ' hidden') + '>View Replies</button>' +
-              '<button type="button" class="btn btn-sm" data-report-id="' + esc(m.id) + '">Report</button>' +
+          '<div class="tg-stream">' + msgs.map(function (m) {
+            var shortT = "";
+            try { shortT = new Date(m.createdAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); } catch (_e) {}
+            return '<div class="tg-msg' + (m.isMine ? ' is-mine' : '') + '">' +
+              '<div class="tg-bubble">' +
+                (!m.isMine ? '<div class="tg-author">Anonymous #' + esc(m.id) + '</div>' : '') +
+                (m.imageUrl ? '<img class="comm-msg-img" src="' + esc(m.imageUrl) + '" alt="Doubt image" loading="lazy" />' : '') +
+                '<div class="tg-text-row">' + (m.content ? '<span class="tg-text">' + esc(m.content) + '</span>' : '') +
+                  '<span class="tg-time">' + esc(shortT) + '</span></div>' +
               '</div>' +
-              '<div id="repliesBox_' + esc(m.id) + '" hidden style="margin-top:8px;padding-left:12px;border-left:2px solid var(--border);"></div>' +
+              '<div class="tg-actions">' +
+                '<button type="button" class="tg-act" data-reply-id="' + esc(m.id) + '">↩' + (m.replyCount ? ' ' + m.replyCount : '') + '</button>' +
+                (m.replyCount ? '<button type="button" class="tg-act" data-view-replies="' + esc(m.id) + '">' + esc(m.replyCount) + ' replies</button>' : '') +
+                (m.content ? '<button type="button" class="tg-act" data-api-copy="' + esc(m.content) + '">⧉</button>' : '') +
+                (m.isMine ? '<button type="button" class="tg-act is-danger" data-api-del-id="' + esc(m.id) + '" title="Delete message">🗑</button>' : '') +
+                '<button type="button" class="tg-act is-danger" data-report-id="' + esc(m.id) + '" title="Report">⚑</button>' +
+              '</div>' +
+              '<div id="repliesBox_' + esc(m.id) + '" class="tg-replies" hidden></div>' +
               '</div>';
-          }).join("");
+          }).join("") + '</div>';
+        cont.querySelectorAll("[data-api-del-id]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (!ensureSignedIn("delete a message")) return;
+            var mid = Number(btn.getAttribute("data-api-del-id"));
+            btn.disabled = true;
+            fetch("/api/v1/community/messages/" + mid, {
+              method: "DELETE",
+              credentials: "same-origin",
+              headers: phpHeaders(false)
+            })
+              .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+              .then(function (res) {
+                if (!res.ok) { toast((res.data && res.data.error) || "Could not delete"); return; }
+                toast("Message deleted");
+                renderCommunity();
+              })
+              .catch(function () { toast("Delete failed"); })
+              .finally(function () { btn.disabled = false; });
+          });
+        });
+        cont.querySelectorAll("[data-api-copy]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            try { navigator.clipboard && navigator.clipboard.writeText(btn.getAttribute("data-api-copy") || ""); } catch (_e) {}
+            toast("Copied text");
+          });
+        });
+        updateCommAttachBadge();
+        bindCommImages(cont);
 
         var cancelRep = cont.querySelector("#btnCancelReply");
         if (cancelRep) {
@@ -1544,16 +2196,19 @@
             if (!box.hidden) { box.hidden = true; return; }
             box.hidden = false;
             box.innerHTML = '<div style="font-size:12px;color:var(--muted);">Loading replies…</div>';
-            fetch("/api/v1/community/messages?group_id=" + encodeURIComponent(gActive.id) + "&parent_id=" + mid + "&limit=40", { credentials: "same-origin" })
+            fetch("/api/v1/community/messages?group=" + encodeURIComponent(gActive.id) + "&parent=" + mid + "&limit=40", { credentials: "same-origin" })
               .then(function (r) { return r.ok ? r.json() : null; })
               .then(function (rd) {
                 var rList = rd && Array.isArray(rd.messages) ? rd.messages : [];
                 box.innerHTML = rList.length
                   ? rList.map(function (rm) {
-                      return '<div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">' +
-                        '<strong style="color:var(--brand);">Reply #' + esc(rm.id) + ':</strong> ' + esc(rm.content) + '</div>';
+                      return '<div class="tg-reply-bub">' +
+                        '<strong>#' + esc(rm.id) + ':</strong> ' + esc(rm.content || "") +
+                        (rm.imageUrl ? '<img class="comm-msg-img" src="' + esc(rm.imageUrl) + '" alt="Reply image" loading="lazy" />' : '') +
+                        '</div>';
                     }).join("")
                   : '<div style="font-size:12px;color:var(--muted);">No replies yet.</div>';
+                bindCommImages(box);
               })
               .catch(function () { box.innerHTML = '<div style="font-size:12px;color:var(--danger);">Failed to load replies.</div>'; });
           });
@@ -1571,7 +2226,12 @@
             })
               .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
               .then(function (res) {
-                toast(res.ok ? "Reported for moderation" : ((res.data && res.data.error) || "Could not report"));
+                if (res.ok && res.data && res.data.autoHidden) {
+                  toast("Reported & auto-hidden for moderator review.");
+                  renderCommunity();
+                } else {
+                  toast(res.ok ? "Reported for moderation" : ((res.data && res.data.error) || "Could not report"));
+                }
               })
               .catch(function () { toast("Report failed"); })
               .finally(function () { btn.disabled = false; });
@@ -1621,6 +2281,7 @@
             closeModal();
             toast("Room created: " + res.data.group.name);
             runtime.activeCommGroup = null;
+      runtime.activeEbookId = null;
             renderCommunity();
           })
           .catch(function (err) {
@@ -3830,6 +4491,7 @@
     $("btnCommNewRoom").addEventListener("click", openNewCommunityRoomModal);
     $("btnCommBack").addEventListener("click", function () {
       runtime.activeCommGroup = null;
+      runtime.activeEbookId = null;
       runtime.activeReplyParentId = null;
       renderCommunity();
     });
@@ -3839,36 +4501,143 @@
         renderCommunity();
       });
     });
+    var btnAttachImg = $("btnCommAttachImg");
+    var inpCommImg = $("commImageInput");
+    var btnClearImg = $("btnCommClearImg");
+    if (btnAttachImg && inpCommImg) {
+      btnAttachImg.addEventListener("click", function () {
+        var cfg = getCommConfig();
+        if (!cfg.allowImages || Number(cfg.maxPhotosPerDay) === 0) { toast("Photo uploads are disabled by Admin."); return; }
+        if (cfg.readOnlyMode) { toast("Chat is read-only right now."); return; }
+        var left = Number(cfg.maxPhotosPerDay) - getPhotoQuotaUsed();
+        if (left <= 0) { toast("Daily photo limit reached (" + cfg.maxPhotosPerDay + "/day)."); return; }
+        inpCommImg.click();
+      });
+      inpCommImg.addEventListener("change", function () {
+        var f = inpCommImg.files && inpCommImg.files[0];
+        if (!f) return;
+        toast("Scanning image safety…");
+        inspectAndCompressImage(f)
+          .then(function (res) {
+            runtime.pendingCommImage = res;
+            var bar = $("commImgPreviewBar");
+            var im = $("commImgPreviewEl");
+            var lbl = $("commImgPreviewLabel");
+            var badge = $("commImgSafetyBadge");
+            if (im) im.src = res.dataUrl;
+            if (lbl) lbl.textContent = res.name;
+            if (badge) badge.textContent = getCommConfig().skinFilterEnabled !== false ? ("✓ Safe check passed (skin " + res.skinPct + "%)") : "✓ Ready to send";
+            if (bar) bar.hidden = false;
+            toast("Image verified & ready to send!");
+          })
+          .catch(function (err) {
+            clearPendingCommImage();
+            toast(err.message || "Image blocked by safety filter.");
+          });
+      });
+    }
+    if (btnClearImg) btnClearImg.addEventListener("click", clearPendingCommImage);
+
     $("commComposer").addEventListener("submit", function (e) {
       e.preventDefault();
       if (!runtime.activeCommGroup) return;
-      if (!ensureSignedIn("post a doubt")) return;
+      var cfg = getCommConfig();
+      if (cfg.readOnlyMode) { toast("Chat is locked by Admin (read-only)."); return; }
       var txt = $("commInput").value.trim();
-      if (!txt) return;
+      var pendingImg = runtime.pendingCommImage;
+      if (!txt && !pendingImg) return;
+      if (cfg.cooldownSec > 0) {
+        var waitMs = (Number(runtime.commLastSendTs || 0) + Number(cfg.cooldownSec) * 1000) - Date.now();
+        if (waitMs > 0) { toast("Slow mode: wait " + Math.ceil(waitMs / 1000) + "s before sending."); return; }
+      }
+      if (pendingImg && Number(cfg.maxPhotosPerDay) > 0 && getPhotoQuotaUsed() >= Number(cfg.maxPhotosPerDay)) {
+        toast("Daily photo limit reached (" + cfg.maxPhotosPerDay + "/day).");
+        clearPendingCommImage();
+        return;
+      }
+      if (txt) {
+        var safetyErr = checkClientTextSafety(txt);
+        if (safetyErr) { toast(safetyErr); return; }
+      }
+      if (runtime.activeCommGroup._isLocalChannel) {
+        var chId = runtime.activeCommGroup.id;
+        var list = readLocalChannelMsgs(chId);
+        var expAt = Number(cfg.msgTimerHours) > 0 ? Date.now() + Number(cfg.msgTimerHours) * 3600000 : null;
+        list.push({
+          id: Date.now(),
+          parentId: runtime.activeReplyParentId || null,
+          author: (state.auth && state.auth.signedIn && state.studentName) ? state.studentName : "Anonymous Student",
+          isMine: true,
+          content: txt,
+          imageUrl: pendingImg ? pendingImg.dataUrl : "",
+          likes: 0,
+          reports: 0,
+          expiresAt: expAt,
+          createdAt: new Date().toISOString()
+        });
+        saveLocalChannelMsgs(chId, list);
+        if (pendingImg) consumePhotoQuota();
+        runtime.commLastSendTs = Date.now();
+        runtime.activeCommGroup.messageCount = list.filter(function (x) { return !x.parentId && !x.hidden; }).length;
+        $("commInput").value = "";
+        clearPendingCommImage();
+        var wasReply = !!runtime.activeReplyParentId;
+        if (wasReply) {
+          runtime.commOpenThreads = runtime.commOpenThreads || {};
+          runtime.commOpenThreads[String(runtime.activeReplyParentId)] = true;
+        }
+        runtime.activeReplyParentId = null;
+        toast(wasReply ? "Reply added to thread" : "Doubt posted in " + runtime.activeCommGroup.name);
+        renderCommunity();
+        return;
+      }
+      if (!ensureSignedIn("post a doubt")) return;
       var gId = runtime.activeCommGroup.id;
       var parentId = runtime.activeReplyParentId;
       var url = parentId
         ? ("/api/v1/community/messages/" + encodeURIComponent(parentId) + "/reply")
         : "/api/v1/community/messages";
-      var payload = parentId ? { groupId: gId, content: txt } : { groupId: gId, content: txt };
-      fetch(url, {
-        method: "POST",
-        credentials: "same-origin",
-        headers: phpHeaders(true),
-        body: JSON.stringify(payload)
-      })
-        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
-        .then(function (res) {
-          if (!res.ok) {
-            toast((res.data && res.data.error) || "Could not send message");
-            return;
-          }
-          $("commInput").value = "";
-          runtime.activeReplyParentId = null;
-          toast(parentId ? "Reply posted" : "Doubt posted anonymously");
-          renderCommunity();
+      var sendMessage = function (uploadedUrl) {
+        var payload = { groupId: gId, content: txt };
+        if (uploadedUrl) payload.imageUrl = uploadedUrl;
+        return fetch(url, {
+          method: "POST",
+          credentials: "same-origin",
+          headers: phpHeaders(true),
+          body: JSON.stringify(payload)
         })
-        .catch(function () { toast("Failed to post message"); });
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+          .then(function (res) {
+            if (!res.ok) {
+              toast((res.data && res.data.error) || "Could not send message");
+              return;
+            }
+            $("commInput").value = "";
+            if (uploadedUrl) consumePhotoQuota();
+            runtime.commLastSendTs = Date.now();
+            clearPendingCommImage();
+            runtime.activeReplyParentId = null;
+            toast(parentId ? "Reply posted" : "Doubt posted anonymously");
+            renderCommunity();
+          })
+          .catch(function () { toast("Failed to post message"); });
+      };
+      if (pendingImg && pendingImg.blob) {
+        var fd = new FormData();
+        fd.append("file", pendingImg.blob, pendingImg.name || "doubt.jpg");
+        fetch("/api/v1/uploads", { method: "POST", credentials: "same-origin", headers: phpHeaders(false), body: fd })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+          .then(function (u) {
+            if (!u.ok || !u.data || !u.data.url) {
+              toast((u.data && u.data.error) || "Image upload failed");
+              return;
+            }
+            return sendMessage(u.data.url);
+          })
+          .catch(function () { toast("Image upload failed"); });
+      } else {
+        sendMessage("");
+      }
     });
 
     /* Floating AI Tutor Bubble */
@@ -3891,8 +4660,15 @@
       dClassSel.addEventListener("change", function () {
         var nextCls = dClassSel.value || "10th";
         state.classLevel = nextCls;
+        runtime.notesClassFilter = "";
+        runtime.activeSubject = null;
+        runtime.activeChapterMeta = null;
+        runtime.activeCommGroup = null;
+      runtime.activeEbookId = null;
         saveState(true);
         updateChrome();
+        if (runtime.activeTab === "notes") { renderNotesSubjects(); renderEbooksSubjects(); }
+        if (runtime.activeTab === "community") renderCommunity();
         toast("Class " + nextCls.replace(/\D/g, "") + " selected");
       });
     }
@@ -4096,6 +4872,11 @@
       state.classLevel = $("profClass").value || "10th";
       state.board = $("profBoard").value || "BSEB";
       state.stream = $("profStream").value || "pcmb";
+      runtime.notesClassFilter = "";
+      runtime.activeSubject = null;
+      runtime.activeChapterMeta = null;
+      runtime.activeCommGroup = null;
+      runtime.activeEbookId = null;
       state.district = $("profDistrict").value.trim() || "Patna";
       state.studentState = $("profState").value.trim() || "Bihar";
       state.dailyTargetGoal = Math.max(1, Math.min(20, Number($("profGoal").value) || 3));

@@ -152,9 +152,10 @@ if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
     }
 
     // Community chat v1 routes (handled before AdminApiController::dispatch, which exits).
-    if ($path === '/api/v1/community' || str_starts_with($path, '/api/v1/community/') || $path === '/api/v1/uploads') {
+    if ($path === '/api/v1/community' || str_starts_with($path, '/api/v1/community/') || $path === '/api/v1/uploads' || str_starts_with($path, '/api/v1/media/tg/')) {
         $m = [];
         match (true) {
+            $method === 'GET' && preg_match('#^/api/v1/media/tg/([a-zA-Z0-9_-]{1,32})/([a-zA-Z0-9_-]{10,200})$#', $path, $m) === 1 => (new CommunityController())->telegramMedia($m[1], $m[2]),
             $method === 'POST' && preg_match('#^/api/v1/community/messages/([0-9]+)/reply$#', $path, $m) === 1 => (new CommunityController())->postReply((int) $m[1]),
             $method === 'POST' && preg_match('#^/api/v1/community/messages/([0-9]+)/report$#', $path, $m) === 1 => (new CommunityController())->reportMessage((int) $m[1]),
             $method === 'DELETE' && preg_match('#^/api/v1/community/messages/([0-9]+)$#', $path, $m) === 1 => (new CommunityController())->deleteMessage((int) $m[1]),
@@ -372,6 +373,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
         $method === 'GET' && $path === '/api/admin/community/reported' => (new AdminController())->reportedCommunity(),
         $method === 'POST' && $path === '/api/admin/community/action' => (new AdminController())->moderateCommunity(),
+        $method === 'GET' && $path === '/api/admin/telegram/status' => (new CommunityController())->telegramStatus(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
 
         // Phase 9.3 — Privacy operations

@@ -369,12 +369,6 @@ var jt=Object.defineProperty;var j=(Pt,Tt)=>jt(Pt,"name",{value:Tt,configurable:
               </div>`}).join("")}
         </div>
       `}const o=`
-      <div class="subhdr-sticky rev-subhdr-minimal">
-        <div class="subhdr-title-wrap">
-          <div class="subhdr-title">⚡ ${t.t("Smart Revision","स्मार्ट रिवीज़न")}</div>
-          <div class="subhdr-sub">${E.length} ${t.t(E.length===1?"Chapter":"Chapters","अध्याय")} · ${t.t("Focused Recall","सटीक अभ्यास")}</div>
-        </div>
-      </div>
       ${Mt({subjectLabel:P?t.formatSubjectName(P):"",scopeLabel:Q,chapterCountBadge:B,isMulti:E.length>1,isUrdu:C,scopeTriggerAttr:'data-open-sheet="qrChapter"',marginBottomPx:k.length>1?6:10,t:t.t})}
       ${n}
       ${r}

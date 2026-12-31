@@ -10,6 +10,7 @@ use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
 use App\Support\Http;
+use App\Support\TelegramMediaStorage;
 use App\Support\UploadSecurity;
 
 /**
@@ -66,7 +67,10 @@ final class CommunityController
     }
 
     /**
-     * Upload image with automatic storage selection (R2 first, then local compressed).
+     * Upload image with automatic storage selection:
+     *   1. Cloudflare R2 (if configured)
+     *   2. Multi-Bot Telegram Channel Pool (if configured)
+     *   3. Local compressed disk storage fallback
      *
      * @param array<string, mixed> $file
      * @return array{url: string, mime: string, size: int}|null
@@ -79,6 +83,16 @@ final class CommunityController
             if ($r2 !== null) {
                 return $r2;
             }
+        }
+        if (TelegramMediaStorage::isEnabled()) {
+            $localTmp = $this->uploadLocallyCompressed($file);
+            $destPath = Env::baseDir() . '/public' . $localTmp['url'];
+            $tg = TelegramMediaStorage::uploadPhoto($destPath, $localTmp['mime']);
+            if ($tg !== null) {
+                @unlink($destPath); // saved safely on Telegram pool, free server disk
+                return ['url' => $tg['url'], 'mime' => $tg['mime'], 'size' => $tg['size']];
+            }
+            return $localTmp;
         }
         return $this->uploadLocallyCompressed($file);
     }
@@ -273,6 +287,9 @@ final class CommunityController
                 return '/uploads/' . $filename;
             }
             return null;
+        }
+        if (preg_match('#^/api/v1/media/tg/[a-zA-Z0-9_-]{1,32}/[a-zA-Z0-9_-]{10,200}$#', $url) === 1) {
+            return $url;
         }
         self::initR2Config();
         if (str_starts_with($url, 'https://')) {
@@ -558,7 +575,8 @@ final class CommunityController
         $countStmt->execute();
         $total = (int) $countStmt->fetchColumn();
 
-        $sql = "SELECT gm.id, gm.group_id, gm.parent_message_id,
+        $viewerId = is_array($user) ? (int) ($user['id'] ?? 0) : 0;
+        $sql = "SELECT gm.id, gm.group_id, gm.user_id, gm.parent_message_id,
                        gm.content, gm.image_url, gm.is_deleted, gm.report_count, gm.created_at,
                        (SELECT COUNT(*) FROM community_messages r
                         WHERE r.parent_message_id = gm.id AND r.is_deleted = 0) AS reply_count
@@ -584,6 +602,7 @@ final class CommunityController
             'parentMessageId' => $m['parent_message_id'] !== null ? (int) $m['parent_message_id'] : null,
             'replyCount' => (int) ($m['reply_count'] ?? 0),
             'isDeleted' => (bool) ($m['is_deleted'] ?? 0),
+            'isMine' => $isStaff || ($viewerId > 0 && (int) ($m['user_id'] ?? 0) === $viewerId),
             'reportCount' => $isStaff ? (int) ($m['report_count'] ?? 0) : 0,
             'senderName' => '',
         ], $messages);
@@ -653,6 +672,12 @@ final class CommunityController
 
         if ($content === '' && $imageUrl === null) {
             Http::error('Message content or an image is required.', 422);
+        }
+        if ($content !== '') {
+            $safetyErr = $this->checkContentSafety($content);
+            if ($safetyErr !== null) {
+                Http::error($safetyErr, 422);
+            }
         }
 
         $pdo = Database::pdo();
@@ -736,25 +761,81 @@ final class CommunityController
         if ($stmt->rowCount() === 0) {
             Http::error('Message not found.', 404);
         }
-        Http::json(['ok' => true, 'messageId' => $messageId]);
+        // Auto-hide message after 3+ reports until moderator reviews
+        $cntStmt = $pdo->prepare('SELECT report_count FROM community_messages WHERE id = :id LIMIT 1');
+        $cntStmt->execute([':id' => $messageId]);
+        $reportCount = (int) $cntStmt->fetchColumn();
+        $autoHidden = false;
+        if ($reportCount >= 3) {
+            $hide = $pdo->prepare('UPDATE community_messages SET is_deleted = 1 WHERE id = :id');
+            $hide->execute([':id' => $messageId]);
+            $autoHidden = true;
+        }
+        Http::json(['ok' => true, 'messageId' => $messageId, 'reportCount' => $reportCount, 'autoHidden' => $autoHidden]);
     }
 
-    /** Soft-delete a message (staff/admin moderation). */
+    /**
+     * Lightweight server-side safety filter for abusive words, phone numbers,
+     * and spam/phishing links (EN + Hindi/Hinglish normalized).
+     */
+    private function checkContentSafety(string $text): ?string
+    {
+        $raw = mb_strtolower($text, 'UTF-8');
+        // Block raw phone numbers / WhatsApp / Telegram spam links
+        if (preg_match('/(?:(?:\+?91[\s\-]?)?[6-9]\d{9})\b/', $raw) === 1) {
+            return 'Privacy rule: phone numbers are not allowed in anonymous community chat.';
+        }
+        if (preg_match('/(chat\.whatsapp\.com|wa\.me\/|t\.me\/|telegram\.me\/|bit\.ly\/|tinyurl\.com\/)/i', $raw) === 1) {
+            return 'External group invite or shortened spam links are blocked.';
+        }
+        // Collapse separators & basic leetspeak for profanity check
+        $norm = strtr($raw, ['0' => 'o', '1' => 'i', '3' => 'e', '4' => 'a', '@' => 'a', '$' => 's', '!' => 'i']);
+        $norm = preg_replace('/[^a-z\x{0900}-\x{097F}\s]/u', '', $norm) ?? $norm;
+        $compact = preg_replace('/\s+/', '', $norm) ?? $norm;
+        $blockedEn = [
+            'fuck', 'bitch', 'asshole', 'bastard', 'slut', 'whore', 'porn', 'nude', 'nudity', 'sexchat',
+            'madarchod', 'bhenchod', 'behenchod', 'chutiya', 'bhosdike', 'harami', 'kamina', 'gandu',
+            'randi', 'lauda', 'lund', 'kutta',
+        ];
+        foreach ($blockedEn as $word) {
+            if (preg_match('/\b' . preg_quote($word, '/') . '\w*\b/u', $norm) === 1 || (strlen($word) >= 5 && str_contains($compact, $word))) {
+                return 'Message blocked by AbhyasOS safety filter (inappropriate language).';
+            }
+        }
+        $blockedHi = ['मादरचोद', 'बहनचोद', 'चूतिया', 'भोसड़ी', 'रंडी', 'गांडू', 'हरामी', 'कमीना'];
+        foreach ($blockedHi as $hw) {
+            if (str_contains($raw, $hw)) {
+                return 'Message blocked by AbhyasOS safety filter (inappropriate language).';
+            }
+        }
+        return null;
+    }
+
+    /** Soft-delete a message (owner can delete own message; staff/admin can delete any). */
     public function deleteMessage(int $messageId): never
     {
         RateLimitMiddleware::check('community_mod', 30);
-        $actor = RoleMiddleware::requireStaff();
+        $actor = AuthMiddleware::requireUser();
+        $isStaff = $this->isStaff($actor);
 
         if ($messageId <= 0) {
             Http::error('Message ID required.', 400);
         }
         $pdo = Database::pdo();
-        $stmt = $pdo->prepare('UPDATE community_messages SET is_deleted = 1 WHERE id = :id');
-        $stmt->execute([':id' => $messageId]);
-        if ($stmt->rowCount() === 0) {
+        $chk = $pdo->prepare('SELECT id, user_id FROM community_messages WHERE id = :id AND is_deleted = 0 LIMIT 1');
+        $chk->execute([':id' => $messageId]);
+        $row = $chk->fetch();
+        if (!is_array($row)) {
             Http::error('Message not found.', 404);
         }
-        AuditLogger::record($actor, 'community.message_delete', 'community_message', (string) $messageId, ['isDeleted' => true]);
+        if (!$isStaff && (int) ($row['user_id'] ?? 0) !== (int) ($actor['id'] ?? 0)) {
+            Http::error('You can only delete your own messages.', 403);
+        }
+        $stmt = $pdo->prepare('UPDATE community_messages SET is_deleted = 1 WHERE id = :id');
+        $stmt->execute([':id' => $messageId]);
+        if ($isStaff) {
+            AuditLogger::record($actor, 'community.message_delete', 'community_message', (string) $messageId, ['isDeleted' => true]);
+        }
         Http::json(['ok' => true, 'messageId' => $messageId]);
     }
 
@@ -769,7 +850,10 @@ final class CommunityController
         }
 
         try {
-            $result = $this->uploadLocallyCompressed($file);
+            $result = $this->uploadImageToStorage($file);
+            if ($result === null) {
+                Http::error('Image upload failed.', 500);
+            }
         } catch (\ValueError $e) {
             Http::error($e->getMessage(), 422);
         } catch (\Throwable $e) {
@@ -782,6 +866,19 @@ final class CommunityController
             'mime' => $result['mime'],
             'size' => $result['size'],
         ], 201);
+    }
+
+    /** GET /api/v1/media/tg/{botId}/{fileId} — Token-safe Telegram media proxy */
+    public function telegramMedia(string $botId, string $fileId): never
+    {
+        TelegramMediaStorage::streamMedia($botId, $fileId);
+    }
+
+    /** GET /api/admin/telegram/status — Masked multi-bot pool health report */
+    public function telegramStatus(): never
+    {
+        RoleMiddleware::requireStaff();
+        Http::json(TelegramMediaStorage::statusReport());
     }
 
     private function generateUniqueGroupCode(\PDO $pdo): string

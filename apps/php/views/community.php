@@ -19,8 +19,8 @@ $classes = Catalog::all();
     <!-- LEFT: Group Browser -->
     <div class="card community-panel">
       <div class="section-head" style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-        <h2 style="margin:0;font-size:15px;" data-i18n="commGroupsTitle">Active Groups</h2>
-        <button id="btnToggleCreateGroup" type="button" class="btn btn-small" data-i18n="commNewGroup">+ New Group</button>
+        <h2 style="margin:0;font-size:15px;" data-i18n="commGroupsTitle">Subject Channels &amp; Rooms</h2>
+        <button id="btnToggleCreateGroup" type="button" class="btn btn-small" data-i18n="commNewGroup" hidden>+ New Group</button>
       </div>
 
       <form id="createGroupForm" class="mini-form" hidden>

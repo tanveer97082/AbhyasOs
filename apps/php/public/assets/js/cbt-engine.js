@@ -60,6 +60,7 @@
         lblTopicIds: isHi ? 'टॉपिक ID (वैकल्पिक)' : 'Topic IDs (optional)',
         lblTier: isHi ? 'परीक्षा स्तर' : 'Tier',
         lblCount: isHi ? 'प्रश्न संख्या' : 'Count',
+        lblBsebChoice: isHi ? 'BSEB 50% विकल्प' : 'BSEB 50% Choice',
         lblTeamCode: isHi ? 'टीम कोड (वैकल्पिक)' : 'Team Code (optional)',
       };
       document.querySelectorAll('[data-cbt-i18n]').forEach((node) => {
@@ -1033,13 +1034,161 @@
       updatePaletteSummary();
     }
 
+    // ---- Quick Exam Presets & OMR Bubble Sheet Simulator ----
+    const omrSheet = document.getElementById('cbtOmrSheet');
+    const omrGrid = document.getElementById('cbtOmrGrid');
+    const omrMeta = document.getElementById('cbtOmrMeta');
+    const omrToggleBtn = document.getElementById('cbtOmrToggleBtn');
+    const printOmrBtn = document.getElementById('cbtPrintOmrBtn');
+    const omrPrintInner = document.getElementById('cbtOmrPrintInner');
+    const omrCloseBtn = document.getElementById('cbtOmrCloseBtn');
+
+    function getChoiceCap() {
+      return Number((session && session.choiceCap) || 0);
+    }
+
+    function answeredCount() {
+      if (!session || !Array.isArray(session.questions)) return 0;
+      let n = 0;
+      for (const q of session.questions) {
+        if (answers[q.id] !== undefined && answers[q.id] !== null) n++;
+      }
+      return n;
+    }
+
+    function canSelectAnswer(qid) {
+      const cap = getChoiceCap();
+      if (cap <= 0) return true;
+      if (answers[qid] !== undefined && answers[qid] !== null) return true;
+      if (answeredCount() >= cap) {
+        setStatus('cbtStatus', medium === 'hi'
+          ? `BSEB 50% नियम: अधिकतम ${cap} प्रश्न ही हल किए जा सकते हैं। किसी पुराने उत्तर को साफ़ करके नया चुनें।`
+          : `BSEB 50% Rule: Maximum ${cap} questions can be attempted. Clear an answered question first.`, 'error');
+        return false;
+      }
+      return true;
+    }
+
+    function renderOmrSheet() {
+      if (!omrGrid || !session) return;
+      clear(omrGrid);
+      const cap = getChoiceCap();
+      const ansCount = answeredCount();
+      if (omrMeta) {
+        omrMeta.textContent = cap > 0
+          ? `Attempted: ${ansCount} / ${cap} allowed (BSEB 50% choice out of ${session.questions.length}) · Click Q# to jump.`
+          : `Attempted: ${ansCount} / ${session.questions.length} · Click any bubble or Q# to sync live.`;
+      }
+      session.questions.forEach((q, idx) => {
+        const row = el('div', { class: 'cbt-omr-row' + (idx === currentIdx ? ' is-current' : '') });
+        const qnum = el('span', {
+          class: 'cbt-omr-qnum',
+          text: `${idx + 1}.`,
+          title: `Jump to Q${idx + 1}`,
+          onclick: () => {
+            navigateToQuestion(idx);
+            renderOmrSheet();
+          },
+        });
+        row.appendChild(qnum);
+        const optCount = Math.min(4, Math.max(4, ((q.options || q.optionsEn || []).length) || 4));
+        for (let oi = 0; oi < optCount; oi++) {
+          const letter = String.fromCharCode(65 + oi);
+          const filled = answers[q.id] === oi;
+          row.appendChild(el('button', {
+            type: 'button',
+            class: 'cbt-omr-bubble' + (filled ? ' is-filled' : ''),
+            text: letter,
+            'aria-label': `Q${idx + 1} option ${letter}`,
+            onclick: () => {
+              if (answers[q.id] === oi) {
+                delete answers[q.id];
+              } else {
+                if (!canSelectAnswer(q.id)) return;
+                answers[q.id] = oi;
+              }
+              if (idx === currentIdx) renderQuestionOnly();
+              updatePaletteButton(idx);
+              updatePaletteSummary();
+              renderOmrSheet();
+              scheduleSaveCbtState();
+            },
+          }));
+        }
+        omrGrid.appendChild(row);
+      });
+    }
+
+    function printOmrSheet() {
+      if (!session) return;
+      renderOmrSheet();
+      const wasHidden = omrSheet ? omrSheet.hidden : true;
+      if (omrSheet) omrSheet.hidden = false;
+      document.body.classList.add('print-omr-mode');
+      try {
+        window.print();
+      } finally {
+        setTimeout(() => {
+          document.body.classList.remove('print-omr-mode');
+          if (omrSheet && wasHidden) omrSheet.hidden = true;
+        }, 300);
+      }
+    }
+
+    omrToggleBtn?.addEventListener('click', () => {
+      if (!omrSheet) return;
+      const open = omrSheet.hidden;
+      omrSheet.hidden = !open;
+      omrToggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) renderOmrSheet();
+    });
+    omrCloseBtn?.addEventListener('click', () => {
+      if (omrSheet) omrSheet.hidden = true;
+      omrToggleBtn?.setAttribute('aria-expanded', 'false');
+    });
+    printOmrBtn?.addEventListener('click', printOmrSheet);
+    omrPrintInner?.addEventListener('click', printOmrSheet);
+
+    document.querySelectorAll('[data-cbt-preset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.cbtPreset;
+        document.querySelectorAll('[data-cbt-preset]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        const tierEl = document.getElementById('cbtTier');
+        const countEl = document.getElementById('cbtCount');
+        const bsebEl = document.getElementById('cbtBsebChoice');
+        if (key === 'bseb50') {
+          if (tierEl) tierEl.value = 'board';
+          if (countEl) countEl.value = '100';
+          if (bsebEl) bsebEl.checked = true;
+          setStatus('cbtStatus', 'Preset applied: BSEB 50% Choice (attempt any 50 out of 100 questions).', 'ok');
+        } else if (key === 'board100') {
+          if (tierEl) tierEl.value = 'board';
+          if (countEl) countEl.value = '100';
+          if (bsebEl) bsebEl.checked = false;
+          setStatus('cbtStatus', 'Preset applied: Full 100-question Board Mock (+1 / 0).', 'ok');
+        } else if (key === 'neet') {
+          if (tierEl) tierEl.value = 'neet';
+          if (countEl) countEl.value = '45';
+          if (bsebEl) bsebEl.checked = false;
+          setStatus('cbtStatus', 'Preset applied: NEET UG pattern (45 questions, +4 / -1).', 'ok');
+        } else if (key === 'jee') {
+          if (tierEl) tierEl.value = 'jee';
+          if (countEl) countEl.value = '30';
+          if (bsebEl) bsebEl.checked = false;
+          setStatus('cbtStatus', 'Preset applied: JEE Main pattern (30 questions, +4 / -1).', 'ok');
+        }
+      });
+    });
+
     function renderQuestionOnly() {
       visited.add(currentIdx);
       const q = session.questions[currentIdx];
       const isHi = medium === 'hi';
+      const cap = getChoiceCap();
+      const capTag = cap > 0 ? ` · ${answeredCount()}/${cap} cap` : '';
       document.getElementById('cbtQMeta').textContent = isHi
-        ? `प्रश्न ${currentIdx + 1} / ${session.questions.length}${q.topicCode ? ` · टॉपिक ${q.topicCode}` : ''}`
-        : `Question ${currentIdx + 1} of ${session.questions.length}${q.topicCode ? ` · Topic ${q.topicCode}` : ''}`;
+        ? `प्रश्न ${currentIdx + 1} / ${session.questions.length}${q.topicCode ? ` · टॉपिक ${q.topicCode}` : ''}${capTag}`
+        : `Question ${currentIdx + 1} of ${session.questions.length}${q.topicCode ? ` · Topic ${q.topicCode}` : ''}${capTag}`;
       const qTextNode = document.getElementById('cbtQuestionText');
       renderSafeInline(qTextNode, medium === 'hi' ? (q.question || q.questionEn) : (q.questionEn || q.question));
       const optsWrap = document.getElementById('cbtOptions');
@@ -1050,18 +1199,21 @@
           type: 'button',
           class: 'opt-btn' + (answers[q.id] === oi ? ' is-selected' : ''),
           onclick: () => {
+            if (!canSelectAnswer(q.id)) return;
             answers[q.id] = oi;
             Array.from(optsWrap.querySelectorAll('.opt-btn')).forEach((b, bi) => {
               b.classList.toggle('is-selected', bi === oi);
             });
             updatePaletteButton(currentIdx);
             updatePaletteSummary();
+            if (omrSheet && !omrSheet.hidden) renderOmrSheet();
             scheduleSaveCbtState();
           },
         });
         renderSafeInline(btn, `${String.fromCharCode(65 + oi)}. ${opt}`);
         optsWrap.appendChild(btn);
       });
+      if (omrSheet && !omrSheet.hidden) renderOmrSheet();
     }
 
     function renderQuestion() {
@@ -1144,6 +1296,66 @@
       resultBox.appendChild(reviewList);
 
       const reviewData = res.reviewData || [];
+      const weakItems = reviewData.filter((r) => r.outcome === 'wrong' || r.outcome === 'skipped');
+      let showSolutions = true;
+
+      // Action bar: Retry Wrong/Weak + Toggle Step-by-Step Solutions
+      const extraBar = el('div', { class: 'actions no-print', style: 'margin-bottom:8px; flex-wrap:wrap;' });
+      if (weakItems.length > 0) {
+        extraBar.appendChild(el('button', {
+          type: 'button',
+          class: 'btn btn-sm btn-primary',
+          text: isHi ? `कमज़ोर / गलत प्रश्न दोहराएँ (${weakItems.length})` : `Retry Weak / Wrong (${weakItems.length})`,
+          onclick: () => {
+            const weakIds = new Set(weakItems.map((w) => w.id));
+            const retryQs = (session?.questions || []).filter((q) => weakIds.has(q.id));
+            if (!retryQs.length) {
+              setStatus('cbtStatus', 'No retry questions available in memory.', 'error');
+              return;
+            }
+            const retrySession = {
+              ...session,
+              attemptId: 'retry-' + Date.now(),
+              choiceCap: 0,
+              durationSec: Math.max(180, retryQs.length * 45),
+              questions: retryQs,
+              isLocalRetry: true,
+              localReviewKey: weakItems.reduce((acc, w) => { acc[w.id] = w; return acc; }, {}),
+            };
+            session = retrySession;
+            answers = {};
+            reviewed = new Set();
+            visited = new Set([0]);
+            currentIdx = 0;
+            remainingSec = session.durationSec;
+            isPaused = false;
+            resultBox.hidden = true;
+            workspace.hidden = false;
+            if (activeBar) activeBar.hidden = false;
+            if (timerNode) timerNode.hidden = false;
+            startTimer();
+            renderQuestion();
+            renderPalette();
+            if (omrSheet && !omrSheet.hidden) renderOmrSheet();
+            setStatus('cbtStatus', isHi ? `${retryQs.length} कमज़ोर प्रश्नों का अभ्यास शुरू हुआ।` : `Retry quiz started with ${retryQs.length} weak/missed questions.`, 'ok');
+          },
+        }));
+      }
+      const solToggleBtn = el('button', {
+        type: 'button',
+        class: 'btn btn-sm btn-ghost',
+        text: isHi ? 'हल छिपाएँ' : 'Hide Step-by-Step Solutions',
+        onclick: () => {
+          showSolutions = !showSolutions;
+          solToggleBtn.textContent = showSolutions
+            ? (isHi ? 'हल छिपाएँ' : 'Hide Step-by-Step Solutions')
+            : (isHi ? 'हल दिखाएँ' : 'Show Step-by-Step Solutions');
+          renderReview();
+        },
+      });
+      extraBar.appendChild(solToggleBtn);
+      resultBox.appendChild(extraBar);
+
       const outcomeLabels = isHi
         ? { correct: 'सही', wrong: 'गलत', skipped: 'छूटा' }
         : { correct: 'CORRECT', wrong: 'WRONG', skipped: 'SKIPPED' };
@@ -1166,9 +1378,22 @@
           renderSafeInline(title, isHi ? `${qLabel} · सही उत्तर: ${correctLetter}` : `${qLabel} · Correct: ${correctLetter}`);
           const sel = r.selectedIndex !== null ? String.fromCharCode(65 + r.selectedIndex) : '—';
           const meta = el('p', { class: 'muted', text: isHi ? `आपका उत्तर: ${sel}` : `Your answer: ${sel}` });
-          const exp = el('p', { class: 'muted' });
-          renderSafeInline(exp, (isHi ? (r.explanation || r.explanationEn) : (r.explanationEn || r.explanation)) || '');
-          reviewList.appendChild(el('div', { class: 'card mcq-card' }, chip, title, meta, exp));
+          let solBox = null;
+          if (showSolutions) {
+            const expText = (isHi ? (r.explanation || r.explanationEn) : (r.explanationEn || r.explanation)) || '';
+            const optsArr = (isHi ? (r.options || r.optionsEn) : (r.optionsEn || r.options)) || [];
+            const correctOptText = optsArr[r.correctIndex] || '';
+            solBox = el('div', { class: 'cbt-sol-box' });
+            if (correctOptText) {
+              const ansLine = el('div', { style: 'font-weight:600; margin-bottom:4px;' });
+              renderSafeInline(ansLine, `${isHi ? 'सही विकल्प' : 'Correct Option'} ${correctLetter}: ${correctOptText}`);
+              solBox.appendChild(ansLine);
+            }
+            const expLine = el('div', { class: 'muted' });
+            renderSafeInline(expLine, expText || (isHi ? 'स्टेप-बाय-स्टेप व्याख्या इस प्रश्न के लिए जल्द उपलब्ध होगी।' : 'No extra explanation attached for this question.'));
+            solBox.appendChild(expLine);
+          }
+          reviewList.appendChild(el('div', { class: 'card mcq-card' }, chip, title, meta, solBox));
         }
       }
 
@@ -1208,9 +1433,33 @@
     async function submitTest() {
       if (!session) return;
       if (timerId) { clearInterval(timerId); timerId = null; }
-      if (!authToken && !currentUser) {
+      if (!session.isLocalRetry && !authToken && !currentUser) {
         setStatus('cbtStatus', medium === 'hi' ? 'सर्वर पर टेस्ट सबमिट और स्कोर करने के लिए कृपया साइन इन करें।' : 'Please sign in to submit and score your attempt on the server.', 'error');
         openAuthModal();
+        return;
+      }
+      if (session.isLocalRetry && session.localReviewKey) {
+        const elapsed = Math.max(1, session.durationSec - remainingSec);
+        let correct = 0; let wrong = 0; let skipped = 0;
+        const reviewData = session.questions.map((q) => {
+          const ref = session.localReviewKey[q.id] || {};
+          const sel = answers[q.id] !== undefined ? Number(answers[q.id]) : null;
+          let outcome = 'skipped';
+          if (sel === null) skipped++;
+          else if (sel === Number(ref.correctIndex)) { correct++; outcome = 'correct'; }
+          else { wrong++; outcome = 'wrong'; }
+          return { ...ref, selectedIndex: sel, outcome, chapterId: q.chapterId, topicId: q.topicId };
+        });
+        const acc = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 1000) / 10 : 0;
+        isPaused = false; hidePauseOverlay(); closeMobilePalette();
+        if (activeBar) activeBar.hidden = true;
+        if (timerNode) timerNode.hidden = true;
+        if (omrSheet) omrSheet.hidden = true;
+        workspace.hidden = true;
+        resultBox.hidden = false;
+        lastResultData = { score: correct, maxScore: reviewData.length, correct, wrong, skipped, total: reviewData.length, accuracyPct: acc, durationSec: elapsed, reviewData };
+        renderResultCard(lastResultData);
+        setStatus('cbtStatus', medium === 'hi' ? 'रि-प्रैक्टिस क्विज़ का परिणाम तैयार है।' : 'Retry practice quiz scored.', 'ok');
         return;
       }
       try {
@@ -1226,6 +1475,7 @@
         closeMobilePalette();
         if (activeBar) activeBar.hidden = true;
         if (timerNode) timerNode.hidden = true;
+        if (omrSheet) omrSheet.hidden = true;
 
         workspace.hidden = true;
         resultBox.hidden = false;
@@ -1261,6 +1511,7 @@
             topicIds,
             tier: String(fd.get('tier')),
             count: Number(fd.get('count') || 10),
+            bsebChoice: !!fd.get('bsebChoice'),
             teamCode: String(fd.get('teamCode') || '').trim(),
             lang: medium,
           },

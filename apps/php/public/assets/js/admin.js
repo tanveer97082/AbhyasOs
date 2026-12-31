@@ -2875,8 +2875,10 @@ function applyAuthUi(overview = null) {
     currentCaps = [];
     gate.hidden = false;
     authLabel.textContent = dict.signIn;
+    document.getElementById('wpAuthBtn')?.classList.remove('is-signed-in');
     roleBadge.hidden = true;
     if (newMenu) newMenu.hidden = true;
+    if (typeof updateAdminTopAlerts === 'function') updateAdminTopAlerts(null);
     document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = true; });
     document.querySelectorAll('[data-wp-nav]').forEach((b) => { b.hidden = true; });
     document.querySelectorAll('.wp-menu-group').forEach((g) => { g.hidden = true; });
@@ -2888,8 +2890,10 @@ function applyAuthUi(overview = null) {
   currentCan = overview.can && typeof overview.can === 'object' ? overview.can : {};
   gate.hidden = true;
   authLabel.textContent = dict.logOut;
+  document.getElementById('wpAuthBtn')?.classList.add('is-signed-in');
   roleBadge.hidden = false;
   roleBadge.textContent = overview.role;
+  if (typeof updateAdminTopAlerts === 'function') updateAdminTopAlerts(overview);
   if (newMenu) {
     const hasQuick = ['chapters', 'mcqs', 'feeds', 'teams'].some((t) => allowedTabs.includes(t));
     newMenu.hidden = !hasQuick;
@@ -2949,8 +2953,37 @@ async function boot() {
   }
 }
 
+function updateAdminTopAlerts(ov) {
+  const m = (ov && ov.metrics) || {};
+  const repCount = Number(m.pendingContentReports || 0);
+  const bugCount = Number(m.reportedCommunity || 0);
+  const notifCount = Array.isArray(ov && ov.recentActivity) ? Math.min(ov.recentActivity.length, 9) : 0;
+  const total = repCount + bugCount;
+  const badge = document.getElementById('wpAlertsBadge');
+  if (badge) {
+    badge.textContent = String(total);
+    badge.hidden = total <= 0;
+  }
+  const cNotif = document.getElementById('wpAlertCountNotifs');
+  if (cNotif) {
+    cNotif.textContent = String(notifCount);
+    cNotif.classList.toggle('is-warn', notifCount > 0);
+  }
+  const cBug = document.getElementById('wpAlertCountBugs');
+  if (cBug) {
+    cBug.textContent = String(bugCount);
+    cBug.classList.toggle('is-warn', bugCount > 0);
+  }
+  const cRep = document.getElementById('wpAlertCountReports');
+  if (cRep) {
+    cRep.textContent = String(repCount);
+    cRep.classList.toggle('is-warn', repCount > 0);
+  }
+}
+
 // ---- 1. Dashboard ----
 function renderDashboard(ov) {
+  updateAdminTopAlerts(ov);
   const m = ov.metrics || {};
   const grid = document.getElementById('wpGlanceGrid');
   clear(grid);
@@ -2992,6 +3025,84 @@ function renderDashboard(ov) {
     ));
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
+
+  // 7-Day Quiz Activity chart
+  const trendBox = document.getElementById('wpQuizTrendChart');
+  const trendBadge = document.getElementById('wpTrendTotalBadge');
+  if (trendBox) {
+    clear(trendBox);
+    const days = Array.isArray(ov.charts?.dailyQuizzes) ? ov.charts.dailyQuizzes : [];
+    const total7 = days.reduce((sum, d) => sum + Number(d.count || 0), 0);
+    if (trendBadge) trendBadge.textContent = `${total7} ${total7 === 1 ? 'test' : 'tests'}`;
+    if (!days.length) {
+      trendBox.appendChild(renderEmpty('No chart data yet', 'Completed student quizzes will populate this 7-day trend.'));
+    } else {
+      const maxVal = Math.max(1, ...days.map((d) => Number(d.count || 0)));
+      const chart = el('div', { class: 'wp-bar-chart' });
+      for (const d of days) {
+        const cnt = Number(d.count || 0);
+        const pct = Math.max(cnt > 0 ? 10 : 4, Math.round((cnt / maxVal) * 100));
+        const fill = el('div', {
+          class: 'wp-bar-fill',
+          style: `height:${pct}%;${cnt === 0 ? 'opacity:0.25;' : ''}`,
+          title: `${d.date}: ${cnt} tests${d.avgAcc ? ` (${d.avgAcc}% avg)` : ''}`,
+        });
+        chart.appendChild(el('div', { class: 'wp-bar-col' },
+          el('span', { class: 'wp-bar-val', text: String(cnt) }),
+          el('div', { class: 'wp-bar-track' }, fill),
+          el('span', { class: 'wp-bar-lbl', text: String(d.label || '').slice(0, 3) })
+        ));
+      }
+      trendBox.appendChild(chart);
+    }
+  }
+
+  // Users by Role horizontal bar breakdown
+  const roleBox = document.getElementById('wpRoleBreakdown');
+  if (roleBox) {
+    clear(roleBox);
+    const roleMap = ov.charts?.usersByRole || m.usersByRole || {};
+    const entries = Object.entries(roleMap).sort((a, b) => Number(b[1]) - Number(a[1]));
+    const maxUsers = Math.max(1, ...entries.map(([, c]) => Number(c || 0)));
+    if (!entries.length) {
+      roleBox.appendChild(renderEmpty('No users yet', 'Registered accounts will break down by role here.'));
+    } else {
+      for (const [roleKey, cntRaw] of entries) {
+        const cnt = Number(cntRaw || 0);
+        const pct = Math.max(4, Math.round((cnt / maxUsers) * 100));
+        const isAdm = roleKey.includes('admin');
+        const isMentor = roleKey === 'mentor' || roleKey === 'teacher';
+        roleBox.appendChild(el('div', { class: 'wp-role-row' },
+          el('span', { class: 'wp-role-name', text: roleKey.replace(/_/g, ' ') }),
+          el('div', { class: 'wp-role-track' },
+            el('div', {
+              class: `wp-role-fill${isAdm ? ' is-admin' : isMentor ? ' is-mentor' : ''}`,
+              style: `width:${pct}%;`,
+            })
+          ),
+          el('span', { class: 'wp-role-count', text: String(cnt) })
+        ));
+      }
+    }
+  }
+
+  // Live Student Activity stream (quizzes + community posts)
+  const stuAct = document.getElementById('wpStudentActivity');
+  if (stuAct) {
+    clear(stuAct);
+    const items = Array.isArray(ov.studentActivity) ? ov.studentActivity : [];
+    for (const item of items) {
+      const isQuiz = item.kind === 'quiz';
+      stuAct.appendChild(el('div', { class: 'wp-item' },
+        el('span', { class: `wp-activity-kind ${isQuiz ? 'is-quiz' : 'is-community'}`, text: isQuiz ? 'CBT' : 'Doubt' }),
+        el('div', { class: 'wp-item-main' },
+          el('span', { class: 'wp-item-title', text: `${item.user || 'Student'} — ${item.summary || ''}` }),
+          el('span', { class: 'wp-muted', text: item.ts || '' })
+        )
+      ));
+    }
+    if (!items.length) stuAct.appendChild(renderEmpty('Quiet right now', 'Student quiz attempts and community doubts will stream here.'));
+  }
 
   // Pending count badge on the Pending Reports panel (consistent across panels).
   const pendingBadge = document.getElementById('wpPendingCount');
@@ -6125,6 +6236,61 @@ async function refreshReports() {
     clear(box);
     box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
     toast(err.message, 'error');
+  }
+
+  // Also load reported community doubts
+  const commBox = document.getElementById('wpCommunityReportsBox');
+  const commBadge = document.getElementById('wpCommReportsBadge');
+  if (commBox) {
+    try {
+      const cdata = await api('/api/admin/community/reported');
+      const msgs = Array.isArray(cdata.messages) ? cdata.messages : [];
+      if (commBadge) commBadge.textContent = `${msgs.length} flagged`;
+      clear(commBox);
+      for (const m of msgs) {
+        const actions = el('div', { class: 'wp-toolbar' },
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm',
+            text: 'Dismiss Report',
+            onclick: async () => {
+              try {
+                await api('/api/admin/community/action', { method: 'POST', body: { messageId: m.id, action: 'dismiss' } });
+                toast('Report dismissed.', 'ok');
+                refreshReports();
+              } catch (err) { toast(err.message, 'error'); }
+            },
+          }),
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm wp-btn-danger',
+            text: 'Delete Message',
+            onclick: async () => {
+              try {
+                await api('/api/admin/community/action', { method: 'POST', body: { messageId: m.id, action: 'delete' } });
+                toast('Community message deleted.', 'ok');
+                refreshReports();
+              } catch (err) { toast(err.message, 'error'); }
+            },
+          })
+        );
+        commBox.appendChild(el('div', { class: 'wp-card wp-stack' },
+          el('div', { class: 'wp-row' },
+            el('div', { class: 'wp-toolbar' },
+              el('span', { class: 'wp-badge wp-badge-warn', text: `${m.report_count || 1} reports` }),
+              el('span', { class: 'wp-muted', text: `${m.group_code || 'ROOM'} · by ${m.author_name || 'Student'}` })
+            ),
+            el('span', { class: 'wp-muted wp-tabular', text: m.created_at || '' })
+          ),
+          el('p', { class: 'wp-item-title', text: m.content || '' }),
+          actions
+        ));
+      }
+      if (!msgs.length) commBox.appendChild(renderEmpty('No flagged doubts', 'Reported community messages will appear here for moderation.'));
+    } catch (_err) {
+      clear(commBox);
+      commBox.appendChild(renderEmpty('Unavailable', 'Could not load reported community messages right now.'));
+    }
   }
 }
 
@@ -12149,6 +12315,78 @@ document.querySelectorAll('[data-quick-jump]').forEach((b) => {
 document.querySelectorAll('[data-wp-nav]').forEach((b) => {
   b.addEventListener('click', () => switchTab(b.dataset.wpNav));
 });
+
+function closeAdminTopMenus() {
+  const pairs = [
+    ['wpRefreshList', 'wpRefreshBtn'],
+    ['wpAlertsList', 'wpAlertsBtn'],
+  ];
+  for (const [listId, btnId] of pairs) {
+    const list = document.getElementById(listId);
+    const btn = document.getElementById(btnId);
+    if (list) list.hidden = true;
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+}
+
+document.getElementById('wpRefreshBtn')?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const list = document.getElementById('wpRefreshList');
+  const willOpen = list && list.hidden;
+  closeAdminTopMenus();
+  if (list && willOpen) {
+    list.hidden = false;
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+  }
+});
+
+document.getElementById('wpAlertsBtn')?.addEventListener('click', async (e) => {
+  e.stopPropagation();
+  const list = document.getElementById('wpAlertsList');
+  const willOpen = list && list.hidden;
+  closeAdminTopMenus();
+  if (list && willOpen) {
+    list.hidden = false;
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+    if (currentUser) {
+      try { updateAdminTopAlerts(await api('/api/admin/overview')); } catch { /* ignore */ }
+    }
+  }
+});
+
+document.getElementById('wpRefreshActive')?.addEventListener('click', () => {
+  closeAdminTopMenus();
+  if (allowedTabs.length) switchTab(activeTab);
+  toast('Active tab refreshed.', 'info');
+});
+
+document.getElementById('wpRefreshDashboard')?.addEventListener('click', async () => {
+  closeAdminTopMenus();
+  if (typeof loadDashboard === 'function') await loadDashboard();
+  toast('Dashboard stats reloaded.', 'info');
+});
+
+document.getElementById('wpRefreshAlerts')?.addEventListener('click', async () => {
+  closeAdminTopMenus();
+  if (!currentUser) return;
+  try {
+    updateAdminTopAlerts(await api('/api/admin/overview'));
+    toast('Alerts & counts synced.', 'info');
+  } catch { /* ignore */ }
+});
+
+document.querySelectorAll('[data-alert-jump]').forEach((b) => {
+  b.addEventListener('click', () => {
+    closeAdminTopMenus();
+    const target = b.dataset.alertJump;
+    if (target) switchTab(target);
+  });
+});
+
+document.addEventListener('click', (e) => {
+  if (!e.target.closest?.('#wpRefreshMenu, #wpAlertsMenu')) closeAdminTopMenus();
+});
+
 document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
   const btn = e.currentTarget;
   if (currentUser || authToken) {

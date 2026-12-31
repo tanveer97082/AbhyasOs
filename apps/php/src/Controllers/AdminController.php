@@ -107,6 +107,80 @@ final class AdminController
              FROM content_reports WHERE status = 'pending' ORDER BY created_at DESC LIMIT 6"
         )->fetchAll();
 
+        $reportedCommunityCount = 0;
+        try {
+            $reportedCommunityCount = (int) ($pdo->query(
+                'SELECT COUNT(*) FROM community_messages WHERE is_deleted = 0 AND report_count > 0'
+            )->fetchColumn() ?: 0);
+        } catch (\Throwable) {
+            $reportedCommunityCount = 0;
+        }
+
+        // Last 7 days quiz attempts trend (driver-aware SQL)
+        $dailyCountsMap = [];
+        for ($d = 6; $d >= 0; $d--) {
+            $dayKey = date('Y-m-d', strtotime("-{$d} days"));
+            $dailyCountsMap[$dayKey] = ['date' => $dayKey, 'label' => date('D', strtotime($dayKey)), 'count' => 0, 'avgAcc' => 0.0];
+        }
+        try {
+            $sinceSql = Database::driver() === 'mysql'
+                ? "SELECT DATE(submitted_at) AS d, COUNT(*) AS cnt, COALESCE(AVG(accuracy_pct), 0) AS acc
+                   FROM quiz_attempts WHERE status = 'submitted' AND submitted_at >= DATE_SUB(CURDATE(), INTERVAL 6 DAY)
+                   GROUP BY DATE(submitted_at)"
+                : "SELECT date(submitted_at) AS d, COUNT(*) AS cnt, COALESCE(AVG(accuracy_pct), 0) AS acc
+                   FROM quiz_attempts WHERE status = 'submitted' AND date(submitted_at) >= date('now', '-6 days')
+                   GROUP BY date(submitted_at)";
+            foreach ($pdo->query($sinceSql)->fetchAll() as $row) {
+                $dk = (string) ($row['d'] ?? '');
+                if (isset($dailyCountsMap[$dk])) {
+                    $dailyCountsMap[$dk]['count'] = (int) ($row['cnt'] ?? 0);
+                    $dailyCountsMap[$dk]['avgAcc'] = round((float) ($row['acc'] ?? 0), 1);
+                }
+            }
+        } catch (\Throwable) {
+            // Leave zero-filled trend on error
+        }
+
+        // Live student activity stream (recent quiz attempts + community posts)
+        $studentActivity = [];
+        try {
+            $qRows = $pdo->query(
+                "SELECT qa.subject_id, qa.tier, qa.score, qa.max_score, qa.accuracy_pct, qa.submitted_at AS ts, u.name AS user_name
+                 FROM quiz_attempts qa LEFT JOIN users u ON u.id = qa.user_id
+                 WHERE qa.status = 'submitted'
+                 ORDER BY qa.submitted_at DESC LIMIT 6"
+            )->fetchAll();
+            foreach ($qRows as $qr) {
+                $studentActivity[] = [
+                    'kind' => 'quiz',
+                    'user' => (string) ($qr['user_name'] ?? 'Student'),
+                    'summary' => sprintf('%s (%s) · %s/%s (%s%%)', $qr['subject_id'], strtoupper((string) $qr['tier']), $qr['score'], $qr['max_score'], $qr['accuracy_pct']),
+                    'ts' => (string) ($qr['ts'] ?? ''),
+                ];
+            }
+        } catch (\Throwable) {}
+        try {
+            $cRows = $pdo->query(
+                "SELECT cm.content, cm.created_at AS ts, u.name AS user_name, g.code AS group_code
+                 FROM community_messages cm
+                 LEFT JOIN users u ON u.id = cm.user_id
+                 LEFT JOIN community_groups g ON g.id = cm.group_id
+                 WHERE cm.is_deleted = 0
+                 ORDER BY cm.created_at DESC LIMIT 6"
+            )->fetchAll();
+            foreach ($cRows as $cr) {
+                $snippet = mb_substr(trim((string) ($cr['content'] ?? '')), 0, 80);
+                $studentActivity[] = [
+                    'kind' => 'community',
+                    'user' => (string) ($cr['user_name'] ?? 'Student'),
+                    'summary' => sprintf('[%s] %s', $cr['group_code'] ?? 'ROOM', $snippet),
+                    'ts' => (string) ($cr['ts'] ?? ''),
+                ];
+            }
+        } catch (\Throwable) {}
+        usort($studentActivity, static fn(array $a, array $b): int => strcmp((string) ($b['ts'] ?? ''), (string) ($a['ts'] ?? '')));
+        $studentActivity = array_slice($studentActivity, 0, 10);
+
         $payload = [
             'ok' => true,
             'role' => $actor['role'],
@@ -121,13 +195,20 @@ final class AdminController
                 'submittedQuizzes' => $totalAttempts,
                 'todayQuizzes' => $todayAttempts,
                 'teams' => $totalTeams,
-                'pendingReports' => $pendingReportsCount,
+                'pendingReports' => $pendingReportsCount + $reportedCommunityCount,
+                'pendingContentReports' => $pendingReportsCount,
+                'reportedCommunity' => $reportedCommunityCount,
                 'avgAccuracyPct' => round($avgAccuracy, 1),
                 'indexedSubjects' => count($subjects),
                 'indexedChapters' => $chapterCount,
                 'notices' => $noticesCount,
                 'dbDriver' => Database::driver(),
             ],
+            'charts' => [
+                'dailyQuizzes' => array_values($dailyCountsMap),
+                'usersByRole' => $usersByRole,
+            ],
+            'studentActivity' => RoleMiddleware::can($actor, 'dashboard.view') ? $studentActivity : [],
             'teams' => RoleMiddleware::can($actor, 'teams.list') ? $teams : [],
             'recentActivity' => RoleMiddleware::can($actor, 'audit.logs') ? $recentActivity : [],
             'pendingReports' => RoleMiddleware::can($actor, 'reports.list') ? $pendingReports : [],

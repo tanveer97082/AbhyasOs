@@ -19,7 +19,7 @@ const MIME_TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 };
 
-const ROOT_SINGLE_FILES = new Set(['/dashboard-demo.html', '/demo-wizard.html']);
+const ROOT_SINGLE_FILES = new Set();
 
 export function getMimeType(filePath) {
   const ext = path.extname(String(filePath || '')).toLowerCase();
@@ -65,7 +65,8 @@ export function resolveRequestCandidates(rawUrl, config) {
     return { status: 204, urlPath, candidates: [] };
   }
 
-  const mappedPath = urlPath === '/' ? '/index.html' : urlPath;
+  const defaultIndex = config.indexFile || '/index.html';
+  const mappedPath = urlPath === '/' ? defaultIndex : urlPath;
 
   if (ROOT_SINGLE_FILES.has(mappedPath) && config.workspaceRoot) {
     const candidate = path.resolve(config.workspaceRoot, mappedPath.slice(1));
@@ -81,6 +82,21 @@ export function resolveRequestCandidates(rawUrl, config) {
     const primaryCandidate = path.resolve(config.primaryRoot, relativePath);
     if (isPathInside(config.primaryRoot, primaryCandidate)) {
       candidates.push(primaryCandidate);
+    }
+  }
+
+  if (
+    (mappedPath.startsWith('/portal/') ||
+      mappedPath.startsWith('/fonts/') ||
+      mappedPath === '/update_router.json' ||
+      mappedPath === '/exam_portal.html') &&
+    Array.isArray(config.assetFallbackRoots)
+  ) {
+    for (const root of config.assetFallbackRoots) {
+      const candidate = path.resolve(root, relativePath);
+      if (isPathInside(root, candidate)) {
+        candidates.push(candidate);
+      }
     }
   }
 

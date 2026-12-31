@@ -334,6 +334,7 @@ final class CommunityController
                 LIMIT 100";
 
         $pdo = Database::pdo();
+        $this->ensureDefaultGroups($pdo);
         $stmt = $pdo->prepare($sql);
         foreach ($params as $key => $val) {
             $stmt->bindValue($key, $val, is_int($val) ? \PDO::PARAM_INT : \PDO::PARAM_STR);
@@ -798,5 +799,43 @@ final class CommunityController
             }
         }
         return strtoupper(bin2hex(random_bytes(3)));
+    }
+
+    /**
+     * Idempotently seeds canonical student doubt rooms when community_groups is empty
+     * so fresh SQLite/MySQL installs work immediately in both Web Portal and Android preview.
+     */
+    private function ensureDefaultGroups(\PDO $pdo): void
+    {
+        try {
+            $count = (int) $pdo->query('SELECT COUNT(*) FROM community_groups')->fetchColumn();
+            if ($count > 0) {
+                return;
+            }
+            $defaults = [
+                ['BSEB10', 'class10', 'science', 'board', 'Class 10 Board Doubts (BSEB/CBSE)', 'Science, Maths, SST & Hindi/English matric doubts.'],
+                ['BSEB12S', 'class12', 'physics', 'board', 'Class 12 Science (PCM / PCB)', 'Physics, Chemistry, Biology & Maths inter doubts.'],
+                ['BSEB12A', 'class12', 'history', 'board', 'Class 12 Arts & Humanities', 'History, Geography, Political Science & Urdu/Hindi.'],
+                ['NEET27', 'class12', 'biology', 'neet', 'NEET UG 2027 Prep Room', 'NCERT Biology, Chemistry & Physics PYQ doubts.'],
+                ['JEE27', 'class12', 'mathematics', 'jee', 'JEE Main 2027 Prep Room', 'Numerical solving, Calculus, Mechanics & Organic.'],
+                ['FND69', 'class9', 'mathematics', 'foundation', 'Class 6–9 Foundation & JNVST', 'Navodaya, Sainik School, NMMS & Olympiad doubts.'],
+            ];
+            $ins = $pdo->prepare(
+                'INSERT INTO community_groups (code, class_id, subject_id, tier, name, description, owner_user_id, is_active, is_locked, max_members)
+                 VALUES (:code, :cid, :sid, :tier, :name, :desc, NULL, 1, 0, 200)'
+            );
+            foreach ($defaults as [$code, $cid, $sid, $tier, $name, $desc]) {
+                $ins->execute([
+                    ':code' => $code,
+                    ':cid' => $cid,
+                    ':sid' => $sid,
+                    ':tier' => $tier,
+                    ':name' => $name,
+                    ':desc' => $desc,
+                ]);
+            }
+        } catch (\Throwable) {
+            // Leave silently if table is not yet initialized.
+        }
     }
 }

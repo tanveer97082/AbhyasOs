@@ -33,7 +33,8 @@ final class QuizController
         $class = trim((string) ($body['class'] ?? $body['classId'] ?? 'class12'));
         $subject = trim((string) ($body['subject'] ?? $body['subjectId'] ?? 'physics'));
         $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
-        $count = max(1, min(60, (int) ($body['count'] ?? 15)));
+        $count = max(1, min(100, (int) ($body['count'] ?? 15)));
+        $bsebChoice = !empty($body['bsebChoice']);
         $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
         $lang = strtolower(trim((string) ($_GET['lang'] ?? $body['lang'] ?? '')));
         if (!in_array($lang, ['hi', 'en'], true)) {
@@ -101,9 +102,15 @@ final class QuizController
         }
 
         $marking = $this->markingScheme($tier);
+        $totalSelected = count($publicQuestions);
+        $choiceCap = ($bsebChoice && $totalSelected >= 2) ? (int) ceil($totalSelected / 2) : 0;
+        $maxScoreTotal = ($choiceCap > 0 ? $choiceCap : $totalSelected) * $marking['correct'];
 
         // Persist server-side attempt & answer key when signed in
         if ($user !== null) {
+            if ($choiceCap > 0) {
+                $answerKey['__meta__'] = ['choiceCap' => $choiceCap];
+            }
             $stmt = Database::pdo()->prepare(
                 'INSERT INTO quiz_attempts
                    (id, user_id, team_id, class_id, subject_id, tier, chapter_ids_json, topic_ids_json, answer_key_json, total_questions, max_score, status)
@@ -120,8 +127,8 @@ final class QuizController
                 ':chIds' => json_encode($chapterIds),
                 ':tIds' => json_encode($topicIds),
                 ':key' => json_encode($answerKey, JSON_UNESCAPED_UNICODE),
-                ':total' => count($publicQuestions),
-                ':maxScore' => count($publicQuestions) * $marking['correct'],
+                ':total' => $totalSelected,
+                ':maxScore' => $maxScoreTotal,
                 ':status' => 'active',
             ]);
         }
@@ -135,7 +142,9 @@ final class QuizController
             'tier' => $tier,
             'lang' => $lang !== '' ? $lang : 'bilingual',
             'marking' => $marking,
-            'durationSec' => max(180, count($publicQuestions) * $marking['secondsPerQuestion']),
+            'choiceCap' => $choiceCap,
+            'maxScore' => $maxScoreTotal,
+            'durationSec' => max(180, ($choiceCap > 0 ? $choiceCap : $totalSelected) * $marking['secondsPerQuestion']),
             'questions' => $publicQuestions,
         ]);
     }
@@ -378,6 +387,13 @@ final class QuizController
         $review = [];
         $topicDeltas = [];
 
+        $choiceCap = 0;
+        if (isset($answerKey['__meta__']) && is_array($answerKey['__meta__'])) {
+            $choiceCap = max(0, (int) ($answerKey['__meta__']['choiceCap'] ?? 0));
+            unset($answerKey['__meta__']);
+        }
+
+        $countedAttempts = 0;
         foreach ($answerKey as $qid => $meta) {
             if (!is_array($meta)) {
                 continue;
@@ -393,11 +409,16 @@ final class QuizController
             if (!$hasSelection || $selectedIdx < 0) {
                 $skipped++;
                 $outcome = 'skipped';
+            } elseif ($choiceCap > 0 && $countedAttempts >= $choiceCap) {
+                $skipped++;
+                $outcome = 'skipped';
             } elseif ($selectedIdx === $correctIdx) {
                 $correct++;
+                $countedAttempts++;
                 $outcome = 'correct';
             } else {
                 $wrong++;
+                $countedAttempts++;
                 $outcome = 'wrong';
             }
 
@@ -422,6 +443,8 @@ final class QuizController
                 'topicId' => $topicId,
                 'question' => (string) ($meta['question'] ?? ''),
                 'questionEn' => (string) ($meta['questionEn'] ?? ''),
+                'options' => is_array($meta['options'] ?? null) ? array_values($meta['options']) : [],
+                'optionsEn' => is_array($meta['optionsEn'] ?? null) ? array_values($meta['optionsEn']) : [],
                 'explanation' => (string) ($meta['explanation'] ?? ''),
                 'explanationEn' => (string) ($meta['explanationEn'] ?? ''),
             ];
@@ -429,7 +452,7 @@ final class QuizController
 
         $total = count($answerKey);
         $score = round(($correct * $marking['correct']) - ($wrong * $marking['negative']), 2);
-        $maxScore = round($total * $marking['correct'], 2);
+        $maxScore = round(($choiceCap > 0 ? $choiceCap : $total) * $marking['correct'], 2);
         $accuracy = ($correct + $wrong) > 0 ? round(($correct / ($correct + $wrong)) * 100, 1) : 0.0;
         $isMysql = Database::driver() === 'mysql';
         $persistedKeyJson = json_encode($answerKey, JSON_UNESCAPED_UNICODE) ?: (string) $attempt['answer_key_json'];

@@ -26,6 +26,13 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
     </div>
   </div>
 
+  <div class="cbt-presets-bar no-print" id="cbtPresetsBar" role="group" aria-label="Quick Exam Presets">
+    <button type="button" class="btn btn-sm btn-ghost" data-cbt-preset="bseb50">BSEB 50% Choice (50/100)</button>
+    <button type="button" class="btn btn-sm btn-ghost" data-cbt-preset="board100">Full 100Q Board Mock</button>
+    <button type="button" class="btn btn-sm btn-ghost" data-cbt-preset="neet">NEET UG (+4/-1)</button>
+    <button type="button" class="btn btn-sm btn-ghost" data-cbt-preset="jee">JEE Main (+4/-1)</button>
+  </div>
+
   <form id="cbtSetupForm" class="card filter-bar">
     <label class="field field-compact">
       <span data-cbt-i18n="lblClass">Class</span>
@@ -74,7 +81,11 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
     </label>
     <label class="field">
       <span data-cbt-i18n="lblCount">Count</span>
-      <input type="number" name="count" min="1" max="60" value="10" />
+      <input type="number" name="count" id="cbtCount" min="1" max="100" value="10" />
+    </label>
+    <label class="field field-compact" style="flex-direction:row; align-items:center; gap:6px; padding-top:18px; cursor:pointer;">
+      <input type="checkbox" name="bsebChoice" id="cbtBsebChoice" value="1" />
+      <span data-cbt-i18n="lblBsebChoice" style="font-size:12.5px; white-space:nowrap;">BSEB 50% Choice</span>
     </label>
     <label class="field">
       <span data-cbt-i18n="lblTeamCode">Team Code (optional)</span>
@@ -91,9 +102,25 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
       <span id="cbtStickyAnswered" class="muted cbt-sticky-answered">0 answered</span>
     </div>
     <div class="cbt-sticky-actions">
+      <button type="button" id="cbtOmrToggleBtn" class="btn btn-sm btn-ghost" aria-expanded="false" aria-controls="cbtOmrSheet">OMR Sheet</button>
+      <button type="button" id="cbtPrintOmrBtn" class="btn btn-sm btn-ghost">Print OMR</button>
       <button type="button" id="cbtMobilePalToggle" class="btn btn-sm cbt-pal-fab" aria-expanded="false" aria-controls="cbtPaletteAside">Question Grid (0/0)</button>
       <div id="cbtTimer" class="timer" hidden>00:00</div>
     </div>
+  </div>
+
+  <div id="cbtOmrSheet" class="card stack cbt-omr-sheet" hidden>
+    <div class="cbt-omr-head">
+      <div>
+        <h3 style="margin:0;">OMR Bubble Sheet Simulator</h3>
+        <p class="muted" id="cbtOmrMeta" style="margin:2px 0 0; font-size:12px;">Darken A / B / C / D bubbles — synced live with your CBT test.</p>
+      </div>
+      <div class="actions no-print">
+        <button type="button" id="cbtOmrPrintInner" class="btn btn-sm btn-primary">Print A4 OMR</button>
+        <button type="button" id="cbtOmrCloseBtn" class="btn btn-sm btn-ghost">Hide OMR</button>
+      </div>
+    </div>
+    <div id="cbtOmrGrid" class="cbt-omr-grid"></div>
   </div>
 
   <div id="cbtWorkspace" hidden class="cbt-layout">

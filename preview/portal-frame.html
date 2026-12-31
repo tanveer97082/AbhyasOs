@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="abhyas-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>AbhyasOS Portal</title>
+  <style>
+    @layer base, components, state, a11y;
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: var(--bg, #09090B);
+        color: var(--ink, #F8FAFC);
+        font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif;
+      }
+      .portal-boot-msg {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40vh;
+        font-size: 14px;
+        font-weight: 700;
+        opacity: 0.85;
+        padding: 24px;
+        text-align: center;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="./portal/exam_portal.css" />
+</head>
+<body>
+  <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>
+  <script src="./android-bridge.js"></script>
+  <script src="./portal/portal_loader.js"></script>
+</body>
+</html>

@@ -5,7 +5,9 @@ import { getMimeType, isPathInside, normalizeUrlPath, resolveRequestCandidates }
 
 const MOCK_CONFIG = {
   workspaceRoot: '/repo',
-  primaryRoot: '/repo/dashboard-original',
+  primaryRoot: '/repo/preview',
+  indexFile: '/index.html',
+  assetFallbackRoots: ['/repo/apps/android/app/src/main/assets'],
   notesFallbackRoots: [
     '/repo/apps/android/app/src/main/assets/notes_data',
     '/repo/tests/fixtures/notes_data',
@@ -31,15 +33,22 @@ test('normalizeUrlPath rejects directory traversal and malformed encoding', () =
 });
 
 test('isPathInside enforces strict directory prefix containment', () => {
-  assert.equal(isPathInside('/repo/dashboard-original', '/repo/dashboard-original/index.html'), true);
-  assert.equal(isPathInside('/repo/dashboard-original', '/repo/dashboard-original-evil/index.html'), false);
-  assert.equal(isPathInside('/repo/dashboard-original', '/repo/package.json'), false);
+  assert.equal(isPathInside('/repo/preview', '/repo/preview/index.html'), true);
+  assert.equal(isPathInside('/repo/preview', '/repo/preview-evil/index.html'), false);
+  assert.equal(isPathInside('/repo/preview', '/repo/package.json'), false);
 });
 
 test('resolveRequestCandidates maps root, portal assets, favicon, and notes fallbacks', () => {
   const rootRes = resolveRequestCandidates('/', MOCK_CONFIG);
   assert.equal(rootRes.status, 200);
-  assert.deepEqual(rootRes.candidates, [path.resolve('/repo/dashboard-original/index.html')]);
+  assert.deepEqual(rootRes.candidates, [path.resolve('/repo/preview/index.html')]);
+
+  const portalRes = resolveRequestCandidates('/portal/portal_core.js', MOCK_CONFIG);
+  assert.equal(portalRes.status, 200);
+  assert.deepEqual(portalRes.candidates, [
+    path.resolve('/repo/preview/portal/portal_core.js'),
+    path.resolve('/repo/apps/android/app/src/main/assets/portal/portal_core.js'),
+  ]);
 
   const favRes = resolveRequestCandidates('/favicon.ico', MOCK_CONFIG);
   assert.equal(favRes.status, 204);
@@ -47,7 +56,7 @@ test('resolveRequestCandidates maps root, portal assets, favicon, and notes fall
   const notesRes = resolveRequestCandidates('/notes_data/class10/biology/ch01.json', MOCK_CONFIG);
   assert.equal(notesRes.status, 200);
   assert.deepEqual(notesRes.candidates, [
-    path.resolve('/repo/dashboard-original/notes_data/class10/biology/ch01.json'),
+    path.resolve('/repo/preview/notes_data/class10/biology/ch01.json'),
     path.resolve('/repo/apps/android/app/src/main/assets/notes_data/class10/biology/ch01.json'),
     path.resolve('/repo/tests/fixtures/notes_data/class10/biology/ch01.json'),
   ]);

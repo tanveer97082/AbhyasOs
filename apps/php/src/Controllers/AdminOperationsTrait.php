@@ -71,6 +71,7 @@ trait AdminOperationsTrait
             }
             array_unshift($existing, $notice);
             $this->notes->writeSafeJson($file, $existing);
+            $this->mirrorBroadcastNotification($notice);
             AuditLogger::record($actor, 'feed.notice_add', 'feed', $file, ['id' => $notice['id']]);
             Http::json(['ok' => true, 'notice' => $notice], 201);
         }
@@ -500,5 +501,97 @@ trait AdminOperationsTrait
              ORDER BY l.created_at DESC LIMIT 100'
         )->fetchAll();
         Http::json(['ok' => true, 'count' => count($logs), 'logs' => $logs]);
+    }
+
+    /**
+     * GET /api/admin/community/reported
+     * Lists non-deleted community messages flagged by students.
+     */
+    public function reportedCommunity(): never
+    {
+        RoleMiddleware::requireCan('reports.list');
+        $rows = [];
+        try {
+            $rows = Database::pdo()->query(
+                'SELECT cm.id, cm.group_id, cm.user_id, cm.content, cm.report_count, cm.created_at,
+                        u.name AS author_name, g.code AS group_code, g.name AS group_name
+                 FROM community_messages cm
+                 LEFT JOIN users u ON u.id = cm.user_id
+                 LEFT JOIN community_groups g ON g.id = cm.group_id
+                 WHERE cm.is_deleted = 0 AND cm.report_count > 0
+                 ORDER BY cm.report_count DESC, cm.created_at DESC LIMIT 60'
+            )->fetchAll();
+        } catch (\Throwable) {
+            $rows = [];
+        }
+        Http::json(['ok' => true, 'count' => count($rows), 'messages' => $rows]);
+    }
+
+    /**
+     * POST /api/admin/community/action
+     * Body: { messageId, action: 'dismiss'|'delete' }
+     */
+    public function moderateCommunity(): never
+    {
+        $actor = RoleMiddleware::requireCan('reports.resolve');
+        $body = Http::jsonBody();
+        $messageId = Http::bodyInt($body, 'messageId');
+        $action = strtolower(trim(Http::bodyString($body, 'action')));
+        if ($messageId <= 0 || !in_array($action, ['dismiss', 'delete'], true)) {
+            Http::error('Valid messageId and action (dismiss|delete) required.', 422);
+        }
+        $pdo = Database::pdo();
+        if ($action === 'delete') {
+            $stmt = $pdo->prepare('UPDATE community_messages SET is_deleted = 1 WHERE id = :id');
+        } else {
+            $stmt = $pdo->prepare('UPDATE community_messages SET report_count = 0 WHERE id = :id');
+        }
+        $stmt->execute([':id' => $messageId]);
+        if ($stmt->rowCount() === 0) {
+            Http::error('Community message not found.', 404);
+        }
+        AuditLogger::record($actor, 'community.' . $action, 'community_message', (string) $messageId, []);
+        Http::json(['ok' => true, 'messageId' => $messageId, 'action' => $action]);
+    }
+
+    /**
+     * Mirror an admin notice into public/uploads/latest_notifications.json so both PHP and Android receive broadcasts.
+     *
+     * @param array<string, mixed> $notice
+     */
+    private function mirrorBroadcastNotification(array $notice): void
+    {
+        try {
+            $dir = dirname(__DIR__, 2) . '/public/uploads';
+            if (!is_dir($dir)) {
+                @mkdir($dir, 0775, true);
+            }
+            $feedPath = $dir . '/latest_notifications.json';
+            $items = [];
+            if (is_file($feedPath)) {
+                $decoded = json_decode((string) file_get_contents($feedPath), true);
+                if (is_array($decoded['items'] ?? null)) {
+                    $items = $decoded['items'];
+                }
+            }
+            $entry = [
+                'id' => (string) ($notice['id'] ?? ('notice-' . time())),
+                'title' => (string) ($notice['titleEn'] ?? $notice['titleHi'] ?? 'Admin Notice'),
+                'titleHi' => (string) ($notice['titleHi'] ?? $notice['titleEn'] ?? ''),
+                'summary' => (string) ($notice['summaryEn'] ?? ''),
+                'url' => (string) ($notice['url'] ?? '/feeds'),
+                'source' => 'AbhyasOS Admin',
+                'source_id' => 'admin-broadcast',
+                'target_exam' => 'all',
+                'category' => (string) ($notice['category'] ?? 'Official Update'),
+                'priority' => 'high',
+                'created_at' => gmdate('c'),
+            ];
+            array_unshift($items, $entry);
+            $items = array_slice($items, 0, 40);
+            @file_put_contents($feedPath, json_encode(['ok' => true, 'updated_at' => gmdate('c'), 'items' => $items], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
+        } catch (\Throwable) {
+            // Best-effort broadcast mirror
+        }
     }
 }

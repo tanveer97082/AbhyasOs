@@ -167,10 +167,49 @@ $classOptions = [
         <span id="wpHealthLabel">Ready</span>
       </span>
       <span id="wpRoleBadge" class="wp-role-chip" hidden>Role</span>
-      <button type="button" id="wpAuthBtn" class="wp-bar-btn">
+      <div class="wp-dropdown" id="wpRefreshMenu">
+        <button type="button" id="wpRefreshBtn" class="wp-icon-btn" aria-label="Refresh Menu" aria-haspopup="menu" aria-expanded="false" title="Refresh Menu">
+          <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?>
+        </button>
+        <div class="wp-dropdown-list wp-dropdown-list-right" id="wpRefreshList" hidden role="menu">
+          <button type="button" id="wpRefreshActive" role="menuitem">
+            <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?>
+            <span>Refresh Active Tab</span>
+          </button>
+          <button type="button" id="wpRefreshDashboard" role="menuitem">
+            <?= adminSvgIcon('dashboard', 'wp-svg wp-svg-sm') ?>
+            <span>Reload Dashboard Stats</span>
+          </button>
+          <button type="button" id="wpRefreshAlerts" role="menuitem">
+            <?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?>
+            <span>Sync Alerts &amp; Counts</span>
+          </button>
+        </div>
+      </div>
+      <button type="button" id="wpAuthBtn" class="wp-bar-btn wp-auth-icon-btn" aria-label="Sign In or Logout" title="Sign In / Logout">
         <?= adminSvgIcon('logout', 'wp-svg wp-svg-sm') ?>
         <span id="wpAuthBtnLabel">Sign In</span>
       </button>
+      <div class="wp-dropdown" id="wpAlertsMenu">
+        <button type="button" id="wpAlertsBtn" class="wp-icon-btn wp-alerts-btn" aria-label="Notifications, Bugs and Reports" aria-haspopup="menu" aria-expanded="false" title="Notifications, Bugs &amp; Reports">
+          <?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?>
+          <span id="wpAlertsBadge" class="wp-alert-badge" hidden>0</span>
+        </button>
+        <div class="wp-dropdown-list wp-dropdown-list-right" id="wpAlertsList" hidden role="menu">
+          <button type="button" data-alert-jump="feeds" role="menuitem" class="wp-dd-row">
+            <span class="wp-dd-label"><?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?><span>Notifications</span></span>
+            <span class="wp-dd-count" id="wpAlertCountNotifs">0</span>
+          </button>
+          <button type="button" data-alert-jump="reports" role="menuitem" class="wp-dd-row">
+            <span class="wp-dd-label"><?= adminSvgIcon('tools', 'wp-svg wp-svg-sm') ?><span>Bug Reports</span></span>
+            <span class="wp-dd-count" id="wpAlertCountBugs">0</span>
+          </button>
+          <button type="button" data-alert-jump="reports" role="menuitem" class="wp-dd-row">
+            <span class="wp-dd-label"><?= adminSvgIcon('reports', 'wp-svg wp-svg-sm') ?><span>Flagged Reports</span></span>
+            <span class="wp-dd-count" id="wpAlertCountReports">0</span>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -310,6 +349,37 @@ $classOptions = [
               <div class="wp-row-end">
                 <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="reports" data-i18n="dashboard_review_all">Review All</button>
               </div>
+            </div>
+          </div>
+          <div class="wp-stack">
+            <div class="wp-card wp-stack">
+              <div class="wp-card-head">
+                <div>
+                  <h2>7-Day Quiz Activity</h2>
+                  <p class="wp-muted">Submitted tests &amp; daily accuracy trend across students.</p>
+                </div>
+                <span class="wp-badge wp-badge-neutral" id="wpTrendTotalBadge">0 tests</span>
+              </div>
+              <div id="wpQuizTrendChart" class="wp-chart-box" aria-label="7-Day Quiz Activity Chart"></div>
+            </div>
+            <div class="wp-card wp-stack">
+              <div class="wp-card-head">
+                <div>
+                  <h2>Users by Role</h2>
+                  <p class="wp-muted">Active accounts distribution &amp; quick RBAC access.</p>
+                </div>
+                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="users">Manage Users</button>
+              </div>
+              <div id="wpRoleBreakdown" class="wp-role-bars"></div>
+            </div>
+            <div class="wp-card wp-stack">
+              <div class="wp-card-head">
+                <div>
+                  <h2>Live Student Activity</h2>
+                  <p class="wp-muted">Latest CBT test submissions &amp; community doubts.</p>
+                </div>
+              </div>
+              <div id="wpStudentActivity" class="wp-feed-list"></div>
             </div>
           </div>
         </div>
@@ -1029,6 +1099,16 @@ $classOptions = [
           </button>
         </div>
         <div id="wpReportsBox" class="wp-stack"></div>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2>Reported Community Doubts</h2>
+              <p class="wp-muted">Student messages flagged inside Community Study Rooms.</p>
+            </div>
+            <span class="wp-badge wp-badge-warn" id="wpCommReportsBadge">0 flagged</span>
+          </div>
+          <div id="wpCommunityReportsBox" class="wp-stack"></div>
+        </div>
       </section>
 
       <!-- 8.5. Bilingual Completeness / Missing-Field Report (sub-phase 7.3) -->

@@ -143,6 +143,27 @@ body.wp-body {
   transition: background 120ms var(--wp-ease);
 }
 .wp-dropdown-list button:hover { background: var(--wp-primary); color: #fff; }
+.wp-dropdown-list-right { left: auto; right: 0; min-width: 224px; }
+.wp-alerts-btn { position: relative; }
+.wp-alert-badge {
+  position: absolute; top: 4px; right: 4px;
+  min-width: 17px; height: 17px; padding: 0 4px;
+  border-radius: 999px; background: #dc2626; color: #fff;
+  font-size: 10px; font-weight: 700; line-height: 17px; text-align: center;
+  font-variant-numeric: tabular-nums; pointer-events: none;
+}
+.wp-dd-row { justify-content: space-between; }
+.wp-dd-label { display: inline-flex; align-items: center; gap: 9px; }
+.wp-dd-count {
+  min-width: 20px; height: 20px; padding: 0 6px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.12); color: #e2e8f0;
+  font-size: 11px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+.wp-dd-count.is-warn { background: rgba(239, 68, 68, 0.25); color: #fca5a5; }
+.wp-auth-icon-btn.is-signed-in { width: 44px; padding: 0; }
+.wp-auth-icon-btn.is-signed-in #wpAuthBtnLabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
 
 /* Shell & Left Sidebar */
 .wp-shell { display: flex; padding-top: var(--wp-topbar-h); min-height: 100vh; }
@@ -1526,3 +1547,82 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
 .wp-feed-right { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 180px; }
 .wp-feed-relevance { color: var(--wp-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .wp-feed-actions { margin-left: auto; display: flex; gap: 6px; }
+
+/* Admin KPI Trend Charts & Role Breakdown */
+.wp-chart-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 156px;
+  padding: 6px 2px 2px;
+}
+.wp-bar-chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 8px;
+  height: 132px;
+  padding-top: 18px;
+  border-bottom: 1px solid var(--wp-border);
+}
+.wp-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 4px;
+}
+.wp-bar-val {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--wp-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.wp-bar-track {
+  width: 100%;
+  max-width: 34px;
+  height: 82px;
+  border-radius: 6px 6px 2px 2px;
+  background: var(--wp-surface-sub);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.wp-bar-fill {
+  width: 100%;
+  border-radius: 6px 6px 2px 2px;
+  background: var(--wp-primary);
+  min-height: 3px;
+  transition: height 260ms var(--wp-ease);
+}
+.wp-bar-lbl {
+  font-size: 11px;
+  color: var(--wp-muted);
+  font-weight: 600;
+}
+.wp-role-bars { display: flex; flex-direction: column; gap: 9px; }
+.wp-role-row { display: flex; align-items: center; gap: 10px; font-size: 12.5px; }
+.wp-role-name { min-width: 96px; font-weight: 600; color: var(--wp-text-secondary); text-transform: capitalize; }
+.wp-role-track { flex: 1; height: 9px; background: var(--wp-surface-sub); border-radius: 99px; overflow: hidden; border: 1px solid var(--wp-border); }
+.wp-role-fill { height: 100%; background: var(--wp-primary); border-radius: 99px; transition: width 240ms var(--wp-ease); }
+.wp-role-fill.is-admin { background: #b45309; }
+.wp-role-fill.is-mentor { background: #15803d; }
+.wp-role-count { min-width: 36px; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--wp-text); }
+.wp-activity-kind {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+.wp-activity-kind.is-quiz { background: var(--wp-primary-soft); color: var(--wp-primary); }
+.wp-activity-kind.is-community { background: var(--wp-ok-soft); color: var(--wp-ok); }
+@media (max-width: 640px) {
+  .wp-grid-2 { grid-template-columns: 1fr; }
+  .wp-kpi { padding: 12px 14px; }
+  .wp-kpi-val { font-size: 21px; }
+  .wp-main { padding: 14px 12px 48px; }
+}
+

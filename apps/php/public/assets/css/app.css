@@ -1682,4 +1682,137 @@ html[data-app-embed="1"] .footer {
 @media (max-width: 640px) {
   .settings-subpanel { padding: 8px 14px 12px 14px; }
   .settings-divider { margin-left: 14px; }
+
+  /* Compact mobile dashboard tightening */
+  .hero { padding: 14px 14px; gap: 12px; }
+  .hero h1 { font-size: 1.32rem; line-height: 1.25; margin: 4px 0 6px; }
+  .hero .lead { font-size: 13px; line-height: 1.45; margin-bottom: 10px; }
+  .hero .actions { gap: 6px; }
+  .hero .actions .btn { min-height: 38px; padding: 0 11px; font-size: 12.5px; }
+  .kpi-grid { gap: 8px; }
+  .kpi { padding: 10px 12px; }
+  .kpi strong { font-size: 1.25rem; }
+  .section { margin-top: 16px; }
+  .section-head { margin-bottom: 8px; gap: 8px; }
+  .quick-rev-grid { gap: 8px; }
+  .quick-rev-card { padding: 12px; }
 }
+
+/* CBT Quick Exam Presets & OMR Bubble Sheet Simulator */
+.cbt-presets-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.cbt-presets-bar .btn.is-active {
+  background: var(--brand);
+  color: #fff;
+  border-color: var(--brand);
+}
+.cbt-omr-sheet {
+  margin-bottom: 14px;
+  border: 1.5px solid var(--border);
+}
+.cbt-omr-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border);
+}
+.cbt-omr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 6px 14px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 4px 2px;
+}
+.cbt-omr-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.cbt-omr-row.is-current {
+  background: var(--brand-soft);
+}
+.cbt-omr-qnum {
+  min-width: 26px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+}
+.cbt-omr-bubble {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+  background: transparent;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.cbt-omr-bubble:hover {
+  border-color: var(--brand);
+}
+.cbt-omr-bubble.is-filled {
+  background: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+.cbt-sol-box {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--elev);
+  border-left: 3px solid var(--brand);
+  font-size: 13px;
+  line-height: 1.5;
+}
+@media print {
+  body.print-omr-mode .topbar,
+  body.print-omr-mode .bottom-nav,
+  body.print-omr-mode #cbtWorkspace,
+  body.print-omr-mode #cbtResult,
+  body.print-omr-mode #cbtSetupForm,
+  body.print-omr-mode #cbtPresetsBar,
+  body.print-omr-mode #cbtPapersSection,
+  body.print-omr-mode #cbtPyqSection,
+  body.print-omr-mode .no-print {
+    display: none !important;
+  }
+  body.print-omr-mode #cbtOmrSheet {
+    display: block !important;
+    border: 1px solid #000 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  body.print-omr-mode .cbt-omr-grid {
+    max-height: none !important;
+    overflow: visible !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+  body.print-omr-mode .cbt-omr-bubble {
+    border-color: #000 !important;
+    color: #000 !important;
+  }
+  body.print-omr-mode .cbt-omr-bubble.is-filled {
+    background: #000 !important;
+    color: #fff !important;
+  }
+}
+

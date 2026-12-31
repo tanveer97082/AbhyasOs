@@ -369,6 +369,8 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/admin/teams/delete' => (new AdminController())->deleteTeam(),
         $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
+        $method === 'GET' && $path === '/api/admin/community/reported' => (new AdminController())->reportedCommunity(),
+        $method === 'POST' && $path === '/api/admin/community/action' => (new AdminController())->moderateCommunity(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
 
         // Phase 9.3 — Privacy operations

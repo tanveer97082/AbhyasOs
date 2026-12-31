@@ -3753,6 +3753,25 @@
       var chTitle = runtime.activeChapterMeta ? (runtime.activeChapterMeta.e || runtime.activeChapterMeta.h) : "this chapter";
       openAiTutorModal("Explain " + chTitle + " simply for board exam revision");
     });
+    var btnFastRecall = $("btnReaderFastRecall");
+    if (btnFastRecall) {
+      btnFastRecall.addEventListener("click", function () {
+        if (!window.AbhyasTopicRecall || typeof window.AbhyasTopicRecall.open !== "function") {
+          toast("Fast Recall module not loaded yet.");
+          return;
+        }
+        var sid = runtime.activeSubject ? String(runtime.activeSubject.i || "") : "";
+        var clsNum = Number(String(state.classLevel || "12").replace(/\D+/g, "")) || 12;
+        var board = (/cbse/i.test(String(state.board || "")) || /cb\d*$/i.test(sid)) ? "CBSE" : "BSEB";
+        var subject = sid.toLowerCase().replace(/(bseb|cb)?\d+$/i, "").trim();
+        var chapter = runtime.activeChapterMeta ? (Number(runtime.activeChapterMeta.i) || 1) : 1;
+        if (window.AbhyasTopicRecall.isSupported && !window.AbhyasTopicRecall.isSupported(clsNum, subject)) {
+          toast("Fast Recall is active for Class 11–12 Physics, Chemistry, Maths & Biology.");
+          return;
+        }
+        window.AbhyasTopicRecall.open({ clsNum: clsNum, subject: subject, chapter: chapter, board: board }, "", "");
+      });
+    }
     $("btnReaderBookmark").addEventListener("click", function () {
       if (!runtime.activeSubject || !runtime.activeChapterMeta) return;
       var sid = runtime.activeSubject.i;

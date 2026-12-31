@@ -377,7 +377,7 @@
   }
 
   function boot() {
-    // 1. PHP /notes integration
+    // PHP /notes integration
     if (document.getElementById('trInlinePanel')) {
       ['notesClass', 'notesSubject', 'notesChapter', 'notesTier'].forEach((id) => {
         document.getElementById(id)?.addEventListener('change', () => setTimeout(refreshInlinePanel, 60));
@@ -386,32 +386,7 @@
       setTimeout(refreshInlinePanel, 300);
     }
 
-    // 2. Android Simulator Notes Reader integration
-    const simBtn = document.getElementById('btnReaderFastRecall');
-    if (simBtn) {
-      simBtn.addEventListener('click', () => {
-        const phpLink = document.getElementById('linkReaderPhp');
-        let clsNum = 12, subject = 'physics', chapter = 1, board = 'BSEB';
-        try {
-          const href = phpLink?.getAttribute('href') || '';
-          const u = new URL(href, window.location.origin);
-          const cStr = u.searchParams.get('class') || '';
-          const sStr = u.searchParams.get('subject') || '';
-          const chStr = u.searchParams.get('chapter') || '';
-          if (cStr) clsNum = Number(cStr.replace(/\D+/g, '')) || 12;
-          if (/cbse|cb/i.test(cStr) || /cb/i.test(sStr)) board = 'CBSE';
-          if (sStr) subject = sStr.toLowerCase().replace(/(bseb|cb)?\d+$/i, '');
-          if (chStr) chapter = Number(chStr) || 1;
-        } catch {}
-        if (!isSupported(clsNum, subject)) {
-          alert('Fast Recall (Class 11–12 PCM/PCB) is currently active for Physics, Chemistry, Maths & Biology chapters.');
-          return;
-        }
-        openRecallModal({ clsNum, subject, chapter, board }, '', '');
-      });
-    }
-
-    window.AbhyasTopicRecall = { open: openRecallModal, refresh: refreshInlinePanel };
+    window.AbhyasTopicRecall = { open: openRecallModal, refresh: refreshInlinePanel, isSupported };
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

@@ -138,19 +138,20 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
 
     if (googleUser != null) {
         val displayTitle = if (isAdminDrawerActive) {
-            googleUser.displayName.trim()
-                .ifBlank { userName.takeIf { !it.equals("Student", true) && it != "छात्र" }.orEmpty() }
+            AppPreferences.getAdminDisplayName(this)
                 .ifBlank { roleLabel }
         } else {
             userName
         }
         val headerSubtitle = if (isAdminDrawerActive) {
-            googleUser.email.trim().ifBlank { "$roleLabel Console" }
+            val desig = AppPreferences.getAdminDesignation(this)
+            val mail = googleUser.email.trim()
+            if (mail.isNotBlank()) "$desig · $mail" else "$desig · $roleLabel"
         } else {
             classBoardLabel
         }
         val headerActionLabel = if (isAdminDrawerActive) {
-            "Admin Settings ›"
+            "Admin Profile ›"
         } else if (isEn) {
             "Profile & Account ›"
         } else {
@@ -165,9 +166,9 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             setOnClickListener {
                 dialog.dismiss()
                 if (isAdminDrawerActive) {
-                    openSettingsScreen(forceAdminMode = true)
+                    openAdminProfileScreen()
                 } else {
-                    openStudentProfileScreen()
+                    openStudentProfileScreen(forceMode = StudentProfileActivity.MODE_STUDENT)
                 }
             }
         }
@@ -536,6 +537,16 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
         }
 
         list.addView(makeSectionHeader("APP"))
+        list.addView(
+            makeItemCard(
+                icon = "👤",
+                title = "Admin Profile",
+                subtitle = "Identity, designation, role & console hub"
+            ) {
+                dialog.dismiss()
+                openAdminProfileScreen()
+            }
+        )
         list.addView(
             makeItemCard(
                 icon = "⚙️",

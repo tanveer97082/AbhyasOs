@@ -217,6 +217,15 @@ fun AppPreferences.getOrCreateDeviceUuid(context: Context): String {
     return created
 }
 
+fun AppPreferences.getStudentState(context: Context): String {
+    return prefs(context).getString(KEY_STUDENT_STATE, "Bihar")?.trim().orEmpty().ifBlank { "Bihar" }
+}
+
+fun AppPreferences.setStudentState(context: Context, state: String) {
+    val clean = state.trim().take(48).ifBlank { "Bihar" }
+    prefs(context).edit().putString(KEY_STUDENT_STATE, clean).apply()
+}
+
 fun AppPreferences.getStudentDistrict(context: Context): String {
     return prefs(context).getString(KEY_STUDENT_DISTRICT, "Patna")?.trim().orEmpty().ifBlank { "Patna" }
 }
@@ -224,6 +233,74 @@ fun AppPreferences.getStudentDistrict(context: Context): String {
 fun AppPreferences.setStudentDistrict(context: Context, district: String) {
     val clean = district.trim().take(48).ifBlank { "Patna" }
     prefs(context).edit().putString(KEY_STUDENT_DISTRICT, clean).apply()
+}
+
+fun AppPreferences.getAdminDisplayName(context: Context): String {
+    val saved = prefs(context).getString(KEY_ADMIN_DISPLAY_NAME, "").orEmpty().trim().take(48)
+    if (saved.isNotBlank() && !saved.equals("Student", ignoreCase = true)) return saved
+    val googleName = runCatching {
+        GoogleSignInManager.currentUser(context)?.displayName?.trim()?.take(48).orEmpty()
+    }.getOrNull().orEmpty()
+    if (googleName.isNotBlank() && !googleName.equals("Student", ignoreCase = true)) return googleName
+    val studentSaved = prefs(context).getString(KEY_STUDENT_NAME, "").orEmpty().trim().take(48)
+    if (studentSaved.isNotBlank() && !studentSaved.equals("Student", ignoreCase = true)) return studentSaved
+    return "Admin"
+}
+
+fun AppPreferences.setAdminDisplayName(context: Context, name: String) {
+    val clean = name.trim().take(48).ifBlank { "Admin" }
+    prefs(context).edit().putString(KEY_ADMIN_DISPLAY_NAME, clean).apply()
+}
+
+fun AppPreferences.getAdminDesignation(context: Context): String {
+    val saved = prefs(context).getString(KEY_ADMIN_DESIGNATION, "").orEmpty().trim().take(64)
+    if (saved.isNotBlank()) return saved
+    val role = GoogleSignInManager.getResolvedUserRole(context).trim().lowercase()
+    return when {
+        role == "super_admin" || role == "owner" -> "Super Administrator"
+        GoogleSignInManager.isAdmin(context) || role == "admin" -> "Platform Administrator"
+        role == "tutor" -> "Lead Subject Tutor"
+        role == "mentor" -> "Academic Mentor"
+        role == "tester" -> "QA & Release Reviewer"
+        else -> "Staff Administrator"
+    }
+}
+
+fun AppPreferences.setAdminDesignation(context: Context, designation: String) {
+    prefs(context).edit().putString(KEY_ADMIN_DESIGNATION, designation.trim().take(64)).apply()
+}
+
+fun AppPreferences.getAdminDepartment(context: Context): String {
+    val saved = prefs(context).getString(KEY_ADMIN_DEPARTMENT, "").orEmpty().trim()
+    return if (saved in ADMIN_DEPARTMENTS) saved else ADMIN_DEPARTMENTS.first()
+}
+
+fun AppPreferences.setAdminDepartment(context: Context, department: String) {
+    val clean = if (department in ADMIN_DEPARTMENTS) department else ADMIN_DEPARTMENTS.first()
+    prefs(context).edit().putString(KEY_ADMIN_DEPARTMENT, clean).apply()
+}
+
+fun AppPreferences.getAdminSupportContact(context: Context): String {
+    val saved = prefs(context).getString(KEY_ADMIN_SUPPORT_CONTACT, "").orEmpty().trim().take(96)
+    if (saved.isNotBlank()) return saved
+    return runCatching {
+        GoogleSignInManager.currentUser(context)?.email?.trim()?.take(96).orEmpty()
+    }.getOrNull().orEmpty()
+}
+
+fun AppPreferences.setAdminSupportContact(context: Context, contact: String) {
+    prefs(context).edit().putString(KEY_ADMIN_SUPPORT_CONTACT, contact.trim().take(96)).apply()
+}
+
+fun AppPreferences.getAdminDefaultHub(context: Context): String {
+    val saved = prefs(context).getString(KEY_ADMIN_DEFAULT_HUB, "home").orEmpty().trim().lowercase()
+    return if (saved in setOf("home", "users", "content", "system")) saved else "home"
+}
+
+fun AppPreferences.setAdminDefaultHub(context: Context, hub: String) {
+    val clean = hub.trim().lowercase()
+    val norm = if (clean in setOf("home", "users", "content", "system")) clean else "home"
+    prefs(context).edit().putString(KEY_ADMIN_DEFAULT_HUB, norm).apply()
 }
 
 fun AppPreferences.getPendingLeaderboardQueueJson(context: Context): String {

@@ -261,21 +261,26 @@ internal fun MainActivity.shareInstalledApkFromMain() {
 internal fun MainActivity.applyMediumLocalizationToChrome() {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
-        val rawName = AppPreferences.getStudentName(this).trim()
+        val studentChrome = isStudentChromeVisible()
+        val rawName = if (!studentChrome) {
+            AppPreferences.getAdminDisplayName(this).trim()
+        } else {
+            AppPreferences.getStudentName(this).trim()
+        }
         val displayUserName = when {
             rawName.isNotBlank() && !rawName.equals("Student", ignoreCase = true) -> rawName
             GoogleSignInManager.currentUser(this) == null && isPortalGuestMode -> "Guest"
             rawName.isNotBlank() -> rawName
-            else -> "Student"
+            else -> if (!studentChrome) "Admin" else "Student"
         }
-        val firstName = displayUserName.split(Regex("\\s+")).firstOrNull()?.takeIf { it.isNotBlank() } ?: "Student"
+        val firstName = displayUserName.split(Regex("\\s+")).firstOrNull()?.takeIf { it.isNotBlank() }
+            ?: if (!studentChrome) "Admin" else "Student"
         val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
         val greeting = when {
             hour < 12 -> "Good Morning"
             hour < 17 -> "Good Afternoon"
             else -> "Good Evening"
         }
-        val studentChrome = isStudentChromeVisible()
         val roleLabelPrefix = if (!studentChrome) {
             when (GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.US)) {
                 "super_admin" -> "👑 Owner"

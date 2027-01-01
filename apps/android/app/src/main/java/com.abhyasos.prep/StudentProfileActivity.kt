@@ -74,24 +74,32 @@ class StudentProfileActivity : AppCompatActivity() {
 
     companion object {
         const val EXTRA_ACTION = "student_profile_action"
+        const val EXTRA_PROFILE_MODE = "student_profile_mode"
+        const val MODE_STUDENT = "student"
+        const val MODE_ADMIN = "admin"
         const val ACTION_SAVED = "saved"
         const val ACTION_OPEN_AUTH = "open_auth"
         const val ACTION_SIGNED_OUT = "signed_out"
     }
 
-    private lateinit var binding: ActivityStudentProfileBinding
-    private lateinit var palette: NativeThemePalette
+    internal lateinit var binding: ActivityStudentProfileBinding
+    internal lateinit var palette: NativeThemePalette
 
     private var selectedGoal = "board"
     private var selectedBoard = "BSEB"
     private var selectedClass = "12"
     private var selectedStream = "pcmb"
     private var selectedTrackId = "bseb_science"
+    private var selectedState = "Bihar"
     private var selectedDistrict = "Patna"
     private var selectedTargetScore = 90
     private var selectedMedium = StudyMedium.HINDI
     private var selectedDailyGoal = 25
     private val selectedBaseSubs = mutableSetOf<String>()
+
+    internal var selectedAdminDepartment = AppPreferences.ADMIN_DEPARTMENTS.first()
+    internal var selectedAdminHub = "home"
+    internal val adminHubButtons = mutableListOf<Pair<String, MaterialButton>>()
 
     private var currentTrackList = STUDENT_TRACK_CATALOG
     private val mediumButtons = mutableListOf<Pair<StudyMedium, MaterialButton>>()
@@ -102,6 +110,15 @@ class StudentProfileActivity : AppCompatActivity() {
     private val scoreButtons = mutableListOf<Pair<Int, MaterialButton>>()
     private val dailyGoalButtons = mutableListOf<Pair<Int, MaterialButton>>()
     private val subjectCheckBoxes = mutableListOf<Pair<String, CheckBox>>()
+
+    internal fun isAdminProfileMode(): Boolean {
+        val explicit = intent?.getStringExtra(EXTRA_PROFILE_MODE)?.trim()?.lowercase(Locale.ENGLISH)
+        if (explicit == MODE_ADMIN) return true
+        if (explicit == MODE_STUDENT) return false
+        val resolvedRole = GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.ENGLISH)
+        return GoogleSignInManager.isAdmin(this) ||
+            resolvedRole in setOf("super_admin", "admin", "tutor", "mentor", "tester", "owner")
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
@@ -127,10 +144,11 @@ class StudentProfileActivity : AppCompatActivity() {
 
         binding.btnStudentProfileBack.setOnClickListener { finish() }
         setupNameWatcher()
-        setupDistrictSpinner()
+        setupStateAndDistrictControls()
         setupPillSelectors()
         setupTrackSpinner()
         setupSubjectGrid()
+        setupAdminProfileSection()
         setupActions()
 
         applyThemeAndLocalization()
@@ -149,9 +167,12 @@ class StudentProfileActivity : AppCompatActivity() {
         selectedStream = AppPreferences.getStudentStream(this)
         selectedTrackId = AppPreferences.getTargetTrackId(this)
         selectedDistrict = AppPreferences.getStudentDistrict(this)
+        selectedState = AppPreferences.getStudentState(this)
         selectedTargetScore = AppPreferences.getTargetBoardScore(this)
         selectedMedium = AppPreferences.getStudyMedium(this)
         selectedDailyGoal = AppPreferences.getDailyTargetGoal(this)
+        selectedAdminDepartment = AppPreferences.getAdminDepartment(this)
+        selectedAdminHub = AppPreferences.getAdminDefaultHub(this)
         selectedBaseSubs.clear()
         selectedBaseSubs.addAll(
             AppPreferences.getEnabledSubjects(this).map { AppPreferences.baseSubjectIdOf(it) }
@@ -163,7 +184,7 @@ class StudentProfileActivity : AppCompatActivity() {
 
     private fun isEnglishUi(): Boolean = true
 
-    private fun accentTextColor(): Int =
+    internal fun accentTextColor(): Int =
         if (NativeThemePaletteResolver.isLightColorInt(palette.accentColor)) {
             Color.parseColor("#0F172A")
         } else {
@@ -171,14 +192,46 @@ class StudentProfileActivity : AppCompatActivity() {
         }
 
     private fun setupNameWatcher() {
-        binding.etStudentName.setText(AppPreferences.getStudentName(this))
+        val savedName = AppPreferences.getStudentName(this)
+        binding.etStudentName.setText(if (savedName.equals("Student", ignoreCase = true)) "" else savedName)
         binding.etStudentName.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit
             override fun afterTextChanged(s: Editable?) {
-                refreshIdentityHeader()
+                if (!isAdminProfileMode()) refreshIdentityHeader()
             }
         })
+    }
+
+    private fun setupStateAndDistrictControls() {
+        val states = AppPreferences.INDIAN_STATES
+        binding.spStudentState.onItemSelectedListener = null
+        binding.spStudentState.adapter = makeThemedSpinnerAdapter(states)
+        val stateIdx = states.indexOfFirst { it.equals(selectedState, ignoreCase = true) }.coerceAtLeast(0)
+        binding.spStudentState.setSelection(stateIdx, false)
+        selectedState = states.getOrElse(stateIdx) { "Bihar" }
+        binding.spStudentState.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+            override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
+                selectedState = states.getOrElse(position) { "Bihar" }
+                updateDistrictInputVisibility()
+            }
+
+            override fun onNothingSelected(parent: AdapterView<*>?) = Unit
+        }
+        if (selectedDistrict !in AppPreferences.BIHAR_DISTRICTS) {
+            binding.etStudentCity.setText(selectedDistrict)
+        }
+        setupDistrictSpinner()
+        updateDistrictInputVisibility()
+    }
+
+    private fun updateDistrictInputVisibility() {
+        val isBihar = selectedState.equals("Bihar", ignoreCase = true)
+        binding.districtSpinnerBox.visibility = if (isBihar) View.VISIBLE else View.GONE
+        binding.etStudentCity.visibility = if (isBihar) View.GONE else View.VISIBLE
+        if (!isBihar && binding.etStudentCity.text.isNullOrBlank()) {
+            binding.etStudentCity.setText(if (selectedDistrict == "Patna") "" else selectedDistrict)
+        }
     }
 
     private fun setupDistrictSpinner() {
@@ -221,7 +274,7 @@ class StudentProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun makeThemedSpinnerAdapter(items: List<String>): ArrayAdapter<String> {
+    internal fun makeThemedSpinnerAdapter(items: List<String>): ArrayAdapter<String> {
         val dp = resources.displayMetrics.density
         return object : ArrayAdapter<String>(this, android.R.layout.simple_spinner_item, items) {
             override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
@@ -243,7 +296,7 @@ class StudentProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun <T> buildPillRow(
+    internal fun <T> buildPillRow(
         container: LinearLayout,
         options: List<Pair<T, String>>,
         targetList: MutableList<Pair<T, MaterialButton>>,
@@ -280,7 +333,7 @@ class StudentProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun <T> stylePillGroup(buttons: List<Pair<T, MaterialButton>>, activeValue: T) {
+    internal fun <T> stylePillGroup(buttons: List<Pair<T, MaterialButton>>, activeValue: T) {
         val accentBtnInk = accentTextColor()
         buttons.forEach { (value, btn) ->
             val active = value == activeValue
@@ -293,7 +346,7 @@ class StudentProfileActivity : AppCompatActivity() {
     private fun setupPillSelectors() {
         buildPillRow(
             binding.mediumRow,
-            listOf(StudyMedium.HINDI to "हिंदी माध्यम", StudyMedium.ENGLISH to "English"),
+            listOf(StudyMedium.ENGLISH to "English", StudyMedium.HINDI to "Hindi"),
             mediumButtons,
             textSizeSp = 12f
         ) { med ->
@@ -490,14 +543,41 @@ class StudentProfileActivity : AppCompatActivity() {
         }
 
         binding.btnSaveStudentProfile.setOnClickListener {
-            saveAndFinish()
+            if (isAdminProfileMode()) {
+                saveAdminProfileAndFinish()
+            } else {
+                saveAndFinish()
+            }
         }
     }
 
     private fun saveAndFinish() {
-        val cleanName = binding.etStudentName.text?.toString()?.trim().orEmpty().take(36).ifBlank { "Student" }
+        val rawName = binding.etStudentName.text?.toString()?.trim().orEmpty().take(36)
+        if (rawName.isBlank() || rawName.equals("Student", ignoreCase = true)) {
+            binding.etStudentName.error = "Full name is required"
+            binding.etStudentName.requestFocus()
+            Toast.makeText(this, "Please enter your full name.", Toast.LENGTH_SHORT).show()
+            return
+        }
+        val cleanState = AppPreferences.INDIAN_STATES
+            .getOrElse(binding.spStudentState.selectedItemPosition) { selectedState }
         val districts = AppPreferences.BIHAR_DISTRICTS
-        val pickedDistrict = districts.getOrElse(binding.spDistrict.selectedItemPosition) { selectedDistrict }
+        val pickedDistrict = if (cleanState.equals("Bihar", ignoreCase = true)) {
+            districts.getOrElse(binding.spDistrict.selectedItemPosition) { selectedDistrict }
+        } else {
+            val cityText = binding.etStudentCity.text?.toString()?.trim().orEmpty().take(48)
+            if (cityText.isBlank()) {
+                binding.etStudentCity.error = "District / city is required"
+                binding.etStudentCity.requestFocus()
+                Toast.makeText(this, "Please enter your district or city.", Toast.LENGTH_SHORT).show()
+                return
+            }
+            cityText
+        }
+        if (selectedBaseSubs.isEmpty()) {
+            Toast.makeText(this, "Select at least one subject.", Toast.LENGTH_SHORT).show()
+            return
+        }
         val suffix = resolveClassBoardSuffix(selectedClass, selectedBoard)
         // Competitive tracks: save ONLY the exam's fixed subjects.
         val fixedBases = AppPreferences.competitiveFixedBasesFor(
@@ -511,7 +591,8 @@ class StudentProfileActivity : AppCompatActivity() {
             selectedBaseSubs.map { "${it}$suffix" }.toSet()
         }
 
-        AppPreferences.setStudentName(this, cleanName)
+        AppPreferences.setStudentName(this, rawName)
+        AppPreferences.setStudentState(this, cleanState)
         AppPreferences.setStudentDistrict(this, pickedDistrict)
         AppPreferences.setGoalCategory(this, selectedGoal)
         AppPreferences.setStudentBoard(this, selectedBoard)
@@ -526,21 +607,23 @@ class StudentProfileActivity : AppCompatActivity() {
 
         Toast.makeText(
             this,
-            if (selectedMedium == StudyMedium.ENGLISH) {
-                "✓ Profile saved (Class $selectedClass · $selectedBoard)"
-            } else {
-                "✓ प्रोफ़ाइल सहेजी गई (कक्षा $selectedClass · $selectedBoard)"
-            },
+            "✓ Student profile saved (Class $selectedClass · $selectedBoard)",
             Toast.LENGTH_SHORT
         ).show()
 
-        setResult(RESULT_OK, Intent().putExtra(EXTRA_ACTION, ACTION_SAVED))
+        setResult(
+            RESULT_OK,
+            Intent()
+                .putExtra(EXTRA_ACTION, ACTION_SAVED)
+                .putExtra(EXTRA_PROFILE_MODE, MODE_STUDENT)
+        )
         finish()
     }
 
     @SuppressLint("SetTextI18n")
     private fun applyThemeAndLocalization() {
         val isEn = isEnglishUi()
+        val adminMode = isAdminProfileMode()
         val dp = resources.displayMetrics.density
         val isLightTopBar = NativeThemePaletteResolver.isLightColorInt(palette.topBarBg)
         val topBarInk = if (isLightTopBar) palette.primaryInk else Color.WHITE
@@ -558,7 +641,18 @@ class StudentProfileActivity : AppCompatActivity() {
         binding.studentProfileTopBar.setBackgroundColor(palette.topBarBg)
         binding.btnStudentProfileBack.setTextColor(topBarInk)
         binding.tvStudentProfileTopTitle.setTextColor(topBarInk)
-        binding.tvStudentProfileTopTitle.text = if (isEn) "Student Profile" else "विद्यार्थी प्रोफ़ाइल"
+        binding.tvStudentProfileTopTitle.text = if (adminMode) "Admin Profile" else "Student Profile"
+
+        val studentCards = listOf(
+            binding.cardStats,
+            binding.cardBasicInfo,
+            binding.cardClassGoal,
+            binding.cardSubjects,
+            binding.cardTarget
+        )
+        studentCards.forEach { it.visibility = if (adminMode) View.GONE else View.VISIBLE }
+        binding.btnPinWidget.visibility = if (adminMode) View.GONE else View.VISIBLE
+        binding.adminProfileSection.root.visibility = if (adminMode) View.VISIBLE else View.GONE
 
         listOf(
             binding.cardIdentity,
@@ -595,6 +689,7 @@ class StudentProfileActivity : AppCompatActivity() {
             binding.tvProfileMetaLine,
             binding.tvAccountSub,
             binding.tvNameLbl,
+            binding.tvStateLbl,
             binding.tvDistrictLbl,
             binding.tvMediumLbl,
             binding.tvGoalLbl,
@@ -619,23 +714,28 @@ class StudentProfileActivity : AppCompatActivity() {
         binding.etStudentName.background = inputDrawable()
         binding.etStudentName.setTextColor(palette.primaryInk)
         binding.etStudentName.setHintTextColor(palette.secondaryInk)
-        binding.etStudentName.hint = if (isEn) "Enter your full name" else "अपना पूरा नाम लिखें"
+        binding.etStudentName.hint = "Enter your full name"
+        binding.etStudentCity.background = inputDrawable()
+        binding.etStudentCity.setTextColor(palette.primaryInk)
+        binding.etStudentCity.setHintTextColor(palette.secondaryInk)
+        binding.stateSpinnerBox.background = inputDrawable()
         binding.districtSpinnerBox.background = inputDrawable()
         binding.trackSpinnerBox.background = inputDrawable()
-        setupDistrictSpinner()
+        setupStateAndDistrictControls()
         refreshTrackSpinner()
 
-        // Localized minimal labels
-        binding.tvBasicInfoHeading.text = if (isEn) "Basic Info" else "बुनियादी जानकारी"
-        binding.tvNameLbl.text = if (isEn) "Name" else "नाम"
-        binding.tvDistrictLbl.text = if (isEn) "District" else "ज़िला"
-        binding.tvMediumLbl.text = if (isEn) "Study Medium" else "माध्यम"
+        // Required field labels for Student Profile
+        binding.tvBasicInfoHeading.text = "Basic Info (Required *)"
+        binding.tvNameLbl.text = "Full Name *"
+        binding.tvStateLbl.text = "State *"
+        binding.tvDistrictLbl.text = "District / City *"
+        binding.tvMediumLbl.text = "Study Medium *"
 
-        binding.tvClassGoalHeading.text = if (isEn) "Class & Goal" else "कक्षा व लक्ष्य"
-        binding.tvGoalLbl.text = if (isEn) "Goal" else "लक्ष्य"
-        binding.tvClassLbl.text = if (isEn) "Class" else "कक्षा"
-        binding.tvBoardLbl.text = if (isEn) "Board" else "बोर्ड"
-        binding.tvTrackLbl.text = if (isEn) "Exam Track" else "परीक्षा ट्रैक"
+        binding.tvClassGoalHeading.text = "Class & Goal *"
+        binding.tvGoalLbl.text = "Goal *"
+        binding.tvClassLbl.text = "Class *"
+        binding.tvBoardLbl.text = "Board *"
+        binding.tvTrackLbl.text = "Exam Track"
 
         goalButtons.forEach { (id, btn) ->
             btn.text = when (id) {
@@ -645,7 +745,7 @@ class StudentProfileActivity : AppCompatActivity() {
             }
         }
 
-        binding.tvSubjectsHeading.text = if (isEn) "Subjects" else "विषय व स्ट्रीम"
+        binding.tvSubjectsHeading.text = "Subjects *"
         refreshSubjectHeading()
 
         val subjectLabels = mapOf(
@@ -673,7 +773,7 @@ class StudentProfileActivity : AppCompatActivity() {
         binding.btnPinWidget.backgroundTintList = ColorStateList.valueOf(palette.panelBg)
 
         binding.studentProfileBottomBar.setBackgroundColor(palette.panelBg)
-        binding.btnSaveStudentProfile.text = if (isEn) "✓ Save Profile" else "✓ प्रोफ़ाइल सहेजें"
+        binding.btnSaveStudentProfile.text = if (adminMode) "✓ Save Admin Profile" else "✓ Save Student Profile"
         binding.btnSaveStudentProfile.backgroundTintList = ColorStateList.valueOf(palette.accentColor)
         binding.btnSaveStudentProfile.setTextColor(accentBtnInk)
 
@@ -685,28 +785,38 @@ class StudentProfileActivity : AppCompatActivity() {
         stylePillGroup(scoreButtons, selectedTargetScore)
         stylePillGroup(dailyGoalButtons, selectedDailyGoal)
 
+        if (adminMode) {
+            applyAdminProfileThemeAndData()
+        }
         refreshIdentityHeader()
-        refreshStatsStrip()
-        refreshAutofetchStatus()
+        if (!adminMode) {
+            refreshStatsStrip()
+            refreshAutofetchStatus()
+        }
     }
 
     @SuppressLint("SetTextI18n")
-    private fun refreshIdentityHeader() {
+    internal fun refreshIdentityHeader() {
         val isEn = isEnglishUi()
+        val adminMode = isAdminProfileMode()
         val dp = resources.displayMetrics.density
         val googleUser = GoogleSignInManager.currentUser(this)
-        val typedName = binding.etStudentName.text?.toString()?.trim().orEmpty()
+        val typedName = if (adminMode) {
+            binding.adminProfileSection.etAdminName.text?.toString()?.trim().orEmpty()
+        } else {
+            binding.etStudentName.text?.toString()?.trim().orEmpty()
+        }
         val displayName = typedName.ifBlank {
-            if (googleUser != null) {
-                googleUser.displayName.ifBlank { if (isEn) "Student" else "छात्र" }
-            } else {
-                if (isEn) "Guest Student" else "अतिथि छात्र"
+            when {
+                adminMode -> AppPreferences.getAdminDisplayName(this)
+                googleUser != null -> googleUser.displayName.ifBlank { "Student" }
+                else -> "Guest Student"
             }
         }
         val accentBtnInk = accentTextColor()
 
         binding.tvProfileAvatar.text = if (googleUser != null) {
-            displayName.firstOrNull()?.uppercaseChar()?.toString() ?: "S"
+            displayName.firstOrNull()?.uppercaseChar()?.toString() ?: if (adminMode) "A" else "S"
         } else {
             "👤"
         }
@@ -754,10 +864,12 @@ class StudentProfileActivity : AppCompatActivity() {
             }
         }
 
-        binding.tvProfileMetaLine.text = if (isEn) {
-            "Class $selectedClass · $selectedBoard"
+        binding.tvProfileMetaLine.text = if (adminMode) {
+            val desig = binding.adminProfileSection.etAdminDesignation.text?.toString()?.trim().orEmpty()
+                .ifBlank { AppPreferences.getAdminDesignation(this) }
+            "$desig · $selectedAdminDepartment"
         } else {
-            "कक्षा $selectedClass · $selectedBoard"
+            "Class $selectedClass · $selectedBoard · $selectedState"
         }
 
         if (googleUser != null) {

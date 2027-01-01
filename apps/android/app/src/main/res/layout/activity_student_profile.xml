@@ -206,6 +206,11 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <include
+                android:id="@+id/adminProfileSection"
+                layout="@layout/include_admin_profile"
+                android:visibility="gone" />
+
             <!-- 2. Minimal Progress Strip -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardStats"
@@ -357,6 +362,27 @@
                         android:textSize="14sp" />
 
                     <TextView
+                        android:id="@+id/tvStateLbl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="State *"
+                        android:textSize="11.5sp"
+                        android:textStyle="bold" />
+
+                    <FrameLayout
+                        android:id="@+id/stateSpinnerBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp">
+
+                        <Spinner
+                            android:id="@+id/spStudentState"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp" />
+                    </FrameLayout>
+
+                    <TextView
                         android:id="@+id/tvDistrictLbl"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -375,6 +401,22 @@
                             android:layout_width="match_parent"
                             android:layout_height="48dp" />
                     </FrameLayout>
+
+                    <EditText
+                        android:id="@+id/etStudentCity"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="4dp"
+                        android:hint="Enter your district or city"
+                        android:imeOptions="actionDone"
+                        android:importantForAutofill="no"
+                        android:inputType="textCapWords"
+                        android:maxLength="48"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:singleLine="true"
+                        android:textSize="14sp"
+                        android:visibility="gone" />
 
                     <TextView
                         android:id="@+id/tvMediumLbl"

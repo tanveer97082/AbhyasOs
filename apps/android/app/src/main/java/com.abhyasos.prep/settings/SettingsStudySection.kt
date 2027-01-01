@@ -16,7 +16,11 @@ import kotlinx.coroutines.launch
 internal fun SettingsActivity.setupStudyAndOfflineSection() {
     binding.cardStudyPrefs.rowClassSubjects.setOnClickListener {
         runUiSafely("Open Class & Subjects") {
-            profileLauncher.launch(Intent(this, StudentProfileActivity::class.java))
+            profileLauncher.launch(
+                Intent(this, StudentProfileActivity::class.java).apply {
+                    putExtra(StudentProfileActivity.EXTRA_PROFILE_MODE, StudentProfileActivity.MODE_STUDENT)
+                }
+            )
         }
     }
     binding.cardStudyPrefs.rowStudyMedium.setOnClickListener {

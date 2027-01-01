@@ -154,12 +154,18 @@ object AppPreferences {
     internal const val KEY_NOTIFICATION_QUIET_START = "notifications_quiet_start"
     internal const val KEY_NOTIFICATION_QUIET_END = "notifications_quiet_end"
     internal const val KEY_DEVICE_UUID = "zero_login_device_uuid"
+    internal const val KEY_STUDENT_STATE = "student_profile_state_v1"
     internal const val KEY_STUDENT_DISTRICT = "student_bihar_district"
     internal const val KEY_GOAL_CATEGORY = "student_profile_goal_category"
     internal const val KEY_STUDENT_BOARD = "student_profile_board"
     internal const val KEY_CLASS_LEVEL = "student_profile_class_level"
     internal const val KEY_STREAM = "student_profile_stream"
     internal const val KEY_TARGET_TRACK_ID = "student_profile_target_track_id"
+    internal const val KEY_ADMIN_DISPLAY_NAME = "admin_profile_display_name_v1"
+    internal const val KEY_ADMIN_DESIGNATION = "admin_profile_designation_v1"
+    internal const val KEY_ADMIN_DEPARTMENT = "admin_profile_department_v1"
+    internal const val KEY_ADMIN_SUPPORT_CONTACT = "admin_profile_support_contact_v1"
+    internal const val KEY_ADMIN_DEFAULT_HUB = "admin_profile_default_hub_v1"
     internal const val KEY_FEATURE_CONTROLS_JSON = "app_feature_controls_json_v1"
     internal const val KEY_PENDING_LEADERBOARD_QUEUE = "pending_leaderboard_queue_v1"
     internal const val KEY_CACHED_LEADERBOARD_JSON = "cached_leaderboard_v1"
@@ -188,6 +194,16 @@ object AppPreferences {
     internal const val KEY_OPENCODE_PREFER_ONLINE = "opencode_prefer_online_v1"
     internal const val KEY_OFFLINE_CLASS_SYNC_META = "offline_class_sync_meta_v1"
 
+    val INDIAN_STATES: List<String> = listOf(
+        "Bihar", "Jharkhand", "Uttar Pradesh", "Delhi", "West Bengal",
+        "Madhya Pradesh", "Rajasthan", "Maharashtra", "Odisha", "Other"
+    )
+    val ADMIN_DEPARTMENTS: List<String> = listOf(
+        "Platform Operations",
+        "Content & Question Bank",
+        "Moderation & Support",
+        "Engineering & Releases"
+    )
     val BIHAR_DISTRICTS: List<String> = listOf(
         "Patna", "Gaya", "Muzaffarpur", "Bhagalpur", "Darbhanga", "Purnia", "Begusarai",
         "Saran (Chhapra)", "Nalanda", "Rohtas", "Vaishali", "Samastipur", "Katihar",

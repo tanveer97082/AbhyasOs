@@ -4,30 +4,37 @@
     android:height="48dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Obsidian Round Badge (#09090B) with Slate Ring (#1E293B) -->
+    <!-- Deep Slate Round Badge (#0B1120) with Ring (#1E293B) -->
     <path
         android:fillColor="#1E293B"
         android:pathData="M54,4a50,50 0 1,0 0,100a50,50 0 1,0 0,-100z" />
     <path
-        android:fillColor="#09090B"
+        android:fillColor="#0B1120"
         android:pathData="M54,7a47,47 0 1,0 0,94a47,47 0 1,0 0,-94z" />
-    <!-- Left Ascending Speed-Ribbon (#2563EB) -->
+    <!-- Floating Apex Bindu Dot -->
     <path
-        android:fillColor="#2563EB"
-        android:pathData="M27,80 L49.5,30 L57.5,30 L37.5,80 Z" />
-    <!-- Right Intersecting Speed-Ribbon (#10B981) -->
+        android:fillColor="#34D399"
+        android:pathData="M54,23.66 A2.96,2.96 0 1,0 54,29.58 A2.96,2.96 0 1,0 54,23.66 Z" />
+    <!-- Clean Rounded A Peak -->
     <path
-        android:fillColor="#10B981"
-        android:pathData="M50.5,30 L58.5,30 L81,80 L70.5,80 Z" />
-    <!-- Crossbar Bridge -->
+        android:pathData="M38.83,63.62 L51.41,36.98 C52.52,34.58 55.48,34.58 56.59,36.98 L69.17,63.62"
+        android:strokeWidth="8.14"
+        android:strokeColor="#14B8A6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Symmetrical Open Book Wings -->
     <path
-        android:fillColor="#06B6D4"
-        android:pathData="M42,60.5 L66,55.8 L68.5,62 L44.5,66.8 Z" />
-    <!-- Apex 4-Point North-Star Spark (#06B6D4) -->
+        android:pathData="M27.73,74.72 C36.61,70.28 45.49,71.76 54,77.31 C62.51,71.76 71.39,70.28 80.27,74.72"
+        android:strokeWidth="5.92"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Secondary Sky-Blue Page Echo -->
     <path
-        android:fillColor="#06B6D4"
-        android:pathData="M54,15 L56.3,22.8 L64,25 L56.3,27.2 L54,35 L51.7,27.2 L44,25 L51.7,22.8 Z" />
-    <path
-        android:fillColor="#ECFEFF"
-        android:pathData="M54,21.2 L55.1,23.9 L57.8,25 L55.1,26.1 L54,28.8 L52.9,26.1 L50.2,25 L52.9,23.9 Z" />
+        android:pathData="M35.87,82.49 C42.16,79.90 48.45,81.01 54,84.34 C59.55,81.01 65.84,79.90 72.13,82.49"
+        android:strokeWidth="2.59"
+        android:strokeAlpha="0.72"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>

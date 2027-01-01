@@ -4,30 +4,31 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- AbhyasOS Academic Emblem: Open Book base rising into an A Mastery Peak -->
-    <!-- A Peak (Electric Cobalt #2563EB) with triangular counter -->
+    <!-- AbhyasOS Book Peak Emblem (centered strictly within 66dp adaptive safe zone) -->
+    <!-- Floating Apex Bindu Dot (#34D399) -->
     <path
-        android:fillColor="#2563EB"
-        android:fillType="evenOdd"
-        android:pathData="M54,20 L76,74 L64.5,74 L60.3,61 L47.7,61 L43.5,74 L32,74 Z M54,40 L57.6,51 L50.4,51 Z" />
-    <!-- Right A leg overlay (Neon Emerald #10B981) -->
+        android:fillColor="#34D399"
+        android:pathData="M54,25.3 A2.8,2.8 0 1,0 54,30.9 A2.8,2.8 0 1,0 54,25.3 Z" />
+    <!-- Clean Rounded A Peak (#14B8A6 teal-emerald) -->
     <path
-        android:fillColor="#10B981"
-        android:pathData="M54,20 L76,74 L64.5,74 L60.3,61 L54,61 Z" />
-    <!-- Cyan crossbar (#06B6D4) -->
+        android:pathData="M39.65,63.1 L51.55,37.9 C52.6,35.63 55.4,35.63 56.45,37.9 L68.35,63.1"
+        android:strokeWidth="7.7"
+        android:strokeColor="#14B8A6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Symmetrical Open Book Wings (#F8FAFC) -->
     <path
-        android:fillColor="#06B6D4"
-        android:pathData="M45.2,59 L62.8,59 L65.2,65.8 L43,65.8 Z" />
-    <!-- Open Book base (Electric Cobalt) -->
+        android:pathData="M29.15,73.6 C37.55,69.4 45.95,70.8 54,76.05 C62.05,70.8 70.45,69.4 78.85,73.6"
+        android:strokeWidth="5.6"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Secondary Sky-Blue Page Echo (#38BDF8) -->
     <path
-        android:fillColor="#2563EB"
-        android:pathData="M15,76 C28.5,69.8 42.5,69.8 54,77 C65.5,69.8 79.5,69.8 93,76 L93,90.5 C79.5,84.5 65.5,84.5 54,91.5 C42.5,84.5 28.5,84.5 15,90.5 Z" />
-    <!-- Book spine highlight (Cyan) -->
-    <path
-        android:fillColor="#06B6D4"
-        android:pathData="M52.3,77.2 L55.7,77.2 L55.7,90.7 L52.3,90.7 Z" />
-    <!-- Cyan apex star (#06B6D4) -->
-    <path
-        android:fillColor="#06B6D4"
-        android:pathData="M54,6.8 L56.4,15.4 L65,17.8 L56.4,20.2 L54,28.8 L51.6,20.2 L43,17.8 L51.6,15.4 Z" />
+        android:pathData="M36.85,80.95 C42.8,78.5 48.75,79.55 54,82.7 C59.25,79.55 65.2,78.5 71.15,80.95"
+        android:strokeWidth="2.45"
+        android:strokeAlpha="0.72"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>

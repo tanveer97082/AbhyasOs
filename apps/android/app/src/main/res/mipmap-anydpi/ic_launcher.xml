@@ -4,30 +4,37 @@
     android:height="48dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Obsidian Squircle (#09090B) with Subtle Slate Border (#1E293B) -->
+    <!-- Deep Slate Squircle (#0B1120) with Subtle Rim (#1E293B) -->
     <path
         android:fillColor="#1E293B"
         android:pathData="M24,6h60c10,0 18,8 18,18v60c0,10 -8,18 -18,18H24C14,102 6,94 6,84V24C6,14 14,6 24,6z" />
     <path
-        android:fillColor="#09090B"
+        android:fillColor="#0B1120"
         android:pathData="M25,8h58c9.4,0 17,7.6 17,17v58c0,9.4 -7.6,17 -17,17H25C15.6,100 8,92.4 8,83V25C8,15.6 15.6,8 25,8z" />
-    <!-- Left Ascending Speed-Ribbon (#2563EB) -->
+    <!-- Floating Apex Bindu Dot -->
     <path
-        android:fillColor="#2563EB"
-        android:pathData="M26,82 L49,29 L57.5,29 L37,82 Z" />
-    <!-- Right Intersecting Speed-Ribbon (#10B981) -->
+        android:fillColor="#34D399"
+        android:pathData="M54,23.66 A2.96,2.96 0 1,0 54,29.58 A2.96,2.96 0 1,0 54,23.66 Z" />
+    <!-- Clean Rounded A Peak -->
     <path
-        android:fillColor="#10B981"
-        android:pathData="M50.5,29 L59,29 L82,82 L71,82 Z" />
-    <!-- Crossbar Bridge -->
+        android:pathData="M38.83,63.62 L51.41,36.98 C52.52,34.58 55.48,34.58 56.59,36.98 L69.17,63.62"
+        android:strokeWidth="8.14"
+        android:strokeColor="#14B8A6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Symmetrical Open Book Wings -->
     <path
-        android:fillColor="#06B6D4"
-        android:pathData="M42,61 L66.5,56 L69,62.5 L44.5,67.5 Z" />
-    <!-- Apex 4-Point North-Star Spark (#06B6D4) -->
+        android:pathData="M27.73,74.72 C36.61,70.28 45.49,71.76 54,77.31 C62.51,71.76 71.39,70.28 80.27,74.72"
+        android:strokeWidth="5.92"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Secondary Sky-Blue Page Echo -->
     <path
-        android:fillColor="#06B6D4"
-        android:pathData="M54,14 L56.4,22 L64.5,24.4 L56.4,26.8 L54,34.8 L51.6,26.8 L43.5,24.4 L51.6,22 Z" />
-    <path
-        android:fillColor="#ECFEFF"
-        android:pathData="M54,20.5 L55.1,23.3 L58,24.4 L55.1,25.5 L54,28.3 L52.9,25.5 L50,24.4 L52.9,23.3 Z" />
+        android:pathData="M35.87,82.49 C42.16,79.90 48.45,81.01 54,84.34 C59.55,81.01 65.84,79.90 72.13,82.49"
+        android:strokeWidth="2.59"
+        android:strokeAlpha="0.72"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>

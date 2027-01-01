@@ -129,10 +129,11 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         binding.topAppBar.btnTopBarTarget,
         binding.topAppBar.btnTopBarStreak,
         binding.topAppBar.btnTopBarGoogleAuth,
+        binding.topAppBar.btnAdminTopSearch,
+        binding.topAppBar.btnOpenNotices,
+        binding.topAppBar.btnAdminTopDemo,
         binding.topAppBar.btnAdminTopRefresh,
-        binding.topAppBar.btnQuickThemeToggle,
-        binding.topAppBar.btnAdminTopProfile,
-        binding.topAppBar.btnOpenSettings
+        binding.topAppBar.btnAdminTopSignOut
     ).forEach { chip ->
         chip.backgroundTintList = ColorStateList.valueOf(chipBg)
         chip.setTextColor(topBarInk)
@@ -361,15 +362,17 @@ internal fun MainActivity.updateTopBarVisibility() {
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
     val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
     val adminActionsVis = if (showTopBar && !studentChrome) View.VISIBLE else View.GONE
-    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
     binding.topAppBar.btnTopBarTarget.visibility = View.GONE
     binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
+    binding.topAppBar.btnAdminTopSearch.visibility = adminActionsVis
+    binding.topAppBar.btnOpenNotices.visibility = adminActionsVis
+    binding.topAppBar.btnAdminTopDemo.visibility = adminActionsVis
     binding.topAppBar.btnAdminTopRefresh.visibility = adminActionsVis
-    binding.topAppBar.btnQuickThemeToggle.visibility = if (adminActionsVis == View.VISIBLE && themeAllowed) View.VISIBLE else View.GONE
-    binding.topAppBar.btnAdminTopProfile.visibility = adminActionsVis
-    binding.topAppBar.btnOpenSettings.visibility = adminActionsVis
+    binding.topAppBar.btnAdminTopSignOut.visibility = adminActionsVis
+    binding.topAppBar.btnQuickThemeToggle.visibility = View.GONE
+    binding.topAppBar.btnOpenSettings.visibility = View.GONE
     binding.bottomNav.visibility = if (
         preLoginLocked || isExamModeActive || isFullScreenReading ||
             (!studentChrome && activeTabId != R.id.nav_tests)

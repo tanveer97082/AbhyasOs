@@ -8,14 +8,21 @@ import android.os.Bundle
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+import android.text.Editable
 import android.text.SpannableStringBuilder
 import android.text.Spanned
+import android.text.TextWatcher
 import android.text.style.AbsoluteSizeSpan
 import android.util.Log
 import android.view.View
+import android.widget.ArrayAdapter
+import android.widget.EditText
+import android.widget.LinearLayout
+import android.widget.ListView
 import android.widget.Toast
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import org.json.JSONObject
@@ -29,8 +36,14 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.topAppBar.btnOpenNavDrawer, "Open Navigation Drawer") {
         showNavigationDrawerDialog()
     }
+    setSafeClickListener(binding.topAppBar.btnAdminTopSearch, "Admin Command Search") {
+        showAdminTopCommandPaletteDialog()
+    }
     setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official Board Notices") {
         showOfficialBsebNoticesDrawer()
+    }
+    setSafeClickListener(binding.topAppBar.btnAdminTopDemo, "Demo & View As Menu") {
+        showAdminTopDemoSwitcherDialog()
     }
     setSafeClickListener(binding.topAppBar.btnAdminTopRefresh, "Sync Admin Dashboard") {
         bridgeAdminFetchDashboard()
@@ -38,8 +51,15 @@ internal fun MainActivity.setupTopBar() {
         bridgeAdminFetchJobStatus("topbar_jobs")
         Toast.makeText(this, "Syncing admin dashboard…", Toast.LENGTH_SHORT).show()
     }
-    setSafeClickListener(binding.topAppBar.btnAdminTopProfile, "Open Admin Profile") {
-        openAdminProfileScreen()
+    setSafeClickListener(binding.topAppBar.btnAdminTopSignOut, "Admin Sign Out") {
+        MaterialAlertDialogBuilder(this)
+            .setTitle("Sign Out?")
+            .setMessage("Sign out of your Admin session on this device?")
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Sign Out") { _, _ ->
+                bridgeRequestGoogleSignOut()
+            }
+            .show()
     }
     setSafeClickListener(binding.topAppBar.btnQuickThemeToggle, "Switch Reading Theme") {
         if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setSafeClickListener
@@ -134,6 +154,139 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.updateReadyBanner.btnBannerInstallUpdate, "Install ready update", installBannerClick)
     setSafeClickListener(binding.updateReadyBanner.root, "Install ready update", installBannerClick)
     refreshUpdateReadyBanner()
+}
+
+private data class AdminQuickCommand(
+    val label: String,
+    val tab: String,
+    val isHomeHub: Boolean = false,
+    val nativeAction: (() -> Unit)? = null
+)
+
+private fun MainActivity.showAdminTopCommandPaletteDialog() {
+    val commands = listOf(
+        AdminQuickCommand("🏠 Admin Home", "home", isHomeHub = true),
+        AdminQuickCommand("👥 Users & Students", "users"),
+        AdminQuickCommand("🎭 Create Demo Account", "demo_create") {
+            if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
+            dashboardWebView?.evaluateJavascript(
+                "if (window.__AbhyasOpenDemoAccountCreator) window.__AbhyasOpenDemoAccountCreator();",
+                null
+            )
+        },
+        AdminQuickCommand("🎭 Role Architect", "roles"),
+        AdminQuickCommand("📚 Question Bank & Tags", "questions"),
+        AdminQuickCommand("📝 Notes & CMS", "notes"),
+        AdminQuickCommand("🔴 Live Tests", "tests"),
+        AdminQuickCommand("🏆 Leaderboard Rules", "leaderboard"),
+        AdminQuickCommand("🔒 Uninstall Queue", "uninstall"),
+        AdminQuickCommand("🗑️ Deletion Requests", "deletions"),
+        AdminQuickCommand("🧩 Feature Flags", "features"),
+        AdminQuickCommand("🔐 Auth & OTP", "auth"),
+        AdminQuickCommand("🏪 Update Router", "updates"),
+        AdminQuickCommand("🔥 Firebase Studio", "studio"),
+        AdminQuickCommand("🐞 Crash Reports", "crashes"),
+        AdminQuickCommand("📜 Audit Log", "audit"),
+        AdminQuickCommand("👤 Admin Profile", "admin_profile") { openAdminProfileScreen() },
+        AdminQuickCommand("⚙️ Admin Settings", "admin_settings") { openSettingsScreen(forceAdminMode = true) }
+    )
+    val dp = resources.displayMetrics.density
+    val pad = (14 * dp).toInt()
+    val container = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setPadding(pad, (8 * dp).toInt(), pad, 0)
+    }
+    val etSearch = EditText(this).apply {
+        hint = "Search admin section or command…"
+        isSingleLine = true
+        setMinHeight((48 * dp).toInt())
+    }
+    val filtered = commands.toMutableList()
+    val adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, filtered.map { it.label }.toMutableList())
+    val listView = ListView(this).apply {
+        this.adapter = adapter
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            (280 * dp).toInt()
+        )
+    }
+    container.addView(etSearch)
+    container.addView(listView)
+
+    val dialog = MaterialAlertDialogBuilder(this)
+        .setTitle("🔍 Admin Command Palette")
+        .setView(container)
+        .setNegativeButton("Close", null)
+        .create()
+
+    etSearch.addTextChangedListener(object : TextWatcher {
+        override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
+        override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit
+        override fun afterTextChanged(s: Editable?) {
+            val q = s?.toString()?.trim()?.lowercase(Locale.ENGLISH).orEmpty()
+            filtered.clear()
+            filtered.addAll(
+                if (q.isBlank()) commands
+                else commands.filter { it.label.lowercase(Locale.ENGLISH).contains(q) || it.tab.contains(q) }
+            )
+            adapter.clear()
+            adapter.addAll(filtered.map { it.label })
+            adapter.notifyDataSetChanged()
+        }
+    })
+
+    listView.setOnItemClickListener { _, _, position, _ ->
+        val cmd = filtered.getOrNull(position) ?: return@setOnItemClickListener
+        dialog.dismiss()
+        if (cmd.nativeAction != null) {
+            cmd.nativeAction.invoke()
+            return@setOnItemClickListener
+        }
+        val needsSwitch = activeTabId != R.id.nav_dashboard
+        if (needsSwitch) switchTab(R.id.nav_dashboard)
+        val js = if (cmd.isHomeHub) {
+            "if (window.__AbhyasOpenAdminHome) window.__AbhyasOpenAdminHome('${cmd.tab}');"
+        } else {
+            "if (window.__AbhyasOpenAdminTab) window.__AbhyasOpenAdminTab('${cmd.tab}');"
+        }
+        if (needsSwitch) {
+            binding.root.postDelayed({
+                if (dashboardWebViewReady) dashboardWebView?.evaluateJavascript(js, null)
+            }, 120L)
+        } else if (dashboardWebViewReady) {
+            dashboardWebView?.evaluateJavascript(js, null)
+        }
+    }
+    dialog.show()
+}
+
+private fun MainActivity.showAdminTopDemoSwitcherDialog() {
+    val options = arrayOf(
+        "🎭 Create Loginable Demo Account",
+        "🎓 View As Student (Preview Learner UI)",
+        "⭐ View As Verified Topper",
+        "👨‍🏫 View As Tutor",
+        "↩ Reset to My Real Admin Role"
+    )
+    MaterialAlertDialogBuilder(this)
+        .setTitle("🎭 Demo Account & View As")
+        .setItems(options) { _, which ->
+            if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
+            val js = when (which) {
+                0 -> "if (window.__AbhyasOpenDemoAccountCreator) window.__AbhyasOpenDemoAccountCreator();"
+                1 -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('student');"
+                2 -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('topper');"
+                3 -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('tutor');"
+                else -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('');"
+            }
+            if (dashboardWebViewReady) {
+                dashboardWebView?.evaluateJavascript(js, null)
+            } else {
+                openSettingsScreen(forceAdminMode = true)
+            }
+        }
+        .setNegativeButton("Cancel", null)
+        .show()
 }
 
 

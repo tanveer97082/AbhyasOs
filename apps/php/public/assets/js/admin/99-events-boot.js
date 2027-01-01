@@ -86,6 +86,14 @@ document.querySelectorAll('[data-quick-jump]').forEach((b) => {
 document.querySelectorAll('[data-wp-nav]').forEach((b) => {
   b.addEventListener('click', () => switchTab(b.dataset.wpNav));
 });
+document.querySelectorAll('[data-wp-bbar]').forEach((b) => {
+  b.addEventListener('click', () => {
+    const cat = b.dataset.wpBbar;
+    const candidates = (typeof ADMIN_BBAR_CATEGORIES === 'object' && ADMIN_BBAR_CATEGORIES[cat]) || [];
+    const target = candidates.find((t) => allowedTabs.includes(t)) || allowedTabs[0];
+    if (target) switchTab(target);
+  });
+});
 
 function closeAdminTopMenus() {
   const pairs = [

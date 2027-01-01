@@ -1623,6 +1623,48 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
   .wp-grid-2 { grid-template-columns: 1fr; }
   .wp-kpi { padding: 12px 14px; }
   .wp-kpi-val { font-size: 21px; }
-  .wp-main { padding: 14px 12px 48px; }
+  .wp-main { padding: 14px 12px 84px; }
+}
+
+/* Synced 4-Tab Mobile Admin Bottom Navigation (matches Android Admin Bar) */
+.wp-bottom-bar { display: none; }
+@media (max-width: 900px) {
+  .wp-bottom-bar:not([hidden]) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--wp-surface, #ffffff);
+    border-top: 1px solid var(--wp-border, #e2e8f0);
+    padding: 4px 6px calc(4px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -2px 12px rgba(15, 23, 42, 0.08);
+  }
+  .wp-main { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+  .wp-bbar-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 48px;
+    border: 0;
+    background: transparent;
+    color: var(--wp-muted, #64748b);
+    font: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 4px 2px;
+    transition: background 140ms ease, color 140ms ease;
+  }
+  .wp-bbar-item.is-active {
+    color: var(--wp-primary, #059669);
+    background: var(--wp-primary-soft, rgba(5, 150, 105, 0.1));
+    font-weight: 700;
+  }
 }
 

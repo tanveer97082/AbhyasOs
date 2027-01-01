@@ -1,3 +1,21 @@
+// Synced 4-tab mobile Admin category map (matches Android Home | Users | Content | System)
+const ADMIN_BBAR_CATEGORIES = {
+  home: ['dashboard', 'search'],
+  users: ['users', 'teams', 'access-reviews', 'reports', 'my-reports', 'report-submission'],
+  content: ['mcqs', 'chapters', 'mcq-qa-report', 'media', 'feeds', 'bilingual-report', 'import-provenance', 'builder'],
+  system: ['settings', 'appearance', 'security', 'tools', 'ai', 'theme-tokens', 'theme-layout', 'theme-presets', 'theme-css'],
+};
+
+function syncAdminBottomBar(tab) {
+  let activeCat = 'home';
+  for (const [cat, tabs] of Object.entries(ADMIN_BBAR_CATEGORIES)) {
+    if (tabs.includes(tab)) { activeCat = cat; break; }
+  }
+  document.querySelectorAll('[data-wp-bbar]').forEach((b) => {
+    b.classList.toggle('is-active', b.dataset.wpBbar === activeCat);
+  });
+}
+
 // ---- Navigation ----
 function switchTab(tab) {
   if (!allowedTabs.includes(tab)) return;
@@ -7,6 +25,7 @@ function switchTab(tab) {
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[tab] || tab;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
   document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = p.dataset.wpPanel !== tab; });
+  syncAdminBottomBar(tab);
   setMobileDrawer(false);
   applyAdminLang();
 
@@ -50,6 +69,8 @@ function applyAuthUi(overview = null) {
     document.getElementById('wpAuthBtn')?.classList.remove('is-signed-in');
     roleBadge.hidden = true;
     if (newMenu) newMenu.hidden = true;
+    const wpBbar = document.getElementById('wpBottomBar');
+    if (wpBbar) wpBbar.hidden = true;
     if (typeof updateAdminTopAlerts === 'function') updateAdminTopAlerts(null);
     document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = true; });
     document.querySelectorAll('[data-wp-nav]').forEach((b) => { b.hidden = true; });
@@ -70,6 +91,8 @@ function applyAuthUi(overview = null) {
     const hasQuick = ['chapters', 'mcqs', 'feeds', 'teams'].some((t) => allowedTabs.includes(t));
     newMenu.hidden = !hasQuick;
   }
+  const wpBbarShow = document.getElementById('wpBottomBar');
+  if (wpBbarShow) wpBbarShow.hidden = false;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => { b.hidden = !allowedTabs.includes(b.dataset.wpNav); });
   document.querySelectorAll('.wp-menu-group[data-i18n-group]').forEach((g) => {
     const groupKey = g.dataset.i18nGroup;

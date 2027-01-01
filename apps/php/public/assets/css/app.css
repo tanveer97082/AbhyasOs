@@ -63,6 +63,16 @@ a:active { opacity: 0.8; }
 .nav-link.is-active .nav-icon { opacity: 1; }
 
 .topbar-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; min-width: 0; }
+
+/* Synced Mobile Chrome: keep top header bar on Dashboard/Home only; clean notch-safe view on other tabs */
+@media (max-width: 768px) {
+  body:not([data-page="dashboard"]):not([data-page="home"]) .topbar {
+    display: none;
+  }
+  body:not([data-page="dashboard"]):not([data-page="home"]) .main-content {
+    padding-top: max(12px, env(safe-area-inset-top, 0px));
+  }
+}
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
   width: 36px; height: 36px; border-radius: 8px;

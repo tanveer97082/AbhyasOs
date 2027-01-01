@@ -294,7 +294,7 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
         binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = "Dashboard"
         binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = "Notes & E-Books"
         binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = "Revision"
-        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = "Tests"
+        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = "Tests & Sets"
         binding.bottomNav.menu.findItem(R.id.nav_community)?.title = "Community"
 
         binding.btnNotesModeA4.text = "📝 A4 Chapter Notes"

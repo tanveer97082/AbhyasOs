@@ -163,9 +163,9 @@ $drawerPortalItems = [
 
 $bottomTabs = [
     ['id' => 'dashboard', 'href' => '/dashboard', 'label' => 'Dashboard'],
-    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes & Ebooks'],
+    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes & E-Books'],
     ['id' => 'revision', 'href' => '/revision', 'label' => 'Revision'],
-    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT / Tests'],
+    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'Tests & Sets'],
     ['id' => 'community', 'href' => '/community', 'label' => 'Community'],
 ];
 ?>

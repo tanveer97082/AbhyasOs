@@ -152,9 +152,9 @@ const I18N = {
     },
     bottom: {
       dashboard: 'Dashboard',
-      notes: 'Notes & Ebooks',
+      notes: 'Notes & E-Books',
       revision: 'Revision',
-      cbt: 'CBT / Tests',
+      cbt: 'Tests & Sets',
       community: 'Community',
     },
   },

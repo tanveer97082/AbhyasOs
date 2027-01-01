@@ -2024,6 +2024,26 @@ $classOptions = [
     </div>
   </div>
 
+  <!-- Synced 4-Tab Mobile Admin Bottom Navigation (matches Android Admin Bar) -->
+  <nav id="wpBottomBar" class="wp-bottom-bar" aria-label="Admin Navigation" hidden>
+    <button type="button" class="wp-bbar-item is-active" data-wp-bbar="home">
+      <?= adminSvgIcon('dashboard', 'wp-svg wp-svg-sm') ?>
+      <span>Home</span>
+    </button>
+    <button type="button" class="wp-bbar-item" data-wp-bbar="users">
+      <?= adminSvgIcon('users', 'wp-svg wp-svg-sm') ?>
+      <span>Users</span>
+    </button>
+    <button type="button" class="wp-bbar-item" data-wp-bbar="content">
+      <?= adminSvgIcon('chapters', 'wp-svg wp-svg-sm') ?>
+      <span>Content</span>
+    </button>
+    <button type="button" class="wp-bbar-item" data-wp-bbar="system">
+      <?= adminSvgIcon('settings', 'wp-svg wp-svg-sm') ?>
+      <span>System</span>
+    </button>
+  </nav>
+
   <script defer src="/assets/vendor/katex/katex.min.js"></script>
   <script defer src="/assets/vendor/katex/auto-render.min.js"></script>
   <script src="<?= Http::esc(Http::assetUrl('/assets/js/admin.js')) ?>" defer></script>

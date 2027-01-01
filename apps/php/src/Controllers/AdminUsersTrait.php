@@ -248,8 +248,9 @@ trait AdminUsersTrait
                     ':gb' => (int) $actor['id'],
                     ':rsn' => 'Created by admin user management',
                 ]);
-            } catch (\Throwable) {
+            } catch (\Throwable $e) {
                 // Non-fatal if role_grants is absent in minimal setups.
+                \App\Support\RequestLogger::log([], true, $e->getMessage());
             }
         }
 

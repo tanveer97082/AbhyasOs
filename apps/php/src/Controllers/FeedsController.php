@@ -375,8 +375,9 @@ final class FeedsController
                         $progressMap[$sid][$cid] = $best > 0 ? min(100, $best) : ($att > 0 ? 10 : 0);
                     }
                 }
-            } catch (\Throwable) {
+            } catch (\Throwable $e) {
                 // Keep static coverage if DB query fails
+                \App\Support\RequestLogger::log([], true, $e->getMessage());
             }
         }
 

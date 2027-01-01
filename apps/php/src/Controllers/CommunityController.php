@@ -786,8 +786,9 @@ final class CommunityController
                     ':desc' => $desc,
                 ]);
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Leave silently if table is not yet initialized.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
     }
 }

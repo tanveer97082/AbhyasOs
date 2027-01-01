@@ -230,8 +230,9 @@ trait AdminContentImportTrait
                     : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
                 $pdo->prepare($iSql)->execute([':k' => $provKey, ':v' => $provJson]);
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Non-fatal: audit log and snapshot file still record the batch.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
 
         $summary = [

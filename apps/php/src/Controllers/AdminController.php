@@ -137,8 +137,9 @@ final class AdminController
                     $dailyCountsMap[$dk]['avgAcc'] = round((float) ($row['acc'] ?? 0), 1);
                 }
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Leave zero-filled trend on error
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
 
         // Live student activity stream (recent quiz attempts + community posts)
@@ -158,7 +159,9 @@ final class AdminController
                     'ts' => (string) ($qr['ts'] ?? ''),
                 ];
             }
-        } catch (\Throwable) {}
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
+        }
         try {
             $cRows = $pdo->query(
                 "SELECT cm.content, cm.created_at AS ts, u.name AS user_name, g.code AS group_code
@@ -177,7 +180,9 @@ final class AdminController
                     'ts' => (string) ($cr['ts'] ?? ''),
                 ];
             }
-        } catch (\Throwable) {}
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
+        }
         usort($studentActivity, static fn(array $a, array $b): int => strcmp((string) ($b['ts'] ?? ''), (string) ($a['ts'] ?? '')));
         $studentActivity = array_slice($studentActivity, 0, 10);
 

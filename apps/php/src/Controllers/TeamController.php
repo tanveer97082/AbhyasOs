@@ -276,8 +276,9 @@ final class TeamController
             if ($dbInvite !== false && ($validDb = $validateOrigin((string) $dbInvite)) !== null) {
                 return $validDb;
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // site_settings table may not exist yet
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
 
         if (($appUrl = $validateOrigin(Env::get('APP_URL', ''))) !== null) {

@@ -151,8 +151,9 @@ final class IdempotencyHelper
     {
         try {
             $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => $settingKey]);
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Best-effort cleanup of expired row.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
     }
 

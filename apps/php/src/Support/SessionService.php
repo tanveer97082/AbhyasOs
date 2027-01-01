@@ -170,8 +170,9 @@ final class SessionService
                 $v = (int) ($row['setting_value'] ?? 30);
                 return $v > 0 ? $v : 30;
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // table may not exist yet
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
         return 30;
     }

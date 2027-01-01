@@ -138,8 +138,9 @@ final class AuthController
             $mfaStmt->execute([':uid' => (int) $row['id']]);
             $mfaRow = $mfaStmt->fetch();
             $mfaEnabled = is_array($mfaRow) && (int) ($mfaRow['enabled'] ?? 0) === 1;
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // user_mfa table may not exist yet; treat as MFA not enrolled.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
 
         if ($mfaEnabled) {
@@ -520,8 +521,9 @@ final class AuthController
             try {
                 $pdo->prepare('UPDATE users SET firebase_uid = :fuid WHERE id = :id')
                     ->execute([':fuid' => $firebaseUid, ':id' => $userId]);
-            } catch (\Throwable) {
+            } catch (\Throwable $e) {
                 // Column lands with the Phase-0 migration; login must not fail without it.
+                \App\Support\RequestLogger::log([], true, $e->getMessage());
             }
         }
 
@@ -780,8 +782,9 @@ final class AuthController
 
                 $this->createSession($userId, $deviceName, $trimmedUa, $ipHash);
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Login alerts and device session tracking must never block authentication.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
     }
 

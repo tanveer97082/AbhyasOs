@@ -14,6 +14,12 @@ final class TokenService
     private const ISSUER = 'abhyasos-php';
 
     /**
+     * Revoked entries whose expiry is older than this are pruned too, bounding
+     * the revoked-tokens store file size.
+     */
+    private const MAX_REVOKED_AGE_SECONDS = 30 * 24 * 60 * 60; // 30 days
+
+    /**
      * @param array<string, mixed> $claims
      */
     public static function issue(array $claims): string
@@ -63,6 +69,12 @@ final class TokenService
      */
     public static function revoke(string $token): void
     {
+        // Probabilistic periodic compaction (~1% of calls) so the store
+        // cannot grow unbounded between logouts.
+        if (mt_rand(1, 100) === 1) {
+            self::cleanupRevokedTokens();
+        }
+
         $payload = self::verifyClaims($token);
         if ($payload === null) {
             return;
@@ -108,6 +120,11 @@ final class TokenService
 
     private static function isRevoked(string $token): bool
     {
+        // Probabilistic periodic compaction (~1% of calls).
+        if (mt_rand(1, 100) === 1) {
+            self::cleanupRevokedTokens();
+        }
+
         $file = self::revokedTokensFile();
         if (!is_file($file)) {
             return false;
@@ -122,6 +139,52 @@ final class TokenService
         }
         $exp = $list[hash('sha256', trim($token))] ?? null;
         return is_int($exp) && $exp > time();
+    }
+
+    /**
+     * Compacts the revoked-tokens JSON store: drops entries whose `exp` is in
+     * the past and, to bound file size, entries whose expiry is more than
+     * MAX_REVOKED_AGE_SECONDS in the past, writing back only valid entries.
+     * Uses the same flock(LOCK_EX) file locking as revoke(). A missing or
+     * unreadable store is a no-op ("nothing revoked").
+     */
+    private static function cleanupRevokedTokens(): void
+    {
+        $file = self::revokedTokensFile();
+        if (!is_file($file)) {
+            return;
+        }
+        $fh = @fopen($file, 'c+');
+        if ($fh === false) {
+            return;
+        }
+        try {
+            flock($fh, LOCK_EX);
+            rewind($fh);
+            $raw = stream_get_contents($fh);
+            $list = is_string($raw) && $raw !== '' ? json_decode($raw, true) : [];
+            if (!is_array($list)) {
+                $list = [];
+            }
+            $now = time();
+            $expiresAt = $now - self::MAX_REVOKED_AGE_SECONDS;
+            $changed = false;
+            foreach ($list as $hash => $entryExp) {
+                if (!is_int($entryExp) || $entryExp <= $now || $entryExp < $expiresAt) {
+                    unset($list[$hash]);
+                    $changed = true;
+                }
+            }
+            if ($changed) {
+                rewind($fh);
+                ftruncate($fh, 0);
+                fwrite($fh, (string) json_encode($list));
+                fflush($fh);
+            }
+            flock($fh, LOCK_UN);
+        } finally {
+            fclose($fh);
+        }
     }
 
     private static function revokedTokensFile(): string

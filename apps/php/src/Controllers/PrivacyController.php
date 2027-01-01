@@ -358,8 +358,9 @@ final class PrivacyController
                 ':iph' => hash('sha256', \App\Support\Http::clientIp()),
                 ':reqid' => $requestId,
             ]);
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Table may not exist yet; fail silently to not break the caller.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
     }
 }

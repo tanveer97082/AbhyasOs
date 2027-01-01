@@ -176,8 +176,9 @@ final class TimetableController
                     $labels[$id] = (string) ($entry['e'] ?? $entry['h'] ?? $id);
                 }
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Fall back to subject_id label when notes dataset is unavailable.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
         foreach ($rows as &$row) {
             $sid = (string) ($row['subject_id'] ?? '');

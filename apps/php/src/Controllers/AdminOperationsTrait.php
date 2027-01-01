@@ -590,8 +590,9 @@ trait AdminOperationsTrait
             array_unshift($items, $entry);
             $items = array_slice($items, 0, 40);
             @file_put_contents($feedPath, json_encode(['ok' => true, 'updated_at' => gmdate('c'), 'items' => $items], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Best-effort broadcast mirror
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
     }
 }

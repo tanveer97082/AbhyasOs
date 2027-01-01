@@ -13,6 +13,18 @@ use App\Support\SessionService;
  */
 final class RoleMiddleware
 {
+    /**
+     * Request-scoped static cache of roles loaded from `role_permissions`.
+     * Populated once per request by loadRoles(); PHP-FPM processes are
+     * stateless per request, so this never leaks across requests.
+     *
+     * @var array<string, array{role_key: string, display_name: string, description: string, capabilities: array<int, string>, is_system: bool}>
+     */
+    private static array $roleCache = [];
+
+    /** @var bool */
+    private static bool $rolesLoaded = false;
+
     public const ALL_CAPABILITIES = [
         'manage_options',
         'edit_chapters',
@@ -198,6 +210,10 @@ final class RoleMiddleware
      */
     public static function loadRoles(): array
     {
+        if (self::$rolesLoaded) {
+            return self::$roleCache;
+        }
+
         $result = [];
         try {
             $rows = Database::pdo()->query(
@@ -222,8 +238,9 @@ final class RoleMiddleware
                     'is_system' => ((int) ($row['is_system'] ?? 0)) === 1,
                 ];
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Fallback to built-in matrix if DB table is not initialized yet
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
 
         // Ensure canonical system roles always exist even when an older DB only has legacy rows.
@@ -238,6 +255,9 @@ final class RoleMiddleware
                 ];
             }
         }
+
+        self::$roleCache = $result;
+        self::$rolesLoaded = true;
 
         return $result;
     }
@@ -367,8 +387,9 @@ final class RoleMiddleware
                 // Grant expired -> staff capabilities revoked.
                 return 'student';
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // If the grants table is not yet available, fall back to the stored role.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
         return $role;
     }
@@ -507,8 +528,9 @@ final class RoleMiddleware
                     $user['role'] = 'student';
                 }
             }
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
             // Table may not exist yet on fresh install; fall back to stored role.
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
         }
         return $user;
     }

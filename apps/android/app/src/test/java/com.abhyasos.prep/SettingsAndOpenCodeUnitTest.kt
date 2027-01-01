@@ -124,6 +124,7 @@ class SettingsAndOpenCodeUnitTest {
 
         val manifestXml = readAppFile("src/main/AndroidManifest.xml")
         assertTrue(manifestXml.contains(".OnlineAiClassActivity"))
+        assertTrue(manifestXml.contains("android.permission.REQUEST_INSTALL_PACKAGES"))
 
         val settingsKt = readAppFile("src/main/java/com.abhyasos.prep/SettingsActivity.kt")
         assertFalse(settingsKt.contains("cardBackupStorage"))

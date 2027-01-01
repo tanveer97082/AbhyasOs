@@ -92,12 +92,20 @@ internal fun MainActivity.launchReadyApkInstall(apkFile: File) {
             pendingInstallApkFile = null
         }
         is ApkInstallResult.NeedsUnknownSourcesPermission -> {
+            val opened = GitHubUpdater.launchUnknownSourcesSettings(
+                this,
+                unknownSourcesLauncher,
+                installRes.settingsIntent
+            )
             Toast.makeText(
                 this,
-                "Allow 'Install unknown apps' for AbhyasOS to finish updating.",
+                if (opened) {
+                    "Allow 'Install unknown apps' for AbhyasOS to finish updating."
+                } else {
+                    "Open Android Settings → Apps → AbhyasOS → Install unknown apps to install the update."
+                },
                 Toast.LENGTH_LONG
             ).show()
-            unknownSourcesLauncher.launch(installRes.settingsIntent)
         }
         is ApkInstallResult.Error -> {
             showActionError(installRes.message)

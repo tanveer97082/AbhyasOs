@@ -8,6 +8,7 @@ import android.net.Uri
 import android.os.Build
 import android.os.Environment
 import android.provider.Settings
+import androidx.activity.result.ActivityResultLauncher
 import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -646,6 +647,27 @@ object GitHubUpdater {
         } catch (ex: Exception) {
             ApkInstallResult.Error(ex.localizedMessage ?: "Failed to launch Android package installer.")
         }
+    }
+
+    fun launchUnknownSourcesSettings(
+        context: Context,
+        launcher: ActivityResultLauncher<Intent>,
+        primaryIntent: Intent
+    ): Boolean {
+        val candidates = listOf(
+            primaryIntent,
+            Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES),
+            Intent(
+                Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                Uri.parse("package:${context.packageName}")
+            )
+        )
+        for (candidate in candidates) {
+            if (runCatching { launcher.launch(candidate) }.isSuccess) {
+                return true
+            }
+        }
+        return false
     }
 
     fun getDownloadedReadyApk(context: Context): Pair<File, String>? {

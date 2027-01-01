@@ -8,8 +8,11 @@ import android.util.Log
 import android.view.View
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import org.json.JSONObject
+import java.io.File
 import java.util.Locale
 
 @SuppressLint("SetTextI18n")
@@ -348,17 +351,37 @@ internal fun SettingsActivity.downloadAndInstallRelease(release: GitHubReleaseIn
     binding.cardUpdates.tvDownloadProgress.text = "Starting download..."
 
     lifecycleScope.launch {
+        var installLaunched = false
         try {
-            val downloadResult = GitHubUpdater.downloadApk(
-                context = hostActivity,
-                release = release
-            ) { pct, downloaded, total ->
-                runOnUiThread {
-                    if (!isFinishing && !isDestroyed) {
-                        binding.cardUpdates.progressDownload.progress = pct
-                        val totalLabel = if (total > 0L) GitHubUpdater.formatBytes(total) else "..."
-                        binding.cardUpdates.tvDownloadProgress.text =
-                            "Downloading ${GitHubUpdater.formatBytes(downloaded)} / $totalLabel ($pct%)"
+            val cachedApk = withContext(Dispatchers.IO) {
+                val readyPath = AppPreferences.getReadyApkPath(hostActivity)
+                val readyTag = AppPreferences.getReadyApkTag(hostActivity)
+                val candidate = if (readyPath.isNotBlank()) File(readyPath) else null
+                if (candidate != null &&
+                    readyTag.equals(release.tagName, ignoreCase = true) &&
+                    candidate.name == release.apkName &&
+                    GitHubUpdater.isReleaseApkFileValid(candidate, release.apkSizeBytes, release.apkSha256)
+                ) {
+                    candidate
+                } else {
+                    null
+                }
+            }
+
+            val downloadResult = if (cachedApk != null) {
+                Result.success(cachedApk)
+            } else {
+                GitHubUpdater.downloadApk(
+                    context = hostActivity,
+                    release = release
+                ) { pct, downloaded, total ->
+                    runOnUiThread {
+                        if (!isFinishing && !isDestroyed) {
+                            binding.cardUpdates.progressDownload.progress = pct
+                            val totalLabel = if (total > 0L) GitHubUpdater.formatBytes(total) else "..."
+                            binding.cardUpdates.tvDownloadProgress.text =
+                                "Downloading ${GitHubUpdater.formatBytes(downloaded)} / $totalLabel ($pct%)"
+                        }
                     }
                 }
             }
@@ -371,15 +394,22 @@ internal fun SettingsActivity.downloadAndInstallRelease(release: GitHubReleaseIn
 
                 when (val installRes = GitHubUpdater.installApk(hostActivity, apkFile)) {
                     ApkInstallResult.InstallerLaunched -> {
+                        installLaunched = true
                         binding.cardUpdates.btnDownloadInstallApk.text = "Install Triggered"
                     }
                     is ApkInstallResult.NeedsUnknownSourcesPermission -> {
-                        Toast.makeText(
+                        val opened = GitHubUpdater.launchUnknownSourcesSettings(
                             hostActivity,
-                            "Grant 'Install unknown apps' permission to install the update.",
-                            Toast.LENGTH_LONG
-                        ).show()
-                        unknownSourcesLauncher.launch(installRes.settingsIntent)
+                            unknownSourcesLauncher,
+                            installRes.settingsIntent
+                        )
+                        val msg = if (opened) {
+                            "Allow 'Install unknown apps' for AbhyasOS, then tap Install APK."
+                        } else {
+                            "Open Android Settings → Apps → AbhyasOS → Install unknown apps, then tap Install APK."
+                        }
+                        binding.cardUpdates.tvDownloadProgress.text = msg
+                        Toast.makeText(hostActivity, msg, Toast.LENGTH_LONG).show()
                     }
                     is ApkInstallResult.Error -> {
                         binding.cardUpdates.tvDownloadProgress.text = "Install error: ${installRes.message}"
@@ -399,14 +429,19 @@ internal fun SettingsActivity.downloadAndInstallRelease(release: GitHubReleaseIn
         } catch (ex: Exception) {
             Log.e("SettingsActivity", "APK download or install failed unexpectedly", ex)
             if (!isFinishing && !isDestroyed) {
-                binding.cardUpdates.tvDownloadProgress.text = "Update failed. Please try again."
-                Toast.makeText(hostActivity, "Update failed. Please try again.", Toast.LENGTH_LONG).show()
+                val detail = ex.localizedMessage?.takeIf { it.isNotBlank() } ?: "Please try again."
+                binding.cardUpdates.tvDownloadProgress.text = "Update failed: $detail"
+                Toast.makeText(hostActivity, "Update failed: $detail", Toast.LENGTH_LONG).show()
             }
         } finally {
             if (!isFinishing && !isDestroyed) {
                 binding.cardUpdates.btnDownloadInstallApk.isEnabled = true
                 binding.cardUpdates.rowCheckUpdates.isEnabled = true
-                binding.cardUpdates.btnDownloadInstallApk.text = getString(R.string.btn_download_install_apk)
+                binding.cardUpdates.btnDownloadInstallApk.text = when {
+                    installLaunched -> "Install Downloaded APK"
+                    pendingInstallApkFile?.exists() == true -> "Install Downloaded APK"
+                    else -> getString(R.string.btn_download_install_apk)
+                }
             }
         }
     }

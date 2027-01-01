@@ -25,11 +25,11 @@ The monorepo contains **two synced deployables** sharing one unified catalog and
 
 ### Android App
 <p align="center">
-  <img src="docs/store-screenshots/AbhyasOS_1_Dashboard.png" width="180" alt="Android Dashboard — exam countdown, syllabus ring, and daily goal" />
-  <img src="docs/store-screenshots/AbhyasOS_2_CBT_OMR.png" width="180" alt="Android CBT & OMR Practice — live MCQ exam with timer and question palette" />
-  <img src="docs/store-screenshots/AbhyasOS_3_Night_Reader.png" width="180" alt="Android Night PDF Reader — offline notes with diagram-preserving dark mode" />
-  <img src="docs/store-screenshots/AbhyasOS_4_Tracks_Languages.png" width="180" alt="Android Tracks & Medium — multi-board track and subject medium selector" />
-  <img src="docs/store-screenshots/AbhyasOS_5_Scorecard.png" width="180" alt="Android Scorecard — instant analytics, streak shield, and focus sync" />
+  <img src="docs/store-screenshots/AbhyasOS_App_0_Welcome.png" width="175" alt="Android Welcome & Sign-In — English UI, Google, Email, OTP, and Guest mode" />
+  <img src="docs/store-screenshots/AbhyasOS_App_1_Onboarding.png" width="175" alt="Android Profile Setup — Step 1 of 6 student onboarding wizard" />
+  <img src="docs/store-screenshots/AbhyasOS_App_2_Notes.png" width="175" alt="Android Notes & E-Books — Class 10 BSEB with unified Science card" />
+  <img src="docs/store-screenshots/AbhyasOS_App_4_Tests.png" width="175" alt="Android Tests & Sets — Team Test and chapter progress bars" />
+  <img src="docs/store-screenshots/AbhyasOS_App_5_Community.png" width="175" alt="Android Community — auto-created subject-wise doubt channels" />
 </p>
 
 ### Web Portal (`https://abhyasos.dpdns.org`)

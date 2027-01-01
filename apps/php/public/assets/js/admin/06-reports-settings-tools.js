@@ -89,6 +89,61 @@ async function refreshReports() {
     box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
     toast(err.message, 'error');
   }
+
+  // Also load reported community doubts
+  const commBox = document.getElementById('wpCommunityReportsBox');
+  const commBadge = document.getElementById('wpCommReportsBadge');
+  if (commBox) {
+    try {
+      const cdata = await api('/api/admin/community/reported');
+      const msgs = Array.isArray(cdata.messages) ? cdata.messages : [];
+      if (commBadge) commBadge.textContent = `${msgs.length} flagged`;
+      clear(commBox);
+      for (const m of msgs) {
+        const actions = el('div', { class: 'wp-toolbar' },
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm',
+            text: 'Dismiss Report',
+            onclick: async () => {
+              try {
+                await api('/api/admin/community/action', { method: 'POST', body: { messageId: m.id, action: 'dismiss' } });
+                toast('Report dismissed.', 'ok');
+                refreshReports();
+              } catch (err) { toast(err.message, 'error'); }
+            },
+          }),
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm wp-btn-danger',
+            text: 'Delete Message',
+            onclick: async () => {
+              try {
+                await api('/api/admin/community/action', { method: 'POST', body: { messageId: m.id, action: 'delete' } });
+                toast('Community message deleted.', 'ok');
+                refreshReports();
+              } catch (err) { toast(err.message, 'error'); }
+            },
+          })
+        );
+        commBox.appendChild(el('div', { class: 'wp-card wp-stack' },
+          el('div', { class: 'wp-row' },
+            el('div', { class: 'wp-toolbar' },
+              el('span', { class: 'wp-badge wp-badge-warn', text: `${m.report_count || 1} reports` }),
+              el('span', { class: 'wp-muted', text: `${m.group_code || 'ROOM'} · by ${m.author_name || 'Student'}` })
+            ),
+            el('span', { class: 'wp-muted wp-tabular', text: m.created_at || '' })
+          ),
+          el('p', { class: 'wp-item-title', text: m.content || '' }),
+          actions
+        ));
+      }
+      if (!msgs.length) commBox.appendChild(renderEmpty('No flagged doubts', 'Reported community messages will appear here for moderation.'));
+    } catch (_err) {
+      clear(commBox);
+      commBox.appendChild(renderEmpty('Unavailable', 'Could not load reported community messages right now.'));
+    }
+  }
 }
 
 // ---- 8. Settings & Flags ----

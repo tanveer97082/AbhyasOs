@@ -544,12 +544,6 @@
         const savedTotal = state.savedQuestions.filter((q2) => fn.isSubjectEnabled(q2.subjectId)).length;
         const showTeamTestCard = fn.isPortalFeatureActive("practice_tests") || fn.isPortalFeatureActive("exam_packs");
         let html2 = `
-        <div class="subhdr-sticky">
-          <div class="subhdr-title-wrap">
-            <div class="subhdr-title">📝 ${fn.t("Tests & Exam Sets", "टेस्ट व परीक्षा सेट")}</div>
-            <div class="subhdr-sub">${fn.t("Choose a subject to start", "शुरू करने के लिए विषय चुनें")}</div>
-          </div>
-        </div>
         ${showTeamTestCard ? `<button type="button" class="tt-entry-card" id="btnOpenTeamTestModal">
           <div class="tt-entry-left">
             <span class="tt-entry-ico" aria-hidden="true">👥</span>

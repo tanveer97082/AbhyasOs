@@ -671,7 +671,7 @@
     function renderFai() {
       const faiHost = ensureFaiHost();
       refreshModelBadge();
-      if (!fai.open || fn.isPortalExamActive() || !fn.isPortalFeatureActive("ai_tutor")) {
+      if (!fai.open || state.portalXpModalOpen || fn.isPortalExamActive() || !fn.isPortalFeatureActive("ai_tutor")) {
         faiHost.innerHTML = "";
         fn.syncPortalOverlayScrollLockAndFocus();
         return;
@@ -873,7 +873,14 @@
       const ocrBtn = document.getElementById("faiOcr");
       if (ocrBtn) {
         ocrBtn.addEventListener("click", function() {
+          if (typeof fn.canUseChatImageQuotaPortal === "function" && !fn.canUseChatImageQuotaPortal()) {
+            const qCheck = fn.getChatImgQuotaPortal();
+            fai.status = isEn ? `📷 Daily photo limit reached (${qCheck.used}/${qCheck.limit} at Lv.${fn.getPortalXpUnlocks().level}). Level up in XP Hub!` : `📷 आज की फ़ोटो सीमा पूर्ण (${qCheck.used}/${qCheck.limit}, Lv.${fn.getPortalXpUnlocks().level})। XP Hub में लेवल बढ़ाएँ!`;
+            renderFai();
+            return;
+          }
           if (window.AndroidBridge && typeof window.AndroidBridge.captureAndRecognizeAnswer === "function") {
+            if (typeof fn.consumeChatImageQuotaPortal === "function") fn.consumeChatImageQuotaPortal();
             fai.status = isEn ? "📷 Opening OCR Scanner (Hindi / English / Urdu)..." : "📷 OCR स्कैनर खुल रहा है (हिंदी / English / उर्दू)...";
             renderFai();
             try {

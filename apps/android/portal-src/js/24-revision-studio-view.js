@@ -796,12 +796,6 @@
       `;
       }
       const html = `
-      <div class="subhdr-sticky rev-subhdr-minimal">
-        <div class="subhdr-title-wrap">
-          <div class="subhdr-title">⚡ ${fn.t("Smart Revision", "स्मार्ट रिवीज़न")}</div>
-          <div class="subhdr-sub">${activeChIds.length} ${fn.t(activeChIds.length === 1 ? "Chapter" : "Chapters", "अध्याय")} · ${fn.t("Focused Recall", "सटीक अभ्यास")}</div>
-        </div>
-      </div>
       ${_sharedRenderQrSubjectScopeRowHtml({
         subjectLabel: qrSubSummary ? fn.formatSubjectName(qrSubSummary) : "",
         scopeLabel: chTriggerLbl,

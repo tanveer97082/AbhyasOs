@@ -86,6 +86,78 @@ document.querySelectorAll('[data-quick-jump]').forEach((b) => {
 document.querySelectorAll('[data-wp-nav]').forEach((b) => {
   b.addEventListener('click', () => switchTab(b.dataset.wpNav));
 });
+
+function closeAdminTopMenus() {
+  const pairs = [
+    ['wpRefreshList', 'wpRefreshBtn'],
+    ['wpAlertsList', 'wpAlertsBtn'],
+  ];
+  for (const [listId, btnId] of pairs) {
+    const list = document.getElementById(listId);
+    const btn = document.getElementById(btnId);
+    if (list) list.hidden = true;
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+}
+
+document.getElementById('wpRefreshBtn')?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const list = document.getElementById('wpRefreshList');
+  const willOpen = list && list.hidden;
+  closeAdminTopMenus();
+  if (list && willOpen) {
+    list.hidden = false;
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+  }
+});
+
+document.getElementById('wpAlertsBtn')?.addEventListener('click', async (e) => {
+  e.stopPropagation();
+  const list = document.getElementById('wpAlertsList');
+  const willOpen = list && list.hidden;
+  closeAdminTopMenus();
+  if (list && willOpen) {
+    list.hidden = false;
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+    if (currentUser) {
+      try { updateAdminTopAlerts(await api('/api/admin/overview')); } catch { /* ignore */ }
+    }
+  }
+});
+
+document.getElementById('wpRefreshActive')?.addEventListener('click', () => {
+  closeAdminTopMenus();
+  if (allowedTabs.length) switchTab(activeTab);
+  toast('Active tab refreshed.', 'info');
+});
+
+document.getElementById('wpRefreshDashboard')?.addEventListener('click', async () => {
+  closeAdminTopMenus();
+  if (typeof loadDashboard === 'function') await loadDashboard();
+  toast('Dashboard stats reloaded.', 'info');
+});
+
+document.getElementById('wpRefreshAlerts')?.addEventListener('click', async () => {
+  closeAdminTopMenus();
+  if (!currentUser) return;
+  try {
+    updateAdminTopAlerts(await api('/api/admin/overview'));
+    toast('Alerts & counts synced.', 'info');
+  } catch { /* ignore */ }
+});
+
+document.querySelectorAll('[data-alert-jump]').forEach((b) => {
+  b.addEventListener('click', () => {
+    closeAdminTopMenus();
+    const target = b.dataset.alertJump;
+    if (target) switchTab(target);
+  });
+});
+
+document.addEventListener('click', (e) => {
+  if (!e.target.closest?.('#wpRefreshMenu, #wpAlertsMenu')) closeAdminTopMenus();
+});
+
 document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
   const btn = e.currentTarget;
   if (currentUser || authToken) {

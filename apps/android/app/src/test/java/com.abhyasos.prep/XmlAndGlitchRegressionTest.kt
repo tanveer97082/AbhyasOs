@@ -170,10 +170,11 @@ class XmlAndGlitchRegressionTest {
         assertEquals(View.GONE, activity.findViewById<BottomNavigationView>(R.id.bottomNav).visibility)
 
         // View As Student restores student top badges and bottom nav
+        // Note: btnTopBarTarget is intentionally kept GONE in student view (top-bar target icon removed).
         activity.portalStudentChromeOverride = true
         activity.updateTopBarVisibility()
         assertTrue(activity.isStudentChromeVisible())
-        assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarTarget).visibility)
+        assertEquals(View.GONE, activity.findViewById<View>(R.id.btnTopBarTarget).visibility)
         assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarStreak).visibility)
         assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarXp).visibility)
         assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarLeaderboard).visibility)

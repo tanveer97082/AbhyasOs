@@ -798,6 +798,7 @@
     function renderPortalTargetModalHtml(subs, completedMap, stepsDone, chDone, cardsDone, step1Done, step2Done, step3Done) {
       if (!state.portalTargetModalOpen) return "";
       const p = state.portalTargetPlan;
+      const tbPend = typeof fn.loadPortalGamification === "function" ? Number((fn.loadPortalGamification().buffs || {}).targetBonusXpPending || 0) : 0;
       const targetSubObj = fn.getPortalAutoShuffledSubject(subs, completedMap) || subs[0];
       const cdChs = targetSubObj && targetSubObj.chapterSummaries ? targetSubObj.chapterSummaries : [];
       const nextUnreadCh = cdChs.find((c) => !completedMap[`${targetSubObj.id}_${c.id}`]) || cdChs[0];
@@ -813,12 +814,13 @@
           </div>
           <div style="font-size:11.2px;color:var(--muted);margin-bottom:10px;">
             🔀 ${fn.t("Auto-Shuffle Focus:", "ऑटो-शफ़ल विषय:")} <strong style="color:var(--brand);">${fn.esc(targetSubObj ? fn.subjectShortLabel(targetSubObj) : "Biology")}</strong>
+            ${tbPend > 0 ? `<span style="margin-left:8px;color:var(--ok-ink);font-weight:800;">· 🎡 +${tbPend} XP ${fn.t("Target Boost active", "टारगेट बूस्ट सक्रिय")}</span>` : ""}
           </div>
           <div class="target-steps-timeline">
             <div class="target-step-card ${step1Done ? "done" : ""}">
               <span class="target-step-badge">${step1Done ? "✓" : "1"}</span>
               <div class="target-step-body">
-                <div class="target-step-title"><span>${fn.t(`Read ${p.chaptersGoal} Unread Chapter`, `${p.chaptersGoal} अपठित अध्याय पढ़ें`)}</span><span style="font-size:10.8px;color:var(--brand);">${chDone}/${p.chaptersGoal}</span></div>
+                <div class="target-step-title"><span>${fn.t(`Read ${p.chaptersGoal} Unread Chapter`, `${p.chaptersGoal} अपठित अध्याय पढ़ें`).replace("Unread Chapter", p.chaptersGoal === 1 ? "Unread Chapter" : "Unread Chapters")}</span><span style="font-size:10.8px;color:var(--brand);">${chDone}/${p.chaptersGoal}</span></div>
                 <div class="target-step-sub">${fn.esc(nextUnreadCh ? `${targetSubObj ? fn.formatSubjectName(targetSubObj) : ""} · Ch ${nextUnreadCh.id}: ${fn.chapterDisplayTitle(nextUnreadCh, fn.useEnglishFor(targetSubObj ? targetSubObj.id : "biology"))}` : fn.t("All chapters read!", "सभी अध्याय पूर्ण!"))}</div>
                 <div class="target-step-mini-bar"><div class="target-step-mini-fill" style="width:${step1Pct}%;"></div></div>
               </div>
@@ -1132,6 +1134,12 @@
         state.portalTargetModalOpen = true;
         fn.renderDashboard();
       };
+      const xpDashBtn = document.getElementById("btnDashOpenXpBreakdown");
+      if (xpDashBtn) {
+        xpDashBtn.onclick = function() {
+          if (typeof window.openXpBreakdownModal === "function") window.openXpBreakdownModal();
+        };
+      }
       const closeTargetBtn = document.getElementById("btnClosePortalTarget");
       if (closeTargetBtn) closeTargetBtn.onclick = function() {
         state.portalTargetModalOpen = false;

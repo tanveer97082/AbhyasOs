@@ -114,6 +114,19 @@
         fn.renderPortalGlobalOverlays();
         return;
       }
+      if (state.portalLeaderboardPageOpen) {
+        if (window.AndroidBridge && typeof window.AndroidBridge.setXpHubFullscreen === "function") {
+          try { window.AndroidBridge.setXpHubFullscreen(false); } catch (_e) {}
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.setLeaderboardPage === "function") {
+          try { window.AndroidBridge.setLeaderboardPage(true); } catch (_e) {}
+        }
+        const lbHtml = `<div class="portal-lb-page-wrap">${fn.renderPortalLeaderboardModalHtml()}${fn.renderPortalInfoPagesModalHtml()}</div>`;
+        fn.setPortalAppHtml(lbHtml);
+        fn.bindDashboardEvents();
+        fn.renderPortalGlobalOverlays();
+        return;
+      }
       let subs = fn.loadSubjectsIndex();
       // Competitive tracks (NEET/JEE/IAT/CUET/olympiads...): show ONLY the
       // exam's fixed subjects on the dashboard. Board profiles untouched.
@@ -162,6 +175,12 @@
         }
       }
       if (portalStudentFacing) {
+        if (window.AndroidBridge && typeof window.AndroidBridge.setXpHubFullscreen === "function") {
+          try { window.AndroidBridge.setXpHubFullscreen(!!(portalStudentFacing && state.portalXpModalOpen)); } catch (_e) {}
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.setLeaderboardPage === "function") {
+          try { window.AndroidBridge.setLeaderboardPage(false); } catch (_e) {}
+        }
         if (window.AndroidBridge && window.AndroidBridge.updateTopBarTargetBadge) {
           try {
             window.AndroidBridge.updateTopBarTargetBadge(stepsDone, 3);
@@ -384,6 +403,7 @@
             <div>
               <div class="dash-ring-title">${fn.t("Board Readiness", "बोर्ड तैयारी")}</div>
               <div class="dash-ring-sub">${subs.length} ${fn.t("Active Subjects", "सक्रिय विषय")}</div>
+              <button type="button" class="dash-xp-inline-link" id="btnDashOpenXpBreakdown">⭐ ${portalXp.totalXp} XP · ${portalXp.spinsRemaining > 0 ? fn.t(`🎡 ${portalXp.spinsRemaining} Spins →`, `🎡 ${portalXp.spinsRemaining} स्पिन →`) : portalXp.unclaimedCount > 0 ? fn.t(`${portalXp.unclaimedCount} reward ready →`, `${portalXp.unclaimedCount} रिवॉर्ड क्लेम करें →`) : fn.t("XP Hub →", "XP हब →")}</button>
             </div>
           </div>
           ${fn.renderPortalKpiGridHtml([
@@ -429,7 +449,6 @@
           <div class="dash-mastery-unified-head">
             <div>
               <span class="dash-svg-chart-title">📚 ${fn.t("Subject Progress", "विषय प्रगति")}</span>
-              <div class="dash-mastery-unified-hint">${fn.t("Tap any subject to view detailed stats, weak topics & quick actions", "विस्तृत जानकारी, कमज़ोर टॉपिक व अभ्यास के लिए विषय पर टैप करें")}</div>
             </div>
             <span class="dash-mastery-overall-pill">${syllabusPct}%</span>
           </div>
@@ -646,6 +665,7 @@
       html += fn.renderPortalSubjectDetailModalHtml(subs, completedChaptersMap);
       html += fn.renderPortalStreakModalHtml();
       html += fn.renderPortalXpBreakdownModalHtml();
+      html += typeof fn.renderPortalSpinModalHtml === "function" ? fn.renderPortalSpinModalHtml() : "";
       html += fn.renderPortalTargetModalHtml(subs, completedChaptersMap, stepsDone, chDoneToday, cardsDoneToday, step1Done, step2Done, step3Done);
       html += fn.renderPortalLeaderboardModalHtml();
       html += fn.renderPortalLiveTestPopupHtml();

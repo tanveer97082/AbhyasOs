@@ -369,8 +369,8 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
         displayName: 'Tanveer Alam',
       };
       ctx.window.onNativeGoogleAuthResult(JSON.stringify(mockAuthState));
-      if (!appEl.innerHTML.includes('Admin Command Dashboard')) {
-        fail('Admin Command Dashboard did not render for admin role');
+      if (!appEl.innerHTML.includes('adm-cmd-shell') || !appEl.innerHTML.includes('data-adm-home-tab="home"')) {
+        fail('Admin Command shell (adm-cmd-shell) did not render for admin role');
       }
       const lastCall = roleChromeCalls[roleChromeCalls.length - 1];
       if (!lastCall || lastCall[0] !== 'admin' || lastCall[1] !== false) {

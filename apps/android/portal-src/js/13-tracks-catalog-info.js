@@ -728,17 +728,17 @@
   `;
   }
   function renderCountdownCardHtml(opts) {
+    const hasMultiYears = Array.isArray(opts.availYears) && opts.availYears.length > 1;
+    const yearPillsHtml = hasMultiYears ? `<div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}</div>` : "";
     if (!opts.activeSlot) {
       return `
       <section class="countdown-card">
         <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">🎯 ${esc(opts.kickerText)}</div>
+          <div style="min-width:0;flex:1 1 200px;">
+            <div class="countdown-kicker"><span>🎯 ${esc(opts.kickerText)}</span></div>
             <div class="countdown-sub">${esc(opts.useEn ? "Exam schedule not announced yet" : "परीक्षा कार्यक्रम अभी घोषित नहीं है")}</div>
           </div>
-          <div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">
-            ${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
-          </div>
+          ${yearPillsHtml}
         </div>
       </section>
     `;
@@ -746,17 +746,20 @@
     const cdParts = computeExamCountdown(opts.activeSlot.examIso);
     const subLabel = opts.useEn ? opts.activeSlot.labelEn : opts.activeSlot.labelHi;
     const subDate = opts.useEn ? opts.activeSlot.dateEn || opts.activeSlot.dateLabelEn || "" : opts.activeSlot.dateHi || opts.activeSlot.dateLabelHi || "";
+    const tp = subDate ? String(subDate).split("·").map((x) => x.trim()).filter(Boolean) : [];
+    const sDate = tp[0] ? tp[0].replace(new RegExp(",?\\s*" + String(opts.year || "") + "\\b"), "").trim() : "";
+    const tm = tp.slice(1).join(" · ");
+    const sched = [sDate, tm].filter(Boolean).join(" · ");
+    const hasPills = Array.isArray(opts.pills) && opts.pills.length > 0;
     const daysStr = opts.padDays ? String(cdParts.days).padStart(2, "0") : String(cdParts.days);
     return `
       <section class="countdown-card">
         <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">🎯 ${esc(opts.kickerText)}</div>
-            <div class="countdown-sub">${esc(subLabel)}${subDate ? ` · ${esc(subDate)}` : ""}</div>
+          <div style="min-width:0;flex:1 1 200px;">
+            <div class="countdown-kicker"><span>🎯 ${esc(opts.kickerText)}</span>${sched ? ` <span class="cd-kicker-date">📅 ${esc(sched)}</span>` : ""}</div>
+            ${!hasPills && subLabel ? `<div class="countdown-sub">${esc(subLabel)}</div>` : ""}
           </div>
-          <div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">
-            ${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
-          </div>
+          ${yearPillsHtml}
         </div>
         <div class="countdown-grid">
           <div class="countdown-box">
@@ -772,13 +775,13 @@
             <div class="countdown-lbl">${esc(opts.minsLabel)}</div>
           </div>
         </div>
-        <div class="countdown-pills">
+        ${hasPills ? `<div class="countdown-pills">
           ${opts.pills.map(
       (item) => `
             <button type="button" class="countdown-pill ${item.subjectId === opts.selectedSubjectId ? "active" : ""}" data-cd-sub="${esc(item.subjectId)}">${esc(opts.useEn ? item.labelEn : item.labelHi)}</button>
           `
     ).join("")}
-        </div>
+        </div>` : ""}
       </section>
     `;
   }

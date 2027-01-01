@@ -1,1667 +1,215 @@
-  function createRolesEntitlementsAndVault(ctx) {
-    const { shared, state, fn, MODE } = ctx;
-    const {
-      BIHAR_DISTRICTS: _SHARED_BIHAR_DISTRICTS,
-      APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
-      KNOWN_THEME_IDS: _SHARED_KNOWN_THEME_IDS,
-      resolveAllowedThemes: _sharedResolveAllowedThemes,
-      resolveFeatureAccess: _sharedResolveFeatureAccess,
-      sanitizeFeatureGrantsMap: _sharedSanitizeFeatureGrantsMap
-    } = shared;
-    const PORTAL_SEEN_KEY = "bseb_seen_history_v1";
-    const PORTAL_OB_KEY = "bseb_onboarding_done";
-    const targetBlend = { l1: 25, l2: 30, l3: 30, l4: 15 };
-    const PORTAL_TARGET_PLAN_KEY = "bseb_daily_target_plan_v1";
-    const PORTAL_MIDWAY_NOTES_KEY = "bseb_in_progress_notes_v1";
-    const PORTAL_MIDWAY_REV_KEY = "bseb_in_progress_rev_v1";
-    function savePortalTargetPlan() {
-      state.portalTargetPlan.focusSubjectId = "auto";
-      try {
-        localStorage.setItem(PORTAL_TARGET_PLAN_KEY, JSON.stringify(state.portalTargetPlan));
-        localStorage.setItem("bseb_daily_target_goal_v1", String(state.portalTargetPlan.questionsGoal || 10));
-      } catch (_e) {
-      }
-      state.targetDailyGoal = state.portalTargetPlan.questionsGoal || 10;
-      if (window.AndroidBridge && window.AndroidBridge.setDailyTargetGoal) {
-        window.AndroidBridge.setDailyTargetGoal(state.targetDailyGoal);
-      }
-    }
-    function loadPortalInProgressNotes() {
-      try {
-        const raw = localStorage.getItem(PORTAL_MIDWAY_NOTES_KEY);
-        const arr = raw ? JSON.parse(raw) : [];
-        return Array.isArray(arr) ? arr.slice(0, 4) : [];
-      } catch (_e) {
-        return [];
-      }
-    }
-    function clearPortalInProgressNote(subId, chId) {
-      const next = loadPortalInProgressNotes().filter((it) => !(it && it.subjectId === subId && Number(it.chapterId) === Number(chId)));
-      try {
-        localStorage.setItem(PORTAL_MIDWAY_NOTES_KEY, JSON.stringify(next));
-      } catch (_e) {
-      }
-    }
-    function loadPortalInProgressRev() {
-      try {
-        const raw = localStorage.getItem(PORTAL_MIDWAY_REV_KEY);
-        const p = raw ? JSON.parse(raw) : null;
-        return p && p.subjectId && p.total > 1 ? p : null;
-      } catch (_e) {
-        return null;
-      }
-    }
-    function clearPortalInProgressRev() {
-      try {
-        localStorage.removeItem(PORTAL_MIDWAY_REV_KEY);
-      } catch (_e) {
-      }
-    }
-    function getPortalAutoShuffledSubject(subs, completedMap) {
-      if (!subs || !subs.length) return null;
-      const withUnread = subs.filter((s) => (s.chapterSummaries || []).some((c) => !completedMap[`${s.id}_${c.id}`]));
-      const pool = withUnread.length > 0 ? withUnread : subs;
-      const d = /* @__PURE__ */ new Date();
-      const key = `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-      let h = 0;
-      for (let i = 0; i < key.length; i++) h = h * 31 + key.charCodeAt(i) >>> 0;
-      const dp = fn.getDailyProgressPortal();
-      const idx = (h + (dp.chaptersDone && dp.chaptersDone.length || 0) + (dp.testsDone || 0)) % pool.length;
-      return pool[idx] || pool[0];
-    }
-    function getPortalTargetLayerLabel(l) {
-      if (l === 1) return fn.t("L1 Easy", "L1 आसान");
-      if (l === 2) return fn.t("L2 Moderate", "L2 मध्यम");
-      if (l === 3) return fn.t("L3 Board VVI", "L3 बोर्ड VVI");
-      if (l === 4) return fn.t("L4 Hard", "L4 कठिन");
-      return fn.t("Mix L1–L4", "मिश्रण L1–L4");
-    }
-    const PORTAL_AVATARS = [
-      { id: "scholar", labelEn: "Scholar", labelHi: "विद्वान", bg: "#0F4C5C", fg: "#E0F2FE", svg: '<path d="M24 10L6 18l18 8 18-8-18-8z" fill="#38BDF8"/><path d="M13 22v9c0 3 5 6 11 6s11-3 11-6v-9l-11 5-11-5z" fill="#E0F2FE"/><path d="M40 20v11" stroke="#FACC15" stroke-width="2.5" stroke-linecap="round"/>' },
-      { id: "bio", labelEn: "Bio Lab", labelHi: "जीव विज्ञान", bg: "#065F46", fg: "#D1FAE5", svg: '<path d="M16 10c0 10 16 10 16 20M32 10c0 10-16 10-16 20" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="17" y1="15" x2="31" y2="15" stroke="#A7F3D0" stroke-width="2.2"/><line x1="19" y1="20" x2="29" y2="20" stroke="#A7F3D0" stroke-width="2.2"/><line x1="17" y1="25" x2="31" y2="25" stroke="#A7F3D0" stroke-width="2.2"/><circle cx="24" cy="36" r="3" fill="#6EE7B7"/>' },
-      { id: "physics", labelEn: "Atom", labelHi: "भौतिकी", bg: "#1E3A8A", fg: "#DBEAFE", svg: '<ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#60A5FA" stroke-width="2.2" transform="rotate(30 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#38BDF8" stroke-width="2.2" transform="rotate(-30 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#93C5FD" stroke-width="2.2" transform="rotate(90 24 24)"/><circle cx="24" cy="24" r="3.6" fill="#FACC15"/>' },
-      { id: "chem", labelEn: "Flask", labelHi: "रसायन", bg: "#7C2D12", fg: "#FFEDD5", svg: '<path d="M19 10h10M21 10v8l-9 15a3 3 0 0 0 2.6 4.5h18.8A3 3 0 0 0 36 33l-9-15v-8" fill="none" stroke="#FDBA74" stroke-width="2.6" stroke-linejoin="round"/><path d="M15.5 29h17l3.2 5.2a1.8 1.8 0 0 1-1.5 2.8H13.8a1.8 1.8 0 0 1-1.5-2.8L15.5 29z" fill="#FB923C"/><circle cx="22" cy="25" r="1.6" fill="#FEF08A"/><circle cx="27" cy="22" r="1.3" fill="#FEF08A"/>' },
-      { id: "math", labelEn: "Maths", labelHi: "गणित", bg: "#4C1D95", fg: "#EDE9FE", svg: '<text x="24" y="31" text-anchor="middle" fill="#C4B5FD" font-size="22" font-weight="900" font-family="serif">&pi;</text><circle cx="13" cy="14" r="2.2" fill="#F472B6"/><circle cx="35" cy="34" r="2.2" fill="#38BDF8"/>' },
-      { id: "rocket", labelEn: "Topper", labelHi: "टॉपर", bg: "#9A3412", fg: "#FEF3C7", svg: '<path d="M24 9c6 5 8 12 8 19l-8 4-8-4c0-7 2-14 8-19z" fill="#FEF3C7"/><circle cx="24" cy="20" r="3.2" fill="#0F4C5C"/><path d="M16 25l-5 5 5 1M32 25l5 5-5 1" fill="#FB923C"/><path d="M21 33l3 6 3-6" fill="#FACC15"/>' },
-      { id: "book", labelEn: "NCERT", labelHi: "NCERT", bg: "#0E7490", fg: "#CFFAFE", svg: '<path d="M10 14c5-2 10-1 14 2 4-3 9-4 14-2v20c-5-2-10-1-14 2-4-3-9-4-14-2V14z" fill="#ECFEFF"/><line x1="24" y1="16" x2="24" y2="36" stroke="#0E7490" stroke-width="2.2"/>' },
-      { id: "owl", labelEn: "Night Owl", labelHi: "रात्रि अध्ययन", bg: "#1F2937", fg: "#FDE68A", svg: '<circle cx="24" cy="25" r="13" fill="#374151"/><circle cx="18.5" cy="23" r="4.5" fill="#FEF3C7"/><circle cx="29.5" cy="23" r="4.5" fill="#FEF3C7"/><circle cx="18.5" cy="23" r="2" fill="#111827"/><circle cx="29.5" cy="23" r="2" fill="#111827"/><path d="M22 28l2 3 2-3z" fill="#F59E0B"/>' }
-    ];
-    function renderPortalAvatarSvg(avatarId) {
-      const av = PORTAL_AVATARS.find((a) => a.id === avatarId) || PORTAL_AVATARS[0];
-      return `<svg viewBox="0 0 48 48" width="52" height="52" aria-hidden="true" style="display:block;flex-shrink:0;"><rect width="48" height="48" rx="14" fill="${av.bg}"/>${av.svg}</svg>`;
-    }
-    function getPortalSubjectAccent(subjectId) {
-      const map = { biology: "#059669", physics: "#0284C7", chemistry: "#7C3AED", mathematics: "#D97706", english: "#E11D48", hindi: "#EA580C", urdu: "#0D9488" };
-      return map[subjectId] || "#0F4C5C";
-    }
-    function renderPortalSubjectBadge(subjectId, useEn) {
-      const id = String(subjectId || "").toLowerCase();
-      const map = {
-        physics: { en: "PHY", hi: "भौतिकी" },
-        chemistry: { en: "CHEM", hi: "रसायन" },
-        biology: { en: "BIO", hi: "जीव" },
-        mathematics: { en: "MATH", hi: "गणित" },
-        english: { en: "ENG", hi: "ENG" },
-        hindi: { en: "HIN", hi: "हिंदी" },
-        urdu: { en: "URD", hi: "اردو" }
-      };
-      const info = map[id] || { en: id.slice(0, 4).toUpperCase() || "SUB", hi: id.slice(0, 4).toUpperCase() || "विषय" };
-      const lbl = fn.isUrduSubjectPortal(id) ? info.hi : useEn ? info.en : info.hi;
-      const cls = map[id] ? `sub-ind-${id}` : "";
-      return `<span class="sub-ind-badge ${cls}"><span class="sub-ind-swatch" aria-hidden="true"></span>${fn.esc(lbl)}</span>`;
-    }
-    function getPortalGreeting(isEn) {
-      const hr = (/* @__PURE__ */ new Date()).getHours();
-      if (hr < 12) return isEn ? "Good morning" : "सुप्रभात";
-      if (hr < 17) return isEn ? "Good afternoon" : "नमस्कार";
-      return isEn ? "Good evening" : "शुभ संध्या";
-    }
-    const portalAiModelStatus = {
-      state: "RULE_BASED_ACTIVE",
-      statusLabel: "Not Downloaded",
-      progress: 0,
-      downloadedMb: 0,
-      totalMb: 180,
-      modelTier: (function() {
-        try {
-          if (window.AndroidBridge && window.AndroidBridge.getAiModelTier) {
-            return window.AndroidBridge.getAiModelTier() === "standard" ? "standard" : "lite";
-          }
-        } catch (_e) {
-        }
-        return "lite";
-      })()
-    };
-    function refreshPortalAiModelStatusFromBridge(raw) {
-      try {
-        const src = raw || (window.AndroidBridge && window.AndroidBridge.getOfflineAiModelStatus ? window.AndroidBridge.getOfflineAiModelStatus() : "");
-        if (!src) return;
-        const d = typeof src === "string" ? JSON.parse(src) : src;
-        if (!d || typeof d !== "object") return;
-        if (d.state) portalAiModelStatus.state = String(d.state);
-        if (d.statusLabel) portalAiModelStatus.statusLabel = String(d.statusLabel);
-        if (Number.isFinite(Number(d.progress))) portalAiModelStatus.progress = Math.max(0, Math.min(100, Math.round(Number(d.progress))));
-        if (Number.isFinite(Number(d.downloadedMb))) portalAiModelStatus.downloadedMb = Math.max(0, Math.round(Number(d.downloadedMb)));
-        if (Number.isFinite(Number(d.totalMb || d.approxMb)) && Number(d.totalMb || d.approxMb) > 0) {
-          portalAiModelStatus.totalMb = Math.round(Number(d.totalMb || d.approxMb));
-        }
-        if (d.modelTier === "lite" || d.modelTier === "standard") {
-          portalAiModelStatus.modelTier = d.modelTier;
-          state.portalOnboardingDraft.aiModelTier = d.modelTier;
-        }
-      } catch (_e) {
-      }
-    }
-    const BIHAR_DISTRICTS_PORTAL = _SHARED_BIHAR_DISTRICTS.slice();
-    function refreshPortalGoogleAuthSync() {
-      try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === "function") {
-          const parsed = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || "{}");
-          if (parsed && typeof parsed.signedIn === "boolean") {
-            const prevSignedIn = !!(state.portalGoogleAuth && state.portalGoogleAuth.signedIn);
-            state.portalGoogleAuth = parsed;
-            if (parsed.signedIn) {
-              if (!prevSignedIn && state.portalAuthGateAutoOpened && state.portalAuthModalOpen) {
-                state.portalAuthModalOpen = false;
-                state.portalAuthGateAutoOpened = false;
-                state.portalAuthGateJustSignedIn = true;
-              }
-              state.portalGuestMode = false;
-              try {
-                localStorage.removeItem(state.PORTAL_GUEST_MODE_KEY);
-              } catch (_e) {
-              }
-            } else if (parsed.guestMode === true && !state.portalGuestMode) {
-              state.portalGuestMode = true;
-              try {
-                localStorage.setItem(state.PORTAL_GUEST_MODE_KEY, "1");
-              } catch (_e) {
-              }
-            }
-            if (parsed.consentAccepted === true && !state.portalConsentDirty) {
-              state.portalGuardianConsentChecked = true;
-            }
-          }
-        }
-      } catch (e) {
-      }
-    }
-    function preservePortalAuthDraftInputs() {
-      try {
-        const nm = document.getElementById("portalAuthName");
-        if (nm) state.portalAuthNameVal = String(nm.value || "");
-        const em = document.getElementById("portalAuthEmail");
-        if (em) state.portalAuthEmailVal = String(em.value || "");
-        const ph = document.getElementById("portalAuthPhone");
-        if (ph) state.portalPhoneNumberVal = String(ph.value || "");
-        const dEm = document.getElementById("inpPortalDualOtpEmail");
-        if (dEm) state.portalDualOtpEmailVal = String(dEm.value || "");
-        const dPh = document.getElementById("inpPortalDualOtpPhone");
-        if (dPh) state.portalDualOtpPhoneVal = String(dPh.value || "");
-      } catch (_e) {
-      }
-    }
-    function getPortalBaseRole() {
-      refreshPortalGoogleAuthSync();
-      const a = state.portalGoogleAuth || {};
-      if (!a.signedIn) return "student";
-      if (a.isOwner === true || String(a.role || "") === "owner") return "owner";
-      if (a.isAdmin) return "admin";
-      return String(a.role || "student");
-    }
-    function findPortalCustomRole(roleKey) {
-      const slug = String(roleKey || "").indexOf("custom:") === 0 ? String(roleKey).slice(7) : String(roleKey || "");
-      return (state.portalCustomRoles || []).find(function(r2) {
-        return String(r2.roleId || r2.id || r2._docId || "") === slug;
-      }) || null;
-    }
-    function getPortalAllowedViewAsRoles() {
-      refreshPortalGoogleAuthSync();
-      const a = state.portalGoogleAuth || {};
-      if (!a.signedIn) return [];
-      const base = getPortalBaseRole();
-      const customDoc = base.indexOf("custom:") === 0 ? findPortalCustomRole(base) : null;
-      const customCanSwitch = Boolean(customDoc && customDoc.permissions && customDoc.permissions.canUseViewAsSwitcher);
-      if (base !== "owner" && base !== "admin" && base !== "tester" && !customCanSwitch) return [];
-      const customs = (state.portalCustomRoles || []).map(function(r2) {
-        const slug = String(r2.roleId || r2.id || r2._docId || "");
-        return { id: "custom:" + slug, label: `${String(r2.icon || "🎭")} ${String(r2.label || r2.name || slug)}` };
-      });
-      const builtIns = [
-        { id: "owner", label: "👑 Owner" },
-        { id: "admin", label: "🛡️ Admin" },
-        { id: "tutor", label: "👨‍🏫 Tutor" },
-        { id: "mentor", label: "🧭 Mentor" },
-        { id: "tester", label: "🧪 QA Tester" },
-        { id: "topper", label: "⭐ Verified Topper" },
-        { id: "student", label: "🎓 Student" }
-      ];
-      if (base === "owner") return builtIns.concat(customs);
-      const allowedSet = new Set(
-        base === "admin" ? state.portalViewAsPolicy.adminAllowedViewAs || fn.DEFAULT_PORTAL_VIEW_AS_POLICY.adminAllowedViewAs : base === "tester" ? state.portalViewAsPolicy.testerAllowedViewAs || fn.DEFAULT_PORTAL_VIEW_AS_POLICY.testerAllowedViewAs : ["student", "topper", base]
-      );
-      allowedSet.add(base);
-      allowedSet.delete("owner");
-      const out = builtIns.filter(function(b) {
-        return allowedSet.has(b.id);
-      });
-      customs.forEach(function(c) {
-        if (base === "admin" || allowedSet.has(c.id)) out.push(c);
-      });
-      return out;
-    }
-    function getPortalEffectiveRole() {
-      const base = getPortalBaseRole();
-      if (!state.portalRoleViewAs) return base;
-      return getPortalAllowedViewAsRoles().some(function(x) {
-        return x.id === state.portalRoleViewAs;
-      }) ? state.portalRoleViewAs : base;
-    }
-    function applyPortalViewAsRole(nextRole) {
-      let clean = String(nextRole || "").trim();
-      if (clean && !getPortalAllowedViewAsRoles().some(function(x) {
-        return x.id === clean;
-      })) {
-        clean = "";
-      }
-      state.portalRoleViewAs = clean;
-      state.portalViewAsMenuOpen = false;
-      try {
-        if (clean) localStorage.setItem("abhyasos_view_as_role_v1", clean);
-        else localStorage.removeItem("abhyasos_view_as_role_v1");
-        if (clean) localStorage.setItem("abhyasos.viewAsPerspective.v1", JSON.stringify({ id: clean, role: clean === "owner" ? null : clean, track: null, at: Date.now() }));
-        else localStorage.removeItem("abhyasos.viewAsPerspective.v1");
-      } catch (_e) {
-      }
-      if (clean && clean !== "admin" && clean !== "owner") {
-        state.portalAdminModalOpen = false;
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-      else fn.renderPortalGlobalOverlays();
-    }
-    function renderPortalViewAsPillHtml() {
-      if (MODE !== "dashboard") return "";
-      if (state.activeTest || state.pendingExamPortal || state.pendingSprintPortal || fn.isPortalAuthGateRequired()) return "";
-      const allowed = getPortalAllowedViewAsRoles();
-      if (!allowed.length) return "";
-      const base = getPortalBaseRole();
-      const active = state.portalRoleViewAs || base;
-      const activeMeta = allowed.find(function(x) {
-        return x.id === active;
-      }) || { label: active };
-      return `
+// Ported cleanly from production portal_core.js (includes Admin Command shell, XP Hub, Daily Spin, Quests & Chat Quota)
+function createRolesEntitlementsAndVault(n){const _sn=(f,n)=>{try{Object.defineProperty(f,"name",{value:n,configurable:true})}catch(_e){}return f};const{shared:i,state:e,fn:t,MODE:o}=n,{BIHAR_DISTRICTS:r,APP_FEATURES_CATALOG:c,KNOWN_THEME_IDS:v,resolveAllowedThemes:T,resolveFeatureAccess:d,sanitizeFeatureGrantsMap:w}=i,y="bseb_seen_history_v1",u="bseb_onboarding_done",D={l1:25,l2:30,l3:30,l4:15},L="bseb_daily_target_plan_v1",F="bseb_in_progress_notes_v1",P="bseb_in_progress_rev_v1";function Z(){e.portalTargetPlan.focusSubjectId="auto";try{localStorage.setItem(L,JSON.stringify(e.portalTargetPlan)),localStorage.setItem("bseb_daily_target_goal_v1",String(e.portalTargetPlan.questionsGoal||10))}catch(l){}e.targetDailyGoal=e.portalTargetPlan.questionsGoal||10,window.AndroidBridge&&window.AndroidBridge.setDailyTargetGoal&&window.AndroidBridge.setDailyTargetGoal(e.targetDailyGoal)}_sn(Z,"savePortalTargetPlan");function Y(){try{const l=localStorage.getItem(F),s=l?JSON.parse(l):[];return Array.isArray(s)?s.slice(0,4):[]}catch(l){return[]}}_sn(Y,"loadPortalInProgressNotes");function de(l,s){const S=Y().filter(H=>!(H&&H.subjectId===l&&Number(H.chapterId)===Number(s)));try{localStorage.setItem(F,JSON.stringify(S))}catch(H){}}_sn(de,"clearPortalInProgressNote");function te(){try{const l=localStorage.getItem(P),s=l?JSON.parse(l):null;return s&&s.subjectId&&s.total>1?s:null}catch(l){return null}}_sn(te,"loadPortalInProgressRev");function ne(){try{localStorage.removeItem(P)}catch(l){}}_sn(ne,"clearPortalInProgressRev");function le(l,s){if(!l||!l.length)return null;const S=l.filter(K=>(K.chapterSummaries||[]).some(Ee=>!s[`${K.id}_${Ee.id}`])),H=S.length>0?S:l,V=new Date,pe=`${V.getFullYear()}-${V.getMonth()+1}-${V.getDate()}`;let be=0;for(let K=0;K<pe.length;K++)be=be*31+pe.charCodeAt(K)>>>0;const ke=t.getDailyProgressPortal(),je=(be+(ke.chaptersDone&&ke.chaptersDone.length||0)+(ke.testsDone||0))%H.length;return H[je]||H[0]}_sn(le,"getPortalAutoShuffledSubject");function oe(l){return l===1?t.t("L1 Easy","L1 आसान"):l===2?t.t("L2 Moderate","L2 मध्यम"):l===3?t.t("L3 Board VVI","L3 बोर्ड VVI"):l===4?t.t("L4 Hard","L4 कठिन"):t.t("Mix L1–L4","मिश्रण L1–L4")}_sn(oe,"getPortalTargetLayerLabel");const fe=[{id:"scholar",labelEn:"Scholar",labelHi:"विद्वान",bg:"#0F4C5C",fg:"#E0F2FE",svg:'<path d="M24 10L6 18l18 8 18-8-18-8z" fill="#38BDF8"/><path d="M13 22v9c0 3 5 6 11 6s11-3 11-6v-9l-11 5-11-5z" fill="#E0F2FE"/><path d="M40 20v11" stroke="#FACC15" stroke-width="2.5" stroke-linecap="round"/>'},{id:"bio",labelEn:"Bio Lab",labelHi:"जीव विज्ञान",bg:"#065F46",fg:"#D1FAE5",svg:'<path d="M16 10c0 10 16 10 16 20M32 10c0 10-16 10-16 20" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="17" y1="15" x2="31" y2="15" stroke="#A7F3D0" stroke-width="2.2"/><line x1="19" y1="20" x2="29" y2="20" stroke="#A7F3D0" stroke-width="2.2"/><line x1="17" y1="25" x2="31" y2="25" stroke="#A7F3D0" stroke-width="2.2"/><circle cx="24" cy="36" r="3" fill="#6EE7B7"/>'},{id:"physics",labelEn:"Atom",labelHi:"भौतिकी",bg:"#1E3A8A",fg:"#DBEAFE",svg:'<ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#60A5FA" stroke-width="2.2" transform="rotate(30 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#38BDF8" stroke-width="2.2" transform="rotate(-30 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6.5" fill="none" stroke="#93C5FD" stroke-width="2.2" transform="rotate(90 24 24)"/><circle cx="24" cy="24" r="3.6" fill="#FACC15"/>'},{id:"chem",labelEn:"Flask",labelHi:"रसायन",bg:"#7C2D12",fg:"#FFEDD5",svg:'<path d="M19 10h10M21 10v8l-9 15a3 3 0 0 0 2.6 4.5h18.8A3 3 0 0 0 36 33l-9-15v-8" fill="none" stroke="#FDBA74" stroke-width="2.6" stroke-linejoin="round"/><path d="M15.5 29h17l3.2 5.2a1.8 1.8 0 0 1-1.5 2.8H13.8a1.8 1.8 0 0 1-1.5-2.8L15.5 29z" fill="#FB923C"/><circle cx="22" cy="25" r="1.6" fill="#FEF08A"/><circle cx="27" cy="22" r="1.3" fill="#FEF08A"/>'},{id:"math",labelEn:"Maths",labelHi:"गणित",bg:"#4C1D95",fg:"#EDE9FE",svg:'<text x="24" y="31" text-anchor="middle" fill="#C4B5FD" font-size="22" font-weight="900" font-family="serif">&pi;</text><circle cx="13" cy="14" r="2.2" fill="#F472B6"/><circle cx="35" cy="34" r="2.2" fill="#38BDF8"/>'},{id:"rocket",labelEn:"Topper",labelHi:"टॉपर",bg:"#9A3412",fg:"#FEF3C7",svg:'<path d="M24 9c6 5 8 12 8 19l-8 4-8-4c0-7 2-14 8-19z" fill="#FEF3C7"/><circle cx="24" cy="20" r="3.2" fill="#0F4C5C"/><path d="M16 25l-5 5 5 1M32 25l5 5-5 1" fill="#FB923C"/><path d="M21 33l3 6 3-6" fill="#FACC15"/>'},{id:"book",labelEn:"NCERT",labelHi:"NCERT",bg:"#0E7490",fg:"#CFFAFE",svg:'<path d="M10 14c5-2 10-1 14 2 4-3 9-4 14-2v20c-5-2-10-1-14 2-4-3-9-4-14-2V14z" fill="#ECFEFF"/><line x1="24" y1="16" x2="24" y2="36" stroke="#0E7490" stroke-width="2.2"/>'},{id:"owl",labelEn:"Night Owl",labelHi:"रात्रि अध्ययन",bg:"#1F2937",fg:"#FDE68A",svg:'<circle cx="24" cy="25" r="13" fill="#374151"/><circle cx="18.5" cy="23" r="4.5" fill="#FEF3C7"/><circle cx="29.5" cy="23" r="4.5" fill="#FEF3C7"/><circle cx="18.5" cy="23" r="2" fill="#111827"/><circle cx="29.5" cy="23" r="2" fill="#111827"/><path d="M22 28l2 3 2-3z" fill="#F59E0B"/>'}];function G(l){const s=fe.find(S=>S.id===l)||fe[0];return`<svg viewBox="0 0 48 48" width="52" height="52" aria-hidden="true" style="display:block;flex-shrink:0;"><rect width="48" height="48" rx="14" fill="${s.bg}"/>${s.svg}</svg>`}_sn(G,"renderPortalAvatarSvg");function he(l){return{biology:"#059669",physics:"#0284C7",chemistry:"#7C3AED",mathematics:"#D97706",english:"#E11D48",hindi:"#EA580C",urdu:"#0D9488"}[l]||"#0F4C5C"}_sn(he,"getPortalSubjectAccent");function ee(l,s){const S=String(l||"").toLowerCase(),H={physics:{en:"PHY",hi:"भौतिकी"},chemistry:{en:"CHEM",hi:"रसायन"},biology:{en:"BIO",hi:"जीव"},mathematics:{en:"MATH",hi:"गणित"},english:{en:"ENG",hi:"ENG"},hindi:{en:"HIN",hi:"हिंदी"},urdu:{en:"URD",hi:"اردو"}},V=H[S]||{en:S.slice(0,4).toUpperCase()||"SUB",hi:S.slice(0,4).toUpperCase()||"विषय"},pe=t.isUrduSubjectPortal(S)?V.hi:s?V.en:V.hi;return`<span class="sub-ind-badge ${H[S]?`sub-ind-${S}`:""}"><span class="sub-ind-swatch" aria-hidden="true"></span>${t.esc(pe)}</span>`}_sn(ee,"renderPortalSubjectBadge");function O(l){const s=new Date().getHours();return s<12?l?"Good morning":"सुप्रभात":s<17?l?"Good afternoon":"नमस्कार":l?"Good evening":"शुभ संध्या"}_sn(O,"getPortalGreeting");const j={state:"RULE_BASED_ACTIVE",statusLabel:"Not Downloaded",progress:0,downloadedMb:0,totalMb:180,modelTier:(function(){try{if(window.AndroidBridge&&window.AndroidBridge.getAiModelTier)return window.AndroidBridge.getAiModelTier()==="standard"?"standard":"lite"}catch(l){}return"lite"})()};function X(l){try{const s=l||(window.AndroidBridge&&window.AndroidBridge.getOfflineAiModelStatus?window.AndroidBridge.getOfflineAiModelStatus():"");if(!s)return;const S=typeof s=="string"?JSON.parse(s):s;if(!S||typeof S!="object")return;S.state&&(j.state=String(S.state)),S.statusLabel&&(j.statusLabel=String(S.statusLabel)),Number.isFinite(Number(S.progress))&&(j.progress=Math.max(0,Math.min(100,Math.round(Number(S.progress))))),Number.isFinite(Number(S.downloadedMb))&&(j.downloadedMb=Math.max(0,Math.round(Number(S.downloadedMb)))),Number.isFinite(Number(S.totalMb||S.approxMb))&&Number(S.totalMb||S.approxMb)>0&&(j.totalMb=Math.round(Number(S.totalMb||S.approxMb))),(S.modelTier==="lite"||S.modelTier==="standard")&&(j.modelTier=S.modelTier,e.portalOnboardingDraft.aiModelTier=S.modelTier)}catch(s){}}_sn(X,"refreshPortalAiModelStatusFromBridge");const ge=r.slice();function re(){try{if(window.AndroidBridge&&typeof window.AndroidBridge.getGoogleAuthStateJson=="function"){const l=JSON.parse(window.AndroidBridge.getGoogleAuthStateJson()||"{}");if(l&&typeof l.signedIn=="boolean"){const s=!!(e.portalGoogleAuth&&e.portalGoogleAuth.signedIn);if(e.portalGoogleAuth=l,l.signedIn){!s&&e.portalAuthGateAutoOpened&&e.portalAuthModalOpen&&(e.portalAuthModalOpen=!1,e.portalAuthGateAutoOpened=!1,e.portalAuthGateJustSignedIn=!0),e.portalGuestMode=!1;try{localStorage.removeItem(e.PORTAL_GUEST_MODE_KEY)}catch(S){}}else if(l.guestMode===!0&&!e.portalGuestMode){e.portalGuestMode=!0;try{localStorage.setItem(e.PORTAL_GUEST_MODE_KEY,"1")}catch(S){}}l.consentAccepted===!0&&!e.portalConsentDirty&&(e.portalGuardianConsentChecked=!0)}}}catch(l){}}_sn(re,"refreshPortalGoogleAuthSync");function se(){try{const l=document.getElementById("portalAuthName");l&&(e.portalAuthNameVal=String(l.value||""));const s=document.getElementById("portalAuthEmail");s&&(e.portalAuthEmailVal=String(s.value||""));const S=document.getElementById("portalAuthPhone");S&&(e.portalPhoneNumberVal=String(S.value||""));const H=document.getElementById("inpPortalDualOtpEmail");H&&(e.portalDualOtpEmailVal=String(H.value||""));const V=document.getElementById("inpPortalDualOtpPhone");V&&(e.portalDualOtpPhoneVal=String(V.value||""))}catch(l){}}_sn(se,"preservePortalAuthDraftInputs");function me(){re();const l=e.portalGoogleAuth||{};return l.signedIn?l.isOwner===!0||String(l.role||"")==="owner"?"owner":l.isAdmin?"admin":String(l.role||"student"):"student"}_sn(me,"getPortalBaseRole");function Ae(l){const s=String(l||"").indexOf("custom:")===0?String(l).slice(7):String(l||"");return(e.portalCustomRoles||[]).find(function(S){return String(S.roleId||S.id||S._docId||"")===s})||null}_sn(Ae,"findPortalCustomRole");function ye(){if(re(),!(e.portalGoogleAuth||{}).signedIn)return[];const s=me(),S=s.indexOf("custom:")===0?Ae(s):null,H=!!(S&&S.permissions&&S.permissions.canUseViewAsSwitcher);if(s!=="owner"&&s!=="admin"&&s!=="tester"&&!H)return[];const V=(e.portalCustomRoles||[]).map(function(je){const K=String(je.roleId||je.id||je._docId||"");return{id:"custom:"+K,label:`${String(je.icon||"🎭")} ${String(je.label||je.name||K)}`}}),pe=[{id:"owner",label:"👑 Owner"},{id:"admin",label:"🛡️ Admin"},{id:"tutor",label:"👨‍🏫 Tutor"},{id:"mentor",label:"🧭 Mentor"},{id:"tester",label:"🧪 QA Tester"},{id:"topper",label:"⭐ Verified Topper"},{id:"student",label:"🎓 Student"}];if(s==="owner")return pe.concat(V);const be=new Set(s==="admin"?e.portalViewAsPolicy.adminAllowedViewAs||t.DEFAULT_PORTAL_VIEW_AS_POLICY.adminAllowedViewAs:s==="tester"?e.portalViewAsPolicy.testerAllowedViewAs||t.DEFAULT_PORTAL_VIEW_AS_POLICY.testerAllowedViewAs:["student","topper",s]);be.add(s),be.delete("owner");const ke=pe.filter(function(je){return be.has(je.id)});return V.forEach(function(je){(s==="admin"||be.has(je.id))&&ke.push(je)}),ke}_sn(ye,"getPortalAllowedViewAsRoles");function ue(){const l=me();return e.portalRoleViewAs&&ye().some(function(s){return s.id===e.portalRoleViewAs})?e.portalRoleViewAs:l}_sn(ue,"getPortalEffectiveRole");function Se(l){let s=String(l||"").trim();s&&!ye().some(function(S){return S.id===s})&&(s=""),e.portalRoleViewAs=s,e.portalViewAsMenuOpen=!1;try{s?localStorage.setItem("abhyasos_view_as_role_v1",s):localStorage.removeItem("abhyasos_view_as_role_v1"),s?localStorage.setItem("abhyasos.viewAsPerspective.v1",JSON.stringify({id:s,role:s==="owner"?null:s,track:null,at:Date.now()})):localStorage.removeItem("abhyasos.viewAsPerspective.v1")}catch(S){}s&&s!=="admin"&&s!=="owner"&&(e.portalAdminModalOpen=!1),o==="dashboard"?t.renderDashboard():t.renderPortalGlobalOverlays()}_sn(Se,"applyPortalViewAsRole");function R(){if(o!=="dashboard"||e.activeTest||e.pendingExamPortal||e.pendingSprintPortal||e.portalXpModalOpen||t.isPortalAuthGateRequired())return"";const l=ye();if(!l.length)return"";const s=me(),S=e.portalRoleViewAs||s,H=l.find(function(V){return V.id===S})||{label:S};return`
       <div class="viewas-pill-wrap no-print" id="portalViewAsPillWrap">
-        <button type="button" class="viewas-pill" id="btnPortalViewAsPill" aria-expanded="${state.portalViewAsMenuOpen ? "true" : "false"}" aria-haspopup="true">👁️ ${fn.t("View As:", "व्यू:")} ${fn.esc(activeMeta.label)}</button>
-        <div class="viewas-pill-menu" id="portalViewAsPillMenu" ${state.portalViewAsMenuOpen ? "" : "hidden"} role="menu">
-          <button type="button" role="menuitem" class="viewas-pill-item ${!state.portalRoleViewAs ? "active" : ""}" data-portal-view-as="">↩ ${fn.t("My Real Role", "मेरी वास्तविक भूमिका")} (${fn.esc(base)})</button>
-          ${allowed.map(function(item) {
-        return `<button type="button" role="menuitem" class="viewas-pill-item ${state.portalRoleViewAs === item.id ? "active" : ""}" data-portal-view-as="${fn.esc(item.id)}">${fn.esc(item.label)}</button>`;
-      }).join("")}
+        <button type="button" class="viewas-pill" id="btnPortalViewAsPill" aria-expanded="${e.portalViewAsMenuOpen?"true":"false"}" aria-haspopup="true">👁️ ${t.t("View As:","व्यू:")} ${t.esc(H.label)}</button>
+        <div class="viewas-pill-menu" id="portalViewAsPillMenu" ${e.portalViewAsMenuOpen?"":"hidden"} role="menu">
+          <button type="button" role="menuitem" class="viewas-pill-item ${e.portalRoleViewAs?"":"active"}" data-portal-view-as="">↩ ${t.t("My Real Role","मेरी वास्तविक भूमिका")} (${t.esc(s)})</button>
+          ${l.map(function(V){return`<button type="button" role="menuitem" class="viewas-pill-item ${e.portalRoleViewAs===V.id?"active":""}" data-portal-view-as="${t.esc(V.id)}">${t.esc(V.label)}</button>`}).join("")}
         </div>
       </div>
-    `;
-    }
-    const PORTAL_STUDIO_RULES_TEMPLATES = {
-      strict: [
-        "rules_version = '2';",
-        "service cloud.firestore {",
-        "  match /databases/{database}/documents {",
-        "    match /{document=**} { allow read, write: if false; }",
-        "    function isSignedIn() { return request.auth != null; }",
-        "    function isVerified() { return isSignedIn() && request.auth.token.email_verified == true; }",
-        "    function isAdmin() { return isVerified() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }",
-        "    match /app_config/{docId} { allow read: if true; allow write: if isAdmin(); }",
-        "    match /system_config/{docId} { allow read, write: if isAdmin(); }",
-        "    match /custom_roles/{roleId} { allow read: if isVerified(); allow write: if isAdmin(); }",
-        "    match /users/{uid} {",
-        "      allow get: if isVerified() && (request.auth.uid == uid || isAdmin());",
-        "      allow list: if isAdmin();",
-        "      allow create: if isVerified() && request.auth.uid == uid;",
-        "      allow update: if isAdmin() || (isVerified() && request.auth.uid == uid);",
-        "      allow delete: if false;",
-        "      match /security_control/{docId} {",
-        "        allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());",
-        "        allow create, update: if isAdmin() || (isSignedIn() && request.auth.uid == uid && request.resource.data.status != 'approved' && request.resource.data.status != 'admin_released');",
-        "        allow delete: if isAdmin();",
-        "      }",
-        "    }",
-        "    match /uninstall_requests/{uid} { allow read, create, update: if isSignedIn() && (request.auth.uid == uid || isAdmin()); allow delete: if isAdmin(); }",
-        "    match /crash_reports/{reportId} { allow create: if isSignedIn(); allow read, update, delete: if isAdmin(); }",
-        "    match /question_overrides/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }",
-        "    match /live_tests/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }",
-        "    match /broadcasts/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }",
-        "  }",
-        "}"
-      ].join("\n"),
-      open: [
-        "rules_version = '2';",
-        "service cloud.firestore {",
-        "  match /databases/{database}/documents {",
-        "    function isSignedIn() { return request.auth != null; }",
-        "    function isAdmin() { return isSignedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }",
-        "    match /{document=**} { allow read: if isSignedIn(); allow write: if isAdmin(); }",
-        "  }",
-        "}"
-      ].join("\n"),
-      maintenance: [
-        "rules_version = '2';",
-        "service cloud.firestore {",
-        "  match /databases/{database}/documents {",
-        "    function isAdmin() { return request.auth != null && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }",
-        "    match /{document=**} { allow read, write: if false; }",
-        "    match /app_config/{docId} { allow read: if true; allow write: if isAdmin(); }",
-        "    match /system_config/{docId} { allow read, write: if isAdmin(); }",
-        "  }",
-        "}"
-      ].join("\n")
-    };
-    function portalSimpleHash(text) {
-      let h = 2166136261;
-      const s = String(text || "");
-      for (let i = 0; i < s.length; i++) {
-        h ^= s.charCodeAt(i);
-        h = Math.imul(h, 16777619) >>> 0;
-      }
-      return h.toString(16).padStart(8, "0");
-    }
-    function renderPortalDemoBuilderHtml() {
-      if (!state.portalDemoBuilderOpen) return "";
-      const d = state.portalDemoStudent || {};
-      return `
+    `}_sn(R,"renderPortalViewAsPillHtml");const m={strict:["rules_version = '2';","service cloud.firestore {","  match /databases/{database}/documents {","    match /{document=**} { allow read, write: if false; }","    function isSignedIn() { return request.auth != null; }","    function isVerified() { return isSignedIn() && request.auth.token.email_verified == true; }","    function isAdmin() { return isVerified() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }","    match /app_config/{docId} { allow read: if true; allow write: if isAdmin(); }","    match /system_config/{docId} { allow read, write: if isAdmin(); }","    match /custom_roles/{roleId} { allow read: if isVerified(); allow write: if isAdmin(); }","    match /users/{uid} {","      allow get: if isVerified() && (request.auth.uid == uid || isAdmin());","      allow list: if isAdmin();","      allow create: if isVerified() && request.auth.uid == uid;","      allow update: if isAdmin() || (isVerified() && request.auth.uid == uid);","      allow delete: if false;","      match /security_control/{docId} {","        allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());","        allow create, update: if isAdmin() || (isSignedIn() && request.auth.uid == uid && request.resource.data.status != 'approved' && request.resource.data.status != 'admin_released');","        allow delete: if isAdmin();","      }","    }","    match /uninstall_requests/{uid} { allow read, create, update: if isSignedIn() && (request.auth.uid == uid || isAdmin()); allow delete: if isAdmin(); }","    match /crash_reports/{reportId} { allow create: if isSignedIn(); allow read, update, delete: if isAdmin(); }","    match /question_overrides/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }","    match /live_tests/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }","    match /broadcasts/{id} { allow read: if isSignedIn(); allow write: if isAdmin(); }","  }","}"].join(`
+`),open:["rules_version = '2';","service cloud.firestore {","  match /databases/{database}/documents {","    function isSignedIn() { return request.auth != null; }","    function isAdmin() { return isSignedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }","    match /{document=**} { allow read: if isSignedIn(); allow write: if isAdmin(); }","  }","}"].join(`
+`),maintenance:["rules_version = '2';","service cloud.firestore {","  match /databases/{database}/documents {","    function isAdmin() { return request.auth != null && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }","    match /{document=**} { allow read, write: if false; }","    match /app_config/{docId} { allow read: if true; allow write: if isAdmin(); }","    match /system_config/{docId} { allow read, write: if isAdmin(); }","  }","}"].join(`
+`)};function x(l){let s=2166136261;const S=String(l||"");for(let H=0;H<S.length;H++)s^=S.charCodeAt(H),s=Math.imul(s,16777619)>>>0;return s.toString(16).padStart(8,"0")}_sn(x,"portalSimpleHash");function g(){if(!e.portalDemoBuilderOpen)return"";const l=e.portalDemoStudent||{};return`
       <div class="demo-builder-card">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-          <strong style="font-size:13px;">🎭 ${fn.t("Demo Student Builder (Isolated Local Sandbox)", "डेमो छात्र बिल्डर (स्थानीय सैंडबॉक्स)")}</strong>
+          <strong style="font-size:13px;">🎭 ${t.t("Demo Student Builder (Isolated Local Sandbox)","डेमो छात्र बिल्डर (स्थानीय सैंडबॉक्स)")}</strong>
           <button type="button" class="btn btn-sm" id="btnPortalCloseDemoBuilder">✕</button>
         </div>
         <div class="demo-builder-grid">
-          <label style="font-size:11px;font-weight:700;">${fn.t("Student Name", "नाम")}
-            <input type="text" id="inpPortalDemoName" value="${fn.esc(d.name || "Aarav Demo")}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <label style="font-size:11px;font-weight:700;">${t.t("Student Name","नाम")}
+            <input type="text" id="inpPortalDemoName" value="${t.esc(l.name||"Aarav Demo")}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
           </label>
-          <label style="font-size:11px;font-weight:700;">${fn.t("Class / Track", "कक्षा / ट्रैक")}
+          <label style="font-size:11px;font-weight:700;">${t.t("Class / Track","कक्षा / ट्रैक")}
             <select id="selPortalDemoTrack" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;">
-              <option value="BSEB Class 12" ${d.track === "BSEB Class 12" ? "selected" : ""}>BSEB Class 12</option>
-              <option value="CBSE Class 12" ${d.track === "CBSE Class 12" ? "selected" : ""}>CBSE Class 12</option>
-              <option value="NEET / JEE / IISER" ${d.track === "NEET / JEE / IISER" ? "selected" : ""}>NEET / JEE / IISER</option>
-              <option value="Class 6-10 Entrance" ${d.track === "Class 6-10 Entrance" ? "selected" : ""}>Class 6–10 Entrance</option>
+              <option value="BSEB Class 12" ${l.track==="BSEB Class 12"?"selected":""}>BSEB Class 12</option>
+              <option value="CBSE Class 12" ${l.track==="CBSE Class 12"?"selected":""}>CBSE Class 12</option>
+              <option value="NEET / JEE / IISER" ${l.track==="NEET / JEE / IISER"?"selected":""}>NEET / JEE / IISER</option>
+              <option value="Class 6-10 Entrance" ${l.track==="Class 6-10 Entrance"?"selected":""}>Class 6–10 Entrance</option>
             </select>
           </label>
-          <label style="font-size:11px;font-weight:700;">${fn.t("Streak Days", "स्ट्रीक दिन")}
-            <input type="number" id="inpPortalDemoStreak" min="0" max="365" value="${Number(d.streakDays != null ? d.streakDays : 14)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <label style="font-size:11px;font-weight:700;">${t.t("Streak Days","स्ट्रीक दिन")}
+            <input type="number" id="inpPortalDemoStreak" min="0" max="365" value="${Number(l.streakDays!=null?l.streakDays:14)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
           </label>
-          <label style="font-size:11px;font-weight:700;">${fn.t("Completed Chapters", "पूर्ण अध्याय")}
-            <input type="number" id="inpPortalDemoChapters" min="0" max="60" value="${Number(d.chaptersCount != null ? d.chaptersCount : 12)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <label style="font-size:11px;font-weight:700;">${t.t("Completed Chapters","पूर्ण अध्याय")}
+            <input type="number" id="inpPortalDemoChapters" min="0" max="60" value="${Number(l.chaptersCount!=null?l.chaptersCount:12)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
           </label>
-          <label style="font-size:11px;font-weight:700;">${fn.t("Mock Exam Count", "मॉक टेस्ट संख्या")}
-            <input type="number" id="inpPortalDemoTests" min="0" max="25" value="${Number(d.testsCount != null ? d.testsCount : 5)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <label style="font-size:11px;font-weight:700;">${t.t("Mock Exam Count","मॉक टेस्ट संख्या")}
+            <input type="number" id="inpPortalDemoTests" min="0" max="25" value="${Number(l.testsCount!=null?l.testsCount:5)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
           </label>
-          <label style="font-size:11px;font-weight:700;">${fn.t("Avg Mock Score %", "औसत स्कोर %")}
-            <input type="number" id="inpPortalDemoScore" min="20" max="100" value="${Number(d.avgScore != null ? d.avgScore : 86)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <label style="font-size:11px;font-weight:700;">${t.t("Avg Mock Score %","औसत स्कोर %")}
+            <input type="number" id="inpPortalDemoScore" min="20" max="100" value="${Number(l.avgScore!=null?l.avgScore:86)}" style="width:100%;margin-top:3px;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
           </label>
         </div>
         <div class="demo-builder-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSeedDemoStudent">🚀 ${fn.t("Seed & Preview Student", "सीड करें व देखें")}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalResetDemoStudent">🔄 ${fn.t("Reset & Restore Real Data", "रीसेट करें")}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSeedDemoStudent">🚀 ${t.t("Seed & Preview Student","सीड करें व देखें")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalResetDemoStudent">🔄 ${t.t("Reset & Restore Real Data","रीसेट करें")}</button>
         </div>
-        <div style="font-size:10.8px;color:var(--muted);margin-top:6px;">${fn.t("Real progress is backed up locally and restored automatically when you exit Demo mode.", "आपकी वास्तविक प्रगति सुरक्षित बैकअप रहती है।")}</div>
+        <div style="font-size:10.8px;color:var(--muted);margin-top:6px;">${t.t("Real progress is backed up locally and restored automatically when you exit Demo mode.","आपकी वास्तविक प्रगति सुरक्षित बैकअप रहती है।")}</div>
       </div>
-    `;
-    }
-    function seedPortalDemoStudentData(opts) {
-      try {
-        if (!localStorage.getItem(fn.PORTAL_DEMO_BACKUP_KEY)) {
-          localStorage.setItem(fn.PORTAL_DEMO_BACKUP_KEY, JSON.stringify({
-            analyticsJson: JSON.stringify(state.analytics),
-            completedChaptersRaw: localStorage.getItem(state.COMPLETED_CHAPTERS_STORAGE_KEY) || "{}",
-            activeDatesRaw: localStorage.getItem(state.ACTIVE_STUDY_DATES_KEY) || "[]"
-          }));
-        }
-      } catch (_e) {
-      }
-      const streakDays = Math.max(0, Math.min(365, Number(opts.streakDays || 14)));
-      const chaptersCount = Math.max(0, Math.min(60, Number(opts.chaptersCount || 12)));
-      const testsCount = Math.max(0, Math.min(25, Number(opts.testsCount || 5)));
-      const avgScore = Math.max(20, Math.min(100, Number(opts.avgScore || 86)));
-      const subs = fn.loadSubjectsIndex();
-      const chMap = {};
-      let seededCh = 0;
-      subs.forEach(function(s) {
-        (s.chapterSummaries || []).forEach(function(ch) {
-          if (seededCh < chaptersCount) {
-            chMap[`${s.id}:${ch.id}`] = true;
-            seededCh++;
-          }
-        });
-      });
-      try {
-        localStorage.setItem(state.COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(chMap));
-      } catch (_e) {
-      }
-      const dates = [];
-      const now = /* @__PURE__ */ new Date();
-      for (let i = Math.min(30, Math.max(1, streakDays)) - 1; i >= 0; i--) {
-        const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
-        dates.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`);
-      }
-      try {
-        localStorage.setItem(state.ACTIVE_STUDY_DATES_KEY, JSON.stringify(dates));
-      } catch (_e) {
-      }
-      const hist = [];
-      const subPool = ["biology", "physics", "chemistry", "mathematics"];
-      for (let tIdx = 0; tIdx < testsCount; tIdx++) {
-        const sid = subPool[tIdx % subPool.length];
-        const pct = Math.max(25, Math.min(100, avgScore + (tIdx % 3 - 1) * 4));
-        const maxM = sid === "mathematics" ? 100 : 70;
-        const sc = Math.round(pct / 100 * maxM);
-        const dt = new Date(Date.now() - (testsCount - tIdx) * 864e5);
-        hist.push({
-          id: "demo_hist_" + (tIdx + 1),
-          title: `Demo Mock #${tIdx + 1} (${sid.toUpperCase()})`,
-          subjectId: sid,
-          subjectHindi: sid.toUpperCase(),
-          date: dt.toISOString(),
-          timestampIso: dt.toISOString(),
-          score: sc,
-          maxMarks: maxM,
-          percentage: pct,
-          accuracyPct: pct,
-          questionsAttempted: 35,
-          modeTag: "demo"
-        });
-      }
-      state.analytics.streakDays = streakDays;
-      state.analytics.streak = streakDays;
-      state.analytics.history = hist;
-      state.analytics.lastStudyDate = fn.getTodayLocalIsoPortal();
-      fn.persistAnalytics();
-      state.portalDemoStudent = {
-        active: true,
-        name: String(opts.name || "Demo Student").trim() || "Demo Student",
-        track: String(opts.track || "BSEB Class 12"),
-        streakDays,
-        chaptersCount: seededCh,
-        testsCount,
-        avgScore
-      };
-      try {
-        localStorage.setItem(fn.PORTAL_DEMO_STUDENT_KEY, JSON.stringify(state.portalDemoStudent));
-      } catch (_e) {
-      }
-      state.portalDemoBuilderOpen = false;
-      applyPortalViewAsRole("student");
-      fn.showPortalToast(fn.t("🎭 Demo Student seeded & active!", "🎭 डेमो छात्र डेटा सक्रिय!"), "ok");
-    }
-    function resetPortalDemoStudentData() {
-      try {
-        const raw = localStorage.getItem(fn.PORTAL_DEMO_BACKUP_KEY);
-        if (raw) {
-          const b = JSON.parse(raw);
-          if (b.analyticsJson) {
-            state.analytics = JSON.parse(b.analyticsJson);
-            fn.persistAnalytics();
-          }
-          if (b.completedChaptersRaw != null) {
-            localStorage.setItem(state.COMPLETED_CHAPTERS_STORAGE_KEY, b.completedChaptersRaw);
-          }
-          if (b.activeDatesRaw != null) {
-            localStorage.setItem(state.ACTIVE_STUDY_DATES_KEY, b.activeDatesRaw);
-          }
-          localStorage.removeItem(fn.PORTAL_DEMO_BACKUP_KEY);
-        }
-        localStorage.removeItem(fn.PORTAL_DEMO_STUDENT_KEY);
-      } catch (_e) {
-      }
-      state.portalDemoStudent = null;
-      state.portalDemoBuilderOpen = false;
-      applyPortalViewAsRole("");
-      fn.showPortalToast(fn.t("✓ Demo cleared — real progress restored.", "✓ डेमो हटाया गया — वास्तविक डेटा बहाल।"), "ok");
-    }
-    function renderPortalKpiCellHtml(val, lbl, opts) {
-      const o = opts || {};
-      const cls = o.roleStyle ? "role-kpi-card" : "dash-kpi-cell";
-      const valBase = o.roleStyle ? "role-kpi-val" : "dash-kpi-val";
-      const lblBase = o.roleStyle ? "role-kpi-lbl" : "dash-kpi-lbl";
-      const valCls = o.variant ? `${valBase} ${o.variant}` : valBase;
-      const innerVal = o.skeleton ? `<span class="kpi-skeleton" role="status" aria-label="${fn.esc(fn.t("Loading", "लोड हो रहा है"))}"></span>` : fn.esc(val);
-      const inner = `<div class="${valCls}">${innerVal}</div><div class="${lblBase}">${fn.esc(lbl)}</div>`;
-      if (o.buttonId) {
-        return `<button type="button" class="${cls} interactive" id="${fn.esc(o.buttonId)}">${inner}</button>`;
-      }
-      return `<div class="${cls}">${inner}</div>`;
-    }
-    function renderPortalKpiGridHtml(cells, gridClass) {
-      return `<div class="${gridClass || "role-kpi-grid"}">${cells.join("")}</div>`;
-    }
-    function renderPortalRoleActionsRowHtml(itemsHtml) {
-      return itemsHtml ? `<div class="role-actions-row">${itemsHtml}</div>` : "";
-    }
-    function renderPortalChartWrapHtml(title, metaHtml, svgHtml, extraStyle) {
-      const styleAttr = extraStyle ? ` style="${extraStyle}"` : "";
-      return `
-      <div class="dash-svg-chart-wrap"${styleAttr}>
+    `}_sn(g,"renderPortalDemoBuilderHtml");function $(l){try{localStorage.getItem(t.PORTAL_DEMO_BACKUP_KEY)||localStorage.setItem(t.PORTAL_DEMO_BACKUP_KEY,JSON.stringify({analyticsJson:JSON.stringify(e.analytics),completedChaptersRaw:localStorage.getItem(e.COMPLETED_CHAPTERS_STORAGE_KEY)||"{}",activeDatesRaw:localStorage.getItem(e.ACTIVE_STUDY_DATES_KEY)||"[]"}))}catch(Pe){}const s=Math.max(0,Math.min(365,Number(l.streakDays||14))),S=Math.max(0,Math.min(60,Number(l.chaptersCount||12))),H=Math.max(0,Math.min(25,Number(l.testsCount||5))),V=Math.max(20,Math.min(100,Number(l.avgScore||86))),pe=t.loadSubjectsIndex(),be={};let ke=0;pe.forEach(function(Pe){(Pe.chapterSummaries||[]).forEach(function(E){ke<S&&(be[`${Pe.id}:${E.id}`]=!0,ke++)})});try{localStorage.setItem(e.COMPLETED_CHAPTERS_STORAGE_KEY,JSON.stringify(be))}catch(Pe){}const je=[],K=new Date;for(let Pe=Math.min(30,Math.max(1,s))-1;Pe>=0;Pe--){const E=new Date(K.getFullYear(),K.getMonth(),K.getDate()-Pe);je.push(`${E.getFullYear()}-${String(E.getMonth()+1).padStart(2,"0")}-${String(E.getDate()).padStart(2,"0")}`)}try{localStorage.setItem(e.ACTIVE_STUDY_DATES_KEY,JSON.stringify(je))}catch(Pe){}const Ee=[],He=["biology","physics","chemistry","mathematics"];for(let Pe=0;Pe<H;Pe++){const E=He[Pe%He.length],A=Math.max(25,Math.min(100,V+(Pe%3-1)*4)),z=E==="mathematics"?100:70,ce=Math.round(A/100*z),we=new Date(Date.now()-(H-Pe)*864e5);Ee.push({id:"demo_hist_"+(Pe+1),title:`Demo Mock #${Pe+1} (${E.toUpperCase()})`,subjectId:E,subjectHindi:E.toUpperCase(),date:we.toISOString(),timestampIso:we.toISOString(),score:ce,maxMarks:z,percentage:A,accuracyPct:A,questionsAttempted:35,modeTag:"demo"})}e.analytics.streakDays=s,e.analytics.streak=s,e.analytics.history=Ee,e.analytics.lastStudyDate=t.getTodayLocalIsoPortal(),t.persistAnalytics(),e.portalDemoStudent={active:!0,name:String(l.name||"Demo Student").trim()||"Demo Student",track:String(l.track||"BSEB Class 12"),streakDays:s,chaptersCount:ke,testsCount:H,avgScore:V};try{localStorage.setItem(t.PORTAL_DEMO_STUDENT_KEY,JSON.stringify(e.portalDemoStudent))}catch(Pe){}e.portalDemoBuilderOpen=!1,Se("student"),t.showPortalToast(t.t("🎭 Demo Student seeded & active!","🎭 डेमो छात्र डेटा सक्रिय!"),"ok")}_sn($,"seedPortalDemoStudentData");function J(){try{const l=localStorage.getItem(t.PORTAL_DEMO_BACKUP_KEY);if(l){const s=JSON.parse(l);s.analyticsJson&&(e.analytics=JSON.parse(s.analyticsJson),t.persistAnalytics()),s.completedChaptersRaw!=null&&localStorage.setItem(e.COMPLETED_CHAPTERS_STORAGE_KEY,s.completedChaptersRaw),s.activeDatesRaw!=null&&localStorage.setItem(e.ACTIVE_STUDY_DATES_KEY,s.activeDatesRaw),localStorage.removeItem(t.PORTAL_DEMO_BACKUP_KEY)}localStorage.removeItem(t.PORTAL_DEMO_STUDENT_KEY)}catch(l){}e.portalDemoStudent=null,e.portalDemoBuilderOpen=!1,Se(""),t.showPortalToast(t.t("✓ Demo cleared — real progress restored.","✓ डेमो हटाया गया — वास्तविक डेटा बहाल।"),"ok")}_sn(J,"resetPortalDemoStudentData");function _(l,s,S){const H=S||{},V=H.roleStyle?"role-kpi-card":"dash-kpi-cell",pe=H.roleStyle?"role-kpi-val":"dash-kpi-val",be=H.roleStyle?"role-kpi-lbl":"dash-kpi-lbl",ke=H.variant?`${pe} ${H.variant}`:pe,je=H.skeleton?`<span class="kpi-skeleton" role="status" aria-label="${t.esc(t.t("Loading","लोड हो रहा है"))}"></span>`:t.esc(l),K=`<div class="${ke}">${je}</div><div class="${be}">${t.esc(s)}</div>`;return H.buttonId?`<button type="button" class="${V} interactive" id="${t.esc(H.buttonId)}">${K}</button>`:`<div class="${V}">${K}</div>`}_sn(_,"renderPortalKpiCellHtml");function B(l,s){return`<div class="${s||"role-kpi-grid"}">${l.join("")}</div>`}_sn(B,"renderPortalKpiGridHtml");function k(l){return l?`<div class="role-actions-row">${l}</div>`:""}_sn(k,"renderPortalRoleActionsRowHtml");function Q(l,s,S,H){return`
+      <div class="dash-svg-chart-wrap"${H?` style="${H}"`:""}>
         <div class="dash-svg-chart-head">
-          <span class="dash-svg-chart-title">${title}</span>
-          <span class="dash-svg-chart-meta">${metaHtml}</span>
+          <span class="dash-svg-chart-title">${l}</span>
+          <span class="dash-svg-chart-meta">${s}</span>
         </div>
-        ${svgHtml}
+        ${S}
       </div>
-    `;
-    }
-    function renderPortalRoleFrontPageHtml() {
-      refreshPortalGoogleAuthSync();
-      const a = state.portalGoogleAuth || {};
-      if (!a.signedIn) return "";
-      const baseRole = getPortalBaseRole();
-      if (baseRole === "student" || baseRole === "topper") return "";
-      const activeRole = getPortalEffectiveRole();
-      const demoBanner = state.portalDemoStudent && state.portalDemoStudent.active ? `
+    `}_sn(Q,"renderPortalChartWrapHtml");function U(){re();const l=e.portalGoogleAuth||{};if(!l.signedIn)return"";const s=me();if(s==="student"||s==="topper")return"";const S=ue(),H=e.portalDemoStudent&&e.portalDemoStudent.active?`
       <div class="demo-builder-banner">
-        <span>🎭 ${fn.t("Demo Student Active:", "डेमो छात्र सक्रिय:")} <strong>${fn.esc(state.portalDemoStudent.name)}</strong> · ${fn.esc(state.portalDemoStudent.track)} · 🔥 ${state.portalDemoStudent.streakDays}d</span>
-        <button type="button" class="btn btn-sm" id="btnPortalExitDemoStudent">↩ ${fn.t("Exit & Restore Real Data", "डेमो बंद करें")}</button>
+        <span>🎭 ${t.t("Demo Student Active:","डेमो छात्र सक्रिय:")} <strong>${t.esc(e.portalDemoStudent.name)}</strong> · ${t.esc(e.portalDemoStudent.track)} · 🔥 ${e.portalDemoStudent.streakDays}d</span>
+        <button type="button" class="btn btn-sm" id="btnPortalExitDemoStudent">↩ ${t.t("Exit & Restore Real Data","डेमो बंद करें")}</button>
       </div>
-    ` : "";
-      if (state.portalDemoStudent && state.portalDemoStudent.active) {
-        return demoBanner;
-      }
-      if (activeRole === "student" || activeRole === "topper") {
-        return `${demoBanner}<section class="countdown-card" style="margin-bottom:10px;">
+    `:"";if(e.portalDemoStudent&&e.portalDemoStudent.active)return H;if(S==="student"||S==="topper")return`${H}<section class="countdown-card" style="margin-bottom:10px;">
         <div class="countdown-head">
           <div style="min-width:0;">
-            <div class="countdown-kicker">👁️ ${activeRole === "topper" ? fn.t("Viewing as Verified Topper", "टॉपर व्यू में देख रहे हैं") : fn.t("Viewing as Student", "छात्र व्यू में देख रहे हैं")}</div>
-            <div class="countdown-sub">${fn.esc(a.displayName || a.email || "")} · ${fn.esc(baseRole)}</div>
+            <div class="countdown-kicker">👁️ ${S==="topper"?t.t("Viewing as Verified Topper","टॉपर व्यू में देख रहे हैं"):t.t("Viewing as Student","छात्र व्यू में देख रहे हैं")}</div>
+            <div class="countdown-sub">${t.esc(l.displayName||l.email||"")} · ${t.esc(s)}</div>
           </div>
-          <button type="button" class="btn btn-sm" data-portal-view-as="">↩ ${fn.t("Back to Role", "Role पर लौटें")}</button>
+          <button type="button" class="btn btn-sm" data-portal-view-as="">↩ ${t.t("Back to Role","Role पर लौटें")}</button>
         </div>
-      </section>`;
-      }
-      const customDoc = activeRole.indexOf("custom:") === 0 ? findPortalCustomRole(activeRole) : null;
-      if (a.isAdmin || activeRole === "admin" || activeRole === "owner" || activeRole === "mentor" || !!customDoc) {
-        if (!state.portalAdminLoading && !state.portalAdminAttempted) {
-          state.portalAdminAttempted = true;
-          if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchDashboard === "function") {
-            state.portalAdminLoading = true;
-            queueMicrotask(function() {
-              try {
-                window.AndroidBridge.adminFetchDashboard();
-                if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchSystemHealth === "function") {
-                  state.portalAdminHealth.loading = true;
-                  window.AndroidBridge.adminFetchSystemHealth("startup_health");
-                  if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchJobStatus === "function") {
-                    state.portalAdminJobs.loading = true;
-                    window.AndroidBridge.adminFetchJobStatus("startup_jobs");
-                  }
-                }
-              } catch (_e) {
-                state.portalAdminLoading = false;
-                if (MODE === "dashboard") fn.renderDashboard();
-              }
-            });
-          }
-        }
-      }
-      const users = state.portalAdminData.users || [];
-      const crashes = state.portalAdminData.crashReports || [];
-      const openCrashes = crashes.filter(function(c) {
-        return String(c.status || "open") === "open";
-      }).length;
-      const uninstallQueue = state.portalAdminData.uninstallRequests || [];
-      const pendingUninstall = uninstallQueue.filter(function(u) {
-        return String(u.status || "requested") === "requested";
-      }).length;
-      const overridesCount = Object.keys(getAdminQuestionOverridesMap() || {}).length;
-      const waOn = state.portalAuthSettings.whatsappOtpEnabled === true;
-      const kpiCard = function(val, lbl) {
-        return renderPortalKpiCellHtml(val, lbl, { roleStyle: true });
-      };
-      const usersKpiHtml = function(lbl) {
-        return renderPortalKpiCellHtml(String(users.length), lbl, {
-          roleStyle: true,
-          skeleton: state.portalAdminLoading && users.length === 0
-        });
-      };
-      const name = a.displayName || a.email || fn.t("User", "उपयोगकर्ता");
-      const titles = {
-        admin: fn.t("🛡️ Admin Command Dashboard", "🛡️ एडमिन कमांड डैशबोर्ड"),
-        owner: fn.t("👑 Owner Command Center", "👑 ओनर कमांड सेंटर"),
-        tutor: fn.t("👨‍🏫 Tutor Studio Dashboard", "👨‍🏫 ट्यूटर स्टूडियो डैशबोर्ड"),
-        mentor: fn.t("🧭 Mentor Batch Dashboard", "🧭 मेंटर बैच डैशबोर्ड"),
-        tester: fn.t("🧪 QA Tester Lab", "🧪 QA टेस्टर लैब")
-      };
-      const title = customDoc ? `${String(customDoc.icon || "🎭")} ${String(customDoc.label || customDoc.name || activeRole)} ${fn.t("Dashboard", "डैशबोर्ड")}` : titles[activeRole] || fn.t("📊 Role Dashboard", "📊 रोल डैशबोर्ड");
-      let kpiGrid = "";
-      let extraControls = "";
-      if (activeRole === "tutor") {
-        const topicStats = state.quickRev && state.quickRev.topicStats || {};
-        const covOf = function(sid) {
-          const list = Object.values(topicStats).filter(function(x) {
-            return x && x.subjectId === sid && x.total > 0;
-          });
-          if (!list.length) return "0%";
-          const cor = list.reduce(function(s, x) {
-            return s + (x.correct || 0);
-          }, 0);
-          const tot = list.reduce(function(s, x) {
-            return s + (x.total || 0);
-          }, 0);
-          return (tot ? Math.round(cor / tot * 100) : 0) + "%";
-        };
-        kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(covOf("physics"), fn.t("Physics Mastery", "भौतिकी प्रवीणता")),
-          kpiCard(covOf("chemistry"), fn.t("Chemistry Mastery", "रसायन प्रवीणता")),
-          kpiCard(covOf("biology"), fn.t("Biology Mastery", "जीव विज्ञान प्रवीणता")),
-          kpiCard(String(overridesCount), fn.t("Edited / Custom Qs", "संशोधित प्रश्न"))
-        ]);
-        extraControls = `
-        ${renderPortalRoleActionsRowHtml(`
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ ${fn.t("Physics Quiz", "भौतिकी क्विज़")}</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 ${fn.t("Chemistry Quiz", "रसायन क्विज़")}</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 ${fn.t("Biology Quiz", "जीव विज्ञान क्विज़")}</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 ${fn.t("Maths Quiz", "गणित क्विज़")}</button>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalToggleTutorGen">📝 ${fn.t("Tutor Question Generator", "प्रश्न जनरेटर")}</button>
-          ${a.isAdmin ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${fn.t("Question Bank", "प्रश्न बैंक")}</button>` : ""}
+      </section>`;const V=S.indexOf("custom:")===0?Ae(S):null;(l.isAdmin||S==="admin"||S==="owner"||S==="mentor"||V)&&!e.portalAdminLoading&&!e.portalAdminAttempted&&(e.portalAdminAttempted=!0,window.AndroidBridge&&typeof window.AndroidBridge.adminFetchDashboard=="function"&&(e.portalAdminLoading=!0,queueMicrotask(function(){try{window.AndroidBridge.adminFetchDashboard(),window.AndroidBridge&&typeof window.AndroidBridge.adminFetchSystemHealth=="function"&&(e.portalAdminHealth.loading=!0,window.AndroidBridge.adminFetchSystemHealth("startup_health"),window.AndroidBridge&&typeof window.AndroidBridge.adminFetchJobStatus=="function"&&(e.portalAdminJobs.loading=!0,window.AndroidBridge.adminFetchJobStatus("startup_jobs")))}catch($e){e.portalAdminLoading=!1,o==="dashboard"&&t.renderDashboard()}})));const pe=e.portalAdminData.users||[],ke=(e.portalAdminData.crashReports||[]).filter(function($e){return String($e.status||"open")==="open"}).length,K=(e.portalAdminData.uninstallRequests||[]).filter(function($e){return String($e.status||"requested")==="requested"}).length,Ee=Object.keys(ot()||{}).length,He=e.portalAuthSettings.whatsappOtpEnabled===!0,Pe=_sn(function($e,qe){return _($e,qe,{roleStyle:!0})},"kpiCard"),E=_sn(function($e){return _(String(pe.length),$e,{roleStyle:!0,skeleton:e.portalAdminLoading&&pe.length===0})},"usersKpiHtml"),A=l.displayName||l.email||t.t("User","उपयोगकर्ता"),z={admin:t.t("🛡️ Admin Command Dashboard","🛡️ एडमिन कमांड डैशबोर्ड"),owner:t.t("👑 Owner Command Center","👑 ओनर कमांड सेंटर"),tutor:t.t("👨‍🏫 Tutor Studio Dashboard","👨‍🏫 ट्यूटर स्टूडियो डैशबोर्ड"),mentor:t.t("🧭 Mentor Batch Dashboard","🧭 मेंटर बैच डैशबोर्ड"),tester:t.t("🧪 QA Tester Lab","🧪 QA टेस्टर लैब")},ce=V?`${String(V.icon||"🎭")} ${String(V.label||V.name||S)} ${t.t("Dashboard","डैशबोर्ड")}`:z[S]||t.t("📊 Role Dashboard","📊 रोल डैशबोर्ड");let we="",Ie="";if(S==="tutor"){const $e=e.quickRev&&e.quickRev.topicStats||{},qe=_sn(function(Fe){const Le=Object.values($e).filter(function(Re){return Re&&Re.subjectId===Fe&&Re.total>0});if(!Le.length)return"0%";const We=Le.reduce(function(Re,nt){return Re+(nt.correct||0)},0),Ve=Le.reduce(function(Re,nt){return Re+(nt.total||0)},0);return(Ve?Math.round(We/Ve*100):0)+"%"},"covOf");we=B([Pe(qe("physics"),t.t("Physics Mastery","भौतिकी प्रवीणता")),Pe(qe("chemistry"),t.t("Chemistry Mastery","रसायन प्रवीणता")),Pe(qe("biology"),t.t("Biology Mastery","जीव विज्ञान प्रवीणता")),Pe(String(Ee),t.t("Edited / Custom Qs","संशोधित प्रश्न"))]),Ie=`
+        ${k(`
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ ${t.t("Physics Quiz","भौतिकी क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 ${t.t("Chemistry Quiz","रसायन क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 ${t.t("Biology Quiz","जीव विज्ञान क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 ${t.t("Maths Quiz","गणित क्विज़")}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalToggleTutorGen">📝 ${t.t("Tutor Question Generator","प्रश्न जनरेटर")}</button>
+          ${l.isAdmin?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${t.t("Question Bank","प्रश्न बैंक")}</button>`:""}
         `)}
-        ${state.portalTutorBuilderOpen ? `
+        ${e.portalTutorBuilderOpen?`
           <div class="admin-card-box" style="margin-top:10px;">
-            <div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">📝 ${fn.t("Quick Tutor MCQ Generator", "त्वरित MCQ निर्माण")}</div>
+            <div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">📝 ${t.t("Quick Tutor MCQ Generator","त्वरित MCQ निर्माण")}</div>
             <div class="admin-subgrid" style="margin-bottom:6px;">
               <select id="selTutorGenSub" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
-                <option value="biology">${fn.t("Biology", "जीव विज्ञान")}</option><option value="physics">${fn.t("Physics", "भौतिकी")}</option><option value="chemistry">${fn.t("Chemistry", "रसायन विज्ञान")}</option><option value="mathematics">${fn.t("Mathematics", "गणित")}</option>
+                <option value="biology">${t.t("Biology","जीव विज्ञान")}</option><option value="physics">${t.t("Physics","भौतिकी")}</option><option value="chemistry">${t.t("Chemistry","रसायन विज्ञान")}</option><option value="mathematics">${t.t("Mathematics","गणित")}</option>
               </select>
-              <input type="number" id="inpTutorGenCh" min="1" max="20" value="1" placeholder="${fn.t("Chapter #", "अध्याय #")}" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="number" id="inpTutorGenCh" min="1" max="20" value="1" placeholder="${t.t("Chapter #","अध्याय #")}" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
             </div>
-            <input type="text" id="inpTutorGenQ" placeholder="${fn.t("Enter MCQ question...", "MCQ प्रश्न लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;margin-bottom:6px;" />
+            <input type="text" id="inpTutorGenQ" placeholder="${t.t("Enter MCQ question...","MCQ प्रश्न लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;margin-bottom:6px;" />
             <div class="admin-subgrid" style="margin-bottom:6px;">
-              <input type="text" id="inpTutorGenO0" placeholder="${fn.t("Option A", "विकल्प A")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO1" placeholder="${fn.t("Option B", "विकल्प B")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO2" placeholder="${fn.t("Option C", "विकल्प C")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO3" placeholder="${fn.t("Option D", "विकल्प D")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO0" placeholder="${t.t("Option A","विकल्प A")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO1" placeholder="${t.t("Option B","विकल्प B")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO2" placeholder="${t.t("Option C","विकल्प C")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO3" placeholder="${t.t("Option D","विकल्प D")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
               <select id="selTutorGenAns" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
-                <option value="0">${fn.t("Ans: A", "उत्तर: A")}</option><option value="1">${fn.t("Ans: B", "उत्तर: B")}</option><option value="2">${fn.t("Ans: C", "उत्तर: C")}</option><option value="3">${fn.t("Ans: D", "उत्तर: D")}</option>
+                <option value="0">${t.t("Ans: A","उत्तर: A")}</option><option value="1">${t.t("Ans: B","उत्तर: B")}</option><option value="2">${t.t("Ans: C","उत्तर: C")}</option><option value="3">${t.t("Ans: D","उत्तर: D")}</option>
               </select>
-              <button type="button" class="btn btn-primary btn-sm" id="btnPortalTutorSaveQ">💾 ${fn.t("Save Question", "प्रश्न सहेजें")}</button>
-              <span class="fb-cell-sub" style="font-size:11px;">${fn.esc(state.portalTutorDraftStatus)}</span>
+              <button type="button" class="btn btn-primary btn-sm" id="btnPortalTutorSaveQ">💾 ${t.t("Save Question","प्रश्न सहेजें")}</button>
+              <span class="fb-cell-sub" style="font-size:11px;">${t.esc(e.portalTutorDraftStatus)}</span>
             </div>
           </div>
-        ` : ""}
-      `;
-      } else if (activeRole === "mentor") {
-        const wb = state.portalDigitalWellbeingReport || {};
-        const lowStreak = users.filter(function(u) {
-          return Number(u.streakDays || 0) > 0 && Number(u.streakDays || 0) < 3;
-        }).length;
-        const weakList = Object.values(state.quickRev && state.quickRev.topicStats || {}).filter(function(x) {
-          return x && x.total > 0 && x.correct / x.total < 0.6;
-        }).slice(0, 4);
-        kpiGrid = renderPortalKpiGridHtml([
-          usersKpiHtml(fn.t("Batch Students", "बैच छात्र")),
-          kpiCard(String(lowStreak), fn.t("Low-Streak Alerts", "कम स्ट्रीक अलर्ट")),
-          kpiCard(String(weakList.length), fn.t("Weak Topics", "कमज़ोर टॉपिक")),
-          kpiCard(wb.focusIndex24h != null ? wb.focusIndex24h + "/100" : "—", fn.t("Focus Index", "फ़ोकस सूचकांक"))
-        ]);
-        const mentorBatchHint = state.portalAdminLoading && users.length === 0 ? fn.t("Loading batch students…", "बैच छात्र लोड हो रहे हैं…") : users.length === 0 ? fn.t("No batch students loaded yet. Tap Refresh Batch to check.", "अभी कोई बैच छात्र लोड नहीं है। जाँचने के लिए बैच रीफ़्रेश करें।") : "";
-        extraControls = `
+        `:""}
+      `}else if(S==="mentor"){const $e=e.portalDigitalWellbeingReport||{},qe=pe.filter(function(We){return Number(We.streakDays||0)>0&&Number(We.streakDays||0)<3}).length,Fe=Object.values(e.quickRev&&e.quickRev.topicStats||{}).filter(function(We){return We&&We.total>0&&We.correct/We.total<.6}).slice(0,4);we=B([E(t.t("Batch Students","बैच छात्र")),Pe(String(qe),t.t("Low-Streak Alerts","कम स्ट्रीक अलर्ट")),Pe(String(Fe.length),t.t("Weak Topics","कमज़ोर टॉपिक")),Pe($e.focusIndex24h!=null?$e.focusIndex24h+"/100":"—",t.t("Focus Index","फ़ोकस सूचकांक"))]);const Le=e.portalAdminLoading&&pe.length===0?t.t("Loading batch students…","बैच छात्र लोड हो रहे हैं…"):pe.length===0?t.t("No batch students loaded yet. Tap Refresh Batch to check.","अभी कोई बैच छात्र लोड नहीं है। जाँचने के लिए बैच रीफ़्रेश करें।"):"";Ie=`
         <div class="admin-card-box" style="margin-top:9px;">
-          <div style="font-weight:800;font-size:12px;margin-bottom:5px;">📣 ${fn.t("Mentor Batch Broadcast", "मेंटर बैच ब्रॉडकास्ट")}</div>
-          ${mentorBatchHint ? `<div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${fn.esc(mentorBatchHint)}</div>` : ""}
-          <textarea id="txtPortalMentorBroadcast" rows="2" placeholder="${fn.t("Send daily study nudge or target reminder to batch...", "बैच के लिए संदेश लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;"></textarea>
-          ${renderPortalRoleActionsRowHtml(`
-            <button type="button" class="btn btn-primary btn-sm" id="btnPortalMentorBroadcast">📣 ${fn.t("Save / Send Broadcast", "ब्रॉडकास्ट भेजें")}</button>
-            ${a.isAdmin ? `<button type="button" class="btn btn-sm" id="btnPortalMentorRefreshBatch">🔄 ${fn.t("Refresh Batch", "बैच रीफ़्रेश")}</button>` : ""}
-            <span style="font-size:11px;font-weight:700;color:var(--brand);">${fn.esc(state.portalMentorBroadcastStatus)}</span>
+          <div style="font-weight:800;font-size:12px;margin-bottom:5px;">📣 ${t.t("Mentor Batch Broadcast","मेंटर बैच ब्रॉडकास्ट")}</div>
+          ${Le?`<div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${t.esc(Le)}</div>`:""}
+          <textarea id="txtPortalMentorBroadcast" rows="2" placeholder="${t.t("Send daily study nudge or target reminder to batch...","बैच के लिए संदेश लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;"></textarea>
+          ${k(`
+            <button type="button" class="btn btn-primary btn-sm" id="btnPortalMentorBroadcast">📣 ${t.t("Save / Send Broadcast","ब्रॉडकास्ट भेजें")}</button>
+            ${l.isAdmin?`<button type="button" class="btn btn-sm" id="btnPortalMentorRefreshBatch">🔄 ${t.t("Refresh Batch","बैच रीफ़्रेश")}</button>`:""}
+            <span style="font-size:11px;font-weight:700;color:var(--brand);">${t.esc(e.portalMentorBroadcastStatus)}</span>
           `)}
         </div>
-      `;
-      } else if (activeRole === "tester") {
-        const flags = [
-          `Google Auth: ${state.portalAuthSettings.googleAuthEnabled ? "ON" : "OFF"}`,
-          `Email Auth: ${state.portalAuthSettings.emailAuthEnabled ? "ON" : "OFF"}`,
-          `WhatsApp OTP: ${waOn ? "ON" : "OFF"}`,
-          `Phone SMS: ${state.portalAuthSettings.phoneSmsEnabled ? "ON" : "OFF"}`,
-          `${fn.t("Focus Gate", "फ़ोकस गेट")}: ${state.portalRequirePhoneFocus ? "ON" : "OFF"}`
-        ];
-        kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(String(openCrashes), fn.t("Open Crashes", "सक्रिय क्रैश")),
-          kpiCard(waOn ? "ON" : "OFF", "WhatsApp OTP"),
-          kpiCard(state.portalRequirePhoneFocus ? "ON" : "OFF", fn.t("Focus Gate", "फ़ोकस गेट")),
-          kpiCard(String(state.portalCustomRoles.length), fn.t("Custom Roles", "कस्टम रोल"))
-        ]);
-        extraControls = `
-        ${renderPortalRoleActionsRowHtml(flags.map(function(f) {
-          return `<span class="role-flag-pill">🚩 ${fn.esc(f)}</span>`;
-        }).join(""))}
-        ${renderPortalRoleActionsRowHtml(`
-          <button type="button" class="btn btn-sm" id="btnPortalSimulateCrash">🧪 ${fn.t("Crash Sim", "क्रैश सिम्युलेटर")}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalTesterToggleFocusFlag">🎛️ ${fn.t("Toggle Focus Flag", "फ़ोकस फ़्लैग बदलें")}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${fn.t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
+      `}else if(S==="tester"){const $e=[`Google Auth: ${e.portalAuthSettings.googleAuthEnabled?"ON":"OFF"}`,`Email Auth: ${e.portalAuthSettings.emailAuthEnabled?"ON":"OFF"}`,`WhatsApp OTP: ${He?"ON":"OFF"}`,`Phone SMS: ${e.portalAuthSettings.phoneSmsEnabled?"ON":"OFF"}`,`${t.t("Focus Gate","फ़ोकस गेट")}: ${e.portalRequirePhoneFocus?"ON":"OFF"}`];we=B([Pe(String(ke),t.t("Open Crashes","सक्रिय क्रैश")),Pe(He?"ON":"OFF","WhatsApp OTP"),Pe(e.portalRequirePhoneFocus?"ON":"OFF",t.t("Focus Gate","फ़ोकस गेट")),Pe(String(e.portalCustomRoles.length),t.t("Custom Roles","कस्टम रोल"))]),Ie=`
+        ${k($e.map(function(qe){return`<span class="role-flag-pill">🚩 ${t.esc(qe)}</span>`}).join(""))}
+        ${k(`
+          <button type="button" class="btn btn-sm" id="btnPortalSimulateCrash">🧪 ${t.t("Crash Sim","क्रैश सिम्युलेटर")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalTesterToggleFocusFlag">🎛️ ${t.t("Toggle Focus Flag","फ़ोकस फ़्लैग बदलें")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${t.t("Demo Student Builder","डेमो छात्र बिल्डर")}</button>
+          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t.t("View as Student","छात्र व्यू")}</button>
         `)}
-        ${state.portalTesterFlagMsg ? `<div style="font-size:11px;font-weight:700;color:var(--brand);margin-top:6px;">${fn.esc(state.portalTesterFlagMsg)}</div>` : ""}
-        ${renderPortalDemoBuilderHtml()}
-      `;
-      } else if (customDoc) {
-        const perms = customDoc.permissions || {};
-        const grantedKeys = Object.keys(perms).filter(function(k) {
-          return perms[k] === true;
-        });
-        kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(String(grantedKeys.length), fn.t("Capabilities", "क्षमताएँ")),
-          kpiCard(String(customDoc.trackScope || fn.t("All", "सभी")), fn.t("Track Scope", "ट्रैक सीमा")),
-          kpiCard(String(customDoc.frontPageMode || "custom"), fn.t("Workspace Mode", "कार्यक्षेत्र मोड")),
-          usersKpiHtml(fn.t("Active Users", "सक्रिय छात्र"))
-        ]);
-        extraControls = `
-        ${renderPortalRoleActionsRowHtml(grantedKeys.map(function(k) {
-          return `<span class="role-badge-pill">✓ ${fn.esc(k)}</span>`;
-        }).join("") || `<span style="font-size:11px;color:var(--muted);">${fn.t("No capabilities toggled yet.", "कोई क्षमता सक्रिय नहीं।")}</span>`)}
-        ${renderPortalRoleActionsRowHtml(`
-          ${perms.canEditQuestions ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${fn.t("Questions", "प्रश्न")}</button>` : ""}
-          ${perms.canLaunchLiveTests ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="tests">🔴 ${fn.t("Live Tests", "लाइव टेस्ट")}</button>` : ""}
-          ${perms.canViewCrashReports ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="crashes">🐞 ${fn.t("Crashes", "क्रैश")}</button>` : ""}
-          ${perms.canEditFirebaseRules ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase स्टूडियो")}</button>` : ""}
-          ${perms.canCreateRoles ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "रोल प्रबंधन")}</button>` : ""}
-          ${perms.canApproveUninstall ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${fn.t("Uninstall Queue", "अनइंस्टॉल कतार")}</button>` : ""}
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
+        ${e.portalTesterFlagMsg?`<div style="font-size:11px;font-weight:700;color:var(--brand);margin-top:6px;">${t.esc(e.portalTesterFlagMsg)}</div>`:""}
+        ${g()}
+      `}else if(V){const $e=V.permissions||{},qe=Object.keys($e).filter(function(Fe){return $e[Fe]===!0});we=B([Pe(String(qe.length),t.t("Capabilities","क्षमताएँ")),Pe(String(V.trackScope||t.t("All","सभी")),t.t("Track Scope","ट्रैक सीमा")),Pe(String(V.frontPageMode||"custom"),t.t("Workspace Mode","कार्यक्षेत्र मोड")),E(t.t("Active Users","सक्रिय छात्र"))]),Ie=`
+        ${k(qe.map(function(Fe){return`<span class="role-badge-pill">✓ ${t.esc(Fe)}</span>`}).join("")||`<span style="font-size:11px;color:var(--muted);">${t.t("No capabilities toggled yet.","कोई क्षमता सक्रिय नहीं।")}</span>`)}
+        ${k(`
+          ${$e.canEditQuestions?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${t.t("Questions","प्रश्न")}</button>`:""}
+          ${$e.canLaunchLiveTests?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="tests">🔴 ${t.t("Live Tests","लाइव टेस्ट")}</button>`:""}
+          ${$e.canViewCrashReports?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="crashes">🐞 ${t.t("Crashes","क्रैश")}</button>`:""}
+          ${$e.canEditFirebaseRules?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${t.t("Firebase Studio","Firebase स्टूडियो")}</button>`:""}
+          ${$e.canCreateRoles?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${t.t("Role Architect","रोल प्रबंधन")}</button>`:""}
+          ${$e.canApproveUninstall?`<button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${t.t("Uninstall Queue","अनइंस्टॉल कतार")}</button>`:""}
+          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t.t("View as Student","छात्र व्यू")}</button>
         `)}
-      `;
-      } else if (a.isAdmin || activeRole === "admin" || activeRole === "owner") {
-        kpiGrid = renderPortalKpiGridHtml([
-          usersKpiHtml(fn.t("Active Users", "सक्रिय छात्र")),
-          kpiCard(String(pendingUninstall), fn.t("Uninstall Queue", "अनइंस्टॉल कतार")),
-          kpiCard(String(openCrashes), fn.t("Open Crashes", "सक्रिय क्रैश")),
-          kpiCard(waOn ? "WA ON" : "Email+Google", fn.t("Auth Gateway", "लॉगिन गेटवे"))
-        ]);
-        extraControls = `
-        ${renderPortalRoleActionsRowHtml(`
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase स्टूडियो")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "रोल प्रबंधन")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="auth">🔐 ${fn.t("Auth & OTP", "लॉगिन व OTP")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="updates">🏪 ${fn.t("Update Router", "अपडेट राउटर")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${fn.t("Uninstall Queue", "अनइंस्टॉल")} (${pendingUninstall})</button>
-          <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${fn.t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
-        `)}
-        ${renderPortalDemoBuilderHtml()}
-        ${renderPortalAdminSystemHealthHtml()}
-        ${renderPortalAdminJobStatusHtml()}
-      `;
-      }
-      return `${demoBanner}<section class="countdown-card" style="margin-bottom:10px;">
-      <div class="countdown-head">
+      `}else(l.isAdmin||S==="admin"||S==="owner")&&(we=B([E(t.t("Active Users","सक्रिय छात्र")),Pe(String(K),t.t("Uninstall Queue","अनइंस्टॉल कतार")),Pe(String(ke),t.t("Open Crashes","सक्रिय क्रैश")),Pe(He?"WA ON":"Email+Google",t.t("Auth Gateway","लॉगिन गेटवे"))]),Ie=(()=>{const ht=e.portalAdminHomeTab==="users"||e.portalAdminHomeTab==="content"||e.portalAdminHomeTab==="system"?e.portalAdminHomeTab:"home",hObj=e.portalAdminHealth||{},jObj=e.portalAdminJobs||{},hLbl=hObj.ok?t.t("System Healthy","सिस्टम ठीक"):(Array.isArray(hObj.checks)&&hObj.checks.length?t.t("System Degraded","जाँच आवश्यक"):t.t("Health Pending","हेल्थ लंबित")),jCount=Array.isArray(jObj.jobs)?jObj.jobs.length:0,jLbl=jObj.ok?t.t("Jobs Healthy","जॉब्स ठीक"):(jCount?jCount+" "+t.t("active jobs","जॉब्स"):t.t("No Scheduled Jobs","कोई जॉब नहीं"));const card=(tab,ico,clr,titleTxt,subTxt,badgeN,badgeClr)=>`<button type="button" class="adm-tool-card" data-portal-role-admin-tab="${tab}"><span class="adm-tool-ico is-${clr}">${ico}</span><span class="adm-tool-copy"><strong>${titleTxt}</strong><small>${subTxt}</small></span>${badgeN>0?`<b class="adm-card-badge is-${badgeClr||"amber"}">${badgeN}</b>`:""}</button>`;const secBody=ht==="users"?`
+          <div class="adm-page-title-row"><h2>👥 ${t.t("Users & Access","यूज़र व एक्सेस")}</h2><span class="adm-page-sub">${t.t("Manage accounts, roles & requests","खाते, भूमिका व अनुरोध प्रबंधन")}</span></div>
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-emerald"></span>${t.t("Accounts & Permissions","खाते व अनुमति")}</div>
+            <div class="adm-tool-grid">
+              ${card("users","👥","emerald",t.t("Users & Students","छात्र व यूज़र"),t.t("Accounts & roles","खाते व भूमिका"),0)}
+              ${card("roles","🎭","purple",t.t("Role Architect","रोल प्रबंधन"),t.t("Staff permissions","स्टाफ अनुमति"),0)}
+              ${card("uninstall","🔒","amber",t.t("Uninstall Queue","अनइंस्टॉल कतार"),K+" "+t.t("pending","लंबित"),K,"amber")}
+              ${card("deletions","🗑️","rose",t.t("Deletion Requests","डिलीशन अनुरोध"),t.t("Account removals","खाता हटाएँ"),0)}
+            </div>
+          </div>
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-purple"></span>${t.t("Preview & Testing","प्रीव्यू व टेस्टिंग")}</div>
+            <div class="adm-tool-grid">
+              <button type="button" class="adm-tool-card" id="btnPortalToggleDemoBuilder"><span class="adm-tool-ico is-purple">🎭</span><span class="adm-tool-copy"><strong>${t.t("Demo Builder","डेमो बिल्डर")}</strong><small>${t.t("Seed sample data","सैंपल डेटा बनाएं")}</small></span></button>
+              <button type="button" class="adm-tool-card" data-portal-view-as="student"><span class="adm-tool-ico is-emerald">🎓</span><span class="adm-tool-copy"><strong>${t.t("Student View","छात्र व्यू")}</strong><small>${t.t("Preview learner UI","छात्र ऐप देखें")}</small></span></button>
+            </div>
+          </div>
+          ${g()}`:ht==="content"?`
+          <div class="adm-page-title-row"><h2>📚 ${t.t("Content & Exams","कंटेंट व परीक्षा")}</h2><span class="adm-page-sub">${t.t("Questions, notes, live tests & rankings","प्रश्न, नोट्स, लाइव टेस्ट व रैंकिंग")}</span></div>
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-cyan"></span>${t.t("Study & Assessment","अध्ययन व मूल्यांकन")}</div>
+            <div class="adm-tool-grid">
+              ${card("questions","📚","cyan",t.t("Question Bank","प्रश्न बैंक"),t.t("MCQs & PYQs","MCQ संपादन"),0)}
+              ${card("notes","📝","blue",t.t("Notes & CMS","नोट्स व सामग्री"),t.t("Chapter notes","अध्याय नोट्स"),0)}
+              ${card("tests","🔴","rose",t.t("Live Tests","लाइव टेस्ट"),t.t("Mega & mock tests","मेगा मॉक टेस्ट"),0)}
+              ${card("leaderboard","🏆","amber",t.t("Leaderboard","लीडरबोर्ड"),t.t("Rankings & rules","रैंकिंग नियम"),0)}
+            </div>
+          </div>`:ht==="system"?`
+          <div class="adm-page-title-row"><h2>⚙️ ${t.t("Platform & Diagnostics","प्लेटफ़ॉर्म व निदान")}</h2><span class="adm-page-sub">${t.t("Controls, configs, logs & health","नियंत्रण, कॉन्फ़िग, लॉग व हेल्थ")}</span></div>
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-amber"></span>${t.t("Platform Controls","प्लेटफ़ॉर्म नियंत्रण")}</div>
+            <div class="adm-tool-grid">
+              ${card("features","🧩","purple",t.t("Feature Flags","फ़ीचर नियंत्रण"),t.t("Modules & limits","मॉड्यूल सेटिंग"),0)}
+              ${card("auth","🔐","emerald",t.t("Auth & OTP","लॉगिन व OTP"),t.t("Google, Email, SMS","गेटवे नियंत्रण"),0)}
+              ${card("updates","🏪","blue",t.t("Update Router","अपडेट राउटर"),t.t("APK versions","रोलआउट सेटिंग"),0)}
+              ${card("studio","🔥","orange",t.t("Firebase Studio","Firebase स्टूडियो"),t.t("Rules & docs","रूल्स व डॉक्स"),0)}
+            </div>
+          </div>
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-purple"></span>${t.t("Logs & Monitoring","लॉग्स व मॉनिटरिंग")}</div>
+            <div class="adm-tool-grid">
+              ${card("crashes","🐞","rose",t.t("Crash Reports","क्रैश रिपोर्ट"),ke+" "+t.t("open","सक्रिय"),ke,"rose")}
+              ${card("audit","📜","cyan",t.t("Audit Log","ऑडिट लॉग"),t.t("Action history","गतिविधि इतिहास"),0)}
+            </div>
+          </div>
+          <div class="adm-diag-grid">${ve()}${xe()}</div>`:`
+          ${we}
+          <div class="adm-cat-section">
+            <div class="adm-cat-head"><span class="adm-cat-dot is-amber"></span>${t.t("Status & Alerts","स्थिति व अलर्ट")}</div>
+            <div class="adm-alerts-list">
+              <div class="adm-alert-row">
+                <span class="adm-st-dot ${K>0?"is-warn":"is-ok"}"></span>
+                <div class="adm-alert-copy"><strong>${t.t("Uninstall Approvals","अनइंस्टॉल अनुमतियाँ")}</strong><small>${K>0?K+" "+t.t("waiting for review","समीक्षा हेतु लंबित"):t.t("All clear — zero pending","सब ठीक — कोई लंबित नहीं")}</small></div>
+                <b class="adm-alert-val ${K>0?"is-amber":"is-ok"}">${K}</b>
+              </div>
+              <div class="adm-alert-row">
+                <span class="adm-st-dot ${ke>0?"is-danger":"is-ok"}"></span>
+                <div class="adm-alert-copy"><strong>${t.t("Active Crash Reports","सक्रिय क्रैश रिपोर्ट")}</strong><small>${ke>0?ke+" "+t.t("needs investigation","जाँच आवश्यक"):t.t("App running smoothly","ऐप सुचारू चल रहा है")}</small></div>
+                <b class="adm-alert-val ${ke>0?"is-rose":"is-ok"}">${ke}</b>
+              </div>
+              <div class="adm-alert-row">
+                <span class="adm-st-dot ${hObj.ok?"is-ok":"is-warn"}"></span>
+                <div class="adm-alert-copy"><strong>${hLbl}</strong><small>${jLbl}</small></div>
+              </div>
+            </div>
+          </div>`;return`${secBody}<nav class="adm-bottom-bar adm-bbar-4" aria-label="${t.t("Admin Navigation","एडमिन नेविगेशन")}">
+          <button type="button" class="adm-bbar-item ${ht==="home"?"is-active":""}" data-adm-home-tab="home"><span>🏠</span><small>${t.t("Home","होम")}</small></button>
+          <button type="button" class="adm-bbar-item ${ht==="users"?"is-active":""}" data-adm-home-tab="users"><span>👥</span><small>${t.t("Users","छात्र")}</small>${K>0?`<b class="adm-bbar-dot is-amber"></b>`:""}</button>
+          <button type="button" class="adm-bbar-item ${ht==="content"?"is-active":""}" data-adm-home-tab="content"><span>📚</span><small>${t.t("Content","कंटेंट")}</small></button>
+          <button type="button" class="adm-bbar-item ${ht==="system"?"is-active":""}" data-adm-home-tab="system"><span>⚙️</span><small>${t.t("System","सिस्टम")}</small>${ke>0?`<b class="adm-bbar-dot"></b>`:""}</button>
+        </nav>`})());return`${H}<section class="${l.isAdmin||S==="admin"||S==="owner"?"adm-cmd-shell":"countdown-card"}" style="margin-bottom:10px;">
+      ${l.isAdmin||S==="admin"||S==="owner"?Ie:`<div class="countdown-head">
         <div style="min-width:0;">
-          <div class="countdown-kicker">${fn.esc(title)}</div>
-          <div class="countdown-sub">${fn.esc(name)} · ${fn.esc(activeRole)}</div>
+          <div class="countdown-kicker">${t.esc(ce)}</div>
+          <div class="countdown-sub">${t.esc(A)} · ${t.esc(S)}</div>
         </div>
-        <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
-          ${a.isAdmin && window.AndroidBridge && typeof window.AndroidBridge.adminFetchDashboard === "function" ? `<button type="button" class="btn btn-sm" id="btnPortalRoleRefreshAdmin" title="${fn.t("Refresh users & live data", "उपयोगकर्ता व लाइव डेटा रीफ़्रेश करें")}">${state.portalAdminLoading ? "⏳" : "🔄"}</button>` : ""}
-          ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${fn.t("Admin Panel", "एडमिन पैनल")}</button>` : ""}
-        </div>
-      </div>
-      ${kpiGrid}
-      ${extraControls}
-    </section>`;
-    }
-    function formatAdminProbeError(rawErr) {
-      const s = String(rawErr || "").trim();
-      if (!s) return "";
-      if (s.includes("(404)") || s.includes("Endpoint not available")) {
-        return fn.t("Health endpoint not deployed on live server (HTTP 404).", "लाइव सर्वर पर हेल्थ एंडपॉइंट डिप्लॉय नहीं है (HTTP 404)।");
-      }
-      if (s.includes("(401)") || s.includes("Authentication required")) {
-        return fn.t("Admin session token missing or expired — please sign in again (HTTP 401).", "एडमिन सेशन टोकन अनुपलब्ध या समाप्त — कृपया दोबारा साइन इन करें (HTTP 401)।");
-      }
-      return s;
-    }
-
-    function renderPortalAdminJobStatusHtml() {
-      const j = state.portalAdminJobs || {};
-      const jobs = Array.isArray(j.jobs) ? j.jobs : [];
-      const ok = j.ok === true;
-      const badge = ok ? "✅" : (jobs.length ? "⚠" : "➖");
-      const title = ok ? fn.t("Background Jobs Healthy", "बैकग्राउंड जॉब्स ठीक") : fn.t("Background Jobs Unavailable", "बैकग्राउंड जॉब्स अनुपलब्ध");
-      const loading = j.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading job status…</div>' : "";
-      const errMsgClean = formatAdminProbeError(j.error);
-      const err = errMsgClean ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(errMsgClean) + '</div>' : "";
-      const rows = jobs.map(function(job) {
-        const st = String(job.status || "never_run").toLowerCase();
-        const alert = job.alert ? " [" + fn.esc(String(job.alert)) + "]" : "";
-        const icon = st === "ok" ? "✅" : (st === "failed" ? "❌" : "⚠");
-        const lastRun = job.lastRun ? " · " + fn.esc(String(job.lastRun)) : "";
-        const lastFinished = job.lastFinished ? " · finished " + fn.esc(String(job.lastFinished)) : "";
-        const retries = job.retries != null ? " · retries: " + String(job.retries) : "";
-        const errMsg = job.lastError ? " — " + fn.esc(String(job.lastError)) : "";
-        return '<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);">' +
-          '<span>' + icon + ' ' + fn.esc(String(job.name || "job")) + fn.esc(alert) + '</span>' +
-          '<span style="font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + fn.esc(st) + lastRun + lastFinished + retries + errMsg + '</span>' +
-          '</div>';
-      }).join("");
-      return '<div class="admin-card-box" style="margin-top:10px;">' +
-        '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
-        loading +
-        '<div style="font-size:11px;color:var(--muted);">' + (jobs.length ? jobs.length + " jobs" : "no jobs") + '</div>' +
-        '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
-        err +
-        '</div>';
-    }
-
-    function renderPortalAdminSystemHealthHtml() {
-      const h = state.portalAdminHealth || {};
-      const checks = Array.isArray(h.checks) ? h.checks : [];
-      const ok = h.ok === true;
-      const badge = ok ? "\u2705" : (checks.length ? "\u26a0" : "\u2796");
-      const title = ok ? fn.t("System Health OK", "सिस्टम ठीक") : fn.t("System Health Unavailable", "सिस्टम अनुपलब्ध");
-      const rows = checks.map(function(c) {
-        const st = String(c.status || "down").toLowerCase();
-        const icon = st === "ok" ? "\u2705" : (st === "degraded" ? "\u26a0" : "\u274c");
-        const lat = typeof c.latencyMs === "number" && c.latencyMs >= 0 ? " (" + c.latencyMs + " ms)" : "";
-        const detail = c.detail ? " \u2014 " + fn.esc(String(c.detail)) : "";
-        return '<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);">' +
-          '<span>' + icon + ' ' + fn.esc(String(c.name || "check")) + '</span>' +
-          '<span style="font-weight:800;">' + fn.esc(st) + lat + detail + '</span>' +
-          '</div>';
-      }).join("");
-      const loading = h.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading system health…</div>' : "";
-      const errClean = formatAdminProbeError(h.error);
-      const err = errClean ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(errClean) + '</div>' : "";
-      return '<div class="admin-card-box" style="margin-top:10px;">' +
-        '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
-        loading +
-        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " " + (checks.length === 1 ? fn.t("check", "चेक") : fn.t("checks", "चेक")) : fn.t("no_checks", "कोई चेक नहीं")) + '</div>' +
-        '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
-        err +
-        '</div>';
-    }
-
-    function formatPortalFirestoreError(raw, fallback) {
-      const msg = String(raw || "").trim();
-      const lower = msg.toLowerCase();
-      if (lower.includes("permission-denied") || lower.includes("permission_denied") || lower.includes("insufficient permissions") || lower.includes("403")) {
-        return fn.t("Permission denied — verify admin sign-in and Firestore rules.", "अनुमति अस्वीकृत — एडमिन साइन-इन और Firestore नियम जांचें।");
-      }
-      if (lower.includes("not-found") || lower.includes("not_found") || lower.includes("404")) {
-        return fn.t("Requested cloud record was not found.", "अनुरोधित क्लाउड रिकॉर्ड नहीं मिला।");
-      }
-      if (lower.includes("failed-precondition") || lower.includes("failed_precondition") || lower.includes("index")) {
-        return fn.t("Operation precondition/index check failed — check logs.", "प्रीकंडीशन/इंडेक्स जांच विफल — लॉग देखें।");
-      }
-      if (lower.includes("unavailable") || lower.includes("offline") || lower.includes("network") || lower.includes("503")) {
-        return fn.t("Network unavailable — check your connection and retry.", "नेटवर्क उपलब्ध नहीं — कनेक्शन जांचें और पुनः प्रयास करें।");
-      }
-      if (lower.includes("deadline-exceeded") || lower.includes("deadline_exceeded") || lower.includes("timeout") || lower.includes("504")) {
-        return fn.t("Request timed out — please try again.", "अनुरोध का समय समाप्त हो गया — कृपया पुनः प्रयास करें।");
-      }
-      if (lower.includes("already-exists") || lower.includes("already_exists") || lower.includes("409")) {
-        return fn.t("This record already exists.", "यह रिकॉर्ड पहले से मौजूद है।");
-      }
-      return fallback;
-    }
-    const PORTAL_NJ_FILES = {
-      neetjee_physics11: "neet-physics11",
-      neetjee_physics12: "neet-physics12",
-      neetjee_chemistry11: "neet-chemistry11",
-      neetjee_chemistry12: "neet-chemistry12",
-      neetjee_biology11: "neet-biology11",
-      neetjee_biology12: "neet-biology12",
-      jeejee_physics11: "jee-physics11",
-      jeejee_physics12: "jee-physics12",
-      jeejee_chemistry11: "jee-chemistry11",
-      jeejee_chemistry12: "jee-chemistry12",
-      jeejee_mathematics11: "jee-mathematics11",
-      jeejee_mathematics12: "jee-mathematics12"
-    };
-    const PORTAL_FEATURE_CONTROLS_KEY = "abhyasos.featureControls.v1";
-    function getPortalActiveProfileScope() {
-      let savedMeta = {};
-      try {
-        const raw = localStorage.getItem("bseb_onboarding_profile_v1");
-        if (raw) savedMeta = JSON.parse(raw) || {};
-      } catch (_e) {
-      }
-      return {
-        classLevel: fn.activePortalClassLevel(),
-        board: savedMeta.board || (fn.activePortalBoard11() === "BSEB" ? "BSEB" : "CBSE"),
-        goalCategory: savedMeta.goalCategory || "board",
-        targetTrackId: savedMeta.targetTrackId || state.portalExamPackTrackId || "bseb_science"
-      };
-    }
-    function getPortalFeatureGrantsMap(uid) {
-      const cleanUid = String(uid || "").trim();
-      if (!cleanUid) return {};
-      try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.getFeatureGrantsJson === "function") {
-          const rawBridge = window.AndroidBridge.getFeatureGrantsJson(cleanUid);
-          if (rawBridge) return _sharedSanitizeFeatureGrantsMap(JSON.parse(rawBridge));
-        }
-      } catch (_e) {
-      }
-      try {
-        const rawLs = localStorage.getItem("abhyasos.featureGrants.v1." + cleanUid);
-        if (rawLs) return _sharedSanitizeFeatureGrantsMap(JSON.parse(rawLs));
-      } catch (_e) {
-      }
-      return {};
-    }
-    function isPortalFeatureActive(featureId) {
-      const uid = state.portalGoogleAuth && state.portalGoogleAuth.uid ? state.portalGoogleAuth.uid : "";
-      return _sharedResolveFeatureAccess(featureId, {
-        grants: getPortalFeatureGrantsMap(uid),
-        profileScope: getPortalActiveProfileScope(),
-        controls: state.portalFeatureControls,
-        role: state.portalGoogleAuth && state.portalGoogleAuth.isAdmin ? "admin" : "student",
-        viewAsRole: state.portalRoleViewAs || null
-      });
-    }
-    function getPortalAllowedThemesResolution() {
-      const uid = state.portalGoogleAuth && state.portalGoogleAuth.uid ? state.portalGoogleAuth.uid : "";
-      if (typeof _sharedResolveAllowedThemes === "function") {
-        return _sharedResolveAllowedThemes({
-          grants: getPortalFeatureGrantsMap(uid),
-          profileScope: getPortalActiveProfileScope(),
-          controls: state.portalFeatureControls,
-          role: state.portalGoogleAuth && state.portalGoogleAuth.isAdmin ? "admin" : "student",
-          viewAsRole: state.portalRoleViewAs || null
-        });
-      }
-      return { pickerAllowed: isPortalFeatureActive("theme_picker"), allowedThemes: _SHARED_KNOWN_THEME_IDS || [], defaultTheme: "abhyas-dark" };
-    }
-    function enforcePortalAllowedThemeIfNeeded() {
-      const res = getPortalAllowedThemesResolution();
-      if (!res.pickerAllowed || !Array.isArray(res.allowedThemes) || res.allowedThemes.length === 0) return;
-      const curAttr = document.documentElement.getAttribute("data-theme") || "abhyas-dark";
-      const curNorm = fn.normalizePortalThemeId(curAttr);
-      if (res.allowedThemes.indexOf(curNorm) === -1) {
-        fn.applyAppAppearance(res.defaultTheme || "abhyas-dark", "", true);
-      }
-    }
-    function renderPortalFeatureRestrictedHtml(featureId) {
-      const meta = (_SHARED_APP_FEATURES_CATALOG || []).find(function(f) {
-        return f.id === featureId;
-      });
-      const msg = state.studyMedium === "en" ? state.portalFeatureControls && state.portalFeatureControls.restrictionMessageEn || "This feature is currently restricted by Admin." : state.portalFeatureControls && state.portalFeatureControls.restrictionMessageHi || "यह फ़ीचर अभी एडमिन द्वारा प्रतिबंधित है।";
-      return '<div class="portal-wrap"><div class="card" style="text-align:center;padding:22px 16px;border:1.5px solid #EF4444;"><div style="font-size:30px;margin-bottom:6px;">🔒</div><h3 style="margin:0 0 6px;">' + fn.esc(meta ? state.studyMedium === "en" ? meta.labelEn : meta.labelHi : "Feature Restricted") + '</h3><p style="font-size:12.5px;color:var(--muted);margin:0;">' + fn.esc(msg) + "</p></div></div>";
-    }
-    function normalizePortalCollectionRows(rawPayload) {
-      let parsed = rawPayload;
-      if (typeof rawPayload === "string") {
-        parsed = JSON.parse(rawPayload || "[]");
-      }
-      const arr = Array.isArray(parsed) ? parsed : parsed && Array.isArray(parsed.docs) ? parsed.docs : parsed && Array.isArray(parsed.rows) ? parsed.rows : parsed && Array.isArray(parsed.items) ? parsed.items : [];
-      return arr.map(function(item, idx) {
-        if (!item || typeof item !== "object") return { id: "doc_" + idx, data: { value: item } };
-        if (item.data && typeof item.data === "object" && (item.id || item._docId)) {
-          return { id: String(item.id || item._docId), data: item.data };
-        }
-        const docId = String(item._docId || item.id || item.roleId || item.uid || "doc_" + idx);
-        return { id: docId, data: item };
-      });
-    }
-    function applyPortalAppConfigPayload(docId, payloadObj) {
-      if (!payloadObj || typeof payloadObj !== "object") return;
-      if (docId === "auth_settings") {
-        state.portalAuthSettings = fn.normalizePortalAuthSettings(payloadObj);
-        try {
-          localStorage.setItem(fn.PORTAL_AUTH_SETTINGS_CACHE_KEY, JSON.stringify(state.portalAuthSettings));
-        } catch (_e) {
-        }
-      } else if (docId === "view_as_policy") {
-        state.portalViewAsPolicy = fn.normalizePortalViewAsPolicy(payloadObj);
-        try {
-          localStorage.setItem(fn.PORTAL_VIEW_AS_POLICY_CACHE_KEY, JSON.stringify(state.portalViewAsPolicy));
-        } catch (_e) {
-        }
-      } else if (docId === "update_router") {
-        state.portalUpdateRouter = payloadObj;
-        try {
-          localStorage.setItem(fn.PORTAL_UPDATE_ROUTER_CACHE_KEY, JSON.stringify(payloadObj));
-        } catch (_e) {
-        }
-      } else if (docId === "firebase_rules_meta") {
-        if (payloadObj.rulesText) state.portalStudioRulesText = String(payloadObj.rulesText);
-        if (payloadObj.note != null) state.portalStudioRulesNote = String(payloadObj.note);
-        try {
-          localStorage.setItem(fn.PORTAL_RULES_META_CACHE_KEY, JSON.stringify(payloadObj));
-        } catch (_e) {
-        }
-      } else if (docId === "feature_controls") {
-        state.portalFeatureControls = payloadObj;
-        try {
-          localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(payloadObj));
-        } catch (_e) {
-        }
-        enforcePortalAllowedThemeIfNeeded();
-        if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
-          try {
-            window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj));
-          } catch (_e) {
-          }
-        }
-      } else if (docId === "leaderboard_config") {
-        state.portalLeaderboardConfig = Object.assign({}, state.portalLeaderboardConfig, payloadObj || {});
-        try {
-          localStorage.setItem("abhyasos.leaderboardConfig.v1", JSON.stringify(state.portalLeaderboardConfig));
-        } catch (_e) {
-        }
-      }
-    }
-    function fetchPortalRemoteConfigsOnStartup() {
-      try {
-        const rulesMetaRaw = localStorage.getItem(fn.PORTAL_RULES_META_CACHE_KEY);
-        if (rulesMetaRaw) applyPortalAppConfigPayload("firebase_rules_meta", JSON.parse(rulesMetaRaw));
-      } catch (_e) {
-      }
-      if (window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
-        try {
-          window.AndroidBridge.fetchAppConfigJson("auth_settings", "portal_auth_cfg");
-        } catch (_e) {
-        }
-        try {
-          window.AndroidBridge.fetchAppConfigJson("view_as_policy", "portal_policy_cfg");
-        } catch (_e) {
-        }
-        try {
-          window.AndroidBridge.fetchAppConfigJson("update_router", "portal_router_cfg");
-        } catch (_e) {
-        }
-        try {
-          window.AndroidBridge.fetchAppConfigJson("feature_controls", "portal_feature_cfg");
-        } catch (_e) {
-        }
-        try {
-          window.AndroidBridge.fetchAppConfigJson("leaderboard_config", "portal_lb_cfg");
-        } catch (_e) {
-        }
-      }
-      refreshPortalGoogleAuthSync();
-      if (state.portalGoogleAuth && state.portalGoogleAuth.isAdmin && window.AndroidBridge && typeof window.AndroidBridge.adminFetchCustomRoles === "function") {
-        try {
-          window.AndroidBridge.adminFetchCustomRoles("startup_roles");
-        } catch (_e) {
-        }
-      }
-    }
-    window.onNativeAppConfigResult = function(callbackId, docId, payloadJson) {
-      try {
-        const raw = typeof payloadJson === "string" ? JSON.parse(payloadJson || "{}") : payloadJson || {};
-        if (raw && !raw.error) {
-          const data = raw.data && typeof raw.data === "object" ? raw.data : raw;
-          applyPortalAppConfigPayload(String(docId || ""), data);
-          if (state.portalAuthModalOpen || MODE === "dashboard") {
-            if (MODE === "dashboard") fn.renderDashboard();
-            else fn.renderPortalGlobalOverlays();
-          }
-        }
-      } catch (_e) {
-      }
-    };
-    window.onNativeCustomRolesResult = function(callbackId, payloadJson) {
-      try {
-        const rows = normalizePortalCollectionRows(payloadJson).map(function(r2) {
-          return Object.assign({ roleId: r2.id }, r2.data || {});
-        });
-        state.portalCustomRoles = rows;
-        try {
-          localStorage.setItem(fn.PORTAL_CUSTOM_ROLES_CACHE_KEY, JSON.stringify(rows));
-        } catch (_e) {
-        }
-        if (MODE === "dashboard") fn.renderDashboard();
-        else fn.renderPortalGlobalOverlays();
-      } catch (_e) {
-      }
-    };
-    window.onNativeAdminCollectionResult = function(callbackId, collectionName, payloadJson) {
-      state.portalStudioLoading = false;
-      try {
-        const parsed = typeof payloadJson === "string" ? JSON.parse(payloadJson || "[]") : payloadJson;
-        if (parsed && parsed.error) {
-          state.portalStudioStatus = "✖ " + String(parsed.error);
-        } else {
-          const rows = normalizePortalCollectionRows(parsed);
-          if (String(callbackId || "") === "admin_uninstall_list" || String(collectionName || "") === "uninstall_requests") {
-            state.portalAdminData.uninstallRequests = rows.map(function(r2) {
-              return Object.assign({ uid: r2.id, _docId: r2.id }, r2.data || {});
-            });
-            state.portalAdminUninstallStatus = `✓ ${rows.length} request(s) loaded.`;
-          }
-          if (String(callbackId || "").indexOf("studio") === 0 || String(collectionName || "") === state.portalStudioCollection) {
-            state.portalStudioDocs = rows;
-            state.portalStudioStatus = `✓ ${collectionName}: ${rows.length} document(s) loaded.`;
-          }
-        }
-      } catch (_e) {
-        state.portalStudioStatus = "✖ Failed to parse collection JSON.";
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativeAdminWriteResult = function(callbackId, relDocPath, resultJson) {
-      let ok = true;
-      let errMsg = "";
-      try {
-        const parsed = typeof resultJson === "string" ? JSON.parse(resultJson || "{}") : resultJson;
-        if (parsed && (parsed.ok === false || parsed.error)) {
-          ok = false;
-          errMsg = String(parsed.error || parsed.message || "Write failed");
-        }
-      } catch (_e) {
-        if (String(resultJson || "").toLowerCase().indexOf("error") >= 0) {
-          ok = false;
-          errMsg = String(resultJson);
-        }
-      }
-      const cb = String(callbackId || "");
-      const msg = ok ? `✓ Saved ${relDocPath || ""}` : `✖ ${errMsg || "Write failed"}`;
-      if (cb.indexOf("studio") === 0) state.portalStudioStatus = msg;
-      else if (cb.indexOf("role") === 0) {
-        state.portalRoleBuilderStatus = msg;
-        if (ok && window.AndroidBridge && typeof window.AndroidBridge.adminFetchCustomRoles === "function") {
-          try {
-            window.AndroidBridge.adminFetchCustomRoles("after_role_upsert");
-          } catch (_e) {
-          }
-        }
-      } else if (cb.indexOf("policy") === 0) state.portalPolicyStatus = msg;
-      else if (cb.indexOf("auth_settings") === 0) state.portalAdminAuthStatus = msg;
-      else if (cb.indexOf("wa_cloud") === 0) state.portalAdminWaCloudStatus = msg;
-      else if (cb.indexOf("update_router") === 0) state.portalAdminRouterStatus = msg;
-      else if (cb.indexOf("uninstall_resolve") === 0) {
-        state.portalAdminUninstallStatus = msg;
-        if (ok && window.AndroidBridge && typeof window.AndroidBridge.adminListCollection === "function") {
-          try {
-            window.AndroidBridge.adminListCollection("uninstall_requests", "admin_uninstall_list");
-          } catch (_e) {
-          }
-        }
-      }
-      fn.showPortalToast(msg, ok ? "ok" : "warn");
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    function getAdminQuestionOverridesMap() {
-      try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.getQuestionOverridesJson === "function") {
-          return JSON.parse(window.AndroidBridge.getQuestionOverridesJson() || "{}") || {};
-        }
-      } catch (_e) {
-      }
-      return {};
-    }
-    window.onNativeQuestionOverridesUpdated = function() {
-      try {
-        state.practiceExtraBank.clear();
-        state.subjectChapterCache.clear();
-      } catch (_e) {
-      }
-      if (MODE === "dashboard" && typeof fn.renderDashboard === "function") fn.renderDashboard();
-      else if (MODE === "tests" && typeof fn.renderTestsView === "function") fn.renderTestsView();
-      else if (MODE === "revision" && typeof fn.renderRevisionView === "function") fn.renderRevisionView();
-      else if (MODE === "notices" && typeof fn.renderNoticesView === "function") fn.renderNoticesView();
-    };
-    window.onNativeAdminData = function(payloadJson) {
-      state.portalAdminLoading = false;
-      state.portalAdminAttempted = true;
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.error) {
-          state.portalAdminError = formatPortalFirestoreError(parsed.error, fn.t("Could not load admin data — please retry.", "एडमिन डेटा लोड नहीं हो सका।"));
-        } else {
-          state.portalAdminError = "";
-          state.portalAdminData = {
-            users: Array.isArray(parsed.users) ? parsed.users : [],
-            crashReports: Array.isArray(parsed.crashReports) ? parsed.crashReports : [],
-            liveTests: Array.isArray(parsed.liveTests) ? parsed.liveTests : [],
-            uninstallRequests: Array.isArray(parsed.uninstallRequests) ? parsed.uninstallRequests : state.portalAdminData.uninstallRequests || [],
-            auditLogs: Array.isArray(parsed.auditLogs) ? parsed.auditLogs : [],
-            deletionRequests: Array.isArray(parsed.deletionRequests) ? parsed.deletionRequests : []
-          };
-          if (Array.isArray(parsed.customRoles)) {
-            state.portalCustomRoles = parsed.customRoles;
-            try {
-              localStorage.setItem(fn.PORTAL_CUSTOM_ROLES_CACHE_KEY, JSON.stringify(parsed.customRoles));
-            } catch (_e) {
-            }
-          }
-          if (parsed.authSettings && typeof parsed.authSettings === "object") {
-            applyPortalAppConfigPayload("auth_settings", parsed.authSettings);
-          }
-          if (parsed.viewAsPolicy && typeof parsed.viewAsPolicy === "object") {
-            applyPortalAppConfigPayload("view_as_policy", parsed.viewAsPolicy);
-          }
-          if (parsed.updateRouter && typeof parsed.updateRouter === "object") {
-            applyPortalAppConfigPayload("update_router", parsed.updateRouter);
-          }
-        }
-      } catch (_e) {
-        state.portalAdminError = "Admin data parse error";
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativeAdminSystemHealthResult = function(callbackId, payloadJson) {
-      state.portalAdminHealth.loading = false;
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.ok === false && parsed.error) {
-          state.portalAdminHealth.error = parsed.error || "System health unavailable.";
-          state.portalAdminHealth.checks = [];
-        } else {
-          state.portalAdminHealth.error = "";
-          state.portalAdminHealth.ok = parsed.ok === true;
-          state.portalAdminHealth.checks = Array.isArray(parsed.checks) ? parsed.checks : [];
-        }
-      } catch (_e) {
-        state.portalAdminHealth.error = "System health parse error.";
-        state.portalAdminHealth.checks = [];
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativeAdminJobStatusResult = function(callbackId, payloadJson) {
-      state.portalAdminJobs.loading = false;
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.ok === false) {
-          state.portalAdminJobs.error = parsed.error || "Job status unavailable.";
-          state.portalAdminJobs.jobs = [];
-        } else {
-          state.portalAdminJobs.error = "";
-          state.portalAdminJobs.ok = parsed.ok === true;
-          state.portalAdminJobs.jobs = Array.isArray(parsed.jobs) ? parsed.jobs : [];
-        }
-      } catch (_e) {
-        state.portalAdminJobs.error = "Job status parse error.";
-        state.portalAdminJobs.jobs = [];
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-
-    window.onNativeAdminStudentVault = function(payloadJson) {
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.error) {
-          state.portalAdminError = formatPortalFirestoreError(parsed.error, fn.t("Could not inspect student vault.", "छात्र वॉल्ट लोड नहीं हो सका।"));
-        } else {
-          state.portalAdminVault = parsed;
-        }
-      } catch (_e) {
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativeAdminChapterNotesResult = function(callbackId, payloadJson) {
-      state.portalAdminNotesBusy = false;
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.ok === false) {
-          const msg = parsed.cancelled ? fn.t("Save cancelled.", "सेव रद्द किया गया।") : (parsed.detail || parsed.error || fn.t("Chapter notes sync failed.", "अध्याय नोट्स सिंक विफल।"));
-          state.portalAdminNotesStatus = "❌ " + String(msg);
-        } else if (parsed && parsed.op === "fetch") {
-          state.portalAdminNotesChapter = {
-            titleEnglish: String(parsed.titleEnglish || ""),
-            titleHindi: String(parsed.titleHindi || ""),
-            overview: String(parsed.overview || ""),
-            fullNotesHtml: String(parsed.fullNotesHtml || ""),
-            fullNotesHtmlEn: String(parsed.fullNotesHtmlEn || ""),
-            status: parsed.status,
-            version: Number(parsed.version || 0),
-            revisionId: String(parsed.revisionId || ""),
-            updatedAt: String(parsed.updatedAt || ""),
-            publishAt: parsed.publishAt || null
-          };
-          state.portalAdminNotesStatus = "✓ " + fn.t("Loaded", "लोड हो गया") + " · v" + String(state.portalAdminNotesChapter.version || 0) + (parsed.file ? " · " + String(parsed.file) : "");
-        } else if (parsed && parsed.op === "save") {
-          const draft = state.portalAdminNotesChapter && typeof state.portalAdminNotesChapter === "object" ? state.portalAdminNotesChapter : {};
-          if (parsed.version != null) draft.version = Number(parsed.version || 0);
-          if (parsed.revisionId) draft.revisionId = String(parsed.revisionId);
-          if (parsed.status) draft.status = parsed.status;
-          if (parsed.publishAt !== undefined) draft.publishAt = parsed.publishAt;
-          state.portalAdminNotesChapter = draft;
-          state.portalAdminNotesStatus = "✓ " + fn.t("Chapter notes saved", "अध्याय नोट्स सेव हो गए") + " · v" + String(draft.version || 0);
-        } else {
-          state.portalAdminNotesStatus = "❌ " + fn.t("Unexpected chapter notes reply.", "अध्याय नोट्स का अप्रत्याशित जवाब।");
-        }
-      } catch (_e) {
-        state.portalAdminNotesStatus = "❌ " + fn.t("Chapter notes reply parse error.", "अध्याय नोट्स जवाब पार्स त्रुटि।");
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativeDeletionRequestResult = function(payloadJson) {
-      state.portalDeletionRequestBusy = false;
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.ok) {
-          state.portalDeletionRequestStatus = fn.t("✓ Deletion request submitted. Admin will process it shortly.", "✓ डिलीशन अनुरोध सबमिट हो गया। एडमिन शीघ्र प्रक्रिया करेगा।");
-        } else {
-          state.portalDeletionRequestStatus = formatPortalFirestoreError(parsed && parsed.error, fn.t("Could not submit deletion request.", "डिलीशन अनुरोध नहीं भेजा जा सका।"));
-        }
-      } catch (_e) {
-        state.portalDeletionRequestStatus = fn.t("Could not submit deletion request.", "डिलीशन अनुरोध नहीं भेजा जा सका।");
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-      else fn.renderPortalGlobalOverlays();
-    };
-    window.onNativeAdminDeletionResult = function(payloadJson) {
-      state.portalAdminDeletionBusyUid = "";
-      try {
-        const parsed = JSON.parse(String(payloadJson || "{}"));
-        if (parsed && parsed.ok) {
-          state.portalAdminDeletionStatus = parsed.rejected ? fn.t("Request marked as rejected.", "अनुरोध अस्वीकृत चिह्नित किया गया।") : fn.t("✓ Deletion completed (" + (parsed.deletedDocs || 0) + " docs removed).", "✓ डेटा डिलीशन पूरा हुआ।");
-        } else {
-          state.portalAdminDeletionStatus = formatPortalFirestoreError(parsed && parsed.error, fn.t("Deletion failed — kept in processing for retry.", "डिलीशन विफल — पुनः प्रयास के लिए processing में रखा गया।"));
-        }
-      } catch (_e) {
-        state.portalAdminDeletionStatus = fn.t("Deletion failed.", "डिलीशन विफल।");
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    function openPortalAdminPanel() {
-      // Refresh auth state first so a fresh login (or sign-out) is reflected
-      // before opening the admin panel — avoids opening with a stale/cached role.
-      try {
-        if (typeof fn.refreshPortalGoogleAuthSync === "function") fn.refreshPortalGoogleAuthSync();
-      } catch (_e) {
-      }
-      if (!state.portalGoogleAuth || !state.portalGoogleAuth.isAdmin) return;
-      fn.closeAllPortalModals();
-      state.portalAdminModalOpen = true;
-      state.portalAdminLoading = true;
-      state.portalAdminAttempted = true;
-      state.portalAdminError = "";
-      state.portalAdminVault = null;
-      if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchDashboard === "function") {
-        window.AndroidBridge.adminFetchDashboard();
-      } else {
-        state.portalAdminLoading = false;
-        state.portalAdminError = "Admin bridge unavailable (offline preview)";
-      }
-      if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchCustomRoles === "function") {
-        try {
-          window.AndroidBridge.adminFetchCustomRoles("admin_open_roles");
-        } catch (_e) {
-        }
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    }
-    let portalCloudSyncTimer = null;
-    function collectPortalCloudPayload() {
-      const completed = fn.loadCompletedChaptersMap();
-      const chapterProgress = {};
-      Object.keys(completed || {}).forEach(function(k) {
-        chapterProgress[k] = { chapterKey: k, completed: true, updatedAt: Date.now() };
-      });
-      const hist = state.analytics && Array.isArray(state.analytics.history) ? state.analytics.history.slice(0, 50) : [];
-      let bookmarks = [];
-      try {
-        if (window.AndroidBridge && window.AndroidBridge.getBookmarksJson) {
-          bookmarks = JSON.parse(window.AndroidBridge.getBookmarksJson() || "[]") || [];
-        } else {
-          bookmarks = JSON.parse(localStorage.getItem("bseb_notes_studio_bookmarks_v1") || "[]") || [];
-        }
-      } catch (_e) {
-      }
-      const xpObj = computePortalStudyXp();
-      const streakDaysVal = Number(state.analytics && (state.analytics.streakDays != null ? state.analytics.streakDays : state.analytics.streak) || 0);
-      return JSON.stringify({
-        xp: Number(xpObj && xpObj.totalXp || 0),
-        streakDays: streakDaysVal,
-        streak: streakDaysVal,
-        chapterProgress,
-        testHistory: hist,
-        bookmarks: bookmarks.slice(0, 100)
-      });
-    }
-    function triggerCloudVaultSync(immediate) {
-      if (!state.portalGoogleAuth || !state.portalGoogleAuth.signedIn) return;
-      if (!window.AndroidBridge || !window.AndroidBridge.syncCloudVault) return;
-      if (portalCloudSyncTimer) clearTimeout(portalCloudSyncTimer);
-      portalCloudSyncTimer = setTimeout(function() {
-        try {
-          window.AndroidBridge.syncCloudVault(collectPortalCloudPayload());
-        } catch (_e) {
-        }
-      }, immediate ? 150 : 3500);
-    }
-    window.onNativeCloudVaultSynced = function(mergedJson) {
-      try {
-        const snap = JSON.parse(String(mergedJson || "{}"));
-        if (snap && snap.chapterProgress) {
-          const cur = fn.loadCompletedChaptersMap();
-          let changed = false;
-          Object.keys(snap.chapterProgress).forEach(function(k) {
-            if (snap.chapterProgress[k] && snap.chapterProgress[k].completed && !cur[k]) {
-              cur[k] = true;
-              changed = true;
-            }
-          });
-          if (changed) {
-            localStorage.setItem(state.COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(cur));
-          }
-        }
-        if (snap && Array.isArray(snap.testHistory) && state.analytics && Array.isArray(state.analytics.history)) {
-          const seen = new Set(state.analytics.history.map(function(h) {
-            return h.id || h.timestampIso;
-          }));
-          let added = false;
-          snap.testHistory.forEach(function(tItem) {
-            const key = tItem.id || tItem.timestampIso;
-            if (key && !seen.has(key)) {
-              state.analytics.history.push(tItem);
-              seen.add(key);
-              added = true;
-            }
-          });
-          if (added) {
-            try {
-              localStorage.setItem(state.STORAGE_KEY, JSON.stringify(state.analytics));
-            } catch (_e) {
-            }
-          }
-        }
-        if (MODE === "dashboard" && !state.portalOnboardingOpen && !state.portalAdminModalOpen && !state.portalAuthModalOpen) fn.renderDashboard();
-      } catch (_e) {
-      }
-    };
-    window.onNativeGoogleAuthResult = function(payloadJson) {
-      const wasSignedIn = !!(state.portalGoogleAuth && state.portalGoogleAuth.signedIn);
-      const gateJustSignedIn = state.portalAuthGateJustSignedIn === true;
-      const gateAutoOpened = state.portalAuthGateAutoOpened === true;
-      state.portalAuthGateJustSignedIn = false;
-      try {
-        state.portalGoogleAuth = JSON.parse(String(payloadJson || "{}")) || state.portalGoogleAuth;
-      } catch (e) {
-      }
-      state.portalAuthBusy = false;
-      if (state.portalGoogleAuth && state.portalGoogleAuth.signedIn) {
-        state.portalGuestMode = false;
-        try {
-          localStorage.removeItem(state.PORTAL_GUEST_MODE_KEY);
-        } catch (_e) {
-        }
-        state.portalAuthStep = "welcome";
-        state.portalConsentHighlight = false;
-        if (state.portalGoogleAuth.consentAccepted === true) {
-          state.portalGuardianConsentChecked = true;
-        }
-        if (!wasSignedIn || gateJustSignedIn || gateAutoOpened) {
-          state.portalAuthModalOpen = false;
-          const typedName = String(state.portalAuthNameVal || "").trim();
-          state.portalAuthNameVal = "";
-          if (typedName && !state.portalGoogleAuth.displayName) {
-            state.portalOnboardingDraft.studentName = typedName;
-            if (window.AndroidBridge && typeof window.AndroidBridge.setStudentIdentity === "function") {
-              try {
-                window.AndroidBridge.setStudentIdentity(typedName, "");
-              } catch (_e) {
-              }
-            }
-          }
-          triggerCloudVaultSync(true);
-        }
-        state.portalAuthGateAutoOpened = false;
-        if (state.portalGoogleAuth.phoneLinkStep === "code_sent") {
-          state.portalPhoneLinkStage = "code";
-          state.portalAuthNotice = fn.t("OTP bhej diya hai — SMS me code dalen.", "OTP भेज दिया है — SMS वाला कोड डालें।");
-        } else if (state.portalGoogleAuth.linkedProvider === "phone") {
-          state.portalPhoneLinkStage = "enter";
-          state.portalAuthNotice = fn.t("Phone number verify ho gaya!", "फ़ोन नंबर वेरिफ़ाई हो गया!");
-        } else if (state.portalGoogleAuth.linkedProvider === "password") {
-          state.portalAuthNotice = fn.t("Email aur password link ho gaya!", "ईमेल और पासवर्ड लिंक हो गया!");
-        } else if (state.portalGoogleAuth.passwordUpdated) {
-          state.portalAuthNotice = fn.t("Password update ho gaya!", "पासवर्ड अपडेट हो गया!");
-        } else if (!state.portalGoogleAuth.error) {
-          state.portalAuthNotice = "";
-        }
-        if (!state.portalGoogleAuth.error) state.portalAuthError = "";
-        state.portalPhoneStage = "enter";
-        fn.startPortalUninstallLockListener();
-      } else if (state.portalGoogleAuth && state.portalGoogleAuth.phoneStep === "code_sent") {
-        state.portalPhoneStage = "code";
-        state.portalAuthError = "";
-        state.portalAuthNotice = fn.t("OTP bhej diya hai — SMS me code dalen.", "OTP भेज दिया है — SMS वाला कोड डालें।");
-      } else if (state.portalGoogleAuth && state.portalGoogleAuth.error) {
-        state.portalAuthError = String(state.portalGoogleAuth.error);
-        state.portalAuthNotice = "";
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.onNativePasswordResetResult = function(ok, message) {
-      state.portalAuthBusy = false;
-      if (ok) {
-        state.portalAuthError = "";
-        state.portalAuthNotice = String(message || fn.t("Password reset email bhej diya — apna inbox check karo.", "पासवर्ड रीसेट ईमेल भेज दिया — इनबॉक्स चेक करो।"));
-      } else {
-        state.portalAuthNotice = "";
-        state.portalAuthError = String(message || fn.t("Password reset email nahi bhej paya. Dobara try karo.", "पासवर्ड रीसेट ईमेल नहीं भेज पाया। दोबारा कोशिश करो।"));
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    let lastPortalXpSig = "";
-    let lastPortalXpAt = 0;
-    function computePortalStudyXp() {
-      const analytics = state.analytics;
-      const quickRev = state.quickRev;
-      const hist = analytics && Array.isArray(analytics.history) ? analytics.history : [];
-      const avgScorePct = hist.length ? Math.round(hist.reduce((acc, h) => acc + Number(h.accuracyPct != null ? h.accuracyPct : h.percentage || 0), 0) / hist.length) : 0;
-      const quickRevQs = Object.values(quickRev && quickRev.topicStats || {}).reduce((acc, tItem) => acc + (tItem.total || 0), 0);
-      const testQs = hist.reduce((acc, h) => acc + (h.questionsAttempted || 0), 0);
-      const cardsCount = Object.keys(quickRev && quickRev.cardMastery || {}).length;
-      const practiceQuestions = quickRevQs + testQs + cardsCount;
-      const focusMinutes = Object.values(state.portalFocusStore && state.portalFocusStore.byChapter || {}).reduce((acc, f) => acc + Math.max(0, Number(f.totalMinutes || 0)), 0);
-      const completedChapters = Object.keys(fn.loadCompletedChaptersMap()).length;
-      const streakDays = Math.max(1, analytics && analytics.streakDays || 1);
-      const testsXp = Math.min(450, hist.length * 35 + (hist.length > 0 ? Math.round(avgScorePct * 1.5) : 0));
-      const practiceXp = Math.min(350, practiceQuestions * 3);
-      const focusXp = Math.min(250, Math.round(focusMinutes * 1.5));
-      const chaptersXp = Math.min(200, completedChapters * 12);
-      const streakXp = Math.min(150, streakDays * 10);
-      const totalXp = testsXp + practiceXp + focusXp + chaptersXp + streakXp;
-      return {
-        testsXp,
-        practiceXp,
-        focusXp,
-        chaptersXp,
-        streakXp,
-        totalXp,
-        maxXp: 1400,
-        practiceQuestions,
-        focusMinutes,
-        completedChapters,
-        streakDays,
-        avgScorePct
-      };
-    }
-    function encodePortalStudyXpTag(xp) {
-      return ("xp:" + Math.min(9999, xp.practiceQuestions) + ":" + Math.min(9999, xp.focusMinutes) + ":" + Math.min(999, xp.completedChapters) + ":" + Math.min(999, xp.streakDays)).slice(0, 32);
-    }
-    function parsePortalStudyXpTag(modeTag) {
-      const raw = String(modeTag || "").trim();
-      if (!raw.startsWith("xp:")) return { isXp: false, questions: 0, focusMinutes: 0, chapters: 0, streak: 0 };
-      const parts = raw.split(":");
-      return {
-        isXp: true,
-        questions: Math.max(0, Number(parts[1] || 0) || 0),
-        focusMinutes: Math.max(0, Number(parts[2] || 0) || 0),
-        chapters: Math.max(0, Number(parts[3] || 0) || 0),
-        streak: Math.max(0, Number(parts[4] || 0) || 0)
-      };
-    }
-    function syncPortalStudyXp(force) {
-      const xp = computePortalStudyXp();
-      const sig = `${xp.totalXp}|${xp.practiceQuestions}|${xp.focusMinutes}|${xp.completedChapters}|${xp.streakDays}`;
-      if (!force && sig === lastPortalXpSig && Date.now() - lastPortalXpAt < 25e3) return;
-      lastPortalXpSig = sig;
-      lastPortalXpAt = Date.now();
-      if (window.AndroidBridge && typeof window.AndroidBridge.submitLeaderboardResult === "function") {
-        try {
-          const subId = state.testHubSubjectId || state.boardSubId || state.qrSubjectId || "biology";
-          const acc = xp.avgScorePct > 0 ? xp.avgScorePct : Math.min(100, Math.round(xp.totalXp / Math.max(1, xp.maxXp) * 100));
-          window.AndroidBridge.submitLeaderboardResult(JSON.stringify({
-            subjectId: subId,
-            modeTag: encodePortalStudyXpTag(xp),
-            score: xp.totalXp,
-            maxMarks: xp.maxXp,
-            accuracyPct: Math.max(0, Math.min(100, acc)),
-            durationSec: Math.max(0, xp.focusMinutes * 60)
-          }));
-        } catch (_e) {
-        }
-      }
-    }
-    const api = {
-      PORTAL_SEEN_KEY,
-      PORTAL_OB_KEY,
-      targetBlend,
-      PORTAL_TARGET_PLAN_KEY,
-      PORTAL_MIDWAY_NOTES_KEY,
-      PORTAL_MIDWAY_REV_KEY,
-      portalAiModelStatus,
-      BIHAR_DISTRICTS_PORTAL,
-      PORTAL_STUDIO_RULES_TEMPLATES,
-      PORTAL_NJ_FILES,
-      PORTAL_FEATURE_CONTROLS_KEY,
-      savePortalTargetPlan,
-      loadPortalInProgressNotes,
-      clearPortalInProgressNote,
-      loadPortalInProgressRev,
-      clearPortalInProgressRev,
-      getPortalAutoShuffledSubject,
-      getPortalTargetLayerLabel,
-      renderPortalAvatarSvg,
-      getPortalSubjectAccent,
-      renderPortalSubjectBadge,
-      getPortalGreeting,
-      refreshPortalAiModelStatusFromBridge,
-      refreshPortalGoogleAuthSync,
-      preservePortalAuthDraftInputs,
-      getPortalBaseRole,
-      findPortalCustomRole,
-      getPortalAllowedViewAsRoles,
-      getPortalEffectiveRole,
-      applyPortalViewAsRole,
-      renderPortalViewAsPillHtml,
-      portalSimpleHash,
-      renderPortalDemoBuilderHtml,
-      seedPortalDemoStudentData,
-      resetPortalDemoStudentData,
-      renderPortalKpiCellHtml,
-      renderPortalKpiGridHtml,
-      renderPortalRoleActionsRowHtml,
-      renderPortalChartWrapHtml,
-      renderPortalRoleFrontPageHtml,
-      formatPortalFirestoreError,
-      getPortalActiveProfileScope,
-      getPortalFeatureGrantsMap,
-      isPortalFeatureActive,
-      getPortalAllowedThemesResolution,
-      enforcePortalAllowedThemeIfNeeded,
-      renderPortalFeatureRestrictedHtml,
-      normalizePortalCollectionRows,
-      applyPortalAppConfigPayload,
-      fetchPortalRemoteConfigsOnStartup,
-      getAdminQuestionOverridesMap,
-      openPortalAdminPanel,
-      collectPortalCloudPayload,
-      triggerCloudVaultSync,
-      computePortalStudyXp,
-      encodePortalStudyXpTag,
-      parsePortalStudyXpTag,
-      syncPortalStudyXp
-    };
-    ctx.registerFn(api);
-    return api;
-  }
+      </div>${we}${Ie}`}
+    </section>`}_sn(U,"renderPortalRoleFrontPageHtml");function W(l){const s=String(l||"").trim();return s?s.includes("(404)")||s.includes("Endpoint not available")?t.t("Health endpoint not deployed on live server (HTTP 404).","लाइव सर्वर पर हेल्थ एंडपॉइंट डिप्लॉय नहीं है (HTTP 404)।"):s.includes("(401)")||s.includes("Authentication required")?t.t("Admin session token missing or expired — please sign in again (HTTP 401).","एडमिन सेशन टोकन अनुपलब्ध या समाप्त — कृपया दोबारा साइन इन करें (HTTP 401)।"):s:""}_sn(W,"formatAdminProbeError");function xe(){const l=e.portalAdminJobs||{},s=Array.isArray(l.jobs)?l.jobs:[],S=l.ok===!0,H=S?"✅":s.length?"⚠":"➖",V=S?t.t("Background Jobs Healthy","बैकग्राउंड जॉब्स ठीक"):t.t("Background Jobs Unavailable","बैकग्राउंड जॉब्स अनुपलब्ध"),pe=l.loading===!0?'<div style="font-size:12px;color:var(--muted);">Loading job status…</div>':"",be=W(l.error),ke=be?'<div style="font-size:12px;color:#b00020;margin-top:4px;">'+t.esc(be)+"</div>":"",je=s.map(function(K){const Ee=String(K.status||"never_run").toLowerCase(),He=K.alert?" ["+t.esc(String(K.alert))+"]":"",Pe=Ee==="ok"?"✅":Ee==="failed"?"❌":"⚠",E=K.lastRun?" · "+t.esc(String(K.lastRun)):"",A=K.lastFinished?" · finished "+t.esc(String(K.lastFinished)):"",z=K.retries!=null?" · retries: "+String(K.retries):"",ce=K.lastError?" — "+t.esc(String(K.lastError)):"";return'<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);"><span>'+Pe+" "+t.esc(String(K.name||"job"))+t.esc(He)+'</span><span style="font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+t.esc(Ee)+E+A+z+ce+"</span></div>"}).join("");return'<div class="admin-card-box" style="margin-top:10px;"><div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">'+H+" "+t.esc(V)+"</div>"+pe+'<div style="font-size:11px;color:var(--muted);">'+(s.length?s.length+" jobs":"no jobs")+'</div><div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">'+je+"</div>"+ke+"</div>"}_sn(xe,"renderPortalAdminJobStatusHtml");function ve(){const l=e.portalAdminHealth||{},s=Array.isArray(l.checks)?l.checks:[],S=l.ok===!0,H=S?"✅":s.length?"⚠":"➖",V=S?t.t("System Health OK","सिस्टम ठीक"):t.t("System Health Unavailable","सिस्टम अनुपलब्ध"),pe=s.map(function(K){const Ee=String(K.status||"down").toLowerCase(),He=Ee==="ok"?"✅":Ee==="degraded"?"⚠":"❌",Pe=typeof K.latencyMs=="number"&&K.latencyMs>=0?" ("+K.latencyMs+" ms)":"",E=K.detail?" — "+t.esc(String(K.detail)):"";return'<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);"><span>'+He+" "+t.esc(String(K.name||"check"))+'</span><span style="font-weight:800;">'+t.esc(Ee)+Pe+E+"</span></div>"}).join(""),be=l.loading===!0?'<div style="font-size:12px;color:var(--muted);">Loading system health…</div>':"",ke=W(l.error),je=ke?'<div style="font-size:12px;color:#b00020;margin-top:4px;">'+t.esc(ke)+"</div>":"";return'<div class="admin-card-box" style="margin-top:10px;"><div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">'+H+" "+t.esc(V)+"</div>"+be+'<div style="font-size:11px;color:var(--muted);">'+(s.length?s.length+" "+(s.length===1?t.t("check","चेक"):t.t("checks","चेक")):t.t("no_checks","कोई चेक नहीं"))+'</div><div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">'+pe+"</div>"+je+"</div>"}_sn(ve,"renderPortalAdminSystemHealthHtml");function Ce(l,s){const H=String(l||"").trim().toLowerCase();return H.includes("permission-denied")||H.includes("permission_denied")||H.includes("insufficient permissions")||H.includes("403")?t.t("Permission denied — verify admin sign-in and Firestore rules.","अनुमति अस्वीकृत — एडमिन साइन-इन और Firestore नियम जांचें।"):H.includes("not-found")||H.includes("not_found")||H.includes("404")?t.t("Requested cloud record was not found.","अनुरोधित क्लाउड रिकॉर्ड नहीं मिला।"):H.includes("failed-precondition")||H.includes("failed_precondition")||H.includes("index")?t.t("Operation precondition/index check failed — check logs.","प्रीकंडीशन/इंडेक्स जांच विफल — लॉग देखें।"):H.includes("unavailable")||H.includes("offline")||H.includes("network")||H.includes("503")?t.t("Network unavailable — check your connection and retry.","नेटवर्क उपलब्ध नहीं — कनेक्शन जांचें और पुनः प्रयास करें।"):H.includes("deadline-exceeded")||H.includes("deadline_exceeded")||H.includes("timeout")||H.includes("504")?t.t("Request timed out — please try again.","अनुरोध का समय समाप्त हो गया — कृपया पुनः प्रयास करें।"):H.includes("already-exists")||H.includes("already_exists")||H.includes("409")?t.t("This record already exists.","यह रिकॉर्ड पहले से मौजूद है।"):s}_sn(Ce,"formatPortalFirestoreError");const Te={neetjee_physics11:"neet-physics11",neetjee_physics12:"neet-physics12",neetjee_chemistry11:"neet-chemistry11",neetjee_chemistry12:"neet-chemistry12",neetjee_biology11:"neet-biology11",neetjee_biology12:"neet-biology12",jeejee_physics11:"jee-physics11",jeejee_physics12:"jee-physics12",jeejee_chemistry11:"jee-chemistry11",jeejee_chemistry12:"jee-chemistry12",jeejee_mathematics11:"jee-mathematics11",jeejee_mathematics12:"jee-mathematics12"},_e="abhyasos.featureControls.v1";function Me(){let l={};try{const s=localStorage.getItem("bseb_onboarding_profile_v1");s&&(l=JSON.parse(s)||{})}catch(s){}return{classLevel:t.activePortalClassLevel(),board:l.board||(t.activePortalBoard11()==="BSEB"?"BSEB":"CBSE"),goalCategory:l.goalCategory||"board",targetTrackId:l.targetTrackId||e.portalExamPackTrackId||"bseb_science"}}_sn(Me,"getPortalActiveProfileScope");function Be(l){const s=String(l||"").trim();if(!s)return{};try{if(window.AndroidBridge&&typeof window.AndroidBridge.getFeatureGrantsJson=="function"){const S=window.AndroidBridge.getFeatureGrantsJson(s);if(S)return w(JSON.parse(S))}}catch(S){}try{const S=localStorage.getItem("abhyasos.featureGrants.v1."+s);if(S)return w(JSON.parse(S))}catch(S){}return{}}_sn(Be,"getPortalFeatureGrantsMap");function Ge(l){const s=e.portalGoogleAuth&&e.portalGoogleAuth.uid?e.portalGoogleAuth.uid:"";return d(l,{grants:Be(s),profileScope:Me(),controls:e.portalFeatureControls,role:e.portalGoogleAuth&&e.portalGoogleAuth.isAdmin?"admin":"student",viewAsRole:e.portalRoleViewAs||null})}_sn(Ge,"isPortalFeatureActive");function ze(){const l=e.portalGoogleAuth&&e.portalGoogleAuth.uid?e.portalGoogleAuth.uid:"";return typeof T=="function"?T({grants:Be(l),profileScope:Me(),controls:e.portalFeatureControls,role:e.portalGoogleAuth&&e.portalGoogleAuth.isAdmin?"admin":"student",viewAsRole:e.portalRoleViewAs||null}):{pickerAllowed:Ge("theme_picker"),allowedThemes:v||[],defaultTheme:"abhyas-dark"}}_sn(ze,"getPortalAllowedThemesResolution");function Qe(){const l=ze();if(!l.pickerAllowed||!Array.isArray(l.allowedThemes)||l.allowedThemes.length===0)return;const s=document.documentElement.getAttribute("data-theme")||"abhyas-dark",S=t.normalizePortalThemeId(s);l.allowedThemes.indexOf(S)===-1&&t.applyAppAppearance(l.defaultTheme||"abhyas-dark","",!0)}_sn(Qe,"enforcePortalAllowedThemeIfNeeded");function Ue(l){const s=(c||[]).find(function(H){return H.id===l}),S=e.studyMedium==="en"?e.portalFeatureControls&&e.portalFeatureControls.restrictionMessageEn||"This feature is currently restricted by Admin.":e.portalFeatureControls&&e.portalFeatureControls.restrictionMessageHi||"यह फ़ीचर अभी एडमिन द्वारा प्रतिबंधित है।";return'<div class="portal-wrap"><div class="card" style="text-align:center;padding:22px 16px;border:1.5px solid #EF4444;"><div style="font-size:30px;margin-bottom:6px;">🔒</div><h3 style="margin:0 0 6px;">'+t.esc(s?e.studyMedium==="en"?s.labelEn:s.labelHi:"Feature Restricted")+'</h3><p style="font-size:12.5px;color:var(--muted);margin:0;">'+t.esc(S)+"</p></div></div>"}_sn(Ue,"renderPortalFeatureRestrictedHtml");function Je(l){let s=l;return typeof l=="string"&&(s=JSON.parse(l||"[]")),(Array.isArray(s)?s:s&&Array.isArray(s.docs)?s.docs:s&&Array.isArray(s.rows)?s.rows:s&&Array.isArray(s.items)?s.items:[]).map(function(H,V){return!H||typeof H!="object"?{id:"doc_"+V,data:{value:H}}:H.data&&typeof H.data=="object"&&(H.id||H._docId)?{id:String(H.id||H._docId),data:H.data}:{id:String(H._docId||H.id||H.roleId||H.uid||"doc_"+V),data:H}})}_sn(Je,"normalizePortalCollectionRows");function Ze(l,s){if(!(!s||typeof s!="object")){if(l==="auth_settings"){e.portalAuthSettings=t.normalizePortalAuthSettings(s);try{localStorage.setItem(t.PORTAL_AUTH_SETTINGS_CACHE_KEY,JSON.stringify(e.portalAuthSettings))}catch(S){}}else if(l==="view_as_policy"){e.portalViewAsPolicy=t.normalizePortalViewAsPolicy(s);try{localStorage.setItem(t.PORTAL_VIEW_AS_POLICY_CACHE_KEY,JSON.stringify(e.portalViewAsPolicy))}catch(S){}}else if(l==="update_router"){e.portalUpdateRouter=s;try{localStorage.setItem(t.PORTAL_UPDATE_ROUTER_CACHE_KEY,JSON.stringify(s))}catch(S){}}else if(l==="firebase_rules_meta"){s.rulesText&&(e.portalStudioRulesText=String(s.rulesText)),s.note!=null&&(e.portalStudioRulesNote=String(s.note));try{localStorage.setItem(t.PORTAL_RULES_META_CACHE_KEY,JSON.stringify(s))}catch(S){}}else if(l==="feature_controls"){e.portalFeatureControls=s;try{localStorage.setItem("abhyasos.featureControls.v1",JSON.stringify(s))}catch(S){}if(Qe(),window.AndroidBridge&&typeof window.AndroidBridge.setFeatureControlsJson=="function")try{window.AndroidBridge.setFeatureControlsJson(JSON.stringify(s))}catch(S){}}else if(l==="leaderboard_config"){e.portalLeaderboardConfig=Object.assign({},e.portalLeaderboardConfig,s||{});try{localStorage.setItem("abhyasos.leaderboardConfig.v1",JSON.stringify(e.portalLeaderboardConfig))}catch(S){}}}}_sn(Ze,"applyPortalAppConfigPayload");function it(){try{const l=localStorage.getItem(t.PORTAL_RULES_META_CACHE_KEY);l&&Ze("firebase_rules_meta",JSON.parse(l))}catch(l){}if(window.AndroidBridge&&typeof window.AndroidBridge.fetchAppConfigJson=="function"){try{window.AndroidBridge.fetchAppConfigJson("auth_settings","portal_auth_cfg")}catch(l){}try{window.AndroidBridge.fetchAppConfigJson("view_as_policy","portal_policy_cfg")}catch(l){}try{window.AndroidBridge.fetchAppConfigJson("update_router","portal_router_cfg")}catch(l){}try{window.AndroidBridge.fetchAppConfigJson("feature_controls","portal_feature_cfg")}catch(l){}try{window.AndroidBridge.fetchAppConfigJson("leaderboard_config","portal_lb_cfg")}catch(l){}}if(re(),e.portalGoogleAuth&&e.portalGoogleAuth.isAdmin&&window.AndroidBridge&&typeof window.AndroidBridge.adminFetchCustomRoles=="function")try{window.AndroidBridge.adminFetchCustomRoles("startup_roles")}catch(l){}}_sn(it,"fetchPortalRemoteConfigsOnStartup"),window.onNativeAppConfigResult=function(l,s,S){try{const H=typeof S=="string"?JSON.parse(S||"{}"):S||{};if(H&&!H.error){const V=H.data&&typeof H.data=="object"?H.data:H;Ze(String(s||""),V),(e.portalAuthModalOpen||o==="dashboard")&&(o==="dashboard"?t.renderDashboard():t.renderPortalGlobalOverlays())}}catch(H){}},window.onNativeCustomRolesResult=function(l,s){try{const S=Je(s).map(function(H){return Object.assign({roleId:H.id},H.data||{})});e.portalCustomRoles=S;try{localStorage.setItem(t.PORTAL_CUSTOM_ROLES_CACHE_KEY,JSON.stringify(S))}catch(H){}o==="dashboard"?t.renderDashboard():t.renderPortalGlobalOverlays()}catch(S){}},window.onNativeAdminCollectionResult=function(l,s,S){e.portalStudioLoading=!1;try{const H=typeof S=="string"?JSON.parse(S||"[]"):S;if(H&&H.error)e.portalStudioStatus="✖ "+String(H.error);else{const V=Je(H);(String(l||"")==="admin_uninstall_list"||String(s||"")==="uninstall_requests")&&(e.portalAdminData.uninstallRequests=V.map(function(pe){return Object.assign({uid:pe.id,_docId:pe.id},pe.data||{})}),e.portalAdminUninstallStatus=`✓ ${V.length} request(s) loaded.`),(String(l||"").indexOf("studio")===0||String(s||"")===e.portalStudioCollection)&&(e.portalStudioDocs=V,e.portalStudioStatus=`✓ ${s}: ${V.length} document(s) loaded.`)}}catch(H){e.portalStudioStatus="✖ Failed to parse collection JSON."}o==="dashboard"&&t.renderDashboard()},window.onNativeAdminWriteResult=function(l,s,S){let H=!0,V="";try{const ke=typeof S=="string"?JSON.parse(S||"{}"):S;ke&&(ke.ok===!1||ke.error)&&(H=!1,V=String(ke.error||ke.message||"Write failed"))}catch(ke){String(S||"").toLowerCase().indexOf("error")>=0&&(H=!1,V=String(S))}const pe=String(l||""),be=H?`✓ Saved ${s||""}`:`✖ ${V||"Write failed"}`;if(pe.indexOf("studio")===0)e.portalStudioStatus=be;else if(pe.indexOf("role")===0){if(e.portalRoleBuilderStatus=be,H&&window.AndroidBridge&&typeof window.AndroidBridge.adminFetchCustomRoles=="function")try{window.AndroidBridge.adminFetchCustomRoles("after_role_upsert")}catch(ke){}}else if(pe.indexOf("policy")===0)e.portalPolicyStatus=be;else if(pe.indexOf("auth_settings")===0)e.portalAdminAuthStatus=be;else if(pe.indexOf("wa_cloud")===0)e.portalAdminWaCloudStatus=be;else if(pe.indexOf("update_router")===0)e.portalAdminRouterStatus=be;else if(pe.indexOf("uninstall_resolve")===0&&(e.portalAdminUninstallStatus=be,H&&window.AndroidBridge&&typeof window.AndroidBridge.adminListCollection=="function"))try{window.AndroidBridge.adminListCollection("uninstall_requests","admin_uninstall_list")}catch(ke){}t.showPortalToast(be,H?"ok":"warn"),o==="dashboard"&&t.renderDashboard()};function ot(){try{if(window.AndroidBridge&&typeof window.AndroidBridge.getQuestionOverridesJson=="function")return JSON.parse(window.AndroidBridge.getQuestionOverridesJson()||"{}")||{}}catch(l){}return{}}_sn(ot,"getAdminQuestionOverridesMap"),window.onNativeQuestionOverridesUpdated=function(){try{e.practiceExtraBank.clear(),e.subjectChapterCache.clear()}catch(l){}o==="dashboard"&&typeof t.renderDashboard=="function"?t.renderDashboard():o==="tests"&&typeof t.renderTestsView=="function"?t.renderTestsView():o==="revision"&&typeof t.renderRevisionView=="function"?t.renderRevisionView():o==="notices"&&typeof t.renderNoticesView=="function"&&t.renderNoticesView()},window.onNativeAdminData=function(l){e.portalAdminLoading=!1,e.portalAdminAttempted=!0;try{const s=JSON.parse(String(l||"{}"));if(s&&s.error)e.portalAdminError=Ce(s.error,t.t("Could not load admin data — please retry.","एडमिन डेटा लोड नहीं हो सका।"));else{if(e.portalAdminError="",e.portalAdminData={users:Array.isArray(s.users)?s.users:[],crashReports:Array.isArray(s.crashReports)?s.crashReports:[],liveTests:Array.isArray(s.liveTests)?s.liveTests:[],uninstallRequests:Array.isArray(s.uninstallRequests)?s.uninstallRequests:e.portalAdminData.uninstallRequests||[],auditLogs:Array.isArray(s.auditLogs)?s.auditLogs:[],deletionRequests:Array.isArray(s.deletionRequests)?s.deletionRequests:[]},Array.isArray(s.customRoles)){e.portalCustomRoles=s.customRoles;try{localStorage.setItem(t.PORTAL_CUSTOM_ROLES_CACHE_KEY,JSON.stringify(s.customRoles))}catch(S){}}s.authSettings&&typeof s.authSettings=="object"&&Ze("auth_settings",s.authSettings),s.viewAsPolicy&&typeof s.viewAsPolicy=="object"&&Ze("view_as_policy",s.viewAsPolicy),s.updateRouter&&typeof s.updateRouter=="object"&&Ze("update_router",s.updateRouter)}}catch(s){e.portalAdminError="Admin data parse error"}o==="dashboard"&&t.renderDashboard()},window.onNativeAdminSystemHealthResult=function(l,s){e.portalAdminHealth.loading=!1;try{const S=JSON.parse(String(s||"{}"));S&&S.ok===!1&&S.error?(e.portalAdminHealth.error=S.error||"System health unavailable.",e.portalAdminHealth.checks=[]):(e.portalAdminHealth.error="",e.portalAdminHealth.ok=S.ok===!0,e.portalAdminHealth.checks=Array.isArray(S.checks)?S.checks:[])}catch(S){e.portalAdminHealth.error="System health parse error.",e.portalAdminHealth.checks=[]}o==="dashboard"&&t.renderDashboard()},window.onNativeAdminJobStatusResult=function(l,s){e.portalAdminJobs.loading=!1;try{const S=JSON.parse(String(s||"{}"));S&&S.ok===!1?(e.portalAdminJobs.error=S.error||"Job status unavailable.",e.portalAdminJobs.jobs=[]):(e.portalAdminJobs.error="",e.portalAdminJobs.ok=S.ok===!0,e.portalAdminJobs.jobs=Array.isArray(S.jobs)?S.jobs:[])}catch(S){e.portalAdminJobs.error="Job status parse error.",e.portalAdminJobs.jobs=[]}o==="dashboard"&&t.renderDashboard()},window.onNativeAdminStudentVault=function(l){try{const s=JSON.parse(String(l||"{}"));s&&s.error?e.portalAdminError=Ce(s.error,t.t("Could not inspect student vault.","छात्र वॉल्ट लोड नहीं हो सका।")):e.portalAdminVault=s}catch(s){}o==="dashboard"&&t.renderDashboard()},window.onNativeAdminChapterNotesResult=function(l,s){e.portalAdminNotesBusy=!1;try{const S=JSON.parse(String(s||"{}"));if(S&&S.ok===!1){const H=S.cancelled?t.t("Save cancelled.","सेव रद्द किया गया।"):S.detail||S.error||t.t("Chapter notes sync failed.","अध्याय नोट्स सिंक विफल।");e.portalAdminNotesStatus="❌ "+String(H)}else if(S&&S.op==="fetch")e.portalAdminNotesChapter={titleEnglish:String(S.titleEnglish||""),titleHindi:String(S.titleHindi||""),overview:String(S.overview||""),overviewEn:String(S.overviewEn||""),fullNotesHtml:String(S.fullNotesHtml||""),fullNotesHtmlEn:String(S.fullNotesHtmlEn||""),status:S.status,version:Number(S.version||0),revisionId:String(S.revisionId||""),updatedAt:String(S.updatedAt||""),publishAt:S.publishAt||null},e.portalAdminNotesStatus="✓ "+t.t("Loaded","लोड हो गया")+" · v"+String(e.portalAdminNotesChapter.version||0)+(S.file?" · "+String(S.file):"");else if(S&&S.op==="save"){const H=e.portalAdminNotesChapter&&typeof e.portalAdminNotesChapter=="object"?e.portalAdminNotesChapter:{};S.version!=null&&(H.version=Number(S.version||0)),S.revisionId&&(H.revisionId=String(S.revisionId)),S.status&&(H.status=S.status),S.publishAt!==void 0&&(H.publishAt=S.publishAt),e.portalAdminNotesChapter=H,e.portalAdminNotesStatus="✓ "+t.t("Chapter notes saved","अध्याय नोट्स सेव हो गए")+" · v"+String(H.version||0)}else e.portalAdminNotesStatus="❌ "+t.t("Unexpected chapter notes reply.","अध्याय नोट्स का अप्रत्याशित जवाब।")}catch(S){e.portalAdminNotesStatus="❌ "+t.t("Chapter notes reply parse error.","अध्याय नोट्स जवाब पार्स त्रुटि।")}o==="dashboard"&&t.renderDashboard()},window.onNativeDeletionRequestResult=function(l){e.portalDeletionRequestBusy=!1;try{const s=JSON.parse(String(l||"{}"));s&&s.ok?e.portalDeletionRequestStatus=t.t("✓ Deletion request submitted. Admin will process it shortly.","✓ डिलीशन अनुरोध सबमिट हो गया। एडमिन शीघ्र प्रक्रिया करेगा।"):e.portalDeletionRequestStatus=Ce(s&&s.error,t.t("Could not submit deletion request.","डिलीशन अनुरोध नहीं भेजा जा सका।"))}catch(s){e.portalDeletionRequestStatus=t.t("Could not submit deletion request.","डिलीशन अनुरोध नहीं भेजा जा सका।")}o==="dashboard"?t.renderDashboard():t.renderPortalGlobalOverlays()},window.onNativeAdminDeletionResult=function(l){e.portalAdminDeletionBusyUid="";try{const s=JSON.parse(String(l||"{}"));s&&s.ok?e.portalAdminDeletionStatus=s.rejected?t.t("Request marked as rejected.","अनुरोध अस्वीकृत चिह्नित किया गया।"):t.t("✓ Deletion completed ("+(s.deletedDocs||0)+" docs removed).","✓ डेटा डिलीशन पूरा हुआ।"):e.portalAdminDeletionStatus=Ce(s&&s.error,t.t("Deletion failed — kept in processing for retry.","डिलीशन विफल — पुनः प्रयास के लिए processing में रखा गया।"))}catch(s){e.portalAdminDeletionStatus=t.t("Deletion failed.","डिलीशन विफल।")}o==="dashboard"&&t.renderDashboard()};function rt(){try{typeof t.refreshPortalGoogleAuthSync=="function"&&t.refreshPortalGoogleAuthSync()}catch(l){}if(!(!e.portalGoogleAuth||!e.portalGoogleAuth.isAdmin)){if(t.closeAllPortalModals(),e.portalAdminModalOpen=!0,e.portalAdminLoading=!0,e.portalAdminAttempted=!0,e.portalAdminError="",e.portalAdminVault=null,window.AndroidBridge&&typeof window.AndroidBridge.adminFetchDashboard=="function"?window.AndroidBridge.adminFetchDashboard():(e.portalAdminLoading=!1,e.portalAdminError="Admin bridge unavailable (offline preview)"),window.AndroidBridge&&typeof window.AndroidBridge.adminFetchCustomRoles=="function")try{window.AndroidBridge.adminFetchCustomRoles("admin_open_roles")}catch(l){}o==="dashboard"&&t.renderDashboard()}}_sn(rt,"openPortalAdminPanel");let ie=null;function h(){const l=t.loadCompletedChaptersMap(),s={};Object.keys(l||{}).forEach(function(be){s[be]={chapterKey:be,completed:!0,updatedAt:Date.now()}});const S=e.analytics&&Array.isArray(e.analytics.history)?e.analytics.history.slice(0,50):[];let H=[];try{window.AndroidBridge&&window.AndroidBridge.getBookmarksJson?H=JSON.parse(window.AndroidBridge.getBookmarksJson()||"[]")||[]:H=JSON.parse(localStorage.getItem("bseb_notes_studio_bookmarks_v1")||"[]")||[]}catch(be){}const V=ae(),pe=Number(e.analytics&&(e.analytics.streakDays!=null?e.analytics.streakDays:e.analytics.streak)||0);return JSON.stringify({xp:Number(V&&V.totalXp||0),streakDays:pe,streak:pe,chapterProgress:s,testHistory:S,bookmarks:H.slice(0,100),xpClaims:loadXpClaims(),gamification:loadGamification()})}_sn(h,"collectPortalCloudPayload");function C(l){!e.portalGoogleAuth||!e.portalGoogleAuth.signedIn||!window.AndroidBridge||!window.AndroidBridge.syncCloudVault||(ie&&clearTimeout(ie),ie=setTimeout(function(){try{window.AndroidBridge.syncCloudVault(h())}catch(s){}},l?150:3500))}_sn(C,"triggerCloudVaultSync"),window.onNativeCloudVaultSynced=function(l){try{const s=JSON.parse(String(l||"{}"));if(s&&s.chapterProgress){const S=t.loadCompletedChaptersMap();let H=!1;Object.keys(s.chapterProgress).forEach(function(V){s.chapterProgress[V]&&s.chapterProgress[V].completed&&!S[V]&&(S[V]=!0,H=!0)}),H&&localStorage.setItem(e.COMPLETED_CHAPTERS_STORAGE_KEY,JSON.stringify(S))}if(s&&Array.isArray(s.testHistory)&&e.analytics&&Array.isArray(e.analytics.history)){const S=new Set(e.analytics.history.map(function(V){return V.id||V.timestampIso}));let H=!1;if(s.testHistory.forEach(function(V){const pe=V.id||V.timestampIso;pe&&!S.has(pe)&&(e.analytics.history.push(V),S.add(pe),H=!0)}),H)try{localStorage.setItem(e.STORAGE_KEY,JSON.stringify(e.analytics))}catch(V){}}if(s&&s.xpClaims&&typeof s.xpClaims=="object"){const loc=loadXpClaims(),rem=s.xpClaims;let chg=!1;["daily","weekly","monthly"].forEach(function(k){if(rem[k]&&typeof rem[k]=="object"){Object.keys(rem[k]).forEach(function(pk){const v=Math.max(0,Number(rem[k][pk])||0);v>0&&(!loc[k][pk]||v>loc[k][pk])&&(loc[k][pk]=v,chg=!0)})}});if(chg)saveXpClaims(loc)}if(s&&s.gamification&&typeof s.gamification=="object"){const lg=loadGamification(),rg=s.gamification;let gChg=!1;if(rg.checkIn&&typeof rg.checkIn=="object"){if(rg.checkIn.monthDates&&typeof rg.checkIn.monthDates=="object"){Object.keys(rg.checkIn.monthDates).forEach(function(dk){const dv=Math.max(0,Number(rg.checkIn.monthDates[dk])||0);dv>0&&(!lg.checkIn.monthDates[dk]||dv>lg.checkIn.monthDates[dk])&&(lg.checkIn.monthDates[dk]=dv,gChg=!0)})}if(Number(rg.checkIn.totalCheckInXp||0)>lg.checkIn.totalCheckInXp){lg.checkIn.totalCheckInXp=Number(rg.checkIn.totalCheckInXp);gChg=!0}if(String(rg.checkIn.lastCheckInIso||"")>String(lg.checkIn.lastCheckInIso||"")){lg.checkIn.lastCheckInIso=String(rg.checkIn.lastCheckInIso);lg.checkIn.consecutiveDays=Math.max(lg.checkIn.consecutiveDays,Number(rg.checkIn.consecutiveDays||0));lg.checkIn.cycleDay=Math.max(1,Math.min(7,Number(rg.checkIn.cycleDay||1)));gChg=!0}}if(rg.quests&&typeof rg.quests=="object"){["daily","weekly","monthly"].forEach(function(qk){if(rg.quests[qk]&&typeof rg.quests[qk]=="object"){lg.quests[qk]||(lg.quests[qk]={});Object.keys(rg.quests[qk]).forEach(function(pk){const v=Math.max(0,Number(rg.quests[qk][pk])||0);v>0&&(!lg.quests[qk][pk]||v>lg.quests[qk][pk])&&(lg.quests[qk][pk]=v,gChg=!0)})}})}if(rg.badges&&typeof rg.badges=="object"){Object.keys(rg.badges).forEach(function(bk){rg.badges[bk]&&!lg.badges[bk]&&(lg.badges[bk]=rg.badges[bk],gChg=!0)})}if(rg.bonusXp&&typeof rg.bonusXp=="object"){["spinXp","targetBonusXp","doubleBoostXp","badgeConvertXp"].forEach(function(bk){const v=Math.max(0,Number(rg.bonusXp[bk])||0);v>lg.bonusXp[bk]&&(lg.bonusXp[bk]=v,gChg=!0)})}if(gChg)saveGamification(lg)}o==="dashboard"&&!e.portalOnboardingOpen&&!e.portalAdminModalOpen&&!e.portalAuthModalOpen&&t.renderDashboard()}catch(s){}},window.onNativeGoogleAuthResult=function(l){const s=!!(e.portalGoogleAuth&&e.portalGoogleAuth.signedIn),S=e.portalAuthGateJustSignedIn===!0,H=e.portalAuthGateAutoOpened===!0;e.portalAuthGateJustSignedIn=!1;try{e.portalGoogleAuth=JSON.parse(String(l||"{}"))||e.portalGoogleAuth}catch(V){}if(e.portalAuthBusy=!1,e.portalGoogleAuth&&e.portalGoogleAuth.signedIn){e.portalGuestMode=!1;try{localStorage.removeItem(e.PORTAL_GUEST_MODE_KEY)}catch(V){}if(e.portalAuthStep="welcome",e.portalConsentHighlight=!1,e.portalGoogleAuth.consentAccepted===!0&&(e.portalGuardianConsentChecked=!0),!s||S||H){e.portalAuthModalOpen=!1;const V=String(e.portalAuthNameVal||"").trim();if(e.portalAuthNameVal="",V&&!e.portalGoogleAuth.displayName&&(e.portalOnboardingDraft.studentName=V,window.AndroidBridge&&typeof window.AndroidBridge.setStudentIdentity=="function"))try{window.AndroidBridge.setStudentIdentity(V,"")}catch(pe){}C(!0)}e.portalAuthGateAutoOpened=!1,e.portalGoogleAuth.phoneLinkStep==="code_sent"?(e.portalPhoneLinkStage="code",e.portalAuthNotice=t.t("OTP bhej diya hai — SMS me code dalen.","OTP भेज दिया है — SMS वाला कोड डालें।")):e.portalGoogleAuth.linkedProvider==="phone"?(e.portalPhoneLinkStage="enter",e.portalAuthNotice=t.t("Phone number verify ho gaya!","फ़ोन नंबर वेरिफ़ाई हो गया!")):e.portalGoogleAuth.linkedProvider==="password"?e.portalAuthNotice=t.t("Email aur password link ho gaya!","ईमेल और पासवर्ड लिंक हो गया!"):e.portalGoogleAuth.passwordUpdated?e.portalAuthNotice=t.t("Password update ho gaya!","पासवर्ड अपडेट हो गया!"):e.portalGoogleAuth.error||(e.portalAuthNotice=""),e.portalGoogleAuth.error||(e.portalAuthError=""),e.portalPhoneStage="enter",t.startPortalUninstallLockListener()}else e.portalGoogleAuth&&e.portalGoogleAuth.phoneStep==="code_sent"?(e.portalPhoneStage="code",e.portalAuthError="",e.portalAuthNotice=t.t("OTP bhej diya hai — SMS me code dalen.","OTP भेज दिया है — SMS वाला कोड डालें।")):e.portalGoogleAuth&&e.portalGoogleAuth.error&&(e.portalAuthError=String(e.portalGoogleAuth.error),e.portalAuthNotice="");o==="dashboard"&&t.renderDashboard()},window.onNativePasswordResetResult=function(l,s){e.portalAuthBusy=!1,l?(e.portalAuthError="",e.portalAuthNotice=String(s||t.t("Password reset email bhej diya — apna inbox check karo.","पासवर्ड रीसेट ईमेल भेज दिया — इनबॉक्स चेक करो।"))):(e.portalAuthNotice="",e.portalAuthError=String(s||t.t("Password reset email nahi bhej paya. Dobara try karo.","पासवर्ड रीसेट ईमेल नहीं भेज पाया। दोबारा कोशिश करो।"))),o==="dashboard"&&t.renderDashboard()};let N="",q=0;const GAMIFICATION_KEY="bseb_gamification_v1",CHECKIN_DAY_REWARDS=[15,25,35,45,60,75,100],PORTAL_SPIN_SLICES=[{id:"xp_25",type:"xp",amount:25,weight:24,shortEn:"+25 XP",shortHi:"+25 XP",labelEn:"+25 Bonus XP",labelHi:"+25 बोनस XP",descEn:"Added straight to your Study XP",descHi:"सीधे आपके Study XP में जुड़ा",color:"#0284c7"},{id:"target_50",type:"target_boost",amount:50,weight:15,shortEn:"Target +50",shortHi:"लक्ष्य +50",labelEn:"Target Boost +50 XP",labelHi:"टारगेट बूस्ट +50 XP",descEn:"Extra +50 XP on completing today's 3/3 Daily Target",descHi:"आज का 3/3 लक्ष्य पूरा करने पर +50 अतिरिक्त XP",color:"#059669"},{id:"xp_50",type:"xp",amount:50,weight:16,shortEn:"+50 XP",shortHi:"+50 XP",labelEn:"+50 Study XP",labelHi:"+50 स्टडी XP",descEn:"Instant milestone boost to your XP total",descHi:"आपके कुल XP में तुरंत +50 की बढ़त",color:"#4f46e5"},{id:"double_xp",type:"double_xp",minutes:45,weight:14,shortEn:"2x XP 45m",shortHi:"2x XP 45मि",labelEn:"2x XP Boost (45 mins)",labelHi:"2x XP बूस्ट (45 मिनट)",descEn:"Doubles new test, practice, chapter & focus XP for 45 min",descHi:"अगले 45 मिनट तक नया अभ्यास व टेस्ट XP दोगुना",color:"#d97706"},{id:"shield_1",type:"shield",amount:1,weight:12,shortEn:"Shield +1",shortHi:"शील्ड +1",labelEn:"Streak Shield (+1)",labelHi:"स्ट्रीक शील्ड (+1)",descEn:"Protects your streak if you miss 1 study day",descHi:"एक दिन छूटने पर भी आपकी स्ट्रीक सुरक्षित रखेगा",color:"#0d9488"},{id:"xp_75",type:"xp",amount:75,weight:8,shortEn:"+75 XP",shortHi:"+75 XP",labelEn:"+75 Jackpot XP",labelHi:"+75 जैकपॉट XP",descEn:"High-value instant XP jackpot",descHi:"बड़ा तुरंत XP इनाम",color:"#db2777"},{id:"target_75",type:"target_boost",amount:75,weight:6,shortEn:"Target +75",shortHi:"लक्ष्य +75",labelEn:"Mega Target +75 XP",labelHi:"मेगा टारगेट +75 XP",descEn:"Extra +75 XP when today's Daily Target hits 3/3",descHi:"आज का 3/3 टारगेट पूरा होने पर +75 अतिरिक्त XP",color:"#7c3aed"},{id:"badge_spin",type:"badge",amount:20,weight:5,shortEn:"Badge +20",shortHi:"बैज +20",labelEn:"Scholar Crest + 20 XP",labelHi:"स्कॉलर बैज + 20 XP",descEn:"Unlocks collectible Scholar Crest plus Bonus XP",descHi:"नया स्कॉलर बैज और बोनस XP",color:"#ca8a04"}],PORTAL_GAMIFICATION_BADGES=[{id:"spin_spark",ico:"🎡",nameEn:"Lucky Spark",nameHi:"लकी स्पार्क",descEn:"Won a Scholar Crest on the Daily Spin Wheel",descHi:"डेली स्पिन व्हील से स्कॉलर क्रेस्ट जीता"},{id:"spin_master",ico:"🌀",nameEn:"Wheel Ace",nameHi:"व्हील ऐस",descEn:"Completed 10+ Daily Spins",descHi:"10+ डेली स्पिन पूरे किए"},{id:"checkin_7",ico:"📅",nameEn:"7-Day Regular",nameHi:"7-दिन नियमित",descEn:"Finished a full 7-day Check-In cycle",descHi:"7-दिन चेक-इन चक्र पूरा किया"},{id:"checkin_30",ico:"👑",nameEn:"Monthly Legend",nameHi:"मासिक चैंपियन",descEn:"Checked in 15+ days in a single month",descHi:"एक महीने में 15+ दिन चेक-इन किया"},{id:"quest_precision",ico:"🎯",nameEn:"Precision 80%+",nameHi:"सटीक 80%+",descEn:"Scored 80%+ accuracy on a weekly mock test",descHi:"साप्ताहिक मॉक टेस्ट में 80%+ सटीकता पाई"},{id:"quest_marathon",ico:"⚡",nameEn:"300Q Sprinter",nameHi:"300 प्रश्न विजेता",descEn:"Solved 300+ questions in one week",descHi:"एक सप्ताह में 300+ प्रश्न हल किए"},{id:"syllabus_hero",ico:"📚",nameEn:"Syllabus Hero",nameHi:"सिलेबस हीरो",descEn:"Completed 10+ chapters in a month",descHi:"एक माह में 10+ अध्याय पूरे किए"},{id:"target_finisher",ico:"🏆",nameEn:"Target Hunter",nameHi:"लक्ष्य विजेता",descEn:"Completed a spin-boosted Daily Target",descHi:"स्पिन-बूस्टेड दैनिक लक्ष्य पूरा किया"},{id:"level_scholar",ico:"💠",nameEn:"Focused Scholar",nameHi:"एकाग्र स्कॉलर",descEn:"Reached XP Level 3 (Unlocked 5 Chat Pics & 3 Shields)",descHi:"लेवल 3 पर पहुँचे (5 चैट फ़ोटो व 3 शील्ड अनलॉक)"},{id:"topper_crown",ico:"👑",nameEn:"Topper Crown",nameHi:"टॉपर क्राउन",descEn:"Reached XP Level 6 (Unlocked 16 Chat Pics & +35% Quests)",descHi:"लेवल 6 पर पहुँचे (16 चैट फ़ोटो व +35% क्वेस्ट अनलॉक)"}];const PORTAL_XP_UNLOCKS_KEY="abhyasos_xp_unlocks_v1",PORTAL_CHAT_IMG_USAGE_KEY="abhyasos_chat_img_usage_v1",PORTAL_LEVEL_TIERS=[{level:1,minXp:0,minChapters:0,minTests:0,titleEn:"Starter",titleHi:"शुरुआती",chatImgLimit:1,shieldCap:2,questMult:1,dailySpins:5,extraSpinCap:6,perksEn:["1 Chat/Doubt Photo/day","Max 2 Streak Shields","5 Daily Spins"],perksHi:["रोज़ 1 चैट/डाउट फ़ोटो","अधिकतम 2 शील्ड","रोज़ 5 स्पिन"]},{level:2,minXp:150,minChapters:0,minTests:0,titleEn:"Learner",titleHi:"शिक्षार्थी",chatImgLimit:3,shieldCap:2,questMult:1.05,dailySpins:5,extraSpinCap:7,perksEn:["3 Chat Photos/day","+5% Quest XP Boost","AI Doubt Hints"],perksHi:["रोज़ 3 चैट फ़ोटो","+5% क्वेस्ट XP बूस्ट","AI डाउट हिंट"]},{level:3,minXp:400,minChapters:1,minTests:0,titleEn:"Focused Scholar",titleHi:"एकाग्र स्कॉलर",chatImgLimit:5,shieldCap:3,questMult:1.1,dailySpins:5,extraSpinCap:8,perksEn:["5 Chat Photos/day","3 Streak Shields Cap","+10% Quests & Scholar Badge"],perksHi:["रोज़ 5 चैट फ़ोटो","3 शील्ड क्षमता","+10% क्वेस्ट व स्कॉलर बैज"]},{level:4,minXp:850,minChapters:3,minTests:1,titleEn:"Board Challenger",titleHi:"बोर्ड चैलेंजर",chatImgLimit:8,shieldCap:3,questMult:1.15,dailySpins:5,extraSpinCap:8,perksEn:["8 Chat Photos/day","Clean A4 PDF Pack","+15% Quest XP Boost"],perksHi:["रोज़ 8 चैट फ़ोटो","क्लीन A4 PDF पैक","+15% क्वेस्ट XP बूस्ट"]},{level:5,minXp:1500,minChapters:5,minTests:2,titleEn:"Rank Climber",titleHi:"रैंक क्लाइंबर",chatImgLimit:12,shieldCap:4,questMult:1.25,dailySpins:6,extraSpinCap:9,perksEn:["12 Chat Photos/day","4 Shields · 6 Daily Spins","+25% Quests & Pro Decks"],perksHi:["रोज़ 12 चैट फ़ोटो","4 शील्ड · 6 दैनिक स्पिन","+25% क्वेस्ट व प्रो डेक"]},{level:6,minXp:2400,minChapters:8,minTests:3,titleEn:"Honors Achiever",titleHi:"ऑनर्स अचीवर",chatImgLimit:16,shieldCap:4,questMult:1.35,dailySpins:6,extraSpinCap:10,perksEn:["16 Chat Photos/day","+35% Quest XP Boost","Topper Crown Badge"],perksHi:["रोज़ 16 चैट फ़ोटो","+35% क्वेस्ट XP बूस्ट","टॉपर क्राउन बैज"]},{level:7,minXp:3600,minChapters:12,minTests:5,titleEn:"State Topper",titleHi:"स्टेट टॉपर",chatImgLimit:20,shieldCap:5,questMult:1.45,dailySpins:7,extraSpinCap:11,perksEn:["20 Chat Photos/day","5 Shields · 7 Daily Spins","+45% Quests & Priority AI"],perksHi:["रोज़ 20 चैट फ़ोटो","5 शील्ड · 7 दैनिक स्पिन","+45% क्वेस्ट व प्रायोरिटी AI"]},{level:8,minXp:5200,minChapters:16,minTests:7,titleEn:"Board Legend",titleHi:"बोर्ड लेजेंड",chatImgLimit:30,shieldCap:5,questMult:1.5,dailySpins:7,extraSpinCap:12,perksEn:["30 Chat Photos/day","Max 1.5× Quest XP","All Portal Perks Unlocked"],perksHi:["रोज़ 30 चैट फ़ोटो","अधिकतम 1.5× क्वेस्ट XP","सभी पोर्टल लाभ अनलॉक"]}];function resolvePortalLevelTier(xp,chCount,testCount){const x=Math.max(0,Math.round(Number(xp)||0)),ch=Math.max(0,Math.round(Number(chCount)||0)),ts=Math.max(0,Math.round(Number(testCount)||0));let cur=PORTAL_LEVEL_TIERS[0];for(let i=0;i<PORTAL_LEVEL_TIERS.length;i++){const tr=PORTAL_LEVEL_TIERS[i];if(x>=tr.minXp&&ch>=tr.minChapters&&ts>=tr.minTests)cur=tr;else break}const nextIdx=PORTAL_LEVEL_TIERS.findIndex(tr=>tr.level===cur.level+1),nxt=nextIdx>=0?PORTAL_LEVEL_TIERS[nextIdx]:null,levelStartXp=cur.minXp,nextLevelXp=nxt?nxt.minXp:cur.minXp+1600,span=Math.max(1,nextLevelXp-levelStartXp),rawPct=nxt?Math.min(100,Math.max(0,Math.round((x-levelStartXp)/span*100))):100,xpMetWait=!!(nxt&&x>=nxt.minXp&&(ch<nxt.minChapters||ts<nxt.minTests)),levelPct=xpMetWait?95:rawPct;let reqEn="Max Level Reached",reqHi="शीर्ष लेवल प्राप्त";if(nxt){const partsEn=[],partsHi=[],remXp=Math.max(0,nxt.minXp-x);remXp>0&&(partsEn.push(remXp+" XP"),partsHi.push(remXp+" XP"));ch<nxt.minChapters&&(partsEn.push((nxt.minChapters-ch)+" Ch"),partsHi.push((nxt.minChapters-ch)+" अध्"));ts<nxt.minTests&&(partsEn.push((nxt.minTests-ts)+" Test"+(nxt.minTests-ts>1?"s":"")),partsHi.push((nxt.minTests-ts)+" टेस्ट"));reqEn=partsEn.join(" · ");reqHi=partsHi.join(" · ")}return Object.assign({},cur,{nextTier:nxt,levelStartXp:levelStartXp,nextLevelXp:nextLevelXp,levelPct:levelPct,xpMetWait:xpMetWait,nextReqEn:reqEn,nextReqHi:reqHi,tiers:PORTAL_LEVEL_TIERS})}function readChatImgUsagePortal(){const todayIso=xpDateIso(new Date);try{const raw=localStorage.getItem(PORTAL_CHAT_IMG_USAGE_KEY),p=raw?JSON.parse(raw):null;if(p&&p.dateIso===todayIso)return{dateIso:todayIso,count:Math.max(0,Math.round(Number(p.count)||0))}}catch(err){}return{dateIso:todayIso,count:0}}function getChatImgQuotaPortal(limitOverride){let limit=Math.max(1,Number(limitOverride)||0);if(!limit){try{const uRaw=localStorage.getItem(PORTAL_XP_UNLOCKS_KEY),u=uRaw?JSON.parse(uRaw):null;u&&Number(u.chatImgLimit)>0&&(limit=Number(u.chatImgLimit))}catch(err){}limit||(limit=1)}const usage=readChatImgUsagePortal();return{dateIso:usage.dateIso,used:usage.count,limit:limit,remaining:Math.max(0,limit-usage.count)}}_sn(getChatImgQuotaPortal,"getChatImgQuotaPortal");function canUseChatImageQuotaPortal(){const q=getChatImgQuotaPortal();return Object.assign({allowed:q.remaining>0},q)}_sn(canUseChatImageQuotaPortal,"canUseChatImageQuotaPortal");function consumeChatImageQuotaPortal(){const q=getChatImgQuotaPortal();if(q.remaining<=0)return Object.assign({allowed:!1},q);const next={dateIso:q.dateIso,count:q.used+1};try{localStorage.setItem(PORTAL_CHAT_IMG_USAGE_KEY,JSON.stringify(next))}catch(err){}return{allowed:!0,dateIso:q.dateIso,used:next.count,limit:q.limit,remaining:Math.max(0,q.limit-next.count)}}_sn(consumeChatImageQuotaPortal,"consumeChatImageQuotaPortal");function getPortalXpUnlocks(){try{const raw=localStorage.getItem(PORTAL_XP_UNLOCKS_KEY),p=raw?JSON.parse(raw):null;if(p&&typeof p=="object"&&Number(p.level)>=1)return p}catch(err){}const x=ae(!0);return{level:x.level,levelTitleEn:x.levelTitleEn,levelTitleHi:x.levelTitleHi,totalXp:x.totalXp,chatImgLimit:x.chatImgLimit,shieldCap:x.shieldCap,questMult:x.questMult,dailySpins:x.dailySpinsGrant}}_sn(getPortalXpUnlocks,"getPortalXpUnlocks");function defaultGamification(){return{checkIn:{cycleDay:0,consecutiveDays:0,lastCheckInIso:"",monthDates:{},totalCheckInXp:0,shieldSavedIso:""},spins:{lastGrantDateIso:"",remainingToday:0,autoPopupShownDateIso:"",totalSpinsUsed:0,history:[]},buffs:{doubleXpUntilMs:0,doubleXpLastActivityXp:0,targetBonusXpPending:0,targetBonusDateIso:"",targetBonusClaimedIso:"",streakShields:1},quests:{daily:{},weekly:{},monthly:{},archivedQuestXp:0},badges:{},bonusXp:{spinXp:0,targetBonusXp:0,doubleBoostXp:0,badgeConvertXp:0}}}function loadGamification(){const d=defaultGamification();try{const raw=localStorage.getItem(GAMIFICATION_KEY),p=raw?JSON.parse(raw):null;if(p&&typeof p=="object"){if(p.checkIn&&typeof p.checkIn=="object"){d.checkIn.cycleDay=Math.max(0,Math.min(7,Math.round(Number(p.checkIn.cycleDay)||0)));d.checkIn.consecutiveDays=Math.max(0,Math.round(Number(p.checkIn.consecutiveDays)||0));d.checkIn.lastCheckInIso=typeof p.checkIn.lastCheckInIso=="string"?p.checkIn.lastCheckInIso:"";d.checkIn.shieldSavedIso=typeof p.checkIn.shieldSavedIso=="string"?p.checkIn.shieldSavedIso:"";d.checkIn.totalCheckInXp=Math.max(0,Math.round(Number(p.checkIn.totalCheckInXp)||0));if(p.checkIn.monthDates&&typeof p.checkIn.monthDates=="object"){Object.keys(p.checkIn.monthDates).forEach(k=>{/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number(p.checkIn.monthDates[k])>0&&(d.checkIn.monthDates[k]=Math.round(Number(p.checkIn.monthDates[k])))})}}if(p.spins&&typeof p.spins=="object"){d.spins.lastGrantDateIso=typeof p.spins.lastGrantDateIso=="string"?p.spins.lastGrantDateIso:"";d.spins.remainingToday=Math.max(0,Math.min(10,Math.round(Number(p.spins.remainingToday)||0)));d.spins.autoPopupShownDateIso=typeof p.spins.autoPopupShownDateIso=="string"?p.spins.autoPopupShownDateIso:"";d.spins.totalSpinsUsed=Math.max(0,Math.round(Number(p.spins.totalSpinsUsed)||0));Array.isArray(p.spins.history)&&(d.spins.history=p.spins.history.slice(0,15))}if(p.buffs&&typeof p.buffs=="object"){d.buffs.doubleXpUntilMs=Math.max(0,Number(p.buffs.doubleXpUntilMs)||0);d.buffs.doubleXpLastActivityXp=Math.max(0,Math.round(Number(p.buffs.doubleXpLastActivityXp)||0));d.buffs.targetBonusXpPending=Math.max(0,Math.round(Number(p.buffs.targetBonusXpPending)||0));d.buffs.targetBonusDateIso=typeof p.buffs.targetBonusDateIso=="string"?p.buffs.targetBonusDateIso:"";d.buffs.targetBonusClaimedIso=typeof p.buffs.targetBonusClaimedIso=="string"?p.buffs.targetBonusClaimedIso:"";d.buffs.streakShields=Math.max(0,Math.min(5,p.buffs.streakShields==null?1:Math.round(Number(p.buffs.streakShields)||0)))}if(p.quests&&typeof p.quests=="object"){["daily","weekly","monthly"].forEach(k=>{if(p.quests[k]&&typeof p.quests[k]=="object"){Object.keys(p.quests[k]).forEach(qk=>{Number(p.quests[k][qk])>0&&(d.quests[k][qk]=Math.round(Number(p.quests[k][qk])))})}});d.quests.archivedQuestXp=Math.max(0,Math.round(Number(p.quests.archivedQuestXp)||0))}if(p.badges&&typeof p.badges=="object"){Object.keys(p.badges).forEach(bk=>{p.badges[bk]&&(d.badges[bk]=p.badges[bk])})}if(p.bonusXp&&typeof p.bonusXp=="object"){["spinXp","targetBonusXp","doubleBoostXp","badgeConvertXp"].forEach(bk=>{d.bonusXp[bk]=Math.max(0,Math.round(Number(p.bonusXp[bk])||0))})}}}catch(err){}return d}_sn(loadGamification,"loadPortalGamification");function saveGamification(gm){try{const out=gm||defaultGamification();const mKeys=Object.keys(out.checkIn.monthDates||{}).sort().reverse();if(mKeys.length>120){const trim={};mKeys.slice(0,120).forEach(k=>{trim[k]=out.checkIn.monthDates[k]}),out.checkIn.monthDates=trim}if(out.quests&&out.quests.daily&&typeof out.quests.daily=="object"){const dKeys=Object.keys(out.quests.daily).filter(k=>Number(out.quests.daily[k])>0).sort().reverse();if(dKeys.length>60){const keepD={};dKeys.slice(0,60).forEach(k=>{keepD[k]=out.quests.daily[k]});dKeys.slice(60).forEach(k=>{out.quests.archivedQuestXp=(out.quests.archivedQuestXp||0)+Math.round(Number(out.quests.daily[k])||0)});out.quests.daily=keepD}}localStorage.setItem(GAMIFICATION_KEY,JSON.stringify(out))}catch(err){}}function xpDaysBetween(isoA,isoB){if(!/^\d{4}-\d{2}-\d{2}$/.test(isoA)||!/^\d{4}-\d{2}-\d{2}$/.test(isoB))return 9999;const a=isoA.split("-").map(Number),b=isoB.split("-").map(Number),tA=new Date(a[0],a[1]-1,a[2]).getTime(),tB=new Date(b[0],b[1]-1,b[2]).getTime();return Math.round((tB-tA)/864e5)}function unlockPortalBadge(gm,badgeId,todayIso){if(!gm.badges[badgeId]){gm.badges[badgeId]={unlockedAtIso:todayIso||xpDateIso(new Date),seen:!0};return!0}return!1}function ensureDailySpinsGranted(allowAutoLaunch){const now=new Date,todayIso=xpDateIso(now),gm=loadGamification(),u=getPortalXpUnlocks(),dailyGrant=Math.max(5,Math.min(7,Number(u&&u.dailySpins)||5));let changed=!1;if(gm.spins.lastGrantDateIso!==todayIso){gm.spins.lastGrantDateIso=todayIso;gm.spins.remainingToday=dailyGrant;gm.buffs.targetBonusDateIso!==todayIso&&(gm.buffs.targetBonusXpPending=0);changed=!0}const canAuto=!!allowAutoLaunch&&gm.spins.remainingToday>0&&gm.spins.autoPopupShownDateIso!==todayIso&&!e.portalOnboardingOpen&&!e.portalAuthModalOpen&&!e.portalXpModalOpen&&!e.portalLeaderboardOpen&&!e.portalLeaderboardPageOpen&&!e.portalAdminModalOpen&&(!e.activeTest||e.activeTest.submitted);let autoOpened=!1;if(canAuto){gm.spins.autoPopupShownDateIso=todayIso;e.portalSpinModalOpen=!0;e.portalSpinResult=null;changed=!0;autoOpened=!0}changed&&saveGamification(gm);return{remainingToday:gm.spins.remainingToday,autoOpened:autoOpened,todayIso:todayIso}}_sn(ensureDailySpinsGranted,"ensureDailySpinsGranted");function claimDailyCheckIn(){const now=new Date,todayIso=xpDateIso(now),monthKey=xpMonthKey(now),gm=loadGamification();if(gm.checkIn.lastCheckInIso===todayIso)return{claimed:!1,alreadyClaimed:!0,amount:0,xpData:ae()};const gap=gm.checkIn.lastCheckInIso?xpDaysBetween(gm.checkIn.lastCheckInIso,todayIso):9999;let shieldUsed=!1;if(gap===1){gm.checkIn.consecutiveDays=(gm.checkIn.consecutiveDays||0)+1;gm.checkIn.cycleDay=((gm.checkIn.cycleDay||0)%7)+1}else if(gap===2&&gm.buffs.streakShields>0){gm.buffs.streakShields-=1;shieldUsed=!0;const yest=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1);gm.checkIn.shieldSavedIso=xpDateIso(yest);gm.checkIn.consecutiveDays=(gm.checkIn.consecutiveDays||0)+1;gm.checkIn.cycleDay=((gm.checkIn.cycleDay||0)%7)+1}else{gm.checkIn.consecutiveDays=1;gm.checkIn.cycleDay=1}const dayIdx=Math.max(1,Math.min(7,gm.checkIn.cycleDay)),baseAmt=CHECKIN_DAY_REWARDS[dayIdx-1]||15;let extraAmt=0,bonusShieldGranted=!1,bonusSpinGranted=!1;const sCap=Math.max(2,Math.min(5,Number(getPortalXpUnlocks().shieldCap)||2)),spCap=Math.max(6,Math.min(12,Number(getPortalXpUnlocks().extraSpinCap)||10));if(dayIdx===7){if(gm.buffs.streakShields<sCap){gm.buffs.streakShields+=1;bonusShieldGranted=!0}else extraAmt+=30;gm.spins.remainingToday=Math.min(spCap,(gm.spins.remainingToday||0)+1);bonusSpinGranted=!0;unlockPortalBadge(gm,"checkin_7",todayIso)}gm.checkIn.lastCheckInIso=todayIso;const prevMonthDays=Object.keys(gm.checkIn.monthDates||{}).filter(k=>k.startsWith(monthKey)).length,totalForToday=baseAmt+extraAmt;gm.checkIn.monthDates[todayIso]=totalForToday;const newMonthDays=Object.keys(gm.checkIn.monthDates||{}).filter(k=>k.startsWith(monthKey)).length;let monthMilestoneBonus=0;if(prevMonthDays<14&&newMonthDays>=14)monthMilestoneBonus+=50;if(prevMonthDays<21&&newMonthDays>=21)monthMilestoneBonus+=75;if(prevMonthDays<30&&newMonthDays>=30)monthMilestoneBonus+=150;if(monthMilestoneBonus>0)gm.checkIn.monthDates[todayIso]+=monthMilestoneBonus;if(newMonthDays>=15)unlockPortalBadge(gm,"checkin_30",todayIso);const grantedTotal=totalForToday+monthMilestoneBonus;gm.checkIn.totalCheckInXp+=grantedTotal;try{const keyAct=e.ACTIVE_STUDY_DATES_KEY||"bseb_active_study_dates_v1",raw=localStorage.getItem(keyAct),arr=raw?JSON.parse(raw):[],st=new Set(Array.isArray(arr)?arr:[]);st.add(todayIso);localStorage.setItem(keyAct,JSON.stringify(Array.from(st).slice(-120)))}catch(err){}saveGamification(gm);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{claimed:!0,alreadyClaimed:!1,cycleDay:dayIdx,consecutiveDays:gm.checkIn.consecutiveDays,amount:grantedTotal,shieldUsed:shieldUsed,bonusShieldGranted:bonusShieldGranted,bonusSpinGranted:bonusSpinGranted,monthMilestoneBonus:monthMilestoneBonus,xpData:x}}_sn(claimDailyCheckIn,"claimPortalDailyCheckIn");function spinPortalDailyWheel(){const now=new Date,todayIso=xpDateIso(now);ensureDailySpinsGranted(!1);const gm=loadGamification();if((gm.spins.remainingToday||0)<=0)return{spun:!1,remaining:0,xpData:ae()};const totalW=PORTAL_SPIN_SLICES.reduce((s,sl)=>s+(sl.weight||10),0);let roll=Math.random()*totalW,pickedIdx=0;for(let i=0;i<PORTAL_SPIN_SLICES.length;i++){roll-=PORTAL_SPIN_SLICES[i].weight||10;if(roll<=0){pickedIdx=i;break}}const sl=PORTAL_SPIN_SLICES[pickedIdx];gm.spins.remainingToday=Math.max(0,gm.spins.remainingToday-1);gm.spins.totalSpinsUsed=(gm.spins.totalSpinsUsed||0)+1;if(gm.spins.totalSpinsUsed>=10)unlockPortalBadge(gm,"spin_master",todayIso);let xpAwarded=0,noteEn=sl.descEn,noteHi=sl.descHi;if(sl.type==="xp"){xpAwarded=sl.amount;gm.bonusXp.spinXp+=xpAwarded}else if(sl.type==="target_boost"){const dp=typeof k=="function"?k():null,tPlan=e.portalTargetPlan||{chaptersGoal:1,cardsGoal:5},chOk=dp&&Array.isArray(dp.chaptersDone)&&dp.chaptersDone.length>=(tPlan.chaptersGoal||1),cdOk=dp&&(dp.cardsReviewed||0)>=(tPlan.cardsGoal||5),tsOk=dp&&(dp.testsDone||0)>=1;if(chOk&&cdOk&&tsOk){xpAwarded=sl.amount;gm.bonusXp.targetBonusXp+=xpAwarded;gm.buffs.targetBonusClaimedIso=todayIso;unlockPortalBadge(gm,"target_finisher",todayIso);noteEn=`Daily Target already 3/3! +${xpAwarded} XP awarded now`;noteHi=`दैनिक लक्ष्य पहले से 3/3 पूर्ण! अभी +${xpAwarded} XP मिला`}else{gm.buffs.targetBonusDateIso=todayIso;gm.buffs.targetBonusXpPending=(gm.buffs.targetBonusXpPending||0)+sl.amount;noteEn=`Finish today's 3/3 Daily Target for +${gm.buffs.targetBonusXpPending} XP`;noteHi=`आज का 3/3 लक्ष्य पूरा करने पर +${gm.buffs.targetBonusXpPending} XP मिलेगा`}}else if(sl.type==="double_xp"){const prevBase=ae(!0).baseStudyXp;const baseStart=Math.max(Date.now(),gm.buffs.doubleXpUntilMs||0);gm.buffs.doubleXpUntilMs=baseStart+sl.minutes*6e4;if(!gm.buffs.doubleXpLastActivityXp||Date.now()>baseStart)gm.buffs.doubleXpLastActivityXp=prevBase;noteEn=`2x Study XP active for ${sl.minutes} minutes!`;noteHi=`अगले ${sl.minutes} मिनट तक सभी नए अध्ययन XP दोगुने!`}else if(sl.type==="shield"){const sCap=Math.max(2,Math.min(5,Number(getPortalXpUnlocks().shieldCap)||2));if((gm.buffs.streakShields||0)<sCap){gm.buffs.streakShields+=1;noteEn=`Streak Shield stored (${gm.buffs.streakShields}/${sCap})`;noteHi=`स्ट्रीक शील्ड सुरक्षित (${gm.buffs.streakShields}/${sCap})`}else{xpAwarded=30;gm.bonusXp.badgeConvertXp+=30;noteEn=`Shields full (${sCap}/${sCap}) → Converted to +30 XP!`;noteHi=`शील्ड फुल (${sCap}/${sCap}) → +30 बोनस XP में बदला!`}}else if(sl.type==="badge"){const gotNew=unlockPortalBadge(gm,"spin_spark",todayIso);xpAwarded=gotNew?sl.amount:sl.amount+25;if(gotNew){gm.bonusXp.spinXp+=sl.amount;noteEn="Unlocked Scholar Crest + 20 Bonus XP!";noteHi="नया स्कॉलर क्रेस्ट + 20 बोनस XP मिला!"}else{gm.bonusXp.spinXp+=sl.amount;gm.bonusXp.badgeConvertXp+=25;noteEn="Badge already owned → +45 Bonus XP awarded!";noteHi="बैज पहले से है → +45 बोनस XP मिला!"}}gm.spins.history.unshift({atIso:todayIso,ts:Date.now(),id:sl.id,labelEn:sl.labelEn,labelHi:sl.labelHi,xpAwarded:xpAwarded});gm.spins.history=gm.spins.history.slice(0,15);saveGamification(gm);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{spun:!0,sliceIndex:pickedIdx,slice:sl,remaining:gm.spins.remainingToday,xpAwarded:xpAwarded,noteEn:noteEn,noteHi:noteHi,xpData:x}}_sn(spinPortalDailyWheel,"spinPortalDailyWheel");function checkAndApplyDailyTargetBonus(tasksDone){if((tasksDone||0)<3)return{awarded:0};const now=new Date,todayIso=xpDateIso(now),gm=loadGamification();if(gm.buffs.targetBonusXpPending>0&&gm.buffs.targetBonusDateIso===todayIso){const mult=gm.buffs.doubleXpUntilMs>Date.now()?2:1,amt=gm.buffs.targetBonusXpPending*mult;gm.bonusXp.targetBonusXp+=amt;gm.buffs.targetBonusXpPending=0;gm.buffs.targetBonusClaimedIso=todayIso;unlockPortalBadge(gm,"target_finisher",todayIso);saveGamification(gm);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{awarded:amt,doubled:mult>1}}return{awarded:0}}_sn(checkAndApplyDailyTargetBonus,"checkAndApplyDailyTargetBonus");function buildQuestsForData(x,gm){const dy=x.todayIso||xpDateIso(new Date),wk=x.weekStartIso,mk=x.monthKey,qMult=Math.max(1,Number(x.questMult)||1),qClaims=gm.quests||{daily:{},weekly:{},monthly:{}},dqList=[{id:"dq_checkin",scope:"daily",ico:"📅",titleEn:"Today's Check-In",titleHi:"आज का चेक-इन",descEn:"Claim your Daily Check-In streak reward today",descHi:"आज का दैनिक चेक-इन रिवॉर्ड क्लेम करें",current:x.checkedInToday?1:0,goal:1,rewardXp:20,bonusEn:"",bonusHi:"",actionType:"checkin"},{id:"dq_q15",scope:"daily",ico:"⚡",titleEn:"15 Daily Questions / Cards",titleHi:"आज 15 प्रश्न / कार्ड हल करें",descEn:"Practice 15 questions or flashcards today",descHi:"आज 15 अभ्यास प्रश्न या फ्लैशकार्ड पूरे करें",current:x.todayQuestions||0,goal:15,rewardXp:35,bonusEn:"",bonusHi:"",actionType:"practice"},{id:"dq_focus15",scope:"daily",ico:"⏱️",titleEn:"15m Focus or 1 Chapter",titleHi:"15मि फ़ोकस या 1 अध्याय",descEn:"Log 15 focus minutes or finish 1 chapter today",descHi:"आज 15 मिनट फ़ोकस पढ़ाई या 1 अध्याय पूरा करें",current:Math.max(x.todayFocusMins||0,(x.todayChapters||0)*15),goal:15,rewardXp:30,bonusEn:"",bonusHi:"",actionType:"focus"},{id:"dq_test1",scope:"daily",ico:"📝",titleEn:"1 Daily Practice Test",titleHi:"आज 1 अभ्यास टेस्ट",descEn:"Complete 1 mock or quick practice test today",descHi:"आज कम से कम 1 मॉक या अभ्यास टेस्ट पूरा करें",current:x.todayTests||0,goal:1,rewardXp:45,bonusEn:"",bonusHi:"",actionType:"tests"}],wkList=[{id:"wq_q25",scope:"weekly",ico:"📝",titleEn:"Warm-Up 25 Questions",titleHi:"25 प्रश्न अभ्यास",descEn:"Solve 25 questions or flashcards this week",descHi:"इस सप्ताह 25 प्रश्न या फ्लैशकार्ड हल करें",current:x.weekQuestions,goal:25,rewardXp:25,bonusEn:"",bonusHi:"",actionType:"practice"},{id:"wq_q50",scope:"weekly",ico:"✍️",titleEn:"Solve 50 Questions",titleHi:"50 प्रश्न हल करें",descEn:"Cross 50 practice questions this week",descHi:"इस सप्ताह 50 अभ्यास प्रश्न पूरे करें",current:x.weekQuestions,goal:50,rewardXp:45,bonusEn:"",bonusHi:"",actionType:"practice"},{id:"wq_q150",scope:"weekly",ico:"🚀",titleEn:"Solve 150 Questions",titleHi:"150 प्रश्न चैलेंज",descEn:"Reach 150 weekly questions solved",descHi:"सप्ताह में 150 प्रश्न हल करने का लक्ष्य",current:x.weekQuestions,goal:150,rewardXp:110,bonusEn:"",bonusHi:"",actionType:"practice"},{id:"wq_q300",scope:"weekly",ico:"⚡",titleEn:"300Q Weekly Sprinter",titleHi:"300 प्रश्न साप्ताहिक स्प्रिंट",descEn:"Solve 300 questions in a single Mon–Sun week",descHi:"एक सप्ताह में 300 प्रश्न हल करें",current:x.weekQuestions,goal:300,rewardXp:240,bonusEn:"+1 Bonus Spin",bonusHi:"+1 बोनस स्पिन",badgeId:"quest_marathon",bonusSpin:1,actionType:"practice"},{id:"wq_ch3",scope:"weekly",ico:"📖",titleEn:"Complete 3 Chapters",titleHi:"3 अध्याय पूरे करें",descEn:"Mark 3 chapters completed this week",descHi:"इस सप्ताह 3 अध्याय पूरे करें",current:x.weekChapters,goal:3,rewardXp:50,bonusEn:"",bonusHi:"",actionType:"revision"},{id:"wq_t2",scope:"weekly",ico:"⏱️",titleEn:"Finish 2 Mock Tests",titleHi:"2 मॉक टेस्ट पूरे करें",descEn:"Submit 2 practice or board mock tests this week",descHi:"इस सप्ताह 2 मॉक टेस्ट जमा करें",current:x.weekTests,goal:2,rewardXp:75,bonusEn:"",bonusHi:"",actionType:"tests"},{id:"wq_acc80",scope:"weekly",ico:"🎯",titleEn:"Score 80%+ Accuracy",titleHi:"80%+ सटीकता हासिल करें",descEn:"Hit at least 80% accuracy in any test this week",descHi:"इस सप्ताह किसी भी टेस्ट में 80%+ स्कोर करें",current:x.weekBestPct,goal:80,rewardXp:85,bonusEn:"+Scholar Badge",bonusHi:"+स्कॉलर बैज",badgeId:"quest_precision",actionType:"tests"},{id:"wq_min90",scope:"weekly",ico:"🔥",titleEn:"90 Focus Minutes",titleHi:"90 मिनट फोकस अध्ययन",descEn:"Log 90 focused study minutes this week",descHi:"इस सप्ताह 90 मिनट फोकस पढ़ाई करें",current:x.weekFocusMins,goal:90,rewardXp:60,bonusEn:"",bonusHi:"",actionType:"revision"}],moList=[{id:"mq_q600",scope:"monthly",ico:"🏅",titleEn:"Monthly 600 Questions",titleHi:"मासिक 600 प्रश्न लक्ष्य",descEn:"Solve 600+ questions across this month",descHi:"इस महीने 600+ प्रश्न हल करें",current:x.monthQuestions,goal:600,rewardXp:250,bonusEn:"",bonusHi:"",actionType:"practice"},{id:"mq_days15",scope:"monthly",ico:"📆",titleEn:"15 Active Study Days",titleHi:"15 सक्रिय अध्ययन दिन",descEn:"Study or check in on 15 days this month",descHi:"इस महीने कम से कम 15 दिन पढ़ाई करें",current:x.monthActiveDays,goal:15,rewardXp:300,bonusEn:"+1 Streak Shield",bonusHi:"+1 स्ट्रीक शील्ड",bonusShield:1,actionType:"checkin"},{id:"mq_ch10",scope:"monthly",ico:"📚",titleEn:"10 Chapters Mastered",titleHi:"10 अध्याय पूर्ण",descEn:"Complete 10 chapters during this month",descHi:"इस महीने 10 अध्याय पूरे करें",current:x.monthChapters,goal:10,rewardXp:220,bonusEn:"+Syllabus Hero Badge",bonusHi:"+सिलेबस हीरो बैज",badgeId:"syllabus_hero",actionType:"revision"},{id:"mq_t8",scope:"monthly",ico:"🏆",titleEn:"8 Monthly Mock Tests",titleHi:"8 मासिक मॉक टेस्ट",descEn:"Finish 8 mock tests this month",descHi:"इस महीने 8 मॉक टेस्ट पूरे करें",current:x.monthTests,goal:8,rewardXp:200,bonusEn:"",bonusHi:"",actionType:"tests"}];const mapQ=(q,pk)=>{const cur=Math.min(q.goal,Math.max(0,Math.round(q.current||0))),pct=Math.min(100,Math.round(cur/Math.max(1,q.goal)*100)),claimed=Boolean(qClaims[q.scope]&&qClaims[q.scope][pk+"|"+q.id]>0),completed=cur>=q.goal,scaledXp=claimed?qClaims[q.scope][pk+"|"+q.id]:Math.round(q.rewardXp*qMult);return Object.assign({},q,{rewardXp:scaledXp,baseRewardXp:q.rewardXp,key:pk+"|"+q.id,currentRaw:Math.round(q.current||0),current:cur,pct:pct,completed:completed,claimed:claimed,claimable:completed&&!claimed})};const daily=dqList.map(q=>mapQ(q,dy)),weekly=wkList.map(q=>mapQ(q,wk)),monthly=moList.map(q=>mapQ(q,mk)),all=daily.concat(weekly,monthly);return{daily:daily,weekly:weekly,monthly:monthly,all:all,readyCount:all.filter(q=>q.claimable).length,readyXp:all.filter(q=>q.claimable).reduce((s,q)=>s+q.rewardXp,0)}}function getPortalQuestsProgress(){return buildQuestsForData(ae(!0),loadGamification())}_sn(getPortalQuestsProgress,"getPortalQuestsProgress");function claimPortalQuestReward(scope,questId){const now=new Date,todayIso=xpDateIso(now),x0=ae(!0),gm=loadGamification(),qData=buildQuestsForData(x0,gm),target=qData.all.find(q=>q.scope===scope&&q.id===questId),sCap=Math.max(2,Math.min(5,Number(x0.shieldCap)||2)),spCap=Math.max(6,Math.min(12,Number(x0.extraSpinCap)||10));if(!target||!target.completed||target.claimed)return{claimed:!1,amount:0,xpData:ae()};gm.quests[scope]||(gm.quests[scope]={});gm.quests[scope][target.key]=target.rewardXp;let extraNoteEn="",extraNoteHi="";if(target.bonusSpin){gm.spins.remainingToday=Math.min(spCap,(gm.spins.remainingToday||0)+target.bonusSpin);extraNoteEn=" + 1 Bonus Spin";extraNoteHi=" + 1 बोनस स्पिन"}if(target.bonusShield){if((gm.buffs.streakShields||0)<sCap){gm.buffs.streakShields+=1;extraNoteEn=" + 1 Streak Shield";extraNoteHi=" + 1 स्ट्रीक शील्ड"}else{gm.bonusXp.badgeConvertXp+=30;extraNoteEn=" + 30 XP Shield Overflow";extraNoteHi=" + 30 XP शील्ड बोनस"}}if(target.badgeId)unlockPortalBadge(gm,target.badgeId,todayIso);saveGamification(gm);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{claimed:!0,amount:target.rewardXp,extraNoteEn:extraNoteEn,extraNoteHi:extraNoteHi,xpData:x}}_sn(claimPortalQuestReward,"claimPortalQuestReward");function claimAllReadyQuests(){const now=new Date,todayIso=xpDateIso(now),x0=ae(!0),gm=loadGamification(),qData=buildQuestsForData(x0,gm),ready=qData.all.filter(q=>q.claimable),sCap=Math.max(2,Math.min(5,Number(x0.shieldCap)||2)),spCap=Math.max(6,Math.min(12,Number(x0.extraSpinCap)||10));if(!ready.length)return{claimedCount:0,totalAmount:0,xpData:ae()};let totalAmt=0;ready.forEach(q=>{gm.quests[q.scope]||(gm.quests[q.scope]={});gm.quests[q.scope][q.key]=q.rewardXp;totalAmt+=q.rewardXp;if(q.bonusSpin)gm.spins.remainingToday=Math.min(spCap,(gm.spins.remainingToday||0)+q.bonusSpin);if(q.bonusShield){if((gm.buffs.streakShields||0)<sCap)gm.buffs.streakShields+=1;else gm.bonusXp.badgeConvertXp+=30}if(q.badgeId)unlockPortalBadge(gm,q.badgeId,todayIso)});saveGamification(gm);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{claimedCount:ready.length,totalAmount:totalAmt,xpData:x}}_sn(claimAllReadyQuests,"claimAllReadyQuests");const XP_CLAIMS_KEY="bseb_xp_claims_v1",DAILY_CLAIM_XP=25,WEEKLY_CLAIM_XP=100,MONTHLY_CLAIM_XP=300;function xpPad(v){return String(v).padStart(2,"0")}function xpDateIso(dt){return`${dt.getFullYear()}-${xpPad(dt.getMonth()+1)}-${xpPad(dt.getDate())}`}function xpWeekStartIso(dt){const dw=dt.getDay(),diff=dw===0?-6:1-dw;return xpDateIso(new Date(dt.getFullYear(),dt.getMonth(),dt.getDate()+diff))}function xpMonthKey(dt){return`${dt.getFullYear()}-${xpPad(dt.getMonth()+1)}`}function xpValToIso(raw){if(typeof raw=="number"&&raw>1e11){const d=new Date(raw);return isNaN(d.getTime())?"":xpDateIso(d)}if(typeof raw=="string"){const s=raw.trim();if(/^\d{4}-\d{2}-\d{2}$/.test(s))return s;const d=new Date(s);return isNaN(d.getTime())?"":xpDateIso(d)}return""}function loadXpClaims(){const out={daily:{},weekly:{},monthly:{},archivedXp:0};try{const raw=localStorage.getItem(XP_CLAIMS_KEY),p=raw?JSON.parse(raw):null;if(p&&typeof p=="object"){["daily","weekly","monthly"].forEach(function(k){if(p[k]&&typeof p[k]=="object"){Object.keys(p[k]).forEach(function(pk){const v=Math.max(0,Math.round(Number(p[k][pk])||0));v>0&&(out[k][pk]=v)})}});out.archivedXp=Math.max(0,Math.round(Number(p.archivedXp)||0))}}catch(err){}return out}_sn(loadXpClaims,"loadPortalXpClaims");function saveXpClaims(c){try{const out={daily:{},weekly:{},monthly:{},archivedXp:Math.max(0,Math.round(Number(c&&c.archivedXp)||0))},caps={daily:120,weekly:52,monthly:24};["daily","weekly","monthly"].forEach(function(k){const mp=c&&c[k]&&typeof c[k]=="object"?c[k]:{},keys=Object.keys(mp).filter(pk=>Number(mp[pk])>0).sort().reverse(),keep=keys.slice(0,caps[k]),drop=keys.slice(caps[k]);keep.forEach(pk=>{out[k][pk]=Math.round(Number(mp[pk])||0)}),drop.forEach(pk=>{out.archivedXp+=Math.round(Number(mp[pk])||0)})}),localStorage.setItem(XP_CLAIMS_KEY,JSON.stringify(out))}catch(err){}}function claimXpReward(period){const now=new Date,todayIso=xpDateIso(now),weekIso=xpWeekStartIso(now),monthIso=xpMonthKey(now),c=loadXpClaims(),x0=ae(!0);let pk="",amt=0,bucket="",ready=!1,reasonEn="",reasonHi="";if(period==="daily"){bucket="daily",pk=todayIso,amt=DAILY_CLAIM_XP,ready=!!x0.dailyStudyReady,reasonEn="Solve 5 Qs, log 10m focus, or finish 1 test/ch today to unlock Daily Study Bonus",reasonHi="अनलॉक करने के लिए आज 5 प्रश्न, 10मि फ़ोकस या 1 टेस्ट/अध्याय पूरा करें"}else if(period==="weekly"){bucket="weekly",pk=weekIso,amt=WEEKLY_CLAIM_XP,ready=!!x0.weeklyStudyReady,reasonEn="Study 3+ days, solve 25+ Qs, or finish 1 test this week (not just check-in)",reasonHi="केवल चेक-इन नहीं — इस सप्ताह 3+ दिन पढ़ाई, 25+ प्रश्न या 1 टेस्ट पूरा करें"}else if(period==="monthly"){bucket="monthly",pk=monthIso,amt=MONTHLY_CLAIM_XP,ready=!!x0.monthlyStudyReady,reasonEn="Study 7+ days, solve 100+ Qs, or complete 3 tests this month to unlock",reasonHi="इस महीने 7+ दिन पढ़ाई, 100+ प्रश्न या 3 टेस्ट पूरे कर अनलॉक करें"}else return{claimed:!1,alreadyClaimed:!1,period:String(period||""),amount:0,xpData:x0};if(c[bucket][pk]>0)return{claimed:!1,alreadyClaimed:!0,period:bucket,amount:0,xpData:x0};if(!ready)return{claimed:!1,alreadyClaimed:!1,locked:!0,period:bucket,amount:0,reasonEn:reasonEn,reasonHi:reasonHi,xpData:x0};c[bucket][pk]=amt,saveXpClaims(c);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{claimed:!0,alreadyClaimed:!1,period:bucket,amount:amt,xpData:x}}_sn(claimXpReward,"claimPortalXpReward");function claimAllXpRewards(){const now=new Date,todayIso=xpDateIso(now),weekIso=xpWeekStartIso(now),monthIso=xpMonthKey(now),c=loadXpClaims(),x0=ae(!0),added=[];x0.dailyStudyReady&&!(c.daily[todayIso]>0)&&(c.daily[todayIso]=DAILY_CLAIM_XP,added.push({period:"daily",amount:DAILY_CLAIM_XP})),x0.weeklyStudyReady&&!(c.weekly[weekIso]>0)&&(c.weekly[weekIso]=WEEKLY_CLAIM_XP,added.push({period:"weekly",amount:WEEKLY_CLAIM_XP})),x0.monthlyStudyReady&&!(c.monthly[monthIso]>0)&&(c.monthly[monthIso]=MONTHLY_CLAIM_XP,added.push({period:"monthly",amount:MONTHLY_CLAIM_XP}));if(!added.length)return{claimedCount:0,totalAmount:0,periods:[],xpData:x0};saveXpClaims(c);const x=ae();try{const br=window.AndroidBridge||window.NativeBridge;br&&br.updateTopBarXpBadge&&br.updateTopBarXpBadge(x.totalXp)}catch(err){}return b(!0),C(!0),{claimedCount:added.length,totalAmount:added.reduce((a,b)=>a+b.amount,0),periods:added.map(a=>a.period),xpData:x}}_sn(claimAllXpRewards,"claimAllPortalXpRewards");function ae(skipQuests){const now=new Date,nowMs=Date.now(),todayIso=xpDateIso(now),weekStartIso=xpWeekStartIso(now),monthKey=xpMonthKey(now),l=e.analytics,s=e.quickRev,S=l&&Array.isArray(l.history)?l.history:[],H=S.length?Math.round(S.reduce((we,Ie)=>we+Number(Ie.accuracyPct!=null?Ie.accuracyPct:Ie.percentage||0),0)/S.length):0,V=Object.values(s&&s.topicStats||{}).reduce((we,Ie)=>we+(Ie.total||0),0),pe=S.reduce((we,Ie)=>we+(Ie.questionsAttempted||0),0),be=Object.keys(s&&s.cardMastery||{}).length,ke=V+pe+be,je=Object.values(e.portalFocusStore&&e.portalFocusStore.byChapter||{}).reduce((we,Ie)=>we+Math.max(0,Number(Ie.totalMinutes||0)),0),chMap=t.loadCompletedChaptersMap(),K=Object.keys(chMap).length,Ee=Math.max(1,l&&l.streakDays||1),He=Math.min(450,S.length*35+(S.length>0?Math.round(H*1.5):0)),Pe=Math.min(350,ke*3),E=Math.min(250,Math.round(je*1.5)),A=Math.min(200,K*12),z=Math.min(150,Ee*10),baseStudyXp=He+Pe+E+A;const gm=loadGamification();let gmSaveNeeded=!1;if(gm.buffs.doubleXpUntilMs>0){if(nowMs<=gm.buffs.doubleXpUntilMs){if(baseStudyXp>(gm.buffs.doubleXpLastActivityXp||0)){const dlt=baseStudyXp-(gm.buffs.doubleXpLastActivityXp||0);gm.bonusXp.doubleBoostXp+=dlt;gm.buffs.doubleXpLastActivityXp=baseStudyXp;gmSaveNeeded=!0}}else{gm.buffs.doubleXpUntilMs=0;gm.buffs.doubleXpLastActivityXp=0;gmSaveNeeded=!0}}gmSaveNeeded&&saveGamification(gm);const actSet=new Set;try{const rawAct=localStorage.getItem(e.ACTIVE_STUDY_DATES_KEY||"bseb_active_study_dates_v1"),arr=rawAct?JSON.parse(rawAct):[];Array.isArray(arr)&&arr.forEach(d=>{typeof d=="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&actSet.add(d)})}catch(err){}actSet.add(todayIso);const activeDaysCount=actSet.size,dailyActiveXp=Math.min(450,activeDaysCount*15),claims=loadXpClaims(),dailyClaimKeys=Object.keys(claims.daily),weeklyClaimKeys=Object.keys(claims.weekly),monthlyClaimKeys=Object.keys(claims.monthly),dailyClaimTotal=dailyClaimKeys.reduce((a,k)=>a+(claims.daily[k]||0),0),weeklyClaimTotal=weeklyClaimKeys.reduce((a,k)=>a+(claims.weekly[k]||0),0),monthlyClaimTotal=monthlyClaimKeys.reduce((a,k)=>a+(claims.monthly[k]||0),0),claimedXp=dailyClaimTotal+weeklyClaimTotal+monthlyClaimTotal+Math.max(0,Number(claims.archivedXp||0)),checkInDates=gm.checkIn&&gm.checkIn.monthDates?gm.checkIn.monthDates:{},checkInTotalXp=Math.max(0,Number(gm.checkIn.totalCheckInXp||0)),spinAndBuffTotalXp=(gm.bonusXp.spinXp||0)+(gm.bonusXp.targetBonusXp||0)+(gm.bonusXp.doubleBoostXp||0)+(gm.bonusXp.badgeConvertXp||0),wkQuestKeys=Object.keys(gm.quests&&gm.quests.weekly||{}),dyQuestKeys=Object.keys(gm.quests&&gm.quests.daily||{}),moQuestKeys=Object.keys(gm.quests&&gm.quests.monthly||{}),questClaimedXp=dyQuestKeys.reduce((a,k)=>a+(gm.quests.daily[k]||0),0)+wkQuestKeys.reduce((a,k)=>a+(gm.quests.weekly[k]||0),0)+moQuestKeys.reduce((a,k)=>a+(gm.quests.monthly[k]||0),0)+Math.max(0,Number(gm.quests&&gm.quests.archivedQuestXp||0)),gamificationTotalXp=checkInTotalXp+spinAndBuffTotalXp+questClaimedXp,ce=baseStudyXp+z+dailyActiveXp+claimedXp+gamificationTotalXp,maxXp=1850+claimedXp+gamificationTotalXp;const testsIn=fn=>S.filter(it=>{const d=xpValToIso(it&&(it.timestampIso||it.createdAt||it.date));return d&&fn(d)}),testsToday=testsIn(d=>d===todayIso),testsWeek=testsIn(d=>d>=weekStartIso&&d<=todayIso),testsMonth=testsIn(d=>d.startsWith(monthKey)),calcTestsXp=arr=>arr.length?Math.min(450,arr.length*35+Math.round(arr.reduce((w,x)=>w+Number(x.accuracyPct!=null?x.accuracyPct:x.percentage||0),0)/arr.length*1.5)):0,weekBestPct=testsWeek.reduce((mx,it)=>Math.max(mx,Math.round(Number(it.accuracyPct!=null?it.accuracyPct:it.percentage||0))),0),focHist=e.portalFocusStore&&Array.isArray(e.portalFocusStore.history)?e.portalFocusStore.history:[],focMinIn=fn=>focHist.filter(it=>{const d=xpValToIso(it&&it.endedAt);return d&&fn(d)}).reduce((w,x)=>w+Math.max(0,Number(x.minutes)||0),0),focToday=focMinIn(d=>d===todayIso),focWeek=focMinIn(d=>d>=weekStartIso&&d<=todayIso),focMonth=focMinIn(d=>d.startsWith(monthKey)),chIn=fn=>Object.values(chMap).filter(v=>{const d=xpValToIso(v);return d&&fn(d)}).length,chToday=chIn(d=>d===todayIso),chWeek=chIn(d=>d>=weekStartIso&&d<=todayIso),chMonth=chIn(d=>d.startsWith(monthKey)),dpTodayCards=s&&s.dailyProgress&&s.dailyProgress.date===todayIso?Math.max(0,Number(s.dailyProgress.cardsReviewed||0)):0,topicIn=fn=>Object.values(s&&s.topicStats||{}).filter(it=>{const d=xpValToIso(it&&it.updatedAt);return d&&fn(d)}).reduce((w,x)=>w+Math.max(0,Number(x.total||0)),0),qSum=arr=>arr.reduce((w,x)=>w+Math.max(0,Number(x.questionsAttempted||0)),0),pracToday=dpTodayCards+qSum(testsToday),pracWeek=Math.max(pracToday,topicIn(d=>d>=weekStartIso&&d<=todayIso)+qSum(testsWeek)),pracMonth=Math.max(pracWeek,topicIn(d=>d.startsWith(monthKey))+qSum(testsMonth));const weekStartParts=weekStartIso.split("-").map(Number),weekBase=new Date(weekStartParts[0],weekStartParts[1]-1,weekStartParts[2]),weekDayFlags=[];let weekActiveDays=0;for(let i=0;i<7;i++){const dt=new Date(weekBase.getFullYear(),weekBase.getMonth(),weekBase.getDate()+i),iso=xpDateIso(dt),on=actSet.has(iso);on&&weekActiveDays++,weekDayFlags.push({iso:iso,active:on,isToday:iso===todayIso})}const monthActiveDays=Array.from(actSet).filter(d=>d.startsWith(monthKey)).length,todayClaimed=Boolean(claims.daily[todayIso]>0),weekClaimed=Boolean(claims.weekly[weekStartIso]>0),monthClaimed=Boolean(claims.monthly[monthKey]>0),dailyClaimAmt=todayClaimed?claims.daily[todayIso]:0,weeklyClaimAmt=weekClaimed?claims.weekly[weekStartIso]:0,monthlyClaimAmt=monthClaimed?claims.monthly[monthKey]:0,weekDailyClaimsSum=dailyClaimKeys.filter(d=>d>=weekStartIso&&d<=todayIso).reduce((a,k)=>a+(claims.daily[k]||0),0),monthDailyClaimsSum=dailyClaimKeys.filter(d=>d.startsWith(monthKey)).reduce((a,k)=>a+(claims.daily[k]||0),0),monthWeeklyClaimsSum=weeklyClaimKeys.filter(k=>k.startsWith(monthKey)).reduce((a,k)=>a+(claims.weekly[k]||0),0),todayCheckInAmt=checkInDates[todayIso]||0,weekCheckInSum=Object.keys(checkInDates).filter(d=>d>=weekStartIso&&d<=todayIso).reduce((a,k)=>a+(checkInDates[k]||0),0),monthCheckInSum=Object.keys(checkInDates).filter(d=>d.startsWith(monthKey)).reduce((a,k)=>a+(checkInDates[k]||0),0),spinHist=gm.spins&&Array.isArray(gm.spins.history)?gm.spins.history:[],todaySpinXp=spinHist.filter(sp=>sp&&sp.atIso===todayIso).reduce((a,sp)=>a+Math.max(0,Number(sp.xpAwarded)||0),0),weekSpinXp=spinHist.filter(sp=>sp&&sp.atIso>=weekStartIso&&sp.atIso<=todayIso).reduce((a,sp)=>a+Math.max(0,Number(sp.xpAwarded)||0),0),monthSpinXp=spinHist.filter(sp=>sp&&String(sp.atIso||"").startsWith(monthKey)).reduce((a,sp)=>a+Math.max(0,Number(sp.xpAwarded)||0),0),todayQClaimsSum=dyQuestKeys.filter(k=>k.startsWith(todayIso+"|")).reduce((a,k)=>a+(gm.quests.daily[k]||0),0),weekQClaimsSum=wkQuestKeys.filter(k=>k.startsWith(weekStartIso+"|")).reduce((a,k)=>a+(gm.quests.weekly[k]||0),0)+dyQuestKeys.filter(k=>{const d=k.split("|")[0];return d>=weekStartIso&&d<=todayIso}).reduce((a,k)=>a+(gm.quests.daily[k]||0),0),monthQClaimsSum=dyQuestKeys.filter(k=>k.startsWith(monthKey)).reduce((a,k)=>a+(gm.quests.daily[k]||0),0)+wkQuestKeys.filter(k=>k.startsWith(monthKey)||k.slice(0,7)===monthKey).reduce((a,k)=>a+(gm.quests.weekly[k]||0),0)+moQuestKeys.filter(k=>k.startsWith(monthKey+"|")).reduce((a,k)=>a+(gm.quests.monthly[k]||0),0),todayTargetBonusXp=gm.buffs.targetBonusClaimedIso===todayIso?Math.min(150,gm.bonusXp.targetBonusXp||0):0,todayActivityXp=Math.min(ce,15+10+calcTestsXp(testsToday)+Math.min(350,pracToday*3)+Math.min(250,Math.round(focToday*1.5))+Math.min(200,chToday*12)+todayCheckInAmt+todaySpinXp+todayTargetBonusXp+todayQClaimsSum),todayXp=Math.min(ce,todayActivityXp+dailyClaimAmt),weekActivityXp=weekActiveDays*15+Math.min(150,Math.min(Ee,weekActiveDays)*10)+calcTestsXp(testsWeek)+Math.min(350,pracWeek*3)+Math.min(250,Math.round(focWeek*1.5))+Math.min(200,chWeek*12)+weekCheckInSum+weekSpinXp+weekQClaimsSum,weekXp=Math.min(ce,Math.max(todayXp,weekActivityXp+weekDailyClaimsSum+weeklyClaimAmt)),monthActivityXp=monthActiveDays*15+Math.min(150,Math.min(Ee,monthActiveDays)*10)+calcTestsXp(testsMonth)+Math.min(350,pracMonth*3)+Math.min(250,Math.round(focMonth*1.5))+Math.min(200,chMonth*12)+monthCheckInSum+monthSpinXp+monthQClaimsSum,monthXp=Math.min(ce,Math.max(weekXp,monthActivityXp+monthDailyClaimsSum+monthWeeklyClaimsSum+monthlyClaimAmt)),doubleXpActive=gm.buffs.doubleXpUntilMs>nowMs,doubleXpMinsLeft=doubleXpActive?Math.max(1,Math.ceil((gm.buffs.doubleXpUntilMs-nowMs)/6e4)):0,checkedInToday=gm.checkIn.lastCheckInIso===todayIso,targetBonusPending=gm.buffs.targetBonusDateIso===todayIso?gm.buffs.targetBonusXpPending||0:0,dailyStudyReady=pracToday>=5||focToday>=10||testsToday.length>=1||chToday>=1,weeklyStudyReady=weekActiveDays>=3||pracWeek>=25||testsWeek.length>=1,monthlyStudyReady=monthActiveDays>=7||pracMonth>=100||testsMonth.length>=3,lvTier=resolvePortalLevelTier(ce,K,S.length),level=lvTier.level,levelStartXp=lvTier.levelStartXp,nextLevelXp=lvTier.nextLevelXp,levelPct=lvTier.levelPct;if(level>=3&&!gm.badges.level_scholar||level>=6&&!gm.badges.topper_crown){level>=3&&unlockPortalBadge(gm,"level_scholar",todayIso),level>=6&&unlockPortalBadge(gm,"topper_crown",todayIso),saveGamification(gm)}try{localStorage.setItem(PORTAL_XP_UNLOCKS_KEY,JSON.stringify({level:level,levelTitleEn:lvTier.titleEn,levelTitleHi:lvTier.titleHi,totalXp:ce,chatImgLimit:lvTier.chatImgLimit,shieldCap:lvTier.shieldCap,questMult:lvTier.questMult,dailySpins:lvTier.dailySpins,extraSpinCap:lvTier.extraSpinCap,proThemes:level>=3,cleanPdf:level>=4,customDeckPro:level>=5,topperFlair:level>=6,priorityAi:level>=7,updatedAt:nowMs}))}catch(err){}const chatImgQuota=getChatImgQuotaPortal(lvTier.chatImgLimit);const baseObj={testsXp:He,practiceXp:Pe,focusXp:E,chaptersXp:A,streakXp:z,baseStudyXp:baseStudyXp,dailyActiveXp:dailyActiveXp,activeDaysCount:activeDaysCount,claimedXp:claimedXp,checkInTotalXp:checkInTotalXp,spinAndBuffTotalXp:spinAndBuffTotalXp,questClaimedXp:questClaimedXp,gamificationTotalXp:gamificationTotalXp,dailyClaimCount:dailyClaimKeys.length,weeklyClaimCount:weeklyClaimKeys.length,monthlyClaimCount:monthlyClaimKeys.length,totalXp:ce,maxXp:maxXp,practiceQuestions:ke,focusMinutes:je,completedChapters:K,totalTestsCount:S.length,streakDays:Ee,avgScorePct:H,todayXp:todayXp,todayActivityXp:todayActivityXp,weekXp:weekXp,monthXp:monthXp,todayIso:todayIso,weekStartIso:weekStartIso,monthKey:monthKey,todayClaimed:todayClaimed,weekClaimed:weekClaimed,monthClaimed:monthClaimed,dailyStudyReady:dailyStudyReady,weeklyStudyReady:weeklyStudyReady,monthlyStudyReady:monthlyStudyReady,todayQuestions:pracToday,todayFocusMins:focToday,todayChapters:chToday,todayTests:testsToday.length,dailyRewardAmt:DAILY_CLAIM_XP,weeklyRewardAmt:WEEKLY_CLAIM_XP,monthlyRewardAmt:MONTHLY_CLAIM_XP,weekActiveDays:weekActiveDays,weekDayFlags:weekDayFlags,monthActiveDays:monthActiveDays,weekQuestions:pracWeek,weekChapters:chWeek,weekTests:testsWeek.length,weekBestPct:weekBestPct,weekFocusMins:focWeek,monthQuestions:pracMonth,monthChapters:chMonth,monthTests:testsMonth.length,checkedInToday:checkedInToday,checkInCycleDay:gm.checkIn.cycleDay||0,checkInConsecutiveDays:gm.checkIn.consecutiveDays||0,checkInNextAmt:CHECKIN_DAY_REWARDS[(gm.checkIn.cycleDay||0)%7]||15,spinsRemaining:gm.spins.remainingToday||0,dailySpinsGrant:lvTier.dailySpins,extraSpinCap:lvTier.extraSpinCap,doubleXpActive:doubleXpActive,doubleXpMinsLeft:doubleXpMinsLeft,targetBonusPending:targetBonusPending,streakShields:gm.buffs.streakShields||0,shieldCap:lvTier.shieldCap,chatImgLimit:chatImgQuota.limit,chatImgUsed:chatImgQuota.used,chatImgRemaining:chatImgQuota.remaining,questMult:lvTier.questMult,badgesCount:Object.keys(gm.badges||{}).length,level:level,levelTitleEn:lvTier.titleEn,levelTitleHi:lvTier.titleHi,levelStartXp:levelStartXp,nextLevelXp:nextLevelXp,levelPct:levelPct,levelXpMetWait:lvTier.xpMetWait,levelNextReqEn:lvTier.nextReqEn,levelNextReqHi:lvTier.nextReqHi,levelTiers:lvTier.tiers};let questsReadyCount=0,questsReadyXp=0;if(!skipQuests){const qRes=buildQuestsForData(baseObj,gm);questsReadyCount=qRes.readyCount;questsReadyXp=qRes.readyXp}const unclaimedCount=(dailyStudyReady&&!todayClaimed?1:0)+(weeklyStudyReady&&!weekClaimed?1:0)+(monthlyStudyReady&&!monthClaimed?1:0)+(checkedInToday?0:1)+questsReadyCount,unclaimedPotentialXp=(dailyStudyReady&&!todayClaimed?DAILY_CLAIM_XP:0)+(weeklyStudyReady&&!weekClaimed?WEEKLY_CLAIM_XP:0)+(monthlyStudyReady&&!monthClaimed?MONTHLY_CLAIM_XP:0)+(checkedInToday?0:baseObj.checkInNextAmt)+questsReadyXp;return Object.assign(baseObj,{questsReadyCount:questsReadyCount,questsReadyXp:questsReadyXp,unclaimedCount:unclaimedCount,unclaimedPotentialXp:unclaimedPotentialXp})}_sn(ae,"computePortalStudyXp");function f(l){return("xp:"+Math.min(9999,l.practiceQuestions)+":"+Math.min(9999,l.focusMinutes)+":"+Math.min(999,l.completedChapters)+":"+Math.min(999,l.streakDays)).slice(0,32)}_sn(f,"encodePortalStudyXpTag");function p(l){const s=String(l||"").trim();if(!s.startsWith("xp:"))return{isXp:!1,questions:0,focusMinutes:0,chapters:0,streak:0};const S=s.split(":");return{isXp:!0,questions:Math.max(0,Number(S[1]||0)||0),focusMinutes:Math.max(0,Number(S[2]||0)||0),chapters:Math.max(0,Number(S[3]||0)||0),streak:Math.max(0,Number(S[4]||0)||0)}}_sn(p,"parsePortalStudyXpTag");function b(l){const s=ae(),gm=loadGamification(),earnedBadges=Object.keys(gm.badges||{}),S=`${s.totalXp}|${s.practiceQuestions}|${s.focusMinutes}|${s.completedChapters}|${s.streakDays}|${s.level}|${earnedBadges.length}`;if(!(!l&&S===N&&Date.now()-q<25e3)&&(N=S,q=Date.now(),window.AndroidBridge&&typeof window.AndroidBridge.submitLeaderboardResult=="function"))try{const H=e.testHubSubjectId||e.boardSubId||e.qrSubjectId||"biology",V=s.avgScorePct>0?s.avgScorePct:Math.min(100,Math.round(s.totalXp/Math.max(1,s.maxXp)*100));window.AndroidBridge.submitLeaderboardResult(JSON.stringify({subjectId:H,modeTag:f(s),score:s.totalXp,totalXp:s.totalXp,level:s.level,levelTitle:s.levelTitleEn,badges:earnedBadges,streakDays:s.streakDays,maxMarks:s.maxXp,accuracyPct:Math.max(0,Math.min(100,V)),durationSec:Math.max(0,s.focusMinutes*60)}))}catch(H){}}_sn(b,"syncPortalStudyXp");const M={PORTAL_SEEN_KEY:y,PORTAL_OB_KEY:u,targetBlend:D,PORTAL_TARGET_PLAN_KEY:L,PORTAL_MIDWAY_NOTES_KEY:F,PORTAL_MIDWAY_REV_KEY:P,portalAiModelStatus:j,BIHAR_DISTRICTS_PORTAL:ge,PORTAL_STUDIO_RULES_TEMPLATES:m,PORTAL_NJ_FILES:Te,PORTAL_FEATURE_CONTROLS_KEY:_e,savePortalTargetPlan:Z,loadPortalInProgressNotes:Y,clearPortalInProgressNote:de,loadPortalInProgressRev:te,clearPortalInProgressRev:ne,getPortalAutoShuffledSubject:le,getPortalTargetLayerLabel:oe,renderPortalAvatarSvg:G,getPortalSubjectAccent:he,renderPortalSubjectBadge:ee,getPortalGreeting:O,refreshPortalAiModelStatusFromBridge:X,refreshPortalGoogleAuthSync:re,preservePortalAuthDraftInputs:se,getPortalBaseRole:me,findPortalCustomRole:Ae,getPortalAllowedViewAsRoles:ye,getPortalEffectiveRole:ue,applyPortalViewAsRole:Se,renderPortalViewAsPillHtml:R,portalSimpleHash:x,renderPortalDemoBuilderHtml:g,seedPortalDemoStudentData:$,resetPortalDemoStudentData:J,renderPortalKpiCellHtml:_,renderPortalKpiGridHtml:B,renderPortalRoleActionsRowHtml:k,renderPortalChartWrapHtml:Q,renderPortalRoleFrontPageHtml:U,formatPortalFirestoreError:Ce,getPortalActiveProfileScope:Me,getPortalFeatureGrantsMap:Be,isPortalFeatureActive:Ge,getPortalAllowedThemesResolution:ze,enforcePortalAllowedThemeIfNeeded:Qe,renderPortalFeatureRestrictedHtml:Ue,normalizePortalCollectionRows:Je,applyPortalAppConfigPayload:Ze,fetchPortalRemoteConfigsOnStartup:it,getAdminQuestionOverridesMap:ot,openPortalAdminPanel:rt,collectPortalCloudPayload:h,triggerCloudVaultSync:C,computePortalStudyXp:ae,encodePortalStudyXpTag:f,parsePortalStudyXpTag:p,syncPortalStudyXp:b,PORTAL_XP_CLAIMS_KEY:XP_CLAIMS_KEY,PORTAL_GAMIFICATION_KEY:GAMIFICATION_KEY,PORTAL_SPIN_SLICES:PORTAL_SPIN_SLICES,PORTAL_GAMIFICATION_BADGES:PORTAL_GAMIFICATION_BADGES,PORTAL_LEVEL_TIERS:PORTAL_LEVEL_TIERS,PORTAL_CHAT_IMG_USAGE_KEY:PORTAL_CHAT_IMG_USAGE_KEY,PORTAL_XP_UNLOCKS_KEY:PORTAL_XP_UNLOCKS_KEY,CHECKIN_DAY_REWARDS:CHECKIN_DAY_REWARDS,loadPortalXpClaims:loadXpClaims,claimPortalXpReward:claimXpReward,claimAllPortalXpRewards:claimAllXpRewards,loadPortalGamification:loadGamification,ensureDailySpinsGranted:ensureDailySpinsGranted,claimPortalDailyCheckIn:claimDailyCheckIn,spinPortalDailyWheel:spinPortalDailyWheel,checkAndApplyDailyTargetBonus:checkAndApplyDailyTargetBonus,getPortalQuestsProgress:getPortalQuestsProgress,claimPortalQuestReward:claimPortalQuestReward,claimAllReadyQuests:claimAllReadyQuests,getPortalXpUnlocks:getPortalXpUnlocks,getChatImgQuotaPortal:getChatImgQuotaPortal,canUseChatImageQuotaPortal:canUseChatImageQuotaPortal,consumeChatImageQuotaPortal:consumeChatImageQuotaPortal};return n.registerFn(M),M}

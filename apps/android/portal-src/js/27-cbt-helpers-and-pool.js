@@ -737,7 +737,7 @@
     }
     function getSubjectFull(subjectId, requestedChapterIds) {
       try {
-        const summary = loadSubjectsIndex().find((subject) => subject.id === subjectId);
+        const summary = loadSubjectsIndex().find((subject) => subject.id === subjectId) || (Array.isArray(state.rawSubjectsIndex) ? state.rawSubjectsIndex.find((subject) => subject.id === subjectId) : null);
         if (!summary) {
           throw new Error("Unsupported subject selection");
         }

@@ -36,13 +36,13 @@ class AppLaunchSmokeTest {
         val repo = NotesRepository(context)
         val subjects = repo.getSubjectSummaries()
         assertEquals(
-            "Expected 7 core subjects per class (12, 11-CBSE, 11-BSEB, 10, 9, 8, 7, 6) + Social Science/Sanskrit (6-10) + Class 12 CBSE (incl. Urdu) + Humanities (11-12)",
-            79,
+            "Expected 97 subjects across classes 6-12 (BSEB/CBSE Science, Commerce, Humanities + unified Science 10 + Social Science/Sanskrit)",
+            97,
             subjects.size,
         )
         val expectedIds = setOf(
             "biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu",
-            "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10",
+            "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10", "science10",
             "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
             "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11",
             "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6",
@@ -52,7 +52,11 @@ class AppLaunchSmokeTest {
             "socialscience6", "sanskrit6", "socialscience7", "sanskrit7", "socialscience8", "sanskrit8",
             "socialscience9", "sanskrit9", "socialscience10", "sanskrit10",
             "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12", "urducb12",
-            "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12"
+            "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12",
+            "accountancy11", "businessstudies11", "accountancy12", "businessstudies12",
+            "accountancycb11", "businessstudiescb11", "accountancycb12", "businessstudiescb12",
+            "historycb12", "politicalsciencecb12", "economicscb12",
+            "geography12", "geographycb12", "psychology12", "psychologycb12", "sociology12", "sociologycb12"
         )
         assertEquals(expectedIds, subjects.map { it.id }.toSet())
 

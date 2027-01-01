@@ -98,6 +98,7 @@ final class RoleMiddleware
         'content.import_rollback'=> ['any' => ['publish_chapters']],
         'content.provenance'     => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
         'search.perform'         => ['any' => ['manage_options', 'edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'exams.manage'           => ['any' => ['manage_mcqs', 'edit_chapters', 'publish_chapters']],
         'notice.bulk_tag'        => ['any' => ['edit_chapters', 'publish_chapters', 'manage_options']],
         'media.list'             => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.upload'           => ['any' => ['edit_chapters', 'publish_chapters']],

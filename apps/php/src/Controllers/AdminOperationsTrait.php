@@ -521,7 +521,8 @@ trait AdminOperationsTrait
                  WHERE cm.is_deleted = 0 AND cm.report_count > 0
                  ORDER BY cm.report_count DESC, cm.created_at DESC LIMIT 60'
             )->fetchAll();
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'admin.operations.reportedCommunity: ' . $e->getMessage());
             $rows = [];
         }
         Http::json(['ok' => true, 'count' => count($rows), 'messages' => $rows]);

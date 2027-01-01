@@ -324,7 +324,8 @@ final class FeedsController
                     try {
                         $d = new \DateTime((string) $exam['date']);
                         $exam['daysFromNow'] = (int) $today->diff($d)->format('%R%a');
-                    } catch (\Throwable) {
+                    } catch (\Throwable $e) {
+                        \App\Support\RequestLogger::log([], true, 'feeds.examCalendar.dateParse: ' . $e->getMessage());
                         $exam['daysFromNow'] = null;
                     }
                 }

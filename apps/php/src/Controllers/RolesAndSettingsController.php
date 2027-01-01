@@ -49,6 +49,12 @@ final class RolesAndSettingsController
         'GOOGLE_OAUTH_REDIRECT_URI',
     ];
 
+    /** Keys that must never be returned to the client or overwritten via the settings API. */
+    private const SECRET_SETTINGS = [
+        'GOOGLE_CLIENT_SECRET',
+        'ADSSENSE_CLIENT_ID',
+    ];
+
     /**
      * GET /api/admin/roles
      */
@@ -164,7 +170,11 @@ final class RolesAndSettingsController
         $rows = Database::pdo()->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
         $map = [];
         foreach ($rows as $r) {
-            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+            $key = (string) $r['setting_key'];
+            if (in_array($key, self::SECRET_SETTINGS, true)) {
+                continue; // never leak secrets
+            }
+            $map[$key] = (string) $r['setting_value'];
         }
         Http::json(['ok' => true, 'settings' => $map]);
     }
@@ -194,6 +204,9 @@ final class RolesAndSettingsController
         foreach ($incoming as $k => $v) {
             if (!is_string($k) || !in_array($k, self::ALLOWED_SETTINGS, true)) {
                 continue;
+            }
+            if (in_array($k, self::SECRET_SETTINGS, true)) {
+                continue; // never overwrite secrets via this endpoint
             }
             $raw = is_bool($v) ? ($v ? '1' : '0') : (string) $v;
             $val = substr(trim($raw), 0, 500);
@@ -258,6 +271,10 @@ final class RolesAndSettingsController
     public function exportBackup(): never
     {
         $actor = RoleMiddleware::requireCan('tools.export');
+        // Backup/import are infrequent admin operations that embed the full
+        // notes_data tree (can exceed the default 128 MB PHP memory limit),
+        // so raise the limit for this request only.
+        ini_set('memory_limit', '1024M');
         $pdo = Database::pdo();
         $driver = Database::driver();
 
@@ -429,6 +446,9 @@ final class RolesAndSettingsController
     public function importBackup(): never
     {
         $actor = RoleMiddleware::requireCan('tools.import');
+        // See exportBackup(): importing embeds the full notes_data tree, so
+        // raise the memory limit for this request only.
+        ini_set('memory_limit', '1024M');
         $body = Http::jsonBody();
         $dryRun = !empty($body['dryRun']);
 

@@ -29,6 +29,9 @@ final class NotesRepository
     /** @var array<string, string>|null */
     private ?array $taxonomyIndexCache = null;
 
+    /** @var array<int, array<string, mixed>>|null */
+    private ?array $subjectsIndexCache = null;
+
     public function __construct(?string $baseDir = null)
     {
         $configured = $baseDir ?? Env::resolvePath(Env::get('NOTES_DATA_DIR', 'data/notes_data'));
@@ -52,8 +55,13 @@ final class NotesRepository
      */
     public function subjectsIndex(): array
     {
+        if ($this->subjectsIndexCache !== null) {
+            return $this->subjectsIndexCache;
+        }
         $data = $this->readJson('subjects_index.json');
-        return is_array($data) ? $data : [];
+        $out = is_array($data) ? $data : [];
+        $this->subjectsIndexCache = $out;
+        return $out;
     }
 
     /**

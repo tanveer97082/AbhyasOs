@@ -140,10 +140,9 @@ final class EmailController
         $pdo->prepare('UPDATE users SET reset_token = :tok, reset_expires = :exp WHERE id = :uid')
             ->execute([':tok' => $token, ':exp' => $expires, ':uid' => (int) $user['id']]);
 
-        $base = Env::get('APP_URL', '');
+        $base = rtrim(Env::get('APP_URL', ''), '/');
         if ($base === '') {
-            $scheme = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https://' : 'http://';
-            $base = $scheme . $_SERVER['HTTP_HOST'];
+            Http::error('Password reset is not configured: APP_URL is not set.', 500);
         }
         $resetLink = $base . '/settings?reset=' . $token;
 

@@ -58,7 +58,9 @@ final class Revisions
 
         // Write the chapter JSON back to disk with the revisions array
         $repo = new NotesRepository();
-        $repo->writeSafeJson($chapterRelativePath, $chapterWithRevisions);
+        if (!$repo->writeSafeJson($chapterRelativePath, $chapterWithRevisions)) {
+            throw new \RuntimeException('Failed to write chapter revision to disk.');
+        }
 
         // Return the revision record alongside the updated chapter content
         return [

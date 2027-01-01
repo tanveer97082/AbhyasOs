@@ -73,6 +73,10 @@ final class AccessReviewController
         $expiresAt = trim((string) ($body['expiresAt'] ?? ''));
         $reason = substr(trim((string) ($body['reason'] ?? '')), 0, 255);
 
+        if ($expiresAt !== '' && !preg_match('/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/', $expiresAt)) {
+            Http::error('expiresAt must be YYYY-MM-DD HH:MM:SS.', 422);
+        }
+
         if ($userId <= 0) {
             Http::error('Valid userId required.', 422);
         }
@@ -202,6 +206,10 @@ final class AccessReviewController
         $userId = Http::bodyInt($body, 'userId');
         $roleKey = RoleMiddleware::normalizeRole(Http::bodyString($body, 'role_key'));
         $expiresAt = trim((string) ($body['expiresAt'] ?? ''));
+
+        if ($expiresAt !== '' && !preg_match('/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/', $expiresAt)) {
+            Http::error('expiresAt must be YYYY-MM-DD HH:MM:SS.', 422);
+        }
 
         if ($userId <= 0 || $roleKey === '') {
             Http::error('Valid userId and role_key required.', 422);

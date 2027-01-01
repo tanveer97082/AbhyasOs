@@ -99,7 +99,8 @@ final class AnalyticsController
                                     $idx[(string) $qObj['legacyId']] = $qObj;
                                 }
                             }
-                        } catch (\Throwable) {
+                        } catch (\Throwable $e) {
+                            \App\Support\RequestLogger::log([], true, 'analytics.history.quizPool: ' . $e->getMessage());
                             $idx = [];
                         }
                         $poolCache[$poolKey] = $idx;

@@ -239,6 +239,12 @@ final class BulkActions
 		$filenames = array_map('trim', explode(',', $filenameList));
 		$results = [];
 
+		// Realpath-confinement: resolve upload dir once for containment check
+		$realUploadDir = realpath($uploadDir);
+		if ($realUploadDir === false || !is_dir($realUploadDir)) {
+			$realUploadDir = $uploadDir;
+		}
+
 		foreach ($filenames as $filename) {
 			if ($filename === '') {
 				$results[] = [
@@ -249,7 +255,18 @@ final class BulkActions
 				continue;
 			}
 
-			$filePath = $uploadDir . DIRECTORY_SEPARATOR . $filename;
+			// Reject path traversal: no directory separators, no null bytes, no '..' segments
+			if (str_contains($filename, '/') || str_contains($filename, '\\') || str_contains($filename, "\0")
+				|| str_contains($filename, '..') || preg_match('/^[A-Za-z0-9._-]+$/', $filename) !== 1) {
+				$results[] = [
+					'filename' => $filename,
+					'ok' => false,
+					'error' => 'Invalid filename: only base names allowed (no path traversal).',
+				];
+				continue;
+			}
+
+			$filePath = $realUploadDir . DIRECTORY_SEPARATOR . $filename;
 			if (!file_exists($filePath) && !is_file($filePath)) {
 				$results[] = [
 					'filename' => $filename,
@@ -259,10 +276,30 @@ final class BulkActions
 				continue;
 			}
 
+			// Realpath-confinement check: resolved path must stay inside upload dir
+			$realFilePath = realpath($filePath);
+			if ($realFilePath === false || str_starts_with($realFilePath, $realUploadDir . DIRECTORY_SEPARATOR) === false) {
+				$results[] = [
+					'filename' => $filename,
+					'ok' => false,
+					'error' => 'File path escapes upload directory.',
+				];
+				continue;
+			}
+
 			// Write sidecar meta file
-			$metaPath = $uploadDir . DIRECTORY_SEPARATOR . $filename . '.meta.json';
+			$metaPath = $realUploadDir . DIRECTORY_SEPARATOR . $filename . '.meta.json';
+			$realMetaPath = realpath($metaPath);
+			if ($realMetaPath === false || str_starts_with($realMetaPath, $realUploadDir . DIRECTORY_SEPARATOR) === false) {
+				$results[] = [
+					'filename' => $filename,
+					'ok' => false,
+					'error' => 'Meta file path escapes upload directory.',
+				];
+				continue;
+			}
 			$metaEncoded = json_encode(['status' => $targetStatus], JSON_UNESCAPED_UNICODE);
-			if (file_put_contents($metaPath, $metaEncoded, LOCK_EX) === false) {
+			if (file_put_contents($realMetaPath, $metaEncoded, LOCK_EX) === false) {
 				$results[] = [
 					'filename' => $filename,
 					'ok' => false,

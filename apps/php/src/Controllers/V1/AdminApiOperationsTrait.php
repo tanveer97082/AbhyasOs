@@ -386,6 +386,11 @@ trait AdminApiOperationsTrait
         // Update deploy version to the previous version.
         $this->upsertSiteSetting($pdo, 'deploy_version', $previousVersion);
 
+        // Append current version to deployment history before rollback.
+        $history[] = ['version' => $currentVersion, 'rolledBackAt' => gmdate('Y-m-d\TH:i:s\Z'), 'reason' => $reason];
+        $history = array_slice($history, -50); // keep last 50 entries
+        $this->upsertSiteSetting($pdo, 'deploy_version_history', json_encode($history, JSON_UNESCAPED_UNICODE));
+
         // Record the rollback in audit log.
         AuditLogger::record($actor, 'deploy.rollback', 'deploy', 'deploy_version', [
             'previousVersion' => $previousVersion,

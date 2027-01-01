@@ -8,6 +8,7 @@ use App\Config\Env;
 use App\Middleware\RoleMiddleware;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\RequestLogger;
 
 /**
  * Core Admin Controller (WordPress-style dashboard metrics, user & helpdesk ops, feeds, reports, audit logs).
@@ -87,7 +88,8 @@ final class AdminController
         try {
             $notices = $this->notes->readSafeJson('bseb_2027_notices.json');
             $noticesCount = is_array($notices) ? count($notices) : 0;
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'admin.overview.notices: ' . $e->getMessage());
             $noticesCount = 0;
         }
 
@@ -112,7 +114,8 @@ final class AdminController
             $reportedCommunityCount = (int) ($pdo->query(
                 'SELECT COUNT(*) FROM community_messages WHERE is_deleted = 0 AND report_count > 0'
             )->fetchColumn() ?: 0);
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'admin.overview.reportedCommunity: ' . $e->getMessage());
             $reportedCommunityCount = 0;
         }
 
@@ -344,12 +347,13 @@ final class AdminController
         $allowedTypes = ['board', 'competitive', 'school'];
         $type = $data['type'] ?? '';
         if (!in_array($type, $allowedTypes)) {
-            Http::error(400, 'Invalid exam type');
+            Http::error('Invalid exam type.', 400);
         }
 
         $pdo = Database::pdo();
+        $nowExpr = Database::driver() === 'mysql' ? 'NOW()' : "datetime('now')";
         $stmt = $pdo->prepare(
-            "INSERT INTO exams (id, title, title_hi, date, subject, type, classes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, NOW(), NOW())"
+            "INSERT INTO exams (id, title, title_hi, date, subject, type, classes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, {$nowExpr}, {$nowExpr})"
         );
         $classesJson = json_encode($data['classes'] ?? []);
         $stmt->execute([
@@ -372,12 +376,13 @@ final class AdminController
         $id = $data['id'] ?? '';
 
         if (!$id) {
-            Http::error(400, 'Exam ID required');
+            Http::error('Exam ID required', 400);
         }
 
         $pdo = Database::pdo();
+        $nowExpr = Database::driver() === 'mysql' ? 'NOW()' : "datetime('now')";
         $stmt = $pdo->prepare(
-            "UPDATE exams SET title = ?, title_hi = ?, date = ?, subject = ?, type = ?, classes = ?, updated_at = NOW() WHERE id = ?"
+            "UPDATE exams SET title = ?, title_hi = ?, date = ?, subject = ?, type = ?, classes = ?, updated_at = {$nowExpr} WHERE id = ?"
         );
 
         $classesJson = json_encode($data['classes'] ?? []);
@@ -401,7 +406,7 @@ final class AdminController
         $id = $data['id'] ?? '';
 
         if (!$id) {
-            Http::error(400, 'Exam ID required');
+            Http::error('Exam ID required', 400);
         }
 
         $pdo = Database::pdo();

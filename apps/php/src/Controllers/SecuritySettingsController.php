@@ -129,7 +129,7 @@ final class SecuritySettingsController
             if ($pdo->inTransaction()) {
                 $pdo->rollBack();
             }
-            throw $e;
+            Http::error('Failed to rotate secret.', 500);
         }
     }
 
@@ -272,7 +272,6 @@ final class SecuritySettingsController
                     Http::error('Incident not found.', 404);
                 }
                 $resolvedAt = ($status === 'resolved' || $status === 'closed') ? $now : 'NULL';
-                $resolvedAtSql = ($status === 'resolved' || $status === 'closed') ? $now : 'resolved_at';
                 $stmt = $pdo->prepare(
                     'UPDATE security_incidents SET title = :t, severity = :s, description = :d,
                      status = :st, resolution_note = :note, resolved_at = CASE WHEN :st IN (\'resolved\',\'closed\') THEN ' . $now . ' ELSE resolved_at END
@@ -318,7 +317,7 @@ final class SecuritySettingsController
             if ($pdo->inTransaction()) {
                 $pdo->rollBack();
             }
-            throw $e;
+            Http::error('Failed to save incident.', 500);
         }
     }
 

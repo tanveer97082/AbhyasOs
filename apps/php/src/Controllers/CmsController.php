@@ -10,9 +10,9 @@ use App\Support\AuditLogger;
 use App\Support\ContentStatus;
 use App\Support\HtmlSanitizer;
 use App\Support\Http;
-use App\Support\UploadSecurity;
 use App\Support\NotesRepository;
 use App\Support\BulkActions;
+use App\Support\RequestLogger;
 use App\Support\Media;
 use App\Support\Revisions;
 
@@ -153,7 +153,7 @@ final class CmsController
             }
         } catch (\Exception $e) {
             // Recording failure should not block the save; the audit trail will be incomplete if revision fails.
-            // In production, you might want to trigger an alert here.
+            \App\Support\RequestLogger::log([], true, 'cms.saveChapterNotes.revision: ' . $e->getMessage());
         }
 
         // Conflict detection: re-read the chapter from disk and check if its version is newer
@@ -249,6 +249,7 @@ final class CmsController
             }
         } catch (\Exception $e) {
             // Recording failure should not block the save
+            \App\Support\RequestLogger::log([], true, 'cms.chapterAutosave.revision: ' . $e->getMessage());
         }
 
         if (!$this->notes->writeSafeJson($rel, $chapter)) {
@@ -525,6 +526,7 @@ final class CmsController
             }
         } catch (\Exception $e) {
             // Revision failure should not block the review action.
+            \App\Support\RequestLogger::log([], true, 'cms.chapterReview.revision: ' . $e->getMessage());
         }
 
         // Conflict detection: re-read and reject if a newer version exists on disk

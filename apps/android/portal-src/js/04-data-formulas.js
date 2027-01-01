@@ -731,7 +731,7 @@
     const zoomInDisabled = v.zoom >= 3;
     const iframeSrc = v.mode === "web_blob" && v.blobUrl ? `${v.blobUrl}#toolbar=1&navpanes=0&page=${v.currentPage + 1}` : v.url ? `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(v.url)}` : "";
     return `
-    <div class="modal-backdrop inapp-pdf-backdrop" id="inAppPdfBackdrop" role="dialog" aria-modal="true" aria-label="${esc(v.title)}">
+    <div class="modal-backdrop inapp-pdf-backdrop" id="inAppPdfBackdrop" role="dialog" aria-modal="true" aria-label="${escAttr(v.title)}">
       <div class="inapp-pdf-shell ${v.nightMode ? "is-night" : ""} ${!v.chromeVisible && !v.error ? "pdf-chrome-hidden-shell" : ""}">
         <div class="inapp-pdf-topbar">
           <button type="button" class="inapp-pdf-back-btn" id="btnCloseInAppPdf" aria-label="${t("Back", "वापस")}">
@@ -753,14 +753,14 @@
                    <div style="font-weight:800;margin-top:6px;">${esc(v.error)}</div>
                  </div>` : isNative ? v.loading && !v.pageDataUrl ? `<div class="inapp-pdf-state-card">${t("Rendering NCERT PDF page…", "NCERT PDF पेज लोड हो रहा है…")}</div>` : `<div class="inapp-pdf-page-scroll">
                        <img
-                         src="${esc(v.pageDataUrl)}"
-                         alt="${esc(v.title)} — ${t("Page", "पृष्ठ")} ${v.currentPage + 1}"
+                         src="${escAttr(v.pageDataUrl)}"
+                         alt="${escAttr(v.title)} — ${t("Page", "पृष्ठ")} ${v.currentPage + 1}"
                          class="inapp-pdf-page-img"
                          style="width:${v.fitWidth ? 100 : zoomPct}%;"
                        />
                      </div>` : v.loading ? `<div class="inapp-pdf-state-card">${t("Opening NCERT PDF inside app…", "ऐप के अंदर NCERT PDF खुल रहा है…")}</div>` : `<iframe
-                       src="${esc(iframeSrc)}"
-                       title="${esc(v.title)}"
+                       src="${escAttr(iframeSrc)}"
+                       title="${escAttr(v.title)}"
                        class="inapp-pdf-iframe ${v.nightMode ? "is-inverted" : ""}"
                        style="${v.fitWidth ? "" : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top left;`}"
                        sandbox="allow-scripts allow-forms"

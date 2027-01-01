@@ -99,6 +99,7 @@
     resolveEffectiveThemeId,
     getThemePresetMeta,
     esc,
+    escAttr,
     escMath,
     sanitizeHttpUrl,
     sanitizeHtmlAllowlist,

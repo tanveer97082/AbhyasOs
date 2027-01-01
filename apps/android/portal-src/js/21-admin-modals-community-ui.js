@@ -1,5 +1,5 @@
 // Ported cleanly from production portal_comm_admin.js (4-tab Admin, Universal QID/Tag filters, Telegram Pool, Community Controls, XP Hub)
-function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.defineProperty(f,"name",{value:n,configurable:true})}catch(_e){}return f};const T=_sn;const{shared:n,state:t,fn:e}=tt,{APP_FEATURES_CATALOG:v,EXAM_TRACK_PACKS:pt,FEATURE_CONTROL_SCOPES:it,KNOWN_THEME_IDS:ut,getCompetitivePyqSet:J,getExamTrackPackById:et,renderCourseProfileChangerHtml:rt,renderInfoPagesModalHtml:mt}=n;function X(g,i,h,m){if(g==="neetpyq"||g==="jeepyq"){const c=g==="neetpyq"?"NEET":"JEE",C=((J?J(c):[])||[]).map(function($,E){return{id:"CPYQ-"+c+"-Q"+String(E+1).padStart(2,"0"),chapterId:1,question:$.qEn||$.qHi||"",options:$.options||["","","",""],correctIndex:Number($.answer||0),explanation:$.explainEn||$.explainHi||"",_unitLabel:c+" PYQ",_topicKey:$.subject||"General",_topicLabel:$.subject||"General"}});return{summary:{id:g,nameEnglish:c+" PYQ Set"},units:[],chSums:[],unitChIds:[],topicsMap:{},items:C}}if(String(g||"").startsWith("neetjee_")){const c=e.PORTAL_NJ_FILES[g],O=c?t.portalAdminNJCache[c]:null;return O?{summary:{id:g,nameEnglish:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:O}:(c&&e.portalFetchEdgeJson("notes_data/neet_jee_bank/"+c+".json").then(function(C){C&&Array.isArray(C.mcqs)&&(t.portalAdminNJCache[c]=C.mcqs.map(function($,E){return Object.assign({},$,{id:$.id||c+"-Q"+(E+1),chapterId:Number($.chapterId||1),_unitLabel:c,_topicKey:$.topicCode||$.topicId||$.qtype||"",_topicLabel:$.qtype||$.topicCode||$.topicId||"General"})}),e.renderDashboard())}).catch(function(){}),{summary:{id:g,nameEnglish:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:[]})}if(String(g||"").startsWith("pack_")){const c=String(g).replace(/^pack_/,""),O=et?et(c):null,C=O&&Array.isArray(O.pyq)?O.pyq.map(function($,E){return{id:"PACK-"+c.toUpperCase()+"-Q"+String(E+1).padStart(2,"0"),chapterId:1,question:$.qEn||$.qHi||"",options:$.options||["","","",""],correctIndex:Number($.answer||0),explanation:$.explainEn||$.explainHi||"",_unitLabel:"Exam Pack",_topicKey:$.subject||"General",_topicLabel:$.subject||"Exam Pack"}}):[];return{summary:{id:g,nameEnglish:O?O.titleEn:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:C}}const x=(Array.isArray(t.rawSubjectsIndex)&&t.rawSubjectsIndex.length?t.rawSubjectsIndex:(e.loadSubjectsIndex(),Array.isArray(t.rawSubjectsIndex)?t.rawSubjectsIndex:[])).find(function(c){return c.id===g})||{},f=Array.isArray(x.units)?x.units:[],I=Array.isArray(x.chapterSummaries)?x.chapterSummaries:[],l=i&&i!=="all"?(f.find(function(c){return c.id===i})||{}).chapterIds||[]:I.map(function(c){return Number(c.id)}),r=h&&h!=="all"?[Number(h)]:l,s=e.getSubjectFull(g,r)||{chapters:[]},y=Array.isArray(s.chapters)?s.chapters:[],u={},P=[],k=g.slice(0,4).toUpperCase();const _tPreferEn=t.portalAdminQLang==="en",_regTopic=function(E){if(!E)return;const code=String(E.code||"").trim(),tid=String(E.id||"").trim(),ttl=String(_tPreferEn?(E.titleEn||E.titleEnglish||E.titleHi||E.titleHindi||E.title||""):(E.titleHi||E.titleHindi||E.titleEn||E.titleEnglish||E.title||"")).trim(),lbl=(code?code+" · ":"")+(ttl||code||tid);if(code)u[code]=lbl;else if(tid)u[tid]=lbl;if(Array.isArray(E.subTopics))E.subTopics.forEach(function(st){if(!st)return;const sc=String(st.code||"").trim(),sttl=String(_tPreferEn?(st.titleEn||st.titleHi||""):(st.titleHi||st.titleEn||"")).trim();if(sc&&!u[sc])u[sc]=sc+(sttl?" · "+sttl:"")})},_baseTaxKey=String(g||"").replace(/^(neetjee_|jeejee_|pack_)/,"").replace(/(bseb|cb)?(1[012]|[6-9])$/i,"").toLowerCase();try{const _txRaw=window.AndroidBridge&&typeof window.AndroidBridge.getTopicTaxonomyJson=="function"?window.AndroidBridge.getTopicTaxonomyJson():"{}",_txObj=JSON.parse(_txRaw||"{}")||{};const _txSub=_txObj[_baseTaxKey]||{};r.forEach(function(chNo){const arr=_txSub[String(chNo)];Array.isArray(arr)&&arr.forEach(_regTopic)})}catch(_e){}y.forEach(function(c){const O=Number(c.id||1),C=f.find(function(E){return(E.chapterIds||[]).indexOf(O)>=0}),$=C?C.roman||C.id:c.unitLabel||c.unitId||"";(Array.isArray(c.ncertTopics)?c.ncertTopics:[]).forEach(_regTopic),(Array.isArray(c.mcqs)?c.mcqs:[]).forEach(function(E,q){const B=E.topicCode||E.topicId||"";B&&!u[B]&&(u[B]=B);const j=E.id||k+"-CH"+String(O).padStart(2,"0")+"-Q"+String(q+1).padStart(2,"0");P.push(Object.assign({},E,{id:j,chapterId:O,_unitLabel:$,_topicKey:B,_topicLabel:u[B]||B||"General"}))})}),y.forEach(function(c){const O=Number(c.id||1);[["shortQuestions","Short 2M","S"],["longQuestions","Long 5M","L"]].forEach(function(C){(Array.isArray(c[C[0]])?c[C[0]]:[]).forEach(function(E,q){const hiQ=String(E.question||"").trim(),enQ=String(E.questionEn||"").trim();if(!hiQ&&!enQ)return;const B=E.topicCode||E.topicId||"";B&&!u[B]&&(u[B]=B);P.push(Object.assign({},E,{id:E.id||k+"-CH"+String(O).padStart(2,"0")+"-"+C[2]+String(q+1).padStart(2,"0"),chapterId:O,question:hiQ||enQ,questionEn:enQ,options:[],correctIndex:-1,explanation:(E.answerPoints||E.answerPointsEn||[]).join(" "),explanationEn:(E.answerPointsEn||[]).join(" "),_unitLabel:C[1],_topicKey:B,_topicLabel:u[B]||B||C[1]}))})})}),y.forEach(function(c){(c&&c.expected2027&&Array.isArray(c.expected2027.mcqs)?c.expected2027.mcqs:[]).forEach(function(C,$){const B=C.topicCode||C.topicId||"";B&&!u[B]&&(u[B]=B);const E=C.id||k+"-EXP"+String($+1).padStart(2,"0");P.push(Object.assign({},C,{id:E,chapterId:Number(c.id||1),_unitLabel:"Expected 2027",_topicKey:B,_topicLabel:u[B]||B||"Expected"}))})});try{const c=e.loadPracticeExtraBank(g);(c&&Array.isArray(c.mcqs)?c.mcqs:[]).forEach(function(C,$){const B=C.topicCode||C.topicId||"";B&&!u[B]&&(u[B]=B);P.push(Object.assign({},C,{id:C.id||k+"-PB"+String($+1).padStart(3,"0"),chapterId:Number(C.chapterId||1),_unitLabel:"Practice Bank",_topicKey:B,_topicLabel:u[B]||B||"Practice"}))})}catch(c){}const w=m&&m!=="all"?P.filter(function(c){const tc=String(c.topicCode||""),tk=String(c._topicKey||""),ti=String(c.topicId||"");return tk===m||ti===m||tc===m||(tc&&tc.indexOf(m+".")===0)||(tk&&tk.indexOf(m+".")===0)}):P;return{summary:x,units:f,chSums:I,unitChIds:l,topicsMap:u,items:w}}_sn(X,"getAdminQuestionsList");function bt(){if(!t.portalAdminModalOpen||!t.portalGoogleAuth||!t.portalGoogleAuth.isAdmin)return"";t.portalAdminPg=t.portalAdminPg&&typeof t.portalAdminPg=="object"?t.portalAdminPg:{};t._admExpData=t._admExpData&&typeof t._admExpData=="object"?t._admExpData:{};const _pgGet=function(k,defSz){const s=t.portalAdminPg[k];return s&&typeof s=="object"?s:{page:0,size:defSz||25}},_pgSlice=function(arr,k,defSz){const a=Array.isArray(arr)?arr:[],st=_pgGet(k,defSz),isAll=st.size==="all",sz=isAll?Math.max(1,a.length):Math.max(1,Number(st.size||defSz||25)),pages=isAll?1:Math.max(1,Math.ceil(a.length/sz)),page=isAll?0:Math.max(0,Math.min(pages-1,Number(st.page||0)));st.page=page,t.portalAdminPg[k]=st;const start=page*sz,end=isAll?a.length:Math.min(a.length,start+sz);return{items:isAll?a:a.slice(start,end),page:page,pages:pages,size:isAll?"all":sz,start:a.length?start+1:0,end:end,total:a.length,isAll:isAll}},_pgBar=function(k,pg){const sz=pg.isAll?"all":String(pg.size);return`<div class="adm-pgbar" data-pgbar="${e.esc(k)}"><div class="adm-pg-left"><select class="adm-pg-sel" data-adm-pgsize="${e.esc(k)}" aria-label="${e.t("Items per page","प्रति पृष्ठ")}">${[["10","10 / pg"],["25","25 / pg"],["50","50 / pg"],["100","100 / pg"],["all",e.t("All","सभी")]].map(o=>`<option value="${o[0]}" ${sz===o[0]?"selected":""}>${o[1]}</option>`).join("")}</select><button type="button" class="adm-pg-all-btn ${pg.isAll?"is-active":""}" data-adm-pgall="${e.esc(k)}">${pg.isAll?e.t("Paged","पेज्ड"):e.t("View All","सब देखें")}</button><button type="button" class="adm-pg-exp-btn" data-adm-expall="${e.esc(k)}" ${pg.total?"":"disabled"}>⤓ ${e.t("Export All","सब एक्सपोर्ट")}</button></div><div class="adm-pg-right"><span class="adm-pg-info">${pg.total?`<strong>${pg.start}–${pg.end}</strong>/${pg.total}`:`0`}</span>${!pg.isAll&&pg.pages>1?`<div class="adm-qpager-inline"><button type="button" class="btn btn-sm adm-qpg-btn" data-adm-pgprev="${e.esc(k)}" ${pg.page<=0?"disabled":""}>‹</button><span class="adm-qpg-lbl">${pg.page+1}/${pg.pages}</span><button type="button" class="btn btn-sm adm-qpg-btn" data-adm-pgnext="${e.esc(k)}" ${pg.page>=pg.pages-1?"disabled":""}>›</button></div>`:""}</div></div>`};const g=t.portalAdminData.users||[],i=t.portalAdminData.crashReports||[],h=t.portalAdminData.liveTests||[],m=(t.portalAdminSearch||"").trim().toLowerCase(),x=m?g.filter(function(l){return String(l.email||"").toLowerCase().includes(m)||String(l.name||"").toLowerCase().includes(m)||String(l._docId||"").toLowerCase().includes(m)}):g;let f="";if(t.portalAdminLoading)f=`<div style="padding:32px 16px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${e.t("Loading Admin data...","एडमिन डेटा लोड हो रहा है...")}</div>`;else if(t.portalAdminTab==="users"){const l=!!(t.portalAdminVault&&(t.portalAdminVault.anonymized||t.portalAdminVault.consentGranted===!1)),_uStaff=x.filter(s=>["admin","super_admin","owner","tutor","mentor","tester"].indexOf(String(s.role||"").toLowerCase())>=0).length,_uStu=x.length-_uStaff,_uCustom=(t.portalCustomRoles||[]).length,r=t.portalAdminVault?t.portalAdminVault.loading?`<div class="adm-qempty-card"><div class="adm-qempty-ico">⏳</div><strong>${e.t("Loading student vault…","छात्र वॉल्ट लोड हो रहा है…")}</strong></div>`:`<div class="au-vault-card ${l?"is-anon":""}">
+function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.defineProperty(f,"name",{value:n,configurable:true})}catch(_e){}return f};const T=_sn;const{shared:n,state:t,fn:e}=tt,{APP_FEATURES_CATALOG:v,EXAM_TRACK_PACKS:pt,FEATURE_CONTROL_SCOPES:it,KNOWN_THEME_IDS:ut,getCompetitivePyqSet:J,getExamTrackPackById:et,renderCourseProfileChangerHtml:rt,renderInfoPagesModalHtml:mt}=n;function X(g,i,h,m){if(g==="neetpyq"||g==="jeepyq"){const c=g==="neetpyq"?"NEET":"JEE",C=((J?J(c):[])||[]).map(function($,E){return{id:"CPYQ-"+c+"-Q"+String(E+1).padStart(2,"0"),chapterId:1,question:$.qEn||$.qHi||"",options:$.options||["","","",""],correctIndex:Number($.answer||0),explanation:$.explainEn||$.explainHi||"",_unitLabel:c+" PYQ",_topicKey:$.subject||"General",_topicLabel:$.subject||"General"}});return{summary:{id:g,nameEnglish:c+" PYQ Set"},units:[],chSums:[],unitChIds:[],topicsMap:{},items:C}}if(String(g||"").startsWith("neetjee_")){const c=e.PORTAL_NJ_FILES[g],O=c?t.portalAdminNJCache[c]:null;return O?{summary:{id:g,nameEnglish:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:O}:(c&&e.portalFetchEdgeJson("notes_data/neet_jee_bank/"+c+".json").then(function(C){C&&Array.isArray(C.mcqs)&&(t.portalAdminNJCache[c]=C.mcqs.map(function($,E){return Object.assign({},$,{id:$.id||c+"-Q"+(E+1),chapterId:Number($.chapterId||1),_unitLabel:c,_topicKey:$.topicCode||$.topicId||$.qtype||"",_topicLabel:$.qtype||$.topicCode||$.topicId||"General"})}),e.renderDashboard())}).catch(function(){}),{summary:{id:g,nameEnglish:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:[]})}if(String(g||"").startsWith("pack_")){const c=String(g).replace(/^pack_/,""),O=et?et(c):null,C=O&&Array.isArray(O.pyq)?O.pyq.map(function($,E){return{id:"PACK-"+c.toUpperCase()+"-Q"+String(E+1).padStart(2,"0"),chapterId:1,question:$.qEn||$.qHi||"",options:$.options||["","","",""],correctIndex:Number($.answer||0),explanation:$.explainEn||$.explainHi||"",_unitLabel:"Exam Pack",_topicKey:$.subject||"General",_topicLabel:$.subject||"Exam Pack"}}):[];return{summary:{id:g,nameEnglish:O?O.titleEn:g},units:[],chSums:[],unitChIds:[],topicsMap:{},items:C}}const x=(Array.isArray(t.rawSubjectsIndex)&&t.rawSubjectsIndex.length?t.rawSubjectsIndex:(e.loadSubjectsIndex(),Array.isArray(t.rawSubjectsIndex)?t.rawSubjectsIndex:[])).find(function(c){return c.id===g})||{},f=Array.isArray(x.units)?x.units:[],I=Array.isArray(x.chapterSummaries)?x.chapterSummaries:[],l=i&&i!=="all"?(f.find(function(c){return c.id===i})||{}).chapterIds||[]:I.map(function(c){return Number(c.id)}),r=h&&h!=="all"?[Number(h)]:l,s=e.getSubjectFull(g,r)||{chapters:[]},y=Array.isArray(s.chapters)?s.chapters:[],u={},P=[],k=g.slice(0,4).toUpperCase();const _tPreferEn=t.portalAdminQLang==="en",_regTopic=function(E){if(!E)return;const code=String(E.code||"").trim(),tid=String(E.id||"").trim(),ttl=String(_tPreferEn?(E.titleEn||E.titleEnglish||E.titleHi||E.titleHindi||E.title||""):(E.titleHi||E.titleHindi||E.titleEn||E.titleEnglish||E.title||"")).trim(),lbl=(code?code+" · ":"")+(ttl||code||tid);if(code)u[code]=lbl;else if(tid)u[tid]=lbl;if(Array.isArray(E.subTopics))E.subTopics.forEach(function(st){if(!st)return;const sc=String(st.code||"").trim(),sttl=String(_tPreferEn?(st.titleEn||st.titleHi||""):(st.titleHi||st.titleEn||"")).trim();if(sc&&!u[sc])u[sc]=sc+(sttl?" · "+sttl:"")})},_baseTaxKey=String(g||"").replace(/^(neetjee_|jeejee_|pack_)/,"").replace(/(bseb|cb)?(1[012]|[6-9])$/i,"").toLowerCase();try{const _txRaw=window.AndroidBridge&&typeof window.AndroidBridge.getTopicTaxonomyJson=="function"?window.AndroidBridge.getTopicTaxonomyJson():"{}",_txObj=JSON.parse(_txRaw||"{}")||{};const _txSub=_txObj[_baseTaxKey]||{};r.forEach(function(chNo){const arr=_txSub[String(chNo)];Array.isArray(arr)&&arr.forEach(_regTopic)})}catch(_e){}y.forEach(function(c){const O=Number(c.id||1),C=f.find(function(E){return(E.chapterIds||[]).indexOf(O)>=0}),$=C?C.roman||C.id:c.unitLabel||c.unitId||"";(Array.isArray(c.ncertTopics)?c.ncertTopics:[]).forEach(_regTopic),(Array.isArray(c.mcqs)?c.mcqs:[]).forEach(function(E,q){const B=E.topicCode||E.topicId||"";B&&!u[B]&&(u[B]=B);const j=E.id||k+"-CH"+String(O).padStart(2,"0")+"-Q"+String(q+1).padStart(2,"0");P.push(Object.assign({},E,{id:j,chapterId:O,_unitLabel:$,_topicKey:B,_topicLabel:u[B]||B||"General"}))})}),y.forEach(function(c){const O=Number(c.id||1);[["shortQuestions","Short 2M","S"],["longQuestions","Long 5M","L"]].forEach(function(C){(Array.isArray(c[C[0]])?c[C[0]]:[]).forEach(function(E,q){const hiQ=String(E.question||"").trim(),enQ=String(E.questionEn||"").trim();if(!hiQ&&!enQ)return;const B=E.topicCode||E.topicId||"";B&&!u[B]&&(u[B]=B);P.push(Object.assign({},E,{id:E.id||k+"-CH"+String(O).padStart(2,"0")+"-"+C[2]+String(q+1).padStart(2,"0"),chapterId:O,question:hiQ||enQ,questionEn:enQ,options:[],correctIndex:-1,explanation:(E.answerPoints||E.answerPointsEn||[]).join(" "),explanationEn:(E.answerPointsEn||[]).join(" "),_unitLabel:C[1],_topicKey:B,_topicLabel:u[B]||B||C[1]}))})})}),y.forEach(function(c){(c&&c.expected2027&&Array.isArray(c.expected2027.mcqs)?c.expected2027.mcqs:[]).forEach(function(C,$){const B=C.topicCode||C.topicId||"";B&&!u[B]&&(u[B]=B);const E=C.id||k+"-EXP"+String($+1).padStart(2,"0");P.push(Object.assign({},C,{id:E,chapterId:Number(c.id||1),_unitLabel:"Expected 2027",_topicKey:B,_topicLabel:u[B]||B||"Expected"}))})});try{const c=e.loadPracticeExtraBank(g);(c&&Array.isArray(c.mcqs)?c.mcqs:[]).forEach(function(C,$){const B=C.topicCode||C.topicId||"";B&&!u[B]&&(u[B]=B);P.push(Object.assign({},C,{id:C.id||k+"-PB"+String($+1).padStart(3,"0"),chapterId:Number(C.chapterId||1),_unitLabel:"Practice Bank",_topicKey:B,_topicLabel:u[B]||B||"Practice"}))})}catch(c){}const w=m&&m!=="all"?P.filter(function(c){const tc=String(c.topicCode||""),tk=String(c._topicKey||""),ti=String(c.topicId||"");return tk===m||ti===m||tc===m||(tc&&tc.indexOf(m+".")===0)||(tk&&tk.indexOf(m+".")===0)}):P;return{summary:x,units:f,chSums:I,unitChIds:l,topicsMap:u,items:w}}_sn(X,"getAdminQuestionsList");function bt(){if(!t.portalAdminModalOpen||!t.portalGoogleAuth||!t.portalGoogleAuth.isAdmin)return"";t.portalAdminPg=t.portalAdminPg&&typeof t.portalAdminPg=="object"?t.portalAdminPg:{};t._admExpData=t._admExpData&&typeof t._admExpData=="object"?t._admExpData:{};const _pgGet=function(k,defSz){const s=t.portalAdminPg[k];return s&&typeof s=="object"?s:{page:0,size:defSz||25}},_pgSlice=function(arr,k,defSz){const a=Array.isArray(arr)?arr:[],st=_pgGet(k,defSz),isAll=st.size==="all",sz=isAll?Math.max(1,a.length):Math.max(1,Number(st.size||defSz||25)),pages=isAll?1:Math.max(1,Math.ceil(a.length/sz)),page=isAll?0:Math.max(0,Math.min(pages-1,Number(st.page||0)));st.page=page,t.portalAdminPg[k]=st;const start=page*sz,end=isAll?a.length:Math.min(a.length,start+sz);return{items:isAll?a:a.slice(start,end),page:page,pages:pages,size:isAll?"all":sz,start:a.length?start+1:0,end:end,total:a.length,isAll:isAll}},_pgBar=function(k,pg){const sz=pg.isAll?"all":String(pg.size);return`<div class="adm-pgbar" data-pgbar="${e.escAttr(k)}"><div class="adm-pg-left"><select class="adm-pg-sel" data-adm-pgsize="${e.escAttr(k)}" aria-label="${e.t("Items per page","प्रति पृष्ठ")}">${[["10","10 / pg"],["25","25 / pg"],["50","50 / pg"],["100","100 / pg"],["all",e.t("All","सभी")]].map(o=>`<option value="${o[0]}" ${sz===o[0]?"selected":""}>${o[1]}</option>`).join("")}</select><button type="button" class="adm-pg-all-btn ${pg.isAll?"is-active":""}" data-adm-pgall="${e.escAttr(k)}">${pg.isAll?e.t("Paged","पेज्ड"):e.t("View All","सब देखें")}</button><button type="button" class="adm-pg-exp-btn" data-adm-expall="${e.escAttr(k)}" ${pg.total?"":"disabled"}>⤓ ${e.t("Export All","सब एक्सपोर्ट")}</button></div><div class="adm-pg-right"><span class="adm-pg-info">${pg.total?`<strong>${pg.start}–${pg.end}</strong>/${pg.total}`:`0`}</span>${!pg.isAll&&pg.pages>1?`<div class="adm-qpager-inline"><button type="button" class="btn btn-sm adm-qpg-btn" data-adm-pgprev="${e.escAttr(k)}" ${pg.page<=0?"disabled":""}>‹</button><span class="adm-qpg-lbl">${pg.page+1}/${pg.pages}</span><button type="button" class="btn btn-sm adm-qpg-btn" data-adm-pgnext="${e.escAttr(k)}" ${pg.page>=pg.pages-1?"disabled":""}>›</button></div>`:""}</div></div>`};const g=t.portalAdminData.users||[],i=t.portalAdminData.crashReports||[],h=t.portalAdminData.liveTests||[],m=(t.portalAdminSearch||"").trim().toLowerCase(),x=m?g.filter(function(l){return String(l.email||"").toLowerCase().includes(m)||String(l.name||"").toLowerCase().includes(m)||String(l._docId||"").toLowerCase().includes(m)}):g;let f="";if(t.portalAdminLoading)f=`<div style="padding:32px 16px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${e.t("Loading Admin data...","एडमिन डेटा लोड हो रहा है...")}</div>`;else if(t.portalAdminTab==="users"){const l=!!(t.portalAdminVault&&(t.portalAdminVault.anonymized||t.portalAdminVault.consentGranted===!1)),_uStaff=x.filter(s=>["admin","super_admin","owner","tutor","mentor","tester"].indexOf(String(s.role||"").toLowerCase())>=0).length,_uStu=x.length-_uStaff,_uCustom=(t.portalCustomRoles||[]).length,r=t.portalAdminVault?t.portalAdminVault.loading?`<div class="adm-qempty-card"><div class="adm-qempty-ico">⏳</div><strong>${e.t("Loading student vault…","छात्र वॉल्ट लोड हो रहा है…")}</strong></div>`:`<div class="au-vault-card ${l?"is-anon":""}">
                <div class="adm-sys-head-row">
                  <div class="adm-lt-sec-head">${l?`🔒 Anonymized: ${e.esc(t.portalAdminVault.anonymizedLabel||"STU-ANON")}`:`📊 ${e.t("Student Vault","छात्र वॉल्ट")}: ${e.esc(t.portalAdminVault.uid||"")}`}</div>
                  <button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnAuCloseVault">✕</button>
@@ -16,9 +16,9 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                  ${(function(){const s=String(t.portalAdminVault.uid||""),y=e.getPortalFeatureGrantsMap(s);return(v||[]).map(function(u){const P=y[u.id],k=P?P.enabled?"on":"off":"default";return`<div class="au-grant-row">
                        <span>${u.icon} ${e.esc(u.labelEn)}</span>
                        <span class="au-grant-seg">
-                         <button type="button" class="au-gbtn ${k==="default"?"is-def":""}" data-portal-grant-uid="${e.esc(s)}" data-portal-grant-feat="${e.esc(u.id)}" data-portal-grant-val="default">Def</button>
-                         <button type="button" class="au-gbtn ${k==="on"?"is-on":""}" data-portal-grant-uid="${e.esc(s)}" data-portal-grant-feat="${e.esc(u.id)}" data-portal-grant-val="on">ON</button>
-                         <button type="button" class="au-gbtn ${k==="off"?"is-off":""}" data-portal-grant-uid="${e.esc(s)}" data-portal-grant-feat="${e.esc(u.id)}" data-portal-grant-val="off">OFF</button>
+                         <button type="button" class="au-gbtn ${k==="default"?"is-def":""}" data-portal-grant-uid="${e.escAttr(s)}" data-portal-grant-feat="${e.escAttr(u.id)}" data-portal-grant-val="default">Def</button>
+                         <button type="button" class="au-gbtn ${k==="on"?"is-on":""}" data-portal-grant-uid="${e.escAttr(s)}" data-portal-grant-feat="${e.escAttr(u.id)}" data-portal-grant-val="on">ON</button>
+                         <button type="button" class="au-gbtn ${k==="off"?"is-off":""}" data-portal-grant-uid="${e.escAttr(s)}" data-portal-grant-feat="${e.escAttr(u.id)}" data-portal-grant-val="off">OFF</button>
                        </span>
                      </div>`}).join("")})()}
                </div>
@@ -32,7 +32,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
           <div class="aq-search-wrap">
             <span class="aq-search-ico" aria-hidden="true">🔍</span>
-            <input type="search" class="aq-search-inp" id="portalAdminSearchInput" value="${e.esc(t.portalAdminSearch||"")}" placeholder="${e.t("Search by email, name, or UID...","ईमेल, नाम या UID से खोजें...")}" />
+            <input type="search" class="aq-search-inp" id="portalAdminSearchInput" value="${e.escAttr(t.portalAdminSearch||"")}" placeholder="${e.t("Search by email, name, or UID...","ईमेल, नाम या UID से खोजें...")}" />
           </div>
           <div class="au-role-chips">
             <button type="button" class="adm-qclass-pill is-active" data-au-role-filter="all">${e.t("All","सभी")} (${x.length})</button>
@@ -86,17 +86,17 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>`:""}
           <div class="au-user-list" id="auUserList">
             ${_uRows.map(function(s){const y=s._docId||s.uid||"",isSel=!!_uSel[y],u=String(s.role||"student"),ul=u.toLowerCase(),nm=s.name||"Student",ini=String(nm).trim().charAt(0).toUpperCase()||"U",rCls=ul==="super_admin"||ul==="owner"?"is-gold":ul==="admin"?"is-emerald":"is-slate",rCat=["admin","super_admin","owner","tutor","mentor","tester"].indexOf(ul)>=0?"staff":ul==="topper"?"topper":"student",baseRoles=["student","topper","tutor","mentor","tester","admin"].concat((t.portalCustomRoles||[]).map(function(k){return String(k.roleId||k.id||k._docId||"")}).filter(Boolean)),P=baseRoles.indexOf(u)===-1?baseRoles.concat([u]):baseRoles;return`<div class="adm-user-card ${isSel?"is-selected":""}" data-au-role-cat="${rCat}">
-                <input type="checkbox" class="adm-chk" data-au-chk="${e.esc(y)}" ${isSel?"checked":""} aria-label="${e.esc(nm)}" />
+                <input type="checkbox" class="adm-chk" data-au-chk="${e.escAttr(y)}" ${isSel?"checked":""} aria-label="${e.escAttr(nm)}" />
                 <div class="adm-user-avatar ${rCls}" aria-hidden="true">${e.esc(ini)}</div>
                 <div class="adm-user-info">
                   <div class="adm-user-name-row"><strong>${e.esc(nm)}</strong><span class="adm-role-chip ${rCls}">${e.esc(u)}</span></div>
                   <div class="adm-user-email">${e.esc(s.email||y)}</div>
                 </div>
                 <div class="adm-user-actions">
-                  <select class="adm-role-select" data-admin-role-uid="${e.esc(y)}">
-                    ${P.map(function(k){return`<option value="${e.esc(k)}" ${u===k?"selected":""}>${e.esc(k)}</option>`}).join("")}
+                  <select class="adm-role-select" data-admin-role-uid="${e.escAttr(y)}">
+                    ${P.map(function(k){return`<option value="${e.escAttr(k)}" ${u===k?"selected":""}>${e.esc(k)}</option>`}).join("")}
                   </select>
-                  <button type="button" class="btn btn-sm adm-inspect-btn" data-admin-inspect="${e.esc(y)}" title="${e.t("Inspect user","उपयोगकर्ता देखें")}">🔍</button>
+                  <button type="button" class="btn btn-sm adm-inspect-btn" data-admin-inspect="${e.escAttr(y)}" title="${e.t("Inspect user","उपयोगकर्ता देखें")}">🔍</button>
                 </div>
               </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">👥</div><strong>${e.t("No users found","कोई यूज़र नहीं मिला")}</strong><small>${e.t("Try another search term or sync users.","कोई दूसरा शब्द खोजें या रीफ़्रेश करें।")}</small></div>`}
           </div>`})()}
@@ -108,12 +108,12 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnAdminCancelQEdit">✕</button>
           </div>
           <div class="adm-lt-grid2">
-            <label class="adm-lt-field"><span>Question ID</span><input type="text" id="adminQEditId" value="${e.esc(t.portalAdminEditQ.id||"")}" placeholder="e.g. ch1-m1" ${t.portalAdminEditQ.isCustom?"":"readonly"} /></label>
-            <label class="adm-lt-field"><span>${e.t("Chapter","अध्याय")}</span><input type="number" id="adminQEditCh" value="${e.esc(String(t.portalAdminEditQ.chapterId||1))}" min="1" placeholder="Ch" /></label>
+            <label class="adm-lt-field"><span>Question ID</span><input type="text" id="adminQEditId" value="${e.escAttr(t.portalAdminEditQ.id||"")}" placeholder="e.g. ch1-m1" ${t.portalAdminEditQ.isCustom?"":"readonly"} /></label>
+            <label class="adm-lt-field"><span>${e.t("Chapter","अध्याय")}</span><input type="number" id="adminQEditCh" value="${e.escAttr(String(t.portalAdminEditQ.chapterId||1))}" min="1" placeholder="Ch" /></label>
           </div>
           <label class="adm-lt-field"><span>${e.t("Question Text","प्रश्न")}</span><textarea id="adminQEditText" class="adm-sys-ta" rows="2" placeholder="${e.t("Question text...","प्रश्न लिखें...")}">${e.esc(t.portalAdminEditQ.question||"")}</textarea></label>
           <div class="adm-lt-grid2">
-            ${[0,1,2,3].map(function(b){const Q=t.portalAdminEditQ.options||["","","",""];return`<label class="adm-lt-field"><span>Option ${String.fromCharCode(65+b)}</span><input type="text" id="adminQEditOpt_${b}" value="${e.esc(Q[b]||"")}" placeholder="Option ${String.fromCharCode(65+b)}" /></label>`}).join("")}
+            ${[0,1,2,3].map(function(b){const Q=t.portalAdminEditQ.options||["","","",""];return`<label class="adm-lt-field"><span>Option ${String.fromCharCode(65+b)}</span><input type="text" id="adminQEditOpt_${b}" value="${e.escAttr(Q[b]||"")}" placeholder="Option ${String.fromCharCode(65+b)}" /></label>`}).join("")}
           </div>
           <div class="adm-lt-grid2">
             <label class="adm-lt-field"><span>${e.t("Correct Answer","सही उत्तर")}</span>
@@ -121,7 +121,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                 ${[0,1,2,3].map(function(b){return`<option value="${b}" ${Number(t.portalAdminEditQ.correctIndex||0)===b?"selected":""}>Option ${String.fromCharCode(65+b)}</option>`}).join("")}
               </select>
             </label>
-            <label class="adm-lt-field"><span>${e.t("Explanation","व्याख्या")}</span><input type="text" id="adminQEditExp" value="${e.esc(t.portalAdminEditQ.explanation||"")}" placeholder="${e.t("Optional explanation...","व्याख्या (वैकल्पिक)")}" /></label>
+            <label class="adm-lt-field"><span>${e.t("Explanation","व्याख्या")}</span><input type="text" id="adminQEditExp" value="${e.escAttr(t.portalAdminEditQ.explanation||"")}" placeholder="${e.t("Optional explanation...","व्याख्या (वैकल्पिक)")}" /></label>
           </div>
           <div class="adm-sys-sticky-cta">
             <button type="button" class="btn btn-primary" id="btnAdminSaveQEdit">💾 ${e.t("Save Question","प्रश्न सेव करें")}</button>
@@ -160,7 +160,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           <div class="aq-search-row">
             <div class="aq-search-wrap">
               <span class="aq-search-ico" aria-hidden="true">🔍</span>
-              <input type="search" class="aq-search-inp" id="adminQSearchInput" value="${e.esc(t.portalAdminQSearch||"")}" placeholder="${e.t("Search ID, question or topic...","ID, प्रश्न या टॉपिक खोजें...")}" />
+              <input type="search" class="aq-search-inp" id="adminQSearchInput" value="${e.escAttr(t.portalAdminQSearch||"")}" placeholder="${e.t("Search ID, question or topic...","ID, प्रश्न या टॉपिक खोजें...")}" />
             </div>
             <button type="button" class="btn btn-primary btn-sm aq-go-btn" id="btnAdminQSearchGo">${e.t("Search","खोजें")}</button>
           </div>
@@ -178,17 +178,17 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div class="adm-lt-grid2">
               <label class="adm-lt-field"><span>${e.t("Class","कक्षा")}</span>
                 <select id="adminQClassSelect" aria-label="${e.t("Class","कक्षा")}">
-                  ${["all","6","7","8","9","10","11","12"].map(function(b){return`<option value="${e.esc(b)}" ${_curCls===b?"selected":""}>${b==="all"?e.t("All Classes","सभी कक्षा"):"Class "+b}</option>`}).join("")}
+                  ${["all","6","7","8","9","10","11","12"].map(function(b){return`<option value="${e.escAttr(b)}" ${_curCls===b?"selected":""}>${b==="all"?e.t("All Classes","सभी कक्षा"):"Class "+b}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Board / Exam","बोर्ड / परीक्षा")}</span>
                 <select id="adminQBoardSelect" aria-label="${e.t("Board / Exam","बोर्ड / परीक्षा")}">
-                  ${_availBoards.map(function(bd){return`<option value="${e.esc(bd[0])}" ${_curBd===bd[0]?"selected":""}>${e.esc(bd[1])}</option>`}).join("")}
+                  ${_availBoards.map(function(bd){return`<option value="${e.escAttr(bd[0])}" ${_curBd===bd[0]?"selected":""}>${e.esc(bd[1])}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Subject","विषय")}</span>
                 <select id="adminQSubSelect" aria-label="${e.t("Subject","विषय")}">
-                  ${uFinal.length?uFinal.map(function(b){return`<option value="${e.esc(b.id)}" ${t.portalAdminQSub===b.id?"selected":""}>${e.esc(b.label)}</option>`}).join(""):`<option value="">${e.t("No subjects","कोई विषय नहीं")}</option>`}
+                  ${uFinal.length?uFinal.map(function(b){return`<option value="${e.escAttr(b.id)}" ${t.portalAdminQSub===b.id?"selected":""}>${e.esc(b.label)}</option>`}).join(""):`<option value="">${e.t("No subjects","कोई विषय नहीं")}</option>`}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Language","भाषा")}</span>
@@ -201,19 +201,19 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               <label class="adm-lt-field"><span>${e.t("Unit","इकाई")}</span>
                 <select id="adminQUnitSelect" aria-label="${e.t("Unit","इकाई")}">
                   <option value="all">${e.t("All Units","सभी इकाइयाँ")}</option>
-                  ${P.units.map(function(b){return`<option value="${e.esc(b.id)}" ${t.portalAdminQUnit===b.id?"selected":""}>${e.esc((b.roman||b.id)+" · "+(b.titleEnglish||b.titleHindi||"").slice(0,18))}</option>`}).join("")}
+                  ${P.units.map(function(b){return`<option value="${e.escAttr(b.id)}" ${t.portalAdminQUnit===b.id?"selected":""}>${e.esc((b.roman||b.id)+" · "+(b.titleEnglish||b.titleHindi||"").slice(0,18))}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Chapter","अध्याय")}</span>
                 <select id="adminQChSelect" aria-label="${e.t("Chapter","अध्याय")}">
                   <option value="all">${e.t("All Chapters","सभी अध्याय")}</option>
-                  ${k.map(function(b){return`<option value="${e.esc(String(b.id))}" ${String(t.portalAdminQCh)===String(b.id)?"selected":""}>Ch ${e.esc(String(b.id))}: ${e.esc((b.titleEnglish||b.titleHindi||"").slice(0,20))}</option>`}).join("")}
+                  ${k.map(function(b){return`<option value="${e.escAttr(String(b.id))}" ${String(t.portalAdminQCh)===String(b.id)?"selected":""}>Ch ${e.esc(String(b.id))}: ${e.esc((b.titleEnglish||b.titleHindi||"").slice(0,20))}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Topic","टॉपिक")}</span>
                 <select id="adminQTopicSelect" aria-label="${e.t("Topic","टॉपिक")}">
                   <option value="all">${e.t("All Topics","सभी टॉपिक")} (${w.length})</option>
-                  ${w.map(function(b){return`<option value="${e.esc(b)}" ${t.portalAdminQTopic===b?"selected":""}>${e.esc(String(P.topicsMap[b]||b).slice(0,30))}</option>`}).join("")}
+                  ${w.map(function(b){return`<option value="${e.escAttr(b)}" ${t.portalAdminQTopic===b?"selected":""}>${e.esc(String(P.topicsMap[b]||b).slice(0,30))}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Type","प्रकार")}</span>
@@ -310,9 +310,9 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>`:_qView==="cards"?`<div class="aq-cards-list">
             ${B.map(function(b){const Q=b.id,z=_getQDisp(b),hasEn=Boolean(b.questionEn||b.qEn),isSel=!!_sel[Q],isFlag=!!_flags[Q],opts=_qLang==="en"?(b.optionsEn||b.options||[]):(b.options||[]),ansIdx=Number(b.correctIndex||0),stCls=isFlag?"is-flagged":b._overridden?"is-edited":"",stHtml=isFlag?`<span class="adm-q-badge is-amber">⚑ ${e.t("Flag","फ़्लैग")}</span>`:b._overridden?`<span class="adm-q-badge is-ok">✓ ${e.t("Edited","संपादित")}</span>`:`<span class="adm-q-badge">${e.t("Live","लाइव")}</span>`;return`<div class="aq-card ${stCls} ${isSel?"is-selected":""}">
               <div class="aq-card-top">
-                <input type="checkbox" data-adm-qchk="${e.esc(Q)}" ${isSel?"checked":""} aria-label="${e.esc(Q)}" />
+                <input type="checkbox" data-adm-qchk="${e.escAttr(Q)}" ${isSel?"checked":""} aria-label="${e.escAttr(Q)}" />
                 <div class="aq-card-meta">
-                  <span class="aq-id-chip" title="${e.esc(Q+(b.legacyId?" (old: "+b.legacyId+")":""))}">${e.esc(_fmtDispQid(Q))}</span>
+                  <span class="aq-id-chip" title="${e.escAttr(Q+(b.legacyId?" (old: "+b.legacyId+")":""))}">${e.esc(_fmtDispQid(Q))}</span>
                   <span class="aq-ch-chip">Ch ${e.esc(String(b.chapterId))}</span>
                   ${b.pyq&&b.pyq.isPyq?`<span class="adm-q-langtag">PYQ${b.pyq.frequency>1?" "+b.pyq.frequency+"x":""}</span>`:""}
                   ${b.medium?`<span class="adm-q-langtag">${e.esc(b.medium==="bilingual"?"BI":String(b.medium).toUpperCase())}</span>`:""}
@@ -320,7 +320,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   ${hasEn&&_qLang==="all"?`<span class="adm-q-langtag">EN</span>`:""}
                   ${stHtml}
                 </div>
-                <button type="button" class="btn btn-sm adm-qedit-btn" data-admin-edit-qid="${e.esc(Q)}" title="${e.t("Edit question","संपादित करें")}">✏️</button>
+                <button type="button" class="btn btn-sm adm-qedit-btn" data-admin-edit-qid="${e.escAttr(Q)}" title="${e.t("Edit question","संपादित करें")}">✏️</button>
               </div>
               <div class="aq-card-q">${e.esc(z)}</div>
               ${opts.length?`<details class="aq-card-opts">
@@ -341,12 +341,12 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               </thead>
               <tbody>
                 ${B.map(function(b){const Q=b.id,z=_getQDisp(b),hasEn=Boolean(b.questionEn||b.qEn),isSel=!!_sel[Q],isFlag=!!_flags[Q],stHtml=isFlag?`<span class="adm-q-badge is-amber">⚑ ${e.t("Flag","फ़्लैग")}</span>`:b._overridden?`<span class="adm-q-badge is-ok">✓ ${e.t("Edited","संपादित")}</span>`:`<span class="adm-q-badge">${e.t("Live","लाइव")}</span>`;return`<tr class="${isSel?"is-selected":""}">
-                  <td class="aq-col-chk"><input type="checkbox" data-adm-qchk="${e.esc(Q)}" ${isSel?"checked":""} aria-label="${e.esc(Q)}" /></td>
+                  <td class="aq-col-chk"><input type="checkbox" data-adm-qchk="${e.escAttr(Q)}" ${isSel?"checked":""} aria-label="${e.escAttr(Q)}" /></td>
                   <td>
                     <div class="aq-cell-q">
                       <div class="aq-cell-txt">${e.esc(z.slice(0,115))}${z.length>115?"…":""}</div>
                       <div class="aq-cell-meta">
-                        <span class="aq-id-chip" title="${e.esc(Q+(b.legacyId?" (old: "+b.legacyId+")":""))}">${e.esc(_fmtDispQid(Q))}</span>
+                        <span class="aq-id-chip" title="${e.escAttr(Q+(b.legacyId?" (old: "+b.legacyId+")":""))}">${e.esc(_fmtDispQid(Q))}</span>
                         <span class="aq-ch-chip">Ch ${e.esc(String(b.chapterId))}${b._topicLabel?" · "+e.esc(String(b._topicLabel).slice(0,16)):""}</span>
                         ${b.pyq&&b.pyq.isPyq?`<span class="adm-q-langtag">PYQ${b.pyq.frequency>1?" "+b.pyq.frequency+"x":""}</span>`:""}
                         ${b.medium?`<span class="adm-q-langtag">${e.esc(b.medium==="bilingual"?"BI":String(b.medium).toUpperCase())}</span>`:""}
@@ -356,7 +356,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                       </div>
                     </div>
                   </td>
-                  <td class="aq-col-act"><button type="button" class="btn btn-sm adm-qedit-btn" data-admin-edit-qid="${e.esc(Q)}" title="${e.t("Edit question","संपादित करें")}">✏️</button></td>
+                  <td class="aq-col-act"><button type="button" class="btn btn-sm adm-qedit-btn" data-admin-edit-qid="${e.escAttr(Q)}" title="${e.t("Edit question","संपादित करें")}">✏️</button></td>
                 </tr>`}).join("")}
               </tbody>
             </table>
@@ -384,9 +384,9 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               <button type="button" class="an-lang-btn ${y==="en"?"is-active":""}" data-an-lang="en">EN</button>
             </div>
             <select class="an-ch-sel" id="adminNotesChapterId" aria-label="${e.t("Chapter","अध्याय")}" ${_nChs.length?"":"disabled"}>
-              ${_nChs.length?_nChs.map(ch=>`<option value="${e.esc(String(ch.id))}" ${_nChId===Number(ch.id)?"selected":""}>Ch ${e.esc(String(ch.id))}: ${e.esc(String(ch.titleEnglish||ch.titleHindi||"").slice(0,28))}</option>`).join(""):`<option value="">${e.t("No chapters available","कोई अध्याय उपलब्ध नहीं")}</option>`}
+              ${_nChs.length?_nChs.map(ch=>`<option value="${e.escAttr(String(ch.id))}" ${_nChId===Number(ch.id)?"selected":""}>Ch ${e.esc(String(ch.id))}: ${e.esc(String(ch.titleEnglish||ch.titleHindi||"").slice(0,28))}</option>`).join(""):`<option value="">${e.t("No chapters available","कोई अध्याय उपलब्ध नहीं")}</option>`}
             </select>
-            <input type="hidden" id="adminNotesSubject" value="${e.esc(t.portalAdminNotesSubject||"physics")}" />
+            <input type="hidden" id="adminNotesSubject" value="${e.escAttr(t.portalAdminNotesSubject||"physics")}" />
           </div>
 
           <div class="aq-active-chips">
@@ -416,7 +416,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </div>`:""}
             <div class="an-bulk-grid">
               ${_nChs.map(ch=>{const cid=String(ch.id),isSel=!!_nBkSel[cid],stKey=(_curNSub?_curNSub.id:t.portalAdminNotesSubject)+":"+cid,st=_nBkMap[stKey]||"published",bCls=st==="draft"?"is-amber":st==="archived"?"is-blue":"is-ok";return`<label class="an-bulk-item ${isSel?"is-selected":""}">
-                <input type="checkbox" class="adm-chk" data-an-bulk-ch="${e.esc(cid)}" ${isSel?"checked":""} />
+                <input type="checkbox" class="adm-chk" data-an-bulk-ch="${e.escAttr(cid)}" ${isSel?"checked":""} />
                 <span class="aq-id-chip">Ch ${e.esc(cid)}</span>
                 <span class="an-bi-ttl">${e.esc(String(y==="en"?(ch.titleEnglish||ch.titleHindi||""):(ch.titleHindi||ch.titleEnglish||"")))}</span>
                 <span class="adm-sys-badge ${bCls}">${e.esc(st)}</span>
@@ -432,7 +432,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div class="adm-lt-grid2">
               <label class="adm-lt-field"><span>${e.t("Class","कक्षा")}</span>
                 <select id="adminNotesClass" aria-label="${e.t("Class","कक्षा")}">
-                  ${["class6","class7","class8","class9","class10","class11","class12"].map(function(c){return`<option value="${e.esc(c)}" ${_nCls===c?"selected":""}>${e.esc(c.replace("class","Class "))}</option>`}).join("")}
+                  ${["class6","class7","class8","class9","class10","class11","class12"].map(function(c){return`<option value="${e.escAttr(c)}" ${_nCls===c?"selected":""}>${e.esc(c.replace("class","Class "))}</option>`}).join("")}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Board","बोर्ड")}</span>
@@ -442,7 +442,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               </label>
               <label class="adm-lt-field"><span>${e.t("Subject","विषय")}</span>
                 <select id="adminNotesSubSelect" aria-label="${e.t("Subject","विषय")}" ${_nSubList.length?"":"disabled"}>
-                  ${_nSubList.length?_nSubList.map(sb=>`<option value="${e.esc(sb.id)}" ${_curNSub&&_curNSub.id===sb.id?"selected":""}>${e.esc(sb.name)}</option>`).join(""):`<option value="">${e.t("No subjects","कोई विषय नहीं")}</option>`}
+                  ${_nSubList.length?_nSubList.map(sb=>`<option value="${e.escAttr(sb.id)}" ${_curNSub&&_curNSub.id===sb.id?"selected":""}>${e.esc(sb.name)}</option>`).join(""):`<option value="">${e.t("No subjects","कोई विषय नहीं")}</option>`}
                 </select>
               </label>
               <label class="adm-lt-field"><span>${e.t("Language","भाषा")}</span>
@@ -485,10 +485,10 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div class="an-meta-body">
               <div class="adm-lt-grid2">
                 <label class="adm-lt-field"><span>${e.t("Title (English)","शीर्षक (English)")}</span>
-                  <input type="text" id="adminNotesTitleEn" value="${e.esc(s.titleEnglish||"")}" placeholder="e.g. Electric Charges & Fields" />
+                  <input type="text" id="adminNotesTitleEn" value="${e.escAttr(s.titleEnglish||"")}" placeholder="e.g. Electric Charges & Fields" />
                 </label>
                 <label class="adm-lt-field"><span>${e.t("Title (Hindi)","शीर्षक (Hindi)")}</span>
-                  <input type="text" id="adminNotesTitleHi" value="${e.esc(s.titleHindi||"")}" placeholder="जैसे: वैद्युत आवेश तथा क्षेत्र" />
+                  <input type="text" id="adminNotesTitleHi" value="${e.escAttr(s.titleHindi||"")}" placeholder="जैसे: वैद्युत आवेश तथा क्षेत्र" />
                 </label>
               </div>
               <label class="adm-lt-field"><span>${e.t("Overview / Summary","परिचय")}</span>
@@ -507,7 +507,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   </select>
                 </label>
                 ${s.status==="scheduled"?`<label class="adm-lt-field"><span>${e.t("Publish At","प्रकाशन समय")}</span>
-                  <input type="datetime-local" id="adminNotesPublishAt" value="${e.esc(String(t.portalAdminNotesPublishAt||""))}" />
+                  <input type="datetime-local" id="adminNotesPublishAt" value="${e.escAttr(String(t.portalAdminNotesPublishAt||""))}" />
                 </label>`:`<div class="adm-nt-hint-box"><span>${y==="hi"?"HI HTML":"EN HTML"}</span><small>${e.t("Editing mode","संपादन मोड")}</small></div>`}
               </div>
             </div>
@@ -554,7 +554,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           <label class="adm-lt-field">
             <span>${e.t("Class / Exam Scope","कक्षा / परीक्षा")}</span>
             <select id="selPortalFeatureScope">
-              ${(it||[]).map(function(k){return`<option value="${e.esc(k.id)}" ${t.portalAdminFeatureScopeId===k.id?"selected":""}>${e.esc(k.labelEn)}</option>`}).join("")}
+              ${(it||[]).map(function(k){return`<option value="${e.escAttr(k.id)}" ${t.portalAdminFeatureScopeId===k.id?"selected":""}>${e.esc(k.labelEn)}</option>`}).join("")}
             </select>
           </label>
         </div>
@@ -570,7 +570,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   <strong>${e.esc(k.labelEn)}</strong>
                   <small>${w?e.t("Active for this scope","इस स्कोप में चालू"):e.t("Restricted / Hidden","बंद / छिपा हुआ")}</small>
                 </span>
-                <span class="adm-sw-ctrl"><input type="checkbox" data-portal-feat-toggle="${e.esc(k.id)}" ${w?"checked":""} /><span class="adm-sw-track"></span></span>
+                <span class="adm-sw-ctrl"><input type="checkbox" data-portal-feat-toggle="${e.escAttr(k.id)}" ${w?"checked":""} /><span class="adm-sw-track"></span></span>
               </label>`}).join("")}
           </div>
         </div>
@@ -581,11 +581,11 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
           <div class="adm-sys-sub-lbl">${e.t("Global Default","ग्लोबल डिफ़ॉल्ट")} · ${y.length===0?e.t("All","सभी"):e.esc(y.join(", "))}</div>
           <div class="adm-sys-chip-grid">
-            ${P.map(function(k){const w=y.length===0||y.indexOf(k)!==-1;return`<label class="adm-sys-pill-chk ${w?"is-on":""}"><input type="checkbox" data-portal-global-theme="${e.esc(k)}" ${w?"checked":""} />${e.esc(k)}</label>`}).join("")}
+            ${P.map(function(k){const w=y.length===0||y.indexOf(k)!==-1;return`<label class="adm-sys-pill-chk ${w?"is-on":""}"><input type="checkbox" data-portal-global-theme="${e.escAttr(k)}" ${w?"checked":""} />${e.esc(k)}</label>`}).join("")}
           </div>
           <div class="adm-sys-sub-lbl" style="margin-top:6px;">${e.t("Scope Override","स्कोप ओवरराइड")} · ${u.length===0?e.t("Inherits Global","ग्लोबल के अनुसार"):e.esc(u.join(", "))}</div>
           <div class="adm-sys-chip-grid">
-            ${P.map(function(k){const w=u.indexOf(k)!==-1;return`<label class="adm-sys-pill-chk ${w?"is-override":""}"><input type="checkbox" data-portal-scope-theme="${e.esc(k)}" ${w?"checked":""} />${e.esc(k)}</label>`}).join("")}
+            ${P.map(function(k){const w=u.indexOf(k)!==-1;return`<label class="adm-sys-pill-chk ${w?"is-override":""}"><input type="checkbox" data-portal-scope-theme="${e.escAttr(k)}" ${w?"checked":""} />${e.esc(k)}</label>`}).join("")}
           </div>
         </div>
         <div class="adm-sys-sticky-cta">
@@ -616,7 +616,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
         <div class="adm-lt-card">
           <div class="adm-lt-sec-head">✍️ ${e.t("Headline & Row Limit","हेडलाइन व सीमा")}</div>
           <label class="adm-lt-field"><span>${e.t("Banner Headline","बैनर शीर्षक")}</span>
-            <input type="text" id="inpPortalLbHeadline" maxlength="120" value="${e.esc(hlTxt)}" placeholder="${e.t("Leaderboard headline...","लीडरबोर्ड हेडलाइन...")}" />
+            <input type="text" id="inpPortalLbHeadline" maxlength="120" value="${e.escAttr(hlTxt)}" placeholder="${e.t("Leaderboard headline...","लीडरबोर्ड हेडलाइन...")}" />
           </label>
           <label class="adm-lt-field"><span>${e.t("Maximum Visible Entries","अधिकतम प्रविष्टियाँ")}</span>
             <select id="selPortalLbMaxEntries">
@@ -659,7 +659,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           <div class="adm-lt-sec-head">🚀 ${e.t("Live Test Studio","लाइव टेस्ट स्टूडियो")}</div>
           <div class="adm-lt-sec-div" style="border-top:0;padding-top:0;margin-top:0;">1 · ${e.t("Identity & Syllabus","शीर्षक व पाठ्यक्रम")}</div>
           <label class="adm-lt-field"><span>${e.t("Test Title","टेस्ट शीर्षक")}</span>
-            <input type="text" id="adminLiveTestTitle" value="${e.esc(_d.title||"")}" placeholder="${e.t("e.g. Sunday All-Bihar Mega Test","जैसे: रविवार ऑल-बिहार मेगा टेस्ट")}" />
+            <input type="text" id="adminLiveTestTitle" value="${e.escAttr(_d.title||"")}" placeholder="${e.t("e.g. Sunday All-Bihar Mega Test","जैसे: रविवार ऑल-बिहार मेगा टेस्ट")}" />
           </label>
           <div class="adm-lt-grid2">
             <label class="adm-lt-field"><span>${e.t("Class","कक्षा")}</span>
@@ -682,7 +682,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               </select>
             </label>
             <label class="adm-lt-field"><span>${e.t("Chapters (CSV or blank=All)","अध्याय (खाली = सभी)")}</span>
-              <input type="text" id="adminLiveTestChapters" value="${e.esc(_d.chapters||"")}" placeholder="1,2,3 or All" />
+              <input type="text" id="adminLiveTestChapters" value="${e.escAttr(_d.chapters||"")}" placeholder="1,2,3 or All" />
             </label>
           </div>
           <div class="adm-lt-sec-div">2 · ${e.t("Pattern & Scoring","पैटर्न व अंक")}</div>
@@ -733,10 +733,10 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </label>
           </div>
           <label class="adm-lt-field"><span>${e.t("Schedule Start (optional)","शुरू होने का समय")}</span>
-            <input type="datetime-local" id="adminLiveTestStartAt" value="${e.esc(_d.startAt||"")}" />
+            <input type="datetime-local" id="adminLiveTestStartAt" value="${e.escAttr(_d.startAt||"")}" />
           </label>
           <label class="adm-lt-field"><span>${e.t("Student Instructions","छात्रों हेतु निर्देश")}</span>
-            <input type="text" id="adminLiveTestNote" value="${e.esc(_d.note||"")}" placeholder="${e.t("Optional instructions before start...","शुरू करने से पहले निर्देश...")}" />
+            <input type="text" id="adminLiveTestNote" value="${e.escAttr(_d.note||"")}" placeholder="${e.t("Optional instructions before start...","शुरू करने से पहले निर्देश...")}" />
           </label>
           <div class="adm-lt-toggles">
             <label class="adm-lt-chk"><input type="checkbox" id="chkLtShuffle" ${_d.shuffle!==!1?"checked":""} /><span>🔀 ${e.t("Shuffle Qs","शफ़ल")}</span></label>
@@ -778,17 +778,17 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           ${_ltRows.map(function(r){const s=r._docId||r.id||"",isSel=!!_ltSel[s],st=r.active===!0||r.status==="live"||r.is_active===!0?"live":r.status==="scheduled"?"scheduled":r.status==="draft"?"draft":"ended",lbl=st==="live"?"● LIVE":st==="scheduled"?"🕒 SCHEDULED":st==="draft"?"📝 DRAFT":"✓ ENDED";return`<div class="adm-lt-item is-${st} ${isSel?"is-selected":""}" data-lt-status="${st}">
             <div class="adm-lt-item-top">
               <div style="display:flex;align-items:flex-start;gap:8px;min-width:0;flex:1;">
-                <input type="checkbox" class="adm-chk" data-lt-chk="${e.esc(s)}" ${isSel?"checked":""} style="margin-top:2px;" />
+                <input type="checkbox" class="adm-chk" data-lt-chk="${e.escAttr(s)}" ${isSel?"checked":""} style="margin-top:2px;" />
                 <div class="adm-lt-item-title">${e.esc(r.title||s)}</div>
               </div>
               <span class="adm-lt-badge is-${st}">${lbl}</span>
             </div>
             <div class="adm-lt-item-meta">Cl ${e.esc(String(r.class_level||"12"))} · ${e.esc(String(r.board||"BSEB").toUpperCase())} · ${e.esc(String(r.subject_id||r.subject||"").toUpperCase())} · ${Number(r.question_count||35)}Q · ${Number(r.duration_minutes||60)}m · ${e.esc(String(r.marking||"+1/0"))}</div>
             <div class="adm-lt-item-actions">
-              ${st==="live"?`<button type="button" class="btn btn-sm adm-lt-act is-end" data-admin-end-test="${e.esc(s)}">⏹ ${e.t("End","रोकें")}</button>`:`<button type="button" class="btn btn-sm adm-lt-act is-go" data-lt-start="${e.esc(s)}">▶ ${e.t("Launch","लाइव करें")}</button>`}
-              <button type="button" class="btn btn-sm adm-lt-act" data-lt-copy="${e.esc(s)}">📋 ${e.t("Copy Code","कोड")}</button>
-              <button type="button" class="btn btn-sm adm-lt-act" data-lt-dup="${e.esc(s)}">⧉ ${e.t("Clone","कॉपी")}</button>
-              <button type="button" class="btn btn-sm adm-lt-act is-del" data-lt-del="${e.esc(s)}">🗑️</button>
+              ${st==="live"?`<button type="button" class="btn btn-sm adm-lt-act is-end" data-admin-end-test="${e.escAttr(s)}">⏹ ${e.t("End","रोकें")}</button>`:`<button type="button" class="btn btn-sm adm-lt-act is-go" data-lt-start="${e.escAttr(s)}">▶ ${e.t("Launch","लाइव करें")}</button>`}
+              <button type="button" class="btn btn-sm adm-lt-act" data-lt-copy="${e.escAttr(s)}">📋 ${e.t("Copy Code","कोड")}</button>
+              <button type="button" class="btn btn-sm adm-lt-act" data-lt-dup="${e.escAttr(s)}">⧉ ${e.t("Clone","कॉपी")}</button>
+              <button type="button" class="btn btn-sm adm-lt-act is-del" data-lt-del="${e.escAttr(s)}">🗑️</button>
             </div>
           </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">📡</div><strong>${e.t("No live tests yet","कोई लाइव टेस्ट नहीं है")}</strong><small>${e.t("Pick a preset above or fill the studio form to launch your first live mega test.","ऊपर से कोई प्रीसेट चुनें या नया लाइव टेस्ट शुरू करें।")}</small></div>`}
         </div>`})()}
@@ -811,7 +811,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </select>
             <button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnPortalStudioApplyTpl">${e.t("Apply","लगाएँ")}</button>
           </div>
-          <input type="text" class="adm-sys-inp-full" id="inpPortalStudioRulesNote" value="${e.esc(t.portalStudioRulesNote||"")}" placeholder="${e.t("Deployment note / audit tag (optional)...","नोट / ऑडिट टैग (वैकल्पिक)...")}" />
+          <input type="text" class="adm-sys-inp-full" id="inpPortalStudioRulesNote" value="${e.escAttr(t.portalStudioRulesNote||"")}" placeholder="${e.t("Deployment note / audit tag (optional)...","नोट / ऑडिट टैग (वैकल्पिक)...")}" />
           <textarea id="txtPortalStudioRules" class="adm-sys-rules-ta" rows="8" spellcheck="false">${e.esc(t.portalStudioRulesText||e.PORTAL_STUDIO_RULES_TEMPLATES.strict)}</textarea>
           <div class="adm-sys-toolbar">
             <button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnPortalStudioCopyRules">📋 ${e.t("Copy","कॉपी")}</button>
@@ -826,23 +826,23 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
           <div class="adm-sys-toolbar-2">
             <select id="selPortalStudioCollection">
-              ${r.map(function(u){return`<option value="${e.esc(u)}" ${t.portalStudioCollection===u?"selected":""}>${e.esc(u)}</option>`}).join("")}
+              ${r.map(function(u){return`<option value="${e.escAttr(u)}" ${t.portalStudioCollection===u?"selected":""}>${e.esc(u)}</option>`}).join("")}
             </select>
             <button type="button" class="btn btn-primary btn-sm adm-sys-btn-sm" id="btnPortalStudioList" ${t.portalStudioLoading?"disabled":""}>🔄 ${t.portalStudioLoading?"...":e.t("Load","लोड")}</button>
           </div>
-          <input type="search" class="adm-sys-inp-full" id="inpPortalStudioSearch" value="${e.esc(t.portalStudioSearch||"")}" placeholder="${e.t("Filter loaded docs by ID or JSON...","ID या JSON से खोजें...")}" />
+          <input type="search" class="adm-sys-inp-full" id="inpPortalStudioSearch" value="${e.escAttr(t.portalStudioSearch||"")}" placeholder="${e.t("Filter loaded docs by ID or JSON...","ID या JSON से खोजें...")}" />
           <div class="adm-sys-doc-list">
             ${y.map(function(u){return`<div class="adm-sys-doc-row">
                 <div class="adm-sys-doc-meta">
                   <div class="adm-sys-doc-id">${e.esc(u.id)}</div>
                   <div class="adm-sys-doc-preview">${e.esc(JSON.stringify(u.data||{}).slice(0,140))}</div>
                 </div>
-                <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-studio-edit="${e.esc(u.id)}">✏️</button>
+                <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-studio-edit="${e.escAttr(u.id)}">✏️</button>
               </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">🗃️</div><strong>${e.t("No documents loaded","कोई डॉक्यूमेंट लोड नहीं हुआ")}</strong><small>${e.t("Tap Load above to fetch docs via bridge.","डॉक्यूमेंट देखने के लिए ऊपर लोड दबाएँ।")}</small></div>`}
           </div>
           <div class="adm-sys-sub-lbl" style="margin-top:6px;">${e.t("Create / Update Document","डॉक्यूमेंट बनाएँ / अपडेट करें")}</div>
           <div class="adm-sys-toolbar-2">
-            <input type="text" id="inpPortalStudioDocId" value="${e.esc(t.portalStudioDocId||"")}" placeholder="${e.t("Document ID","Document ID")}" />
+            <input type="text" id="inpPortalStudioDocId" value="${e.escAttr(t.portalStudioDocId||"")}" placeholder="${e.t("Document ID","Document ID")}" />
             <button type="button" class="btn btn-primary btn-sm adm-sys-btn-sm" id="btnPortalStudioUpsertDoc">💾 ${e.t("Upsert","सेव करें")}</button>
           </div>
           <textarea id="txtPortalStudioDocJson" class="adm-sys-json-ta" rows="6" placeholder='{"field":"value"}'>${e.esc(t.portalStudioDocJson||"")}</textarea>
@@ -862,15 +862,15 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               ${s?`<button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnPortalCancelEditRole">＋ ${e.t("New Role","नया")}</button>`:""}
             </div>
             <div class="adm-lt-grid2">
-              <label class="adm-lt-field"><span>${e.t("Slug","स्लग")}</span><input type="text" id="inpPortalRoleSlug" value="${e.esc(s&&(s.roleId||s.id)||"")}" placeholder="e.g. paper-setter" /></label>
-              <label class="adm-lt-field"><span>${e.t("Label","नाम")}</span><input type="text" id="inpPortalRoleName" value="${e.esc(s&&(s.label||s.name)||"")}" placeholder="Paper Setter" /></label>
-              <label class="adm-lt-field"><span>${e.t("Icon","आइकन")}</span><input type="text" id="inpPortalRoleIcon" value="${e.esc(s&&s.icon||"🎭")}" /></label>
+              <label class="adm-lt-field"><span>${e.t("Slug","स्लग")}</span><input type="text" id="inpPortalRoleSlug" value="${e.escAttr(s&&(s.roleId||s.id)||"")}" placeholder="e.g. paper-setter" /></label>
+              <label class="adm-lt-field"><span>${e.t("Label","नाम")}</span><input type="text" id="inpPortalRoleName" value="${e.escAttr(s&&(s.label||s.name)||"")}" placeholder="Paper Setter" /></label>
+              <label class="adm-lt-field"><span>${e.t("Icon","आइकन")}</span><input type="text" id="inpPortalRoleIcon" value="${e.escAttr(s&&s.icon||"🎭")}" /></label>
               <label class="adm-lt-field"><span>${e.t("Front Mode","फ्रंट मोड")}</span>
                 <select id="selPortalRoleFrontMode">
                   ${["custom_dashboard","tutor","mentor","tester","student","admin"].map(function(w){return`<option value="${w}" ${s&&s.frontPageMode===w?"selected":""}>${w}</option>`}).join("")}
                 </select>
               </label>
-              <label class="adm-lt-field"><span>${e.t("Track Scope","ट्रैक")}</span><input type="text" id="inpPortalRoleTrack" value="${e.esc(s&&s.trackScope||"All")}" /></label>
+              <label class="adm-lt-field"><span>${e.t("Track Scope","ट्रैक")}</span><input type="text" id="inpPortalRoleTrack" value="${e.escAttr(s&&s.trackScope||"All")}" /></label>
               <label class="adm-lt-field"><span>${e.t("Badge Color","रंग")}</span>
                 <select id="selPortalRoleColor">
                   ${["#7C3AED","#2563EB","#059669","#D97706","#DC2626"].map(function(w){return`<option value="${w}" ${s&&s.color===w?"selected":""}>${w}</option>`}).join("")}
@@ -879,7 +879,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </div>
             <div class="adm-sys-sub-lbl">${e.t("Capabilities","क्षमताएँ")}</div>
             <div class="adm-sys-chip-grid">
-              ${r.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" name="portalRoleCap" value="${e.esc(w)}" ${y[w]?"checked":""} />${e.esc(w.replace(/^can/,""))}</label>`}).join("")}
+              ${r.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" name="portalRoleCap" value="${e.escAttr(w)}" ${y[w]?"checked":""} />${e.esc(w.replace(/^can/,""))}</label>`}).join("")}
             </div>
             <div class="adm-sys-sticky-cta">
               <button type="button" class="btn btn-primary" id="btnPortalSaveCustomRole">💾 ${e.t("Save Custom Role","रोल सेव करें")}</button>
@@ -890,14 +890,14 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div class="adm-lt-sec-head">📋 ${e.t("Saved Custom Roles","कस्टम रोल्स")} (${(t.portalCustomRoles||[]).length})</div>
             <div class="au-user-list">
               ${(t.portalCustomRoles||[]).map(function(w){const c=String(w.roleId||w.id||w._docId||""),col=String(w.color||"#7C3AED");return`<div class="au-role-card">
-                  <div class="au-role-ico" style="background:${e.esc(col)}22;border-color:${e.esc(col)}55;">${e.esc(String(w.icon||"🎭"))}</div>
+                  <div class="au-role-ico" style="background:${e.escAttr(col)}22;border-color:${e.escAttr(col)}55;">${e.esc(String(w.icon||"🎭"))}</div>
                   <div class="au-role-copy">
                     <strong>${e.esc(String(w.label||w.name||c))}</strong>
                     <small>custom:${e.esc(c)} · ${e.esc(String(w.frontPageMode||"custom_dashboard"))} · ${e.esc(String(w.trackScope||"All"))}</small>
                   </div>
                   <div style="display:flex;gap:5px;">
-                    <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-edit-role="${e.esc(c)}">✏️</button>
-                    <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-view-as="custom:${e.esc(c)}">👁️</button>
+                    <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-edit-role="${e.escAttr(c)}">✏️</button>
+                    <button type="button" class="btn btn-sm adm-sys-btn-sm" data-portal-view-as="custom:${e.escAttr(c)}">👁️</button>
                   </div>
                 </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">🎭</div><strong>${e.t("No custom roles yet","अभी कोई कस्टम रोल नहीं")}</strong><small>${e.t("Create one using the builder above.","ऊपर फॉर्म से नया रोल बनाएँ।")}</small></div>`}
             </div>
@@ -909,11 +909,11 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </div>
             <div class="adm-sys-sub-lbl">🛡️ ${e.t("Admin can View As","Admin देख सकता है")}</div>
             <div class="adm-sys-chip-grid">
-              ${u.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" data-portal-policy-admin="${e.esc(w.id)}" value="${e.esc(w.id)}" ${P.has(w.id)?"checked":""} />${e.esc(w.label)}</label>`}).join("")}
+              ${u.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" data-portal-policy-admin="${e.escAttr(w.id)}" value="${e.escAttr(w.id)}" ${P.has(w.id)?"checked":""} />${e.esc(w.label)}</label>`}).join("")}
             </div>
             <div class="adm-sys-sub-lbl" style="margin-top:4px;">🧪 ${e.t("Tester can View As","Tester देख सकता है")}</div>
             <div class="adm-sys-chip-grid">
-              ${u.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" data-portal-policy-tester="${e.esc(w.id)}" value="${e.esc(w.id)}" ${k.has(w.id)?"checked":""} />${e.esc(w.label)}</label>`}).join("")}
+              ${u.map(function(w){return`<label class="au-cap-chip"><input type="checkbox" data-portal-policy-tester="${e.escAttr(w.id)}" value="${e.escAttr(w.id)}" ${k.has(w.id)?"checked":""} />${e.esc(w.label)}</label>`}).join("")}
             </div>
             <div class="adm-sys-sticky-cta">
               <button type="button" class="btn btn-primary" id="btnPortalSaveViewAsPolicy">💾 ${e.t("Save Policy","नीति सहेजें")}</button>
@@ -1003,9 +1003,9 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                 <option value="webhook" ${r.whatsappProvider==="webhook"?"selected":""}>Webhook (Server)</option>
               </select>
             </label>
-            <label class="adm-lt-field"><span>Phone Number ID</span><input type="text" id="inpAdminAuthWaPhoneId" value="${e.esc(r.whatsappPhoneNumberId||"")}" placeholder="e.g. 1029384756" /></label>
-            <label class="adm-lt-field adm-sys-field-full"><span>OTP Template</span><input type="text" id="inpAdminAuthWaTpl" value="${e.esc(r.whatsappTemplateName||"abhyasos_otp_verify")}" /></label>
-            <label class="adm-lt-field adm-sys-field-full"><span>Webhook URL</span><input type="text" id="inpAdminAuthWaWebhook" value="${e.esc(r.whatsappWebhookUrl||"")}" placeholder="https://..." /></label>
+            <label class="adm-lt-field"><span>Phone Number ID</span><input type="text" id="inpAdminAuthWaPhoneId" value="${e.escAttr(r.whatsappPhoneNumberId||"")}" placeholder="e.g. 1029384756" /></label>
+            <label class="adm-lt-field adm-sys-field-full"><span>OTP Template</span><input type="text" id="inpAdminAuthWaTpl" value="${e.escAttr(r.whatsappTemplateName||"abhyasos_otp_verify")}" /></label>
+            <label class="adm-lt-field adm-sys-field-full"><span>Webhook URL</span><input type="text" id="inpAdminAuthWaWebhook" value="${e.escAttr(r.whatsappWebhookUrl||"")}" placeholder="https://..." /></label>
           </div>
           <div class="adm-sys-sticky-cta">
             <button type="button" class="btn btn-primary" id="btnPortalAdminSaveAuthSettings">💾 ${e.t("Save auth_settings","Auth सेटिंग्स सेव करें")}</button>
@@ -1019,10 +1019,10 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
           ${sw("chkAdminWaCloudEnabled","⚡",e.t("Enable Cloud API Delivery","Cloud API चालू करें"),e.t("Send OTP via Meta Graph API","Meta Graph API से OTP भेजें"),!!s.enabled)}
           <div class="adm-lt-grid2">
-            <label class="adm-lt-field"><span>Phone Number ID</span><input type="text" id="inpAdminWaCloudPhoneId" value="${e.esc(s.phoneNumberId||"")}" /></label>
-            <label class="adm-lt-field"><span>WABA ID</span><input type="text" id="inpAdminWaCloudWabaId" value="${e.esc(s.whatsappBusinessAccountId||"")}" /></label>
-            <label class="adm-lt-field adm-sys-field-full"><span>Access Token</span><input type="password" id="inpAdminWaCloudToken" value="${e.esc(s.accessToken||"")}" autocomplete="off" placeholder="EAAG..." /></label>
-            <label class="adm-lt-field adm-sys-field-full"><span>Template Name</span><input type="text" id="inpAdminWaCloudTpl" value="${e.esc(s.templateName||"abhyasos_otp")}" /></label>
+            <label class="adm-lt-field"><span>Phone Number ID</span><input type="text" id="inpAdminWaCloudPhoneId" value="${e.escAttr(s.phoneNumberId||"")}" /></label>
+            <label class="adm-lt-field"><span>WABA ID</span><input type="text" id="inpAdminWaCloudWabaId" value="${e.escAttr(s.whatsappBusinessAccountId||"")}" /></label>
+            <label class="adm-lt-field adm-sys-field-full"><span>Access Token</span><input type="password" id="inpAdminWaCloudToken" value="${e.escAttr(s.accessToken||"")}" autocomplete="off" placeholder="EAAG..." /></label>
+            <label class="adm-lt-field adm-sys-field-full"><span>Template Name</span><input type="text" id="inpAdminWaCloudTpl" value="${e.escAttr(s.templateName||"abhyasos_otp")}" /></label>
           </div>
           <div class="adm-sys-sticky-cta">
             <button type="button" class="btn btn-primary" id="btnPortalAdminSaveWaCloud">💾 ${e.t("Save whatsapp_cloud","Cloud OTP सेव करें")}</button>
@@ -1057,12 +1057,12 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   <strong>${e.esc(u.label)}</strong>
                   <small>${isPub?e.t("Published","लाइव"):e.t("Inactive","बंद")} · ${e.esc(P.latestVersion||"v—")}</small>
                 </span>
-                <span class="adm-sw-ctrl"><input type="checkbox" data-admin-oem-pub="${e.esc(u.k)}" ${isPub?"checked":""} /><span class="adm-sw-track"></span></span>
+                <span class="adm-sw-ctrl"><input type="checkbox" data-admin-oem-pub="${e.escAttr(u.k)}" ${isPub?"checked":""} /><span class="adm-sw-track"></span></span>
               </label>
               <div class="adm-lt-grid2">
-                <label class="adm-lt-field"><span>Package</span><input type="text" data-admin-oem-pkg="${e.esc(u.k)}" value="${e.esc(P.packageName||u.pkg)}" placeholder="Package" /></label>
-                <label class="adm-lt-field"><span>Version</span><input type="text" data-admin-oem-ver="${e.esc(u.k)}" value="${e.esc(P.latestVersion||"")}" placeholder="e.g. 2.4.0" /></label>
-                <label class="adm-lt-field adm-sys-field-full"><span>Store URL</span><input type="text" data-admin-oem-url="${e.esc(u.k)}" value="${e.esc(P.url||"market://details?id=com.abhyasos.prep")}" placeholder="market://details?id=..." /></label>
+                <label class="adm-lt-field"><span>Package</span><input type="text" data-admin-oem-pkg="${e.escAttr(u.k)}" value="${e.escAttr(P.packageName||u.pkg)}" placeholder="Package" /></label>
+                <label class="adm-lt-field"><span>Version</span><input type="text" data-admin-oem-ver="${e.escAttr(u.k)}" value="${e.escAttr(P.latestVersion||"")}" placeholder="e.g. 2.4.0" /></label>
+                <label class="adm-lt-field adm-sys-field-full"><span>Store URL</span><input type="text" data-admin-oem-url="${e.escAttr(u.k)}" value="${e.escAttr(P.url||"market://details?id=com.abhyasos.prep")}" placeholder="market://details?id=..." /></label>
               </div>
             </div>`}).join("")}
         </div>
@@ -1099,7 +1099,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             ${_unRows.map(function(r){const s=String(r.uid||r._docId||""),isSel=!!_unSel[s],y=String(r.status||"requested"),stCls=y==="approved"?"is-ok":y==="rejected"?"is-muted":"",bCls=y==="approved"?"is-ok":y==="rejected"?"is-rose":"is-amber";return`<div class="au-req-card ${stCls} ${isSel?"is-selected":""}">
                 <div class="adm-sys-audit-top">
                   <div style="display:flex;align-items:center;gap:8px;min-width:0;">
-                    <input type="checkbox" class="adm-chk" data-un-chk="${e.esc(s)}" ${isSel?"checked":""} />
+                    <input type="checkbox" class="adm-chk" data-un-chk="${e.escAttr(s)}" ${isSel?"checked":""} />
                     <strong style="font-size:13px;color:var(--ink);">${e.esc(r.studentName||s)}</strong>
                   </div>
                   <span class="adm-sys-badge ${bCls}">${e.esc(y)}</span>
@@ -1112,8 +1112,8 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                 </div>
                 ${r.reason?`<div class="au-reason-box">💬 ${e.esc(r.reason)}</div>`:""}
                 <div class="au-req-actions">
-                  <button type="button" class="btn au-btn-ok" data-admin-uninstall-approve="${e.esc(s)}">✅ ${e.t("Approve Release","स्वीकृत करें")}</button>
-                  <button type="button" class="btn au-btn-danger" data-admin-uninstall-reject="${e.esc(s)}">✕ ${e.t("Reject","अस्वीकार")}</button>
+                  <button type="button" class="btn au-btn-ok" data-admin-uninstall-approve="${e.escAttr(s)}">✅ ${e.t("Approve Release","स्वीकृत करें")}</button>
+                  <button type="button" class="btn au-btn-danger" data-admin-uninstall-reject="${e.escAttr(s)}">✕ ${e.t("Reject","अस्वीकार")}</button>
                 </div>
               </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">🔒</div><strong>${e.t("No uninstall requests","कोई अनइंस्टॉल अनुरोध नहीं")}</strong><small>${e.t("All student devices are currently locked safely.","सभी छात्र डिवाइस सुरक्षित हैं।")}</small></div>`}
           </div>`})()}
@@ -1142,7 +1142,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             ${_dlRows.map(function(r){const s=String(r.uid||r._docId||""),isSel=!!_dlSel[s],y=String(r.status||"requested"),u=y==="completed"||y==="rejected",P=t.portalAdminDeletionBusyUid===s,stCls=y==="completed"?"is-ok":y==="rejected"?"is-muted":"is-danger",bCls=y==="completed"?"is-ok":y==="rejected"?"is-blue":"is-rose";return`<div class="au-req-card ${stCls} ${isSel?"is-selected":""}">
                 <div class="adm-sys-audit-top">
                   <div style="display:flex;align-items:center;gap:8px;min-width:0;">
-                    <input type="checkbox" class="adm-chk" data-del-chk="${e.esc(s)}" ${isSel?"checked":""} />
+                    <input type="checkbox" class="adm-chk" data-del-chk="${e.escAttr(s)}" ${isSel?"checked":""} />
                     <strong style="font-size:13px;color:var(--ink);">${e.esc(r.name||r.email||s)}</strong>
                   </div>
                   <span class="adm-sys-badge ${bCls}">${e.esc(y.toUpperCase())}</span>
@@ -1152,8 +1152,8 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   ${r.email?`<span>${e.esc(r.email)}</span>`:""}
                 </div>
                 ${u?"":`<div class="au-req-actions">
-                  <button type="button" class="btn au-btn-danger" data-portal-process-deletion="${e.esc(s)}" ${P?"disabled":""}>${P?"⏳ …":"🗑️ "+e.t("Process Delete","डिलीट पूरा करें")}</button>
-                  <button type="button" class="btn" data-portal-reject-deletion="${e.esc(s)}" ${P?"disabled":""}>${e.t("Reject","अस्वीकार")}</button>
+                  <button type="button" class="btn au-btn-danger" data-portal-process-deletion="${e.escAttr(s)}" ${P?"disabled":""}>${P?"⏳ …":"🗑️ "+e.t("Process Delete","डिलीट पूरा करें")}</button>
+                  <button type="button" class="btn" data-portal-reject-deletion="${e.escAttr(s)}" ${P?"disabled":""}>${e.t("Reject","अस्वीकार")}</button>
                 </div>`}
               </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">🗑️</div><strong>${e.t("No deletion requests","कोई डेटा डिलीट अनुरोध नहीं")}</strong><small>${e.t("GDPR / student data removal requests will appear here.","डेटा हटाने के अनुरोध यहाँ दिखेंगे।")}</small></div>`}
           </div>`})()}
@@ -1221,11 +1221,11 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           ${_crRows.map(function(r){const s=r._docId||r.id||"",isSel=!!_crSel[s],y=String(r.status||"open"),isRes=y==="resolved",u=isRes?"open":"resolved";return`<div class="adm-sys-crash-card ${isRes?"is-resolved":""} ${isSel?"is-selected":""}" data-crash-status="${isRes?"resolved":"open"}">
               <div class="adm-sys-audit-top">
                 <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                  <input type="checkbox" class="adm-chk" data-cr-chk="${e.esc(s)}" ${isSel?"checked":""} />
+                  <input type="checkbox" class="adm-chk" data-cr-chk="${e.escAttr(s)}" ${isSel?"checked":""} />
                   <span class="adm-sys-badge is-blue">${e.esc(r.platform||"android")}</span>
                   <span class="adm-sys-badge ${isRes?"is-ok":"is-rose"}">${isRes?e.t("Resolved","हल"):e.t("Open","सक्रिय")}</span>
                 </div>
-                <button type="button" class="btn btn-sm adm-sys-btn-sm ${isRes?"":"btn-primary"}" data-admin-crash-id="${e.esc(s)}" data-admin-crash-next="${u}">${isRes?e.t("Reopen","दोबारा खोलें"):"✓ "+e.t("Resolve","हल करें")}</button>
+                <button type="button" class="btn btn-sm adm-sys-btn-sm ${isRes?"":"btn-primary"}" data-admin-crash-id="${e.escAttr(s)}" data-admin-crash-next="${u}">${isRes?e.t("Reopen","दोबारा खोलें"):"✓ "+e.t("Resolve","हल करें")}</button>
               </div>
               <div class="adm-sys-crash-msg">${e.esc(r.message||r.error||s)}</div>
             </div>`}).join("")||`<div class="adm-qempty-card"><div class="adm-qempty-ico">✅</div><strong>${e.t("No crash reports","कोई क्रैश रिपोर्ट नहीं")}</strong><small>${e.t("Everything looks healthy right now.","फिलहाल सब कुछ ठीक चल रहा है।")}</small></div>`}
@@ -1279,7 +1279,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                   <div style="font-weight:800;font-size:12.4px;">${e.esc(f.title)}</div>
                   <div style="font-size:10.8px;color:var(--muted);">${e.esc(String(f.subject_id||"").toUpperCase())} · ${f.question_count||35} Qs · ${f.duration_minutes||45} min</div>
                 </div>
-                <button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${e.esc(f.id)}">▶ ${e.t("Start","शुरू")}</button>
+                <button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${e.escAttr(f.id)}">▶ ${e.t("Start","शुरू")}</button>
               </div>
             `).join("")}
           </div>
@@ -1310,7 +1310,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                 const isCur = b.id === subId;
                 const bName = e.useEnglishFor(b.id) && b.nameEnglish ? b.nameEnglish : b.nameHindi || b.id;
                 return `
-                  <button type="button" class="btn btn-sm ${isCur?'btn-primary':''}" data-portal-syl-sub="${e.esc(b.id)}" style="white-space:nowrap;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:8px;">
+                  <button type="button" class="btn btn-sm ${isCur?'btn-primary':''}" data-portal-syl-sub="${e.escAttr(b.id)}" style="white-space:nowrap;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:8px;">
                     ${e.esc(bName)}
                   </button>
                 `;
@@ -1352,7 +1352,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                         return `
                           <div class="live-syl-ch-row">
                             <span class="live-syl-ch-name">${s[`${subId}:${z}`]?"✅":"▫️"} <strong>Ch ${z}.</strong> ${e.esc(ct)}</span>
-                            <button type="button" class="btn btn-sm live-syl-ch-read" data-p-live-syl-read-sub="${e.esc(subId)}" data-p-live-syl-read-ch="${z}">📖 ${e.t("Read Notes","नोट्स पढ़ें")}</button>
+                            <button type="button" class="btn btn-sm live-syl-ch-read" data-p-live-syl-read-sub="${e.escAttr(subId)}" data-p-live-syl-read-ch="${z}">📖 ${e.t("Read Notes","नोट्स पढ़ें")}</button>
                           </div>
                         `;
                       }).join("")}
@@ -1364,7 +1364,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                 return `
                   <div class="live-syl-ch-row">
                     <span class="live-syl-ch-name">${s[`${subId}:${B.id}`]?"✅":"▫️"} <strong>Ch ${B.id}.</strong> ${e.esc(j)}</span>
-                    <button type="button" class="btn btn-sm live-syl-ch-read" data-p-live-syl-read-sub="${e.esc(subId)}" data-p-live-syl-read-ch="${B.id}">📖 ${e.t("Read Notes","नोट्स पढ़ें")}</button>
+                    <button type="button" class="btn btn-sm live-syl-ch-read" data-p-live-syl-read-sub="${e.escAttr(subId)}" data-p-live-syl-read-ch="${B.id}">📖 ${e.t("Read Notes","नोट्स पढ़ें")}</button>
                   </div>
                 `;
               }).join("")}
@@ -1413,7 +1413,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
         </div>
       </div>
-    `}_sn(H,"renderPortalLiveSyllabusModalHtml");function ot(){if(!t.portalXpModalOpen)return"";const g=e.computePortalStudyXp(),gm=typeof e.loadPortalGamification=="function"?e.loadPortalGamification():{checkIn:{},spins:{},buffs:{},badges:{}},qData=typeof e.getPortalQuestsProgress=="function"?e.getPortalQuestsProgress():{weekly:[],monthly:[],all:[],readyCount:0,readyXp:0},i=t.analytics&&Array.isArray(t.analytics.history)?t.analytics.history:[],h=Object.values(t.quickRev&&t.quickRev.topicStats||{}).reduce((l,r)=>l+(r.total||0),0),m=i.reduce((l,r)=>l+(r.questionsAttempted||0),0),x=Object.keys(t.quickRev&&t.quickRev.cardMastery||{}).length,now=new Date,moEn=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],moHi=["जन","फ़र","मार्च","अप्रै","मई","जून","जुल","अग","सित","अक्टू","नवं","दिस"],wdEn=["M","T","W","T","F","S","S"],wdHi=["सो","मं","बु","गु","शु","श","र"],todayLabel=`${now.getDate()} ${e.t(moEn[now.getMonth()],moHi[now.getMonth()])}`,monthLabel=`${e.t(moEn[now.getMonth()],moHi[now.getMonth()])} ${now.getFullYear()}`,wkFlags=Array.isArray(g.weekDayFlags)?g.weekDayFlags:[],moPct=Math.min(100,Math.round((g.monthActiveDays||1)/30*100)),claimedSummary=`${g.dailyClaimCount||0}D · ${g.weeklyClaimCount||0}W · ${g.monthlyClaimCount||0}M`,ciRew=Array.isArray(e.CHECKIN_DAY_REWARDS)?e.CHECKIN_DAY_REWARDS:[15,25,35,45,60,75,100],ciCycle=g.checkInCycleDay||0,ciTrackIdx=Math.max(0,Math.min(6,g.checkedInToday?Math.max(0,ciCycle-1):ciCycle)),ciTrackPct=Math.round(ciTrackIdx/6*100),ciDates=gm.checkIn&&gm.checkIn.monthDates||{},ciShieldIso=gm.checkIn&&gm.checkIn.shieldSavedIso||"",qTab=t.portalXpHubTab==="monthly"?"monthly":t.portalXpHubTab==="all"?"all":t.portalXpHubTab==="daily"?"daily":"weekly",qItems=qTab==="monthly"?qData.monthly:qTab==="all"?qData.all:qTab==="daily"?qData.daily:qData.weekly,badgesList=Array.isArray(e.PORTAL_GAMIFICATION_BADGES)?e.PORTAL_GAMIFICATION_BADGES:[],badgesMap=gm.badges||{},bd=t.portalXpBadgeDetailId?badgesList.find(function(b){return b.id===t.portalXpBadgeDetailId}):null,bdOwned=bd?Boolean(badgesMap[bd.id]):!1,xpRemain=Math.max(0,(g.nextLevelXp||250)-(g.totalXp||0)),nextLv=(g.level||1)+1,isCelebrate=!!(t.portalXpCelebrateTs&&Date.now()-t.portalXpCelebrateTs<1800),ledgerOpen=!!t.portalXpLedgerOpen;const activeDaysN=g.activeDaysCount||1,checkInDaysN=g.checkInConsecutiveDays||0,streakDaysN=g.streakDays||0,monthActiveN=g.monthActiveDays||1,periodReadyXp=(g.dailyStudyReady&&!g.todayClaimed?g.dailyRewardAmt||25:0)+(g.weeklyStudyReady&&!g.weekClaimed?g.weeklyRewardAmt||100:0)+(g.monthlyStudyReady&&!g.monthClaimed?g.monthlyRewardAmt||300:0),questsOpen=t.portalXpQuestsOpen!==!1,badgesOpen=!!t.portalXpBadgesOpen,_lvlStart=g.levelStartXp||0,_lvlSpan=Math.max(1,(g.nextLevelXp||_lvlStart+1)-_lvlStart),_lvlInto=Math.min(_lvlSpan,Math.max(0,(g.totalXp||0)-_lvlStart)),_xpSig=[g.totalXp,g.levelPct,g.unclaimedCount,g.unclaimedPotentialXp,g.todayClaimed,g.weekClaimed,g.monthClaimed,g.dailyStudyReady,g.weeklyStudyReady,g.monthlyStudyReady,g.checkedInToday,g.checkInNextAmt,g.checkInCycleDay,checkInDaysN,g.todayXp,g.weekXp,g.monthXp,g.todayActivityXp,g.weekQuestions,g.weekChapters,g.weekTests,g.weekFocusMins,g.todayQuestions,g.todayFocusMins,g.todayTests,g.todayChapters,g.weekActiveDays,monthActiveN,g.monthQuestions,g.monthTests,g.spinsRemaining,g.doubleXpActive,g.doubleXpMinsLeft,g.targetBonusPending,g.streakShields,g.badgesCount,Object.keys(badgesMap).sort().join(","),Object.keys(ciDates).length,ciShieldIso,qTab,ledgerOpen,!!t.portalXpCalOpen,isCelebrate,t.studyMedium,qData.readyCount,qData.readyXp,qData.all.filter(q=>q.claimed).length,i.length,h,m,x,!!t.portalXpBadgesModalOpen,!!t.portalXpBadgeDetailOpen,t.portalXpBadgeDetailId||"",!!t.portalXpBuffSheetOpen,t.portalXpBuffSheetKind||""].join("|");if(ot._s===_xpSig)return ot._h;let calHtml="";if(t.portalXpCalOpen){const yr=now.getFullYear(),mo=now.getMonth(),firstDow=(new Date(yr,mo,1).getDay()+6)%7,daysInMo=new Date(yr,mo+1,0).getDate(),cells=[];for(let b=0;b<firstDow;b++)cells.push('<span class="xp-cal-cell is-pad" aria-hidden="true"></span>');for(let dy=1;dy<=daysInMo;dy++){const iso=`${yr}-${String(mo+1).padStart(2,"0")}-${String(dy).padStart(2,"0")}`,checked=Boolean(ciDates[iso]>0),shielded=!checked&&ciShieldIso===iso,isToday=dy===now.getDate();cells.push(`<span class="xp-cal-cell ${checked?"is-checked":shielded?"is-shield":""} ${isToday?"is-today":""}" title="${e.esc(iso)}${checked?" · +"+ciDates[iso]+" XP":shielded?" · Shield Saved":""}">${dy}${checked?"✓":shielded?"🛡":""}</span>`)}calHtml=`<div class="xp-cal-wrap"><div class="xp-cal-head"><span>📆 ${e.esc(monthLabel)} · ${Object.keys(ciDates).filter(k=>k.startsWith(g.monthKey)).length}/${daysInMo} ${e.t("days","दिन")}</span><span>14d +50 · 21d +75 · 30d +150 XP</span></div><div class="xp-cal-weekdays">${wdEn.map((w,idx)=>`<span>${e.t(w,wdHi[idx])}</span>`).join("")}</div><div class="xp-cal-grid">${cells.join("")}</div></div>`}const I=[{ico:"☀️",title:e.t("Daily Active Study","दैनिक सक्रिय अध्ययन"),sub:e.t(`${activeDaysN} active day${activeDaysN===1?"":"s"} · Auto-credited daily`,`${activeDaysN} सक्रिय दिन · प्रतिदिन स्वतः मिलता है`),formula:e.t("15 XP per active study day","15 XP प्रति सक्रिय अध्ययन दिन"),earned:g.dailyActiveXp||0,cap:450},{ico:"📅",title:e.t("Daily Check-In Streak","दैनिक चेक-इन स्ट्रीक"),sub:e.t(`${checkInDaysN}-day consecutive check-in streak`,`${checkInDaysN} दिन लगातार चेक-इन`),formula:e.t("7-day cycle +15 to +100 XP · Day 14/21/30 milestones","7-दिन चक्र +15 से +100 XP · मासिक बोनस"),earned:g.checkInTotalXp||0,cap:0},{ico:"🎡",title:e.t("Daily Spins, Target Boost & 2× XP","डेली स्पिन, टारगेट बूस्ट व 2× XP"),sub:`${gm.spins&&gm.spins.totalSpinsUsed||0} ${e.t("total spins · Boosts & shields","कुल स्पिन · बूस्टर व शील्ड")}`,formula:e.t("5 free daily spins + 2× XP + Target Boost","रोज़ 5 मुफ़्त स्पिन + 2× XP + लक्ष्य बूस्ट"),earned:g.spinAndBuffTotalXp||0,cap:0},{ico:"🏆",title:e.t("Weekly & Monthly Quests","साप्ताहिक व मासिक क्वेस्ट"),sub:`${qData.all.filter(q=>q.claimed).length}/${qData.all.length} ${e.t("milestone quests claimed","माइलस्टोन क्वेस्ट क्लेम")}`,formula:e.t("Questions, chapters, mock tests & accuracy goals","प्रश्न, अध्याय, मॉक टेस्ट व सटीकता लक्ष्य"),earned:g.questClaimedXp||0,cap:0},{ico:"🎁",title:e.t("Period Claim Bonuses","अवधि बोनस रिवॉर्ड"),sub:`${claimedSummary} ${e.t("claims collected","क्लेम प्राप्त")}`,formula:e.t("Daily +25 · Weekly +100 · Monthly +300","दैनिक +25 · साप्ताहिक +100 · मासिक +300"),earned:g.claimedXp||0,cap:0},{ico:"📝",title:e.t("Mock & Board Tests","मॉक व बोर्ड टेस्ट"),sub:`${i.length} ${i.length===1?e.t("Test","टेस्ट"):e.t("Tests","टेस्ट")} · ${g.avgScorePct}% ${e.t("Avg Accuracy","औसत सटीकता")}`,formula:e.t("35 XP/test + 1.5×accuracy","35 XP/टेस्ट + 1.5×सटीकता"),earned:g.testsXp,cap:450},{ico:"⚡",title:e.t("Practice Qs & Flashcards","अभ्यास प्रश्न व फ़्लैशकार्ड"),sub:`${h} ${e.t("QuickRev","क्विक-रिवीज़न")} · ${m} ${e.t("Test Qs","टेस्ट प्रश्न")} · ${x} ${e.t("Cards","कार्ड")}`,formula:e.t("3 XP per solved item","प्रति प्रश्न/कार्ड 3 XP"),earned:g.practiceXp,cap:350},{ico:"⏱",title:e.t("Reading & Focus Timer","अध्ययन व फ़ोकस समय"),sub:`${g.focusMinutes} ${e.t("min focused study logged","मिनट फ़ोकस अध्ययन")}`,formula:e.t("1.5 XP per minute","1.5 XP प्रति मिनट"),earned:g.focusXp,cap:250},{ico:"📖",title:e.t("Completed Chapters","पूर्ण किए गए अध्याय"),sub:`${g.completedChapters} ${e.t("chapters marked complete","अध्याय पूर्ण चिह्नित")}`,formula:e.t("12 XP per chapter","12 XP प्रति अध्याय"),earned:g.chaptersXp,cap:200},{ico:"🔥",title:e.t("Daily Study Streak","लगातार अध्ययन स्ट्रीक"),sub:e.t(`${streakDaysN}-day continuous streak`,`${streakDaysN} दिन की सक्रिय स्ट्रीक`),formula:e.t("10 XP per streak day","10 XP प्रति दिन"),earned:g.streakXp,cap:150}];return (ot._s=_xpSig,ot._h=`
+    `}_sn(H,"renderPortalLiveSyllabusModalHtml");function ot(){if(!t.portalXpModalOpen)return"";const g=e.computePortalStudyXp(),gm=typeof e.loadPortalGamification=="function"?e.loadPortalGamification():{checkIn:{},spins:{},buffs:{},badges:{}},qData=typeof e.getPortalQuestsProgress=="function"?e.getPortalQuestsProgress():{weekly:[],monthly:[],all:[],readyCount:0,readyXp:0},i=t.analytics&&Array.isArray(t.analytics.history)?t.analytics.history:[],h=Object.values(t.quickRev&&t.quickRev.topicStats||{}).reduce((l,r)=>l+(r.total||0),0),m=i.reduce((l,r)=>l+(r.questionsAttempted||0),0),x=Object.keys(t.quickRev&&t.quickRev.cardMastery||{}).length,now=new Date,moEn=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],moHi=["जन","फ़र","मार्च","अप्रै","मई","जून","जुल","अग","सित","अक्टू","नवं","दिस"],wdEn=["M","T","W","T","F","S","S"],wdHi=["सो","मं","बु","गु","शु","श","र"],todayLabel=`${now.getDate()} ${e.t(moEn[now.getMonth()],moHi[now.getMonth()])}`,monthLabel=`${e.t(moEn[now.getMonth()],moHi[now.getMonth()])} ${now.getFullYear()}`,wkFlags=Array.isArray(g.weekDayFlags)?g.weekDayFlags:[],moPct=Math.min(100,Math.round((g.monthActiveDays||1)/30*100)),claimedSummary=`${g.dailyClaimCount||0}D · ${g.weeklyClaimCount||0}W · ${g.monthlyClaimCount||0}M`,ciRew=Array.isArray(e.CHECKIN_DAY_REWARDS)?e.CHECKIN_DAY_REWARDS:[15,25,35,45,60,75,100],ciCycle=g.checkInCycleDay||0,ciTrackIdx=Math.max(0,Math.min(6,g.checkedInToday?Math.max(0,ciCycle-1):ciCycle)),ciTrackPct=Math.round(ciTrackIdx/6*100),ciDates=gm.checkIn&&gm.checkIn.monthDates||{},ciShieldIso=gm.checkIn&&gm.checkIn.shieldSavedIso||"",qTab=t.portalXpHubTab==="monthly"?"monthly":t.portalXpHubTab==="all"?"all":t.portalXpHubTab==="daily"?"daily":"weekly",qItems=qTab==="monthly"?qData.monthly:qTab==="all"?qData.all:qTab==="daily"?qData.daily:qData.weekly,badgesList=Array.isArray(e.PORTAL_GAMIFICATION_BADGES)?e.PORTAL_GAMIFICATION_BADGES:Array.isArray(n&&n.PORTAL_GAMIFICATION_BADGES)?n.PORTAL_GAMIFICATION_BADGES:[],badgesMap=gm.badges||{},bd=t.portalXpBadgeDetailId?badgesList.find(function(b){return String(b.id||"")===String(t.portalXpBadgeDetailId||"")}):null,bdOwned=bd?Boolean(badgesMap[bd.id]):!1,xpRemain=Math.max(0,(g.nextLevelXp||250)-(g.totalXp||0)),nextLv=(g.level||1)+1,isCelebrate=!!(t.portalXpCelebrateTs&&Date.now()-t.portalXpCelebrateTs<1800),ledgerOpen=!!t.portalXpLedgerOpen;const activeDaysN=g.activeDaysCount||1,checkInDaysN=g.checkInConsecutiveDays||0,streakDaysN=g.streakDays||0,monthActiveN=g.monthActiveDays||1,periodReadyXp=(g.dailyStudyReady&&!g.todayClaimed?g.dailyRewardAmt||25:0)+(g.weeklyStudyReady&&!g.weekClaimed?g.weeklyRewardAmt||100:0)+(g.monthlyStudyReady&&!g.monthClaimed?g.monthlyRewardAmt||300:0),questsOpen=t.portalXpQuestsOpen!==!1,badgesOpen=!!t.portalXpBadgesOpen,_lvlStart=g.levelStartXp||0,_lvlSpan=Math.max(1,(g.nextLevelXp||_lvlStart+1)-_lvlStart),_lvlInto=Math.min(_lvlSpan,Math.max(0,(g.totalXp||0)-_lvlStart)),_xpSig=[g.totalXp,g.levelPct,g.unclaimedCount,g.unclaimedPotentialXp,g.todayClaimed,g.weekClaimed,g.monthClaimed,g.dailyStudyReady,g.weeklyStudyReady,g.monthlyStudyReady,g.checkedInToday,g.checkInNextAmt,g.checkInCycleDay,checkInDaysN,g.todayXp,g.weekXp,g.monthXp,g.todayActivityXp,g.weekQuestions,g.weekChapters,g.weekTests,g.weekFocusMins,g.todayQuestions,g.todayFocusMins,g.todayTests,g.todayChapters,g.weekActiveDays,monthActiveN,g.monthQuestions,g.monthTests,g.spinsRemaining,g.doubleXpActive,g.doubleXpMinsLeft,g.targetBonusPending,g.streakShields,g.badgesCount,Object.keys(badgesMap).sort().join(","),Object.keys(ciDates).length,ciShieldIso,qTab,ledgerOpen,!!t.portalXpCalOpen,isCelebrate,t.studyMedium,qData.readyCount,qData.readyXp,qData.all.filter(q=>q.claimed).length,i.length,h,m,x,!!t.portalXpBadgesModalOpen,!!t.portalXpBadgeDetailOpen,t.portalXpBadgeDetailId||"",!!t.portalXpBuffSheetOpen,t.portalXpBuffSheetKind||""].join("|");if(ot._s===_xpSig)return ot._h;let calHtml="";if(t.portalXpCalOpen){const yr=now.getFullYear(),mo=now.getMonth(),firstDow=(new Date(yr,mo,1).getDay()+6)%7,daysInMo=new Date(yr,mo+1,0).getDate(),cells=[];for(let b=0;b<firstDow;b++)cells.push('<span class="xp-cal-cell is-pad" aria-hidden="true"></span>');for(let dy=1;dy<=daysInMo;dy++){const iso=`${yr}-${String(mo+1).padStart(2,"0")}-${String(dy).padStart(2,"0")}`,checked=Boolean(ciDates[iso]>0),shielded=!checked&&ciShieldIso===iso,isToday=dy===now.getDate();cells.push(`<span class="xp-cal-cell ${checked?"is-checked":shielded?"is-shield":""} ${isToday?"is-today":""}" title="${e.escAttr(iso)}${checked?" · +"+ciDates[iso]+" XP":shielded?" · Shield Saved":""}">${dy}${checked?"✓":shielded?"🛡":""}</span>`)}calHtml=`<div class="xp-cal-wrap"><div class="xp-cal-head"><span>📆 ${e.esc(monthLabel)} · ${Object.keys(ciDates).filter(k=>k.startsWith(g.monthKey)).length}/${daysInMo} ${e.t("days","दिन")}</span><span>14d +50 · 21d +75 · 30d +150 XP</span></div><div class="xp-cal-weekdays">${wdEn.map((w,idx)=>`<span>${e.t(w,wdHi[idx])}</span>`).join("")}</div><div class="xp-cal-grid">${cells.join("")}</div></div>`}const I=[{ico:"☀️",title:e.t("Daily Active Study","दैनिक सक्रिय अध्ययन"),sub:e.t(`${activeDaysN} active day${activeDaysN===1?"":"s"} · Auto-credited daily`,`${activeDaysN} सक्रिय दिन · प्रतिदिन स्वतः मिलता है`),formula:e.t("15 XP per active study day","15 XP प्रति सक्रिय अध्ययन दिन"),earned:g.dailyActiveXp||0,cap:450},{ico:"📅",title:e.t("Daily Check-In Streak","दैनिक चेक-इन स्ट्रीक"),sub:e.t(`${checkInDaysN}-day consecutive check-in streak`,`${checkInDaysN} दिन लगातार चेक-इन`),formula:e.t("7-day cycle +15 to +100 XP · Day 14/21/30 milestones","7-दिन चक्र +15 से +100 XP · मासिक बोनस"),earned:g.checkInTotalXp||0,cap:0},{ico:"🎡",title:e.t("Daily Spins, Target Boost & 2× XP","डेली स्पिन, टारगेट बूस्ट व 2× XP"),sub:`${gm.spins&&gm.spins.totalSpinsUsed||0} ${e.t("total spins · Boosts & shields","कुल स्पिन · बूस्टर व शील्ड")}`,formula:e.t("5 free daily spins + 2× XP + Target Boost","रोज़ 5 मुफ़्त स्पिन + 2× XP + लक्ष्य बूस्ट"),earned:g.spinAndBuffTotalXp||0,cap:0},{ico:"🏆",title:e.t("Weekly & Monthly Quests","साप्ताहिक व मासिक क्वेस्ट"),sub:`${qData.all.filter(q=>q.claimed).length}/${qData.all.length} ${e.t("milestone quests claimed","माइलस्टोन क्वेस्ट क्लेम")}`,formula:e.t("Questions, chapters, mock tests & accuracy goals","प्रश्न, अध्याय, मॉक टेस्ट व सटीकता लक्ष्य"),earned:g.questClaimedXp||0,cap:0},{ico:"🎁",title:e.t("Period Claim Bonuses","अवधि बोनस रिवॉर्ड"),sub:`${claimedSummary} ${e.t("claims collected","क्लेम प्राप्त")}`,formula:e.t("Daily +25 · Weekly +100 · Monthly +300","दैनिक +25 · साप्ताहिक +100 · मासिक +300"),earned:g.claimedXp||0,cap:0},{ico:"📝",title:e.t("Mock & Board Tests","मॉक व बोर्ड टेस्ट"),sub:`${i.length} ${i.length===1?e.t("Test","टेस्ट"):e.t("Tests","टेस्ट")} · ${g.avgScorePct}% ${e.t("Avg Accuracy","औसत सटीकता")}`,formula:e.t("35 XP/test + 1.5×accuracy","35 XP/टेस्ट + 1.5×सटीकता"),earned:g.testsXp,cap:450},{ico:"⚡",title:e.t("Practice Qs & Flashcards","अभ्यास प्रश्न व फ़्लैशकार्ड"),sub:`${h} ${e.t("QuickRev","क्विक-रिवीज़न")} · ${m} ${e.t("Test Qs","टेस्ट प्रश्न")} · ${x} ${e.t("Cards","कार्ड")}`,formula:e.t("3 XP per solved item","प्रति प्रश्न/कार्ड 3 XP"),earned:g.practiceXp,cap:350},{ico:"⏱",title:e.t("Reading & Focus Timer","अध्ययन व फ़ोकस समय"),sub:`${g.focusMinutes} ${e.t("min focused study logged","मिनट फ़ोकस अध्ययन")}`,formula:e.t("1.5 XP per minute","1.5 XP प्रति मिनट"),earned:g.focusXp,cap:250},{ico:"📖",title:e.t("Completed Chapters","पूर्ण किए गए अध्याय"),sub:`${g.completedChapters} ${e.t("chapters marked complete","अध्याय पूर्ण चिह्नित")}`,formula:e.t("12 XP per chapter","12 XP प्रति अध्याय"),earned:g.chaptersXp,cap:200},{ico:"🔥",title:e.t("Daily Study Streak","लगातार अध्ययन स्ट्रीक"),sub:e.t(`${streakDaysN}-day continuous streak`,`${streakDaysN} दिन की सक्रिय स्ट्रीक`),formula:e.t("10 XP per streak day","10 XP प्रति दिन"),earned:g.streakXp,cap:150}];return (ot._s=_xpSig,ot._h=`
       <section class="xp-hub-page ${isCelebrate?"is-celebrate":""}" id="portalXpHubPage" aria-label="${e.t("XP & Rewards Hub","XP और रिवॉर्ड हब")}">
         ${isCelebrate?`<div class="xp-confetti-layer" aria-hidden="true">${[1,2,3,4,5,6,7,8,9,10,11,12].map(n=>`<span class="xp-conf-p xp-conf-p${n}"></span>`).join("")}</div>`:""}
         <header class="xp-hub-topbar">
@@ -1596,7 +1596,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
                       <div class="bar-track xp-quest-track"><div class="bar-fill xp-bar-fill ${q.pct>=100?"high":"mid"}" style="--pct:${q.pct}"></div></div>
                       <span class="xp-quest-ratio">${q.current}/${q.goal}</span>
                     </div>
-                    ${q.claimed?`<button type="button" class="btn btn-sm xp-quest-cta is-done" disabled>✓ ${e.t("Claimed","क्लेम")}</button>`:q.claimable?`<button type="button" class="btn btn-primary btn-sm xp-quest-cta" data-claim-quest="${e.esc(q.scope+":"+q.id)}">${e.t("Claim","क्लेम करें")}</button>`:`<button type="button" class="btn btn-sm xp-quest-cta" data-quest-action="${e.esc(q.actionType)}">${q.actionType==="checkin"?e.t("Check In →","चेक-इन →"):e.t("Go →","आगे →")}</button>`}
+                    ${q.claimed?`<button type="button" class="btn btn-sm xp-quest-cta is-done" disabled>✓ ${e.t("Claimed","क्लेम")}</button>`:q.claimable?`<button type="button" class="btn btn-primary btn-sm xp-quest-cta" data-claim-quest="${e.escAttr(q.scope+":"+q.id)}">${e.t("Claim","क्लेम करें")}</button>`:`<button type="button" class="btn btn-sm xp-quest-cta" data-quest-action="${e.escAttr(q.actionType)}">${q.actionType==="checkin"?e.t("Check In →","चेक-इन →"):e.t("Go →","आगे →")}</button>`}
                   </div>
                 </div>
               `).join("")}
@@ -1649,7 +1649,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           <div class="xp-badges-modal-body">
             <div class="xp-badges-grid">
               ${badgesList.map(b=>{const owned=Boolean(badgesMap[b.id]);return`
-                <button type="button" class="xp-badge-card ${owned?"is-owned":"is-locked"}" data-badge-info="${e.esc(b.id)}" title="${e.esc(e.t(b.descEn,b.descHi))}">
+                <button type="button" class="xp-badge-card ${owned?"is-owned":"is-locked"}" data-badge-info="${e.escAttr(b.id)}" title="${e.escAttr(e.t(b.descEn,b.descHi))}">
                   <span class="xp-badge-ico" aria-hidden="true">${b.ico}</span>
                   <span class="xp-badge-copy">
                     <span class="xp-badge-name">${e.esc(e.t(b.nameEn,b.nameHi))}</span>
@@ -1661,7 +1661,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
         </div>
       </div>`:""}
-      ${t.portalXpBadgeDetailOpen?`<div class="onboarding-backdrop xp-badge-sheet-backdrop" id="portalBadgeSheetBackdrop" role="dialog" aria-modal="true" aria-label="${e.t("Badge Details","बैज विवरण")}">
+      ${t.portalXpBadgeDetailOpen&&bd?`<div class="onboarding-backdrop xp-badge-sheet-backdrop" id="portalBadgeSheetBackdrop" role="dialog" aria-modal="true" aria-label="${e.t("Badge Details","बैज विवरण")}">
         <div class="onboarding-modal xp-badge-sheet-modal">
           <div class="xp-modal-head" style="margin-bottom:8px;">
             <div>
@@ -1671,15 +1671,15 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
           <div class="xp-badge-sheet-body">
             <div class="xp-badge-detail">
-              <span class="xp-badge-detail-ico" aria-hidden="true">${bd?bd.ico:"🏅"}</span>
+              <span class="xp-badge-detail-ico" aria-hidden="true">${bd.ico||"🏅"}</span>
               <div class="xp-badge-detail-copy">
                 <div class="xp-badge-detail-status">${bdOwned?e.t("Unlocked","अनलॉक"):e.t("Locked","लॉक")}</div>
-                <div class="xp-badge-detail-name">${bd?e.esc(e.t(bd.nameEn,bd.nameHi)):""}</div>
-                <div class="xp-badge-detail-desc">${bd?e.esc(e.t(bd.descEn,bd.descHi)):e.t("No criteria available","मानदंड उपलब्ध नहीं")}</div>
-                <div class="xp-badge-detail-reward">${bd?e.t("+${xp} XP Bonus","+${xp} XP बोनस").replace("${xp}",String(bd.rewardXp||0)):e.t("+0 XP Bonus","+0 XP बोनस")}</div>
+                <div class="xp-badge-detail-name">${e.esc(e.t(bd.nameEn,bd.nameHi))}</div>
+                <div class="xp-badge-detail-desc">${e.esc(e.t(bd.descEn,bd.descHi))}</div>
+                <div class="xp-badge-detail-reward">${e.t("+${xp} XP Bonus","+${xp} XP बोनस").replace("${xp}",String(bd.rewardXp||0))}</div>
               </div>
             </div>
-            <button type="button" class="btn btn-primary btn-sm xp-badge-detail-cta" id="btnBadgeDetailAction">${e.t("Go to Action →","क्रिया पर जाएँ →")}</button>
+            <button type="button" class="btn btn-primary btn-sm xp-badge-detail-cta" id="btnBadgeDetailAction" data-badge-action="${e.escAttr(bd.actionType||"quests")}">${bd.actionType==="spin"?e.t("Open Spin Wheel →","स्पिन व्हील खोलें →"):bd.actionType==="checkin"?e.t("Go to Daily Check-In →","दैनिक चेक-इन पर जाएँ →"):bd.actionType==="target"?e.t("Go to Target →","टारगेट पर जाएँ →"):e.t("View Quests →","क्वेस्ट देखें →")}</button>
           </div>
         </div>
       </div>`:""}
@@ -1697,13 +1697,13 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
               <div class="xp-buff-sheet-title">${e.t("Streak Shield","स्ट्रीक शील्ड")}</div>
               <div class="xp-buff-sheet-desc">${e.t("Shields auto-save your Daily Check-In streak if you miss 1 study day. Earn shields from quests and spins. Max 3 shields.","शील्ड आपके दैनिक चेक-इन स्ट्रीक को अपने आप बचाती है अगर आप 1 दिन पढ़ाई से चूक जाते हैं। शील्ड क्वेस्ट और स्पिन से कमाएँ। अधिकतम 3 शील्ड।")}</div>
               <div class="xp-buff-sheet-row"><span>${e.t("Current","वर्तमान")}</span><strong>${gm.buffs&&gm.buffs.streakShields||0} / 3</strong></div>
-              <button type="button" class="btn btn-sm xp-buff-sheet-cta">${e.t("Close","बंद करें")}</button>
+              <button type="button" class="btn btn-sm xp-buff-sheet-cta" id="btnPortalBuffSheetCta" data-buff-cta="shield">${e.t("Close","बंद करें")}</button>
             </div>`:`<div class="xp-buff-sheet-card">
               <div class="xp-buff-sheet-ico" aria-hidden="true">⚡</div>
               <div class="xp-buff-sheet-title">${e.t("Target Boost & 2× XP","टारगेट बूस्ट व 2× XP")}</div>
               <div class="xp-buff-sheet-desc">${e.t("Win Target Boosters or 2× XP on the Daily 5-Spin Wheel. Complete today's 3-step Daily Target to claim your boost.","डेली 5-स्पिन व्हील से टारगेट बूस्टर या 2× XP जीतें। अपना बूस्ट क्लेम करने के लिए आज का 3-स्टेप डेली टारगेट पूरा करें।")}</div>
               <div class="xp-buff-sheet-row"><span>${e.t("Active","सक्रिय")}</span><strong>${g.doubleXpActive?e.t("Yes","हाँ"):e.t("No","नहीं")}</strong></div>
-              <button type="button" class="btn btn-primary btn-sm xp-buff-sheet-cta">${e.t("Go to Target →","टारगेट पर जाएँ →")}</button>
+              <button type="button" class="btn btn-primary btn-sm xp-buff-sheet-cta" id="btnPortalBuffSheetCta" data-buff-cta="boost">${e.t("Go to Target →","टारगेट पर जाएँ →")}</button>
             </div>`}
           </div>
         </div>
@@ -1745,7 +1745,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           `:""}
         </div>
       </div>
-    `}_sn(spinHtml,"renderPortalSpinModalHtml");function K(){if(!t.portalLeaderboardPageOpen||!e.isPortalFeatureActive("leaderboard"))return"";const g=t.portalLeaderboardConfig||{},i=t.portalLeaderboardData||{},h=Math.max(5,Math.min(50,Number(g.maxEntries)||25)),m=(Array.isArray(i.entries)?i.entries:[]).slice(0,h),x=i.myEntry,f=t.portalLeaderboardScope,I=e.computePortalStudyXp(),l=!!(t.portalGoogleAuth&&t.portalGoogleAuth.signedIn);const lbClientRanked=f==="monthly"||f==="streak"||f==="accuracy"||f==="badges",lbBadgesOf=r=>Number(r.badgesCount!=null?r.badgesCount:r.badges!=null?r.badges:Array.isArray(r.badge_ids)?r.badge_ids.length:0)||0,lbMetricOf=(r,sc)=>sc==="streak"?Number(e.parsePortalStudyXpTag(r.mode_tag).streak||0):sc==="accuracy"?Number(r.accuracy_pct||0):sc==="badges"?lbBadgesOf(r):Number(r.month_xp||r.monthly_xp||r.composite_xp||r.score||0),lbEmpty={all:["No scores recorded yet. Study, practice, or tap Sync XP to claim Rank #1!","अभी कोई स्कोर दर्ज नहीं है। अभ्यास करें या ⭐ दबाकर रैंक #1 पाएँ!"],weekly:["No weekly scores yet. Study this week or tap Sync XP to claim Rank #1!","इस सप्ताह के कोई स्कोर नहीं हैं। इस सप्ताह पढ़ें या ⭐ दबाकर रैंक #1 पाएँ!"],monthly:["No monthly scores yet. Study this month or tap Sync XP to claim Rank #1!","इस माह के कोई स्कोर नहीं हैं। इस माह पढ़ें या ⭐ दबाकर रैंक #1 पाएँ!"],mega:["No mega test scores yet. Attempt a mock test to claim Rank #1!","अभी कोई मेगा टेस्ट स्कोर नहीं है। मॉक टेस्ट देकर रैंक #1 पाएँ!"],streak:["No streaks recorded yet. Check in daily to claim Rank #1!","अभी कोई स्ट्रीक दर्ज नहीं है। रोज़ चेक-इन करके रैंक #1 पाएँ!"],accuracy:["No accuracy scores yet. Solve quizzes accurately to claim Rank #1!","अभी कोई सटीकता स्कोर नहीं है। सही हल करके रैंक #1 पाएँ!"],badges:["No badges unlocked yet. Complete quests to earn Scholar Badges and claim Rank #1!","अभी कोई बैज नहीं खुला है। क्वेस्ट पूरे करके स्कॉलर बैज पाएँ और रैंक #1 पाएँ!"]},mSorted=lbClientRanked?m.slice().sort((a,b)=>lbMetricOf(b,f)-lbMetricOf(a,f)):m;return`
+    `}_sn(spinHtml,"renderPortalSpinModalHtml");function K(){if(!t.portalLeaderboardPageOpen||!e.isPortalFeatureActive("leaderboard"))return"";const g=t.portalLeaderboardConfig||{},i=t.portalLeaderboardData||{},h=Math.max(5,Math.min(50,Number(g.maxEntries)||25)),m=(Array.isArray(i.entries)?i.entries:[]).slice(0,h),x=i.myEntry,f=t.portalLeaderboardScope,I=e.computePortalStudyXp(),l=!!(t.portalGoogleAuth&&t.portalGoogleAuth.signedIn);const lbClientRanked=f==="monthly"||f==="streak"||f==="accuracy"||f==="badges",lbBadgesOf=r=>Number(r.badges_count!=null?r.badges_count:r.badgesCount!=null?r.badgesCount:r.badges!=null&&typeof r.badges=="number"?r.badges:Array.isArray(r.badges)?r.badges.length:Array.isArray(r.badge_ids)?r.badge_ids.length:0)||0,lbStreakOf=r=>Math.max(Number(r.streak_days!=null?r.streak_days:r.streakDays!=null?r.streakDays:0)||0,Number(e.parsePortalStudyXpTag(r.mode_tag).streak||0)),lbMetricOf=(r,sc)=>sc==="streak"?lbStreakOf(r):sc==="accuracy"?Number(r.accuracy_pct||0):sc==="badges"?lbBadgesOf(r):Number(r.month_xp||r.monthly_xp||r.composite_xp||r.total_xp||r.score||0),lbEmpty={all:["No scores recorded yet. Study, practice, or tap Sync XP to claim Rank #1!","अभी कोई स्कोर दर्ज नहीं है। अभ्यास करें या ⭐ दबाकर रैंक #1 पाएँ!"],weekly:["No weekly scores yet. Study this week or tap Sync XP to claim Rank #1!","इस सप्ताह के कोई स्कोर नहीं हैं। इस सप्ताह पढ़ें या ⭐ दबाकर रैंक #1 पाएँ!"],monthly:["No monthly scores yet. Study this month or tap Sync XP to claim Rank #1!","इस माह के कोई स्कोर नहीं हैं। इस माह पढ़ें या ⭐ दबाकर रैंक #1 पाएँ!"],mega:["No mega test scores yet. Attempt a mock test to claim Rank #1!","अभी कोई मेगा टेस्ट स्कोर नहीं है। मॉक टेस्ट देकर रैंक #1 पाएँ!"],streak:["No streaks recorded yet. Check in daily to claim Rank #1!","अभी कोई स्ट्रीक दर्ज नहीं है। रोज़ चेक-इन करके रैंक #1 पाएँ!"],accuracy:["No accuracy scores yet. Solve quizzes accurately to claim Rank #1!","अभी कोई सटीकता स्कोर नहीं है। सही हल करके रैंक #1 पाएँ!"],badges:["No badges unlocked yet. Complete quests to earn Scholar Badges and claim Rank #1!","अभी कोई बैज नहीं खुला है। क्वेस्ट पूरे करके स्कॉलर बैज पाएँ और रैंक #1 पाएँ!"]},mSorted=lbClientRanked?m.slice().sort((a,b)=>lbMetricOf(b,f)-lbMetricOf(a,f)):m;return`
       <section class="lb-page" id="portalLeaderboardPage" aria-label="${e.t("AbhyasOS Topper Leaderboard","AbhyasOS टॉपर लीडरबोर्ड")}">
         <div class="lb-page-head">
           <div class="lb-page-head-copy">
@@ -1758,7 +1758,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           <div class="lb-scroll-inner">
           ${g.enabled===!1?`<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${e.t("Leaderboard is currently hidden by the Administrator.","लीडरबोर्ड अभी एडमिन द्वारा छिपाया गया है।")}</div>`:!l&&g.allowGuestView===!1?`<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${e.t("Sign in to view the Leaderboard.","लीडरबोर्ड देखने के लिए साइन इन करें।")}</div>`:`
           <div class="lb-controls xp-hub-card lb-card">
-            <div class="lb-seg" role="tablist" aria-label="${e.t("Leaderboard filter","लीडरबोर्ड फ़िल्टर")}">
+            <div class="lb-seg" id="portalLbSegTabs" role="tablist" aria-label="${e.t("Leaderboard filter","लीडरबोर्ड फ़िल्टर")}">
               <button type="button" class="btn btn-sm ${f==="all"?"btn-primary":""}" role="tab" aria-selected="${f==="all"}" data-p-lb-scope="all">${e.t("All-Bihar XP","संपूर्ण बिहार XP")}</button>
               <button type="button" class="btn btn-sm ${f==="weekly"?"btn-primary":""}" role="tab" aria-selected="${f==="weekly"}" data-p-lb-scope="weekly">${e.t("Weekly XP","साप्ताहिक XP")}</button>
               <button type="button" class="btn btn-sm ${f==="monthly"?"btn-primary":""}" role="tab" aria-selected="${f==="monthly"}" data-p-lb-scope="monthly">${e.t("Monthly XP","मासिक XP")}</button>
@@ -1770,7 +1770,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div class="lb-filter-row">
               <select id="selectPortalLbDistrict" class="lb-district-select" aria-label="${e.t("District","ज़िला")}">
                 <option value="all" ${t.portalLeaderboardDistrict==="all"?"selected":""}>${e.t("All 38 Districts","सभी 38 जिले")}</option>
-                ${e.BIHAR_DISTRICTS_PORTAL.map(r=>`<option value="${e.esc(r)}" ${t.portalLeaderboardDistrict===r?"selected":""}>${e.esc(r)}</option>`).join("")}
+                ${e.BIHAR_DISTRICTS_PORTAL.map(r=>`<option value="${e.escAttr(r)}" ${t.portalLeaderboardDistrict===r?"selected":""}>${e.esc(r)}</option>`).join("")}
               </select>
               <button type="button" class="btn btn-sm lb-xp-badge-btn" id="btnPortalSyncXp" aria-label="${e.t("Sync XP","XP सिंक करें")}" title="${e.t("Sync your Study XP now","अपना Study XP अभी सिंक करें")}">⭐ ${I.totalXp}</button>
               <button type="button" class="btn btn-sm lb-sync-btn" id="btnRefreshPortalLb" aria-label="${e.t("Sync XP","XP सिंक करें")}" title="${e.t("Sync XP","XP सिंक करें")}">🔄 ${e.t("Sync XP","XP सिंक करें")}</button>
@@ -1781,14 +1781,14 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             ${i.pendingQueueCount>0?`<span>⏳ ${i.pendingQueueCount} queued</span>`:""}
           </div>
           <div class="lb-page-list xp-hub-card lb-card lb-list-card" style="flex:1;overflow-y:auto;min-height:160px;">
-            ${t.portalLeaderboardLoading?`<div style="padding:20px;text-align:center;color:var(--muted);">⏳ ${e.t("Loading rankings...","रैंक लोड हो रही है...")}</div>`:mSorted.length===0?`<div class="lb-empty"><div class="lb-empty-ico" aria-hidden="true">🏆</div><div class="lb-empty-text">${e.t((lbEmpty[f]||lbEmpty.all)[0],(lbEmpty[f]||lbEmpty.all)[1])}</div><button type="button" class="btn btn-sm lb-empty-cta" id="btnLbEmptySync">${e.t("Sync XP Now","अभी XP सिंक करें")}</button></div>`:mSorted.map((r,ri)=>{const rk=lbClientRanked?ri+1:(r.rank||ri+1),s=rk===1?"🥇":rk===2?"🥈":rk===3?"🥉":`#${rk}`,y=e.parsePortalStudyXpTag(r.mode_tag),u=f!=="mega",P=f==="mega"?`${e.formatHalfMarkPortal(r.score)}/${Math.round(r.max_marks||70)}`:f==="streak"?`🔥 ${y.streak||0}d`:f==="accuracy"?`${Math.round(r.accuracy_pct||0)}%`:f==="badges"?`🏅 ${lbBadgesOf(r)}`:`${Math.round(lbMetricOf(r,f))} XP`;return`<div class="lb-row ${r.isMe?"me":""}">${g.showRank!==!1?`<div style="width:32px;text-align:center;font-weight:900;">${s}</div>`:""}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${e.esc(r.student_name)} ${r.isMe?`<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:var(--brand-ink,#fff);">${e.t("YOU","आप")}</span>`:""}</div>${g.showLocation!==!1?`<div style="font-size:10.6px;color:var(--muted);">${e.esc(r.district)} · ${e.esc(String(r.subject_id||"").toUpperCase())}</div>`:""}${u&&y.isXp?`<div class="lb-xp-breakdown"><span>⚡ ${y.questions} Qs</span><span>⏱ ${y.focusMinutes}m</span><span>📖 ${y.chapters} Ch</span>${g.showStreak!==!1?`<span>🔥 ${y.streak}d</span>`:""}</div>`:""}</div>${g.showScore!==!1?`<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${P}</div><div style="font-size:10.5px;color:var(--ok-ink,var(--ok));font-weight:700;">${r.accuracy_pct||0}% ${e.t("acc","सटीकता")}</div></div>`:""}</div>`}).join("")}
+            ${t.portalLeaderboardLoading?`<div style="padding:20px;text-align:center;color:var(--muted);">⏳ ${e.t("Loading rankings...","रैंक लोड हो रही है...")}</div>`:mSorted.length===0?`<div class="lb-empty"><div class="lb-empty-ico" aria-hidden="true">🏆</div><div class="lb-empty-text">${e.t((lbEmpty[f]||lbEmpty.all)[0],(lbEmpty[f]||lbEmpty.all)[1])}</div><button type="button" class="btn btn-sm lb-empty-cta" id="btnLbEmptySync">${e.t("Sync XP Now","अभी XP सिंक करें")}</button></div>`:mSorted.map((r,ri)=>{const rk=lbClientRanked?ri+1:(r.rank||ri+1),s=rk===1?"🥇":rk===2?"🥈":rk===3?"🥉":`#${rk}`,y=e.parsePortalStudyXpTag(r.mode_tag),u=f!=="mega",P=f==="mega"?`${e.formatHalfMarkPortal(r.score)}/${Math.round(r.max_marks||70)}`:f==="streak"?`🔥 ${lbStreakOf(r)}d`:f==="accuracy"?`${Math.round(r.accuracy_pct||0)}%`:f==="badges"?`🏅 ${lbBadgesOf(r)}`:`${Math.round(lbMetricOf(r,f))} XP`;return`<div class="lb-row ${r.isMe?"me":""}">${g.showRank!==!1?`<div style="width:32px;text-align:center;font-weight:900;">${s}</div>`:""}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${e.esc(r.student_name)} ${r.isMe?`<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:var(--brand-ink,#fff);">${e.t("YOU","आप")}</span>`:""}</div>${g.showLocation!==!1?`<div style="font-size:10.6px;color:var(--muted);">${e.esc(r.district)} · ${e.esc(String(r.subject_id||"").toUpperCase())}</div>`:""}${u&&y.isXp?`<div class="lb-xp-breakdown"><span>⚡ ${y.questions} Qs</span><span>⏱ ${y.focusMinutes}m</span><span>📖 ${y.chapters} Ch</span>${g.showStreak!==!1?`<span>🔥 ${y.streak}d</span>`:""}</div>`:""}</div>${g.showScore!==!1?`<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${P}</div><div style="font-size:10.5px;color:var(--ok-ink,var(--ok));font-weight:700;">${r.accuracy_pct||0}% ${e.t("acc","सटीकता")}</div></div>`:""}</div>`}).join("")}
           </div>
           <div class="lb-pinned-me xp-hub-card lb-card">
             <div style="font-size:10.5px;font-weight:800;opacity:0.85;">${l?`${e.t("YOUR PINNED RANK","आपकी पिन की गई रैंक")} · ${I.totalXp} XP (${I.practiceQuestions} Qs · ${I.focusMinutes}m · ${I.completedChapters} Ch)`:e.t("GUEST PREVIEW · SIGN IN TO SYNC YOUR RANK","गेस्ट प्रीव्यू · अपनी रैंक सिंक करने के लिए साइन इन करें")}</div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;flex-wrap:wrap;">
               <div><strong>${l?i.myRank>0?`#${i.myRank}`:"Unranked":e.t("Guest","अतिथि")}</strong> · ${e.esc(i.myName||"Student")} (${e.esc(i.myDistrict||"Patna")})</div>
               <div style="display:flex;align-items:center;gap:8px;">
-                <span style="font-weight:900;">${x&&l?f!=="mega"?`${Math.round(x.composite_xp!=null?x.composite_xp:x.score||0)} XP · ${x.accuracy_pct||0}%`:`${e.formatHalfMarkPortal(x.score)}/${Math.round(x.max_marks||70)} · ${x.accuracy_pct||0}%`:`${I.totalXp} XP`}</span>
+                <span style="font-weight:900;">${x&&l?f==="mega"?x.mode_tag==="mega"?`${e.formatHalfMarkPortal(x.score)}/${Math.round(x.max_marks||70)} · ${x.accuracy_pct||0}%`:e.t("No Mega Test","कोई मेगा टेस्ट नहीं"):f==="streak"?`🔥 ${Math.max(lbStreakOf(x),I.streakDays||0)}d · ${x.accuracy_pct||0}%`:f==="accuracy"?`${x.accuracy_pct||0}%`:f==="badges"?`🏅 ${Math.max(lbBadgesOf(x),I.badgesCount||0)} · ${I.totalXp} XP`:`${Math.round(lbMetricOf(x,f))} XP · ${x.accuracy_pct||0}%`:f==="mega"?e.t("No Mega Test","कोई मेगा टेस्ट नहीं"):f==="streak"?`🔥 ${I.streakDays||0}d`:`${I.totalXp} XP`}</span>
                 ${l?"":`<button type="button" class="btn btn-primary btn-sm" id="btnPortalLbSignInNow">${e.t("Sign In","साइन इन")}</button>`}
               </div>
             </div>

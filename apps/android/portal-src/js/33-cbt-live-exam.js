@@ -277,7 +277,7 @@
                 <button type="button" class="btn-save-q ${saved ? "saved" : ""}" data-save-${entry.kind}="${entry.idx}">${saved ? "★" : "🔖"}</button>
               </div>
               ${entry.draft ? `<div style="margin-top:8px;padding:9px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);font-size:13px;white-space:pre-wrap;" class="${isUrDraft ? "rtl-urdu" : ""}" dir="${isUrDraft ? "rtl" : "ltr"}"><strong style="font-size:11.2px;color:var(--muted);display:block;margin-bottom:3px;direction:ltr;">${fn.t("Your Submitted Answer:", "आपका उत्तर:")}</strong>${fn.esc(entry.draft)}</div>` : `<div style="margin-top:6px;font-size:12px;color:var(--muted);">${entry.hasPhoto ? fn.t("📷 Handwritten answer photo submitted.", "📷 हस्तलिखित उत्तर फ़ोटो सबमिट की गई।") : fn.t("Unattempted subjective question.", "यह दीर्घ प्रश्न अनुत्तरित रहा।")}</div>`}
-              ${photoThumb ? `<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:6px;"><img src="${fn.esc(photoThumb)}" alt="Submitted handwritten answer" class="ocr-photo-thumb" /></div>` : ""}
+              ${photoThumb ? `<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:6px;"><img src="${fn.escAttr(photoThumb)}" alt="Submitted handwritten answer" class="ocr-photo-thumb" /></div>` : ""}
               ${fn.renderPortalAutoGradeCard(cbId)}
               <div class="rubric-box" style="margin-top:8px;">
                 <div style="font-weight:800;font-size:12.4px;color:var(--brand-dark);">${fn.t(`Official ${entry.maxMarks}-Mark NCERT Marking Key:`, `आधिकारिक ${entry.maxMarks}-अंक NCERT अंकन बिंदु:`)}</div>
@@ -421,7 +421,7 @@
           </div>
           ${isListening ? `<div class="cbt-voice-live-banner">🔴 ${fn.t("Listening live...", "लाइव सुन रहा है...")} ${state.cbtVoiceInterim ? `<em>"${fn.esc(state.cbtVoiceInterim)}"</em>` : ""}</div>` : ""}
           ${state.cbtVoiceStatus ? `<div class="cbt-voice-status">${fn.esc(state.cbtVoiceStatus)}</div>` : ""}
-          ${photoThumb ? `<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:8px;"><img src="${fn.esc(photoThumb)}" alt="Scanned handwritten answer" class="ocr-photo-thumb" /><button type="button" class="btn btn-sm" data-cbt-clear-photo="${cbId}">✕ ${fn.t("Remove Photo", "फ़ोटो हटाएं")}</button></div>` : ""}
+          ${photoThumb ? `<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:8px;"><img src="${fn.escAttr(photoThumb)}" alt="Scanned handwritten answer" class="ocr-photo-thumb" /><button type="button" class="btn btn-sm" data-cbt-clear-photo="${cbId}">✕ ${fn.t("Remove Photo", "फ़ोटो हटाएं")}</button></div>` : ""}
           <div class="cbt-editor-wrap">
             <textarea id="cbtSubjEditor" class="cbt-editor-ta ${isUrEditor ? "rtl-urdu" : ""}" dir="${isUrEditor ? "rtl" : "ltr"}" ${isUrEditor ? 'lang="ur"' : ""} data-cbt-subj-kind="${kind}" data-cbt-subj-idx="${curIdx}" placeholder="${isUrdu ? "اپنا جواب یہاں لکھیں یا 🎙️ بول کر / 📷 فوٹو اسکین کر کے درج کریں..." : fn.t(`Type your ${maxMarks}-mark answer here, or use 🎙️ Voice Input / 📷 Photo Scan. Auto-graded after exam submit.`, `अपना ${maxMarks}-अंक का उत्तर यहाँ लिखें, या 🎙️ बोलकर लिखें / 📷 फ़ोटो स्कैन करें। परीक्षा सबमिट पर AI द्वारा स्वतः मूल्यांकन होगा।`)}">${fn.esc(draft)}</textarea>
             <div class="cbt-editor-meta">
@@ -471,7 +471,7 @@
             <div style="display:flex;align-items:center;gap:6px;">
               <span class="cbt-q-marks-pill">${state.activeSection === "A" ? "1 Mark" : state.activeSection === "B" ? "2 Marks" : "5 Marks"}</span>
               <span class="cbt-q-status-tag st-${tileStatus}">${statusTextMap[tileStatus] || ""}</span>
-              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${fn.esc(state.activeTest.subjectId || "")}" data-report-chapter="${fn.esc((curSecList[curIdx] || {}).chapterTitle || "")}" data-report-qtype="${state.activeSection === "A" ? "mcq" : "subjective"}" data-report-qtext="${fn.esc(encodeURIComponent(String((curSecList[curIdx] || {}).questionEn || (curSecList[curIdx] || {}).question || "")))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
+              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${fn.escAttr(state.activeTest.subjectId || "")}" data-report-chapter="${fn.escAttr((curSecList[curIdx] || {}).chapterTitle || "")}" data-report-qtype="${state.activeSection === "A" ? "mcq" : "subjective"}" data-report-qtext="${fn.escAttr(encodeURIComponent(String((curSecList[curIdx] || {}).questionEn || (curSecList[curIdx] || {}).question || "")))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
             </div>
           </div>
           ${questionStageHtml}

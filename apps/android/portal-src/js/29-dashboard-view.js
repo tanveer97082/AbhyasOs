@@ -473,7 +473,7 @@
             const sciName = fn.t("Science", "विज्ञान");
             const sciSub = scienceSubs.map((x) => fn.subjectShortLabel(x)).join(" · ");
             return `
-                <div class="mastery-subject-row" data-open-subject-popup="__science__" role="button" tabindex="0" aria-label="${fn.esc(sciName)} ${sciencePct}%">
+                <div class="mastery-subject-row" data-open-subject-popup="__science__" role="button" tabindex="0" aria-label="${fn.escAttr(sciName)} ${sciencePct}%">
                   <div class="mastery-sub-top">
                     <div class="mastery-sub-left">
                       <span class="mastery-sub-code">🧪</span>
@@ -496,7 +496,7 @@
           const subCode = String(s.id || "").slice(0, 3).toUpperCase();
           const subLabel = fn.subjectShortLabel(s);
           return `
-                <div class="mastery-subject-row" data-open-subject-popup="${fn.esc(s.id)}" role="button" tabindex="0" aria-label="${fn.esc(subLabel)} ${pct}%">
+                <div class="mastery-subject-row" data-open-subject-popup="${fn.escAttr(s.id)}" role="button" tabindex="0" aria-label="${fn.escAttr(subLabel)} ${pct}%">
                   <div class="mastery-sub-top">
                     <div class="mastery-sub-left">
                       <span class="mastery-sub-code">${fn.esc(subCode)}</span>
@@ -561,7 +561,7 @@
         analyticsBody = `
         ${histSubs.length > 1 ? `<div class="d3-trend-filters" style="margin-bottom:7px;"><button type="button" class="d3-filter-chip ${state.dashTrendSubject === "all" ? "active" : ""}" data-dash-trend-sub="all">${fn.t("All", "सभी")}</button>${histSubs.map((sid) => {
           const sObj = subs.find((x) => x.id === sid);
-          return `<button type="button" class="d3-filter-chip ${state.dashTrendSubject === sid ? "active" : ""}" data-dash-trend-sub="${fn.esc(sid)}">${fn.esc(sObj ? fn.subjectShortLabel(sObj) : sid)}</button>`;
+          return `<button type="button" class="d3-filter-chip ${state.dashTrendSubject === sid ? "active" : ""}" data-dash-trend-sub="${fn.escAttr(sid)}">${fn.esc(sObj ? fn.subjectShortLabel(sObj) : sid)}</button>`;
         }).join("")}</div>` : ""}
         ${trendSvg}
       `;
@@ -621,14 +621,14 @@
       midwayNotes.slice(0, 3).forEach((it) => {
         const isUrN = fn.isUrduSubjectPortal(it.subjectId);
         continueItems.push(`
-        <div class="continue-study-item" data-sub-id="${fn.esc(it.subjectId)}">
+        <div class="continue-study-item" data-sub-id="${fn.escAttr(it.subjectId)}">
           <div ${isUrN ? 'class="rtl-urdu" dir="rtl" lang="ur" style="min-width:0;flex:1;"' : 'style="min-width:0;flex:1;"'}>
             <div class="continue-study-badge">${fn.renderPortalSubjectBadge(it.subjectId, fn.useEnglishFor(it.subjectId))} <span>${fn.t("Reading in Progress", "अधूरा अध्याय पठन")}</span></div>
             <div style="font-weight:800;font-size:12.4px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${isUrN ? `${fn.esc(it.subjectName || "उर्दू")} · سبق ${it.chapterId}: ${fn.esc(it.chapterTitle || "")}` : `${fn.esc(it.subjectName || it.subjectId)} · Ch ${it.chapterId}: ${fn.esc(it.chapterTitle || "")}`}</div>
           </div>
           <div style="display:flex;gap:6px;flex-shrink:0;">
-            <button type="button" class="btn btn-primary btn-sm" data-action="open-notes" data-sub="${fn.esc(it.subjectId)}" data-ch="${it.chapterId}">▶ ${fn.t("Continue", "जारी रखें")}</button>
-            <button type="button" class="btn btn-sm" data-portal-dismiss-note-sub="${fn.esc(it.subjectId)}" data-portal-dismiss-note-ch="${it.chapterId}">✕</button>
+            <button type="button" class="btn btn-primary btn-sm" data-action="open-notes" data-sub="${fn.escAttr(it.subjectId)}" data-ch="${it.chapterId}">▶ ${fn.t("Continue", "जारी रखें")}</button>
+            <button type="button" class="btn btn-sm" data-portal-dismiss-note-sub="${fn.escAttr(it.subjectId)}" data-portal-dismiss-note-ch="${it.chapterId}">✕</button>
           </div>
         </div>
       `);
@@ -636,7 +636,7 @@
       if (validMidwayRev) {
         const revSubObj = fn.subjectSummaryById(validMidwayRev.subjectId);
         continueItems.push(`
-        <div class="continue-study-item" data-sub-id="${fn.esc(validMidwayRev.subjectId)}">
+        <div class="continue-study-item" data-sub-id="${fn.escAttr(validMidwayRev.subjectId)}">
           <div style="min-width:0;flex:1;">
             <div class="continue-study-badge">${fn.renderPortalSubjectBadge(validMidwayRev.subjectId, fn.useEnglishFor(validMidwayRev.subjectId))} <span>${fn.t("Unfinished Revision", "अधूरा रिवीज़न")}</span></div>
             <div style="font-weight:800;font-size:12.4px;color:var(--ink);">${fn.esc(revSubObj ? fn.subjectShortLabel(revSubObj) : validMidwayRev.subjectId)} · Ch ${validMidwayRev.chapterId}</div>

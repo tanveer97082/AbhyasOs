@@ -493,7 +493,7 @@
     <div class="ep-score" data-ep-score>0 / ${counts.current} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
     ${currentHtml}
     ${extraHtml}
-    ${counts.extra > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : ""}
+    ${counts.extra > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${escAttr(showLabel)}" data-hide-label="${escAttr(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : ""}
   </div>`;
   }
   function renderAbhyasChapterWiseHtml(exam, isEn) {

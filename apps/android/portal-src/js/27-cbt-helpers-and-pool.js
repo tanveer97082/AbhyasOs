@@ -2,6 +2,7 @@
     const { shared, state, fn } = ctx;
     const {
       esc: _sharedEsc,
+      escAttr: _sharedEscAttr,
       escMath: _sharedEscMath,
       getBoardBlueprint: _sharedGetBoardBlueprint,
       hashStr: _sharedHashStr,
@@ -838,6 +839,9 @@
     function esc2(str) {
       return _sharedEsc(str);
     }
+    function escAttr2(str) {
+      return _sharedEscAttr ? _sharedEscAttr(str) : String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
     function escMath2(str) {
       return String(_sharedEscMath(str) || "").replace(/&lt;(\/?(?:sup|sub))&gt;/gi, "<$1>").replace(/&lt;span\s+class=(?:&quot;|&#39;)math-(vec|frac|num|den)(?:&quot;|&#39;)&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="math-$1">$2</span>');
     }
@@ -1080,6 +1084,7 @@
       loadModelPaper,
       loadModelPaperAsync,
       esc: esc2,
+      escAttr: escAttr2,
       escMath: escMath2,
       sanitizeHttpUrlPortal,
       safeStorageGetPortal,

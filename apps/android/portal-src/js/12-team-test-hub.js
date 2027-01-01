@@ -147,7 +147,7 @@
         const scoped = callbacks.getTeamTestSubjectScope?.(examSel.value, classSel.value);
         const opts = scoped && scoped.length ? scoped : teamSubjectOptions(examSel.value, classSel.value);
         const prev = subjectSel.value;
-        subjectSel.innerHTML = opts.map((o) => `<option value="${esc(o.value)}" ${o.value === prev ? "selected" : ""}>${esc(o.label)}</option>`).join("");
+        subjectSel.innerHTML = opts.map((o) => `<option value="${escAttr(o.value)}" ${o.value === prev ? "selected" : ""}>${esc(o.label)}</option>`).join("");
         if (!opts.some((o) => o.value === subjectSel.value)) subjectSel.value = opts[0]?.value || "";
       };
       populateSubjects();
@@ -608,7 +608,7 @@
         const chip = days === null ? `<span style="font-size:11px;color:#94a3b8">${esc(isEn ? "date not set" : "तारीख सेट नहीं")}</span>` : days < 0 ? `<span style="font-size:11px;font-weight:900;color:#64748b">${esc(isEn ? "date passed" : "तारीख बीत गई")}</span>` : `<span style="font-size:11px;font-weight:900;background:${r2.color};color:#fff;border-radius:12px;padding:2px 8px">${days} ${isEn ? "days left" : "दिन बचे"}</span>`;
         return `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:5px 0;border-bottom:1px solid #e2e8f0">
             <strong style="font-size:12.5px;min-width:110px">${esc(isEn ? r2.labelEn : r2.labelHi)}</strong>
-            <input type="date" class="ep-select" data-dual-date-input="${r2.key}" value="${esc(val)}" aria-label="${esc(isEn ? r2.labelEn : r2.labelHi)}">
+            <input type="date" class="ep-select" data-dual-date-input="${r2.key}" value="${escAttr(val)}" aria-label="${escAttr(isEn ? r2.labelEn : r2.labelHi)}">
             ${chip}
           </div>`;
       }).join("")}
@@ -626,9 +626,9 @@
       const r2 = 26;
       const circ = 2 * Math.PI * r2;
       return `<div style="text-align:center;flex:1;min-width:100px">
-              <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="${esc(isEn ? e.labelEn : e.labelHi)} ${pct}%">
+              <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="${escAttr(isEn ? e.labelEn : e.labelHi)} ${pct}%">
                 <circle cx="32" cy="32" r="${r2}" fill="none" stroke="#e2e8f0" stroke-width="6"></circle>
-                <circle cx="32" cy="32" r="${r2}" fill="none" stroke="${esc(e.color)}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${circ - circ * pct / 100}" transform="rotate(-90 32 32)"></circle>
+                <circle cx="32" cy="32" r="${r2}" fill="none" stroke="${escAttr(e.color)}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${circ - circ * pct / 100}" transform="rotate(-90 32 32)"></circle>
                 <text x="32" y="37" text-anchor="middle" font-size="13" font-weight="900" fill="#0f172a">${pct}%</text>
               </svg>
               <div style="font-weight:900;font-size:12.5px;color:#0f172a">${esc(isEn ? e.labelEn : e.labelHi)}</div>
@@ -736,8 +736,8 @@
                 <span title="Board">B ${tick(true, false)}</span>
                 <span title="NEET">N ${tick(!neetExtra, !group.neet)}</span>
                 <span title="JEE">J ${tick(!jeeExtra, !group.jee)}</span>
-                <button type="button" class="ep-openbtn" data-dual-open-notes="${esc(sid)}" data-dual-chapter-id="${ch.i}" style="padding:4px 9px;font-size:11.5px">📚 ${isEn ? "Notes" : "Notes"}</button>
-                <button type="button" class="ep-openbtn" data-dual-open-revision="${esc(sid)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${isEn ? "Revise" : "Revision"}</button>
+                <button type="button" class="ep-openbtn" data-dual-open-notes="${escAttr(sid)}" data-dual-chapter-id="${ch.i}" style="padding:4px 9px;font-size:11.5px">📚 ${isEn ? "Notes" : "Notes"}</button>
+                <button type="button" class="ep-openbtn" data-dual-open-revision="${escAttr(sid)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${isEn ? "Revise" : "Revision"}</button>
               </div>`;
                 if (hideRow) {
                   extraRows.push(row);
@@ -759,7 +759,7 @@
           if (extraCount > 0) {
             const showLabel = isEn ? `Show extra-syllabus chapters (${extraCount} hidden)` : `Extra-syllabus chapters दिखाएँ (${extraCount} छिपे हैं)`;
             const hideLabel = isEn ? `Hide extra-syllabus chapters (${extraCount})` : `Extra-syllabus chapters छिपाएँ (${extraCount})`;
-            extraSlotEl.innerHTML = `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`;
+            extraSlotEl.innerHTML = `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${escAttr(showLabel)}" data-hide-label="${escAttr(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`;
           }
         } catch {
           syllabusEl.textContent = isEn ? "Could not load merged syllabus." : "संयुक्त syllabus लोड नहीं हुआ।";

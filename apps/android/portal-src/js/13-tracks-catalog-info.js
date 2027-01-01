@@ -4,7 +4,7 @@
     { en: "NTA official site", hi: "NTA आधिकारिक साइट", url: "https://nta.ac.in/" }
   ];
   function jeeLinkChip(label, url) {
-    return `<a href="${esc(url)}" target="_blank" rel="noopener" style="display:inline-block;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;font-size:12px;border-radius:20px;padding:5px 10px;margin:2px;text-decoration:none">${esc(label)}</a>`;
+    return `<a href="${escAttr(url)}" target="_blank" rel="noopener" style="display:inline-block;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;font-size:12px;border-radius:20px;padding:5px 10px;margin:2px;text-decoration:none">${esc(label)}</a>`;
   }
   function groupPapersByYear(papers) {
     const map = /* @__PURE__ */ new Map();
@@ -41,7 +41,7 @@
     const mainYears = groupPapersByYear(Array.isArray(feed.mainPapers) ? feed.mainPapers : []);
     const generatedLabel = feed.generatedAt ? `${isEn ? "Auto-fetched" : "Auto-fetch"}: ${esc(feed.generatedAt.slice(0, 16).replace("T", " "))} UTC` : "";
     const notifHtml = notifications.length === 0 ? `<p class="ep-pattern">${isEn ? "No notification fetched right now — the sync runs daily from the official NTA site." : "अभी कोई सूचना fetch नहीं हुई — sync रोज़ आधिकारिक NTA साइट से चलता है।"}</p>` : notifications.slice(0, 10).map(
-      (nItem) => `<div style="padding:6px 0;border-bottom:1px solid #e2e8f0"><a href="${esc(nItem.url)}" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700;font-size:13px;text-decoration:none">${esc(nItem.title)}</a>${nItem.year ? ` <span class="ep-subj">${esc(String(nItem.year))}</span>` : ""}</div>`
+      (nItem) => `<div style="padding:6px 0;border-bottom:1px solid #e2e8f0"><a href="${escAttr(nItem.url)}" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700;font-size:13px;text-decoration:none">${esc(nItem.title)}</a>${nItem.year ? ` <span class="ep-subj">${esc(String(nItem.year))}</span>` : ""}</div>`
     ).join("");
     const advHtml = advYears.slice(0, 3).map(
       (g) => `<div style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><div style="font-weight:800;font-size:13px;margin-bottom:4px">JEE Advanced ${g.year} (${g.items.length} ${isEn ? "papers" : "पेपर"})</div><div>${g.items.map((p) => jeeLinkChip(`${p.label || "Paper"}${p.language ? " · " + p.language : ""}`, p.url)).join("")}</div></div>`
@@ -561,14 +561,14 @@
                     <div class="course-pill-row">
                       ${grp.items.map(
         (p) => `<button type="button" class="course-pill-btn ${isPillActive(p) ? "active" : ""}"
-                            data-course-pick="${esc(p.id)}"
-                            data-course-class="${esc(p.classLevel)}"
-                            data-course-board="${esc(p.board)}"
-                            data-course-goal="${esc(p.goalCategory)}"
-                            data-course-track="${esc(p.targetTrackId)}"
-                            data-course-stream="${esc(p.stream || "")}"
-                            data-course-medium="${esc(p.studyMedium || "")}"
-                            data-course-lang="${esc(p.activeLanguageSubject || "")}">
+                            data-course-pick="${escAttr(p.id)}"
+                            data-course-class="${escAttr(p.classLevel)}"
+                            data-course-board="${escAttr(p.board)}"
+                            data-course-goal="${escAttr(p.goalCategory)}"
+                            data-course-track="${escAttr(p.targetTrackId)}"
+                            data-course-stream="${escAttr(p.stream || "")}"
+                            data-course-medium="${escAttr(p.studyMedium || "")}"
+                            data-course-lang="${escAttr(p.activeLanguageSubject || "")}">
                             ${esc(isEn ? p.labelEn : p.labelHi)}
                           </button>`
       ).join("")}
@@ -586,12 +586,12 @@
                         <div class="course-pill-row">
                           ${cat.pills.map(
         (p) => `<button type="button" class="course-pill-btn ${isPillActive(p) ? "active" : ""}"
-                                data-course-pick="${esc(p.id)}"
-                                data-course-class="${esc(p.classLevel)}"
-                                data-course-board="${esc(p.board)}"
-                                data-course-goal="${esc(p.goalCategory)}"
-                                data-course-track="${esc(p.targetTrackId)}"
-                                data-course-stream="${esc(p.stream || "")}">
+                                data-course-pick="${escAttr(p.id)}"
+                                data-course-class="${escAttr(p.classLevel)}"
+                                data-course-board="${escAttr(p.board)}"
+                                data-course-goal="${escAttr(p.goalCategory)}"
+                                data-course-track="${escAttr(p.targetTrackId)}"
+                                data-course-stream="${escAttr(p.stream || "")}">
                                 ${esc(isEn ? p.labelEn : p.labelHi)}
                               </button>`
       ).join("")}
@@ -722,7 +722,7 @@
   }
   function renderCountdownCardHtml(opts) {
     const hasMultiYears = Array.isArray(opts.availYears) && opts.availYears.length > 1;
-    const yearPillsHtml = hasMultiYears ? `<div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}</div>` : "";
+    const yearPillsHtml = hasMultiYears ? `<div class="countdown-year-pills" role="group" aria-label="${escAttr(opts.yearAriaLabel)}">${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}</div>` : "";
     if (!opts.activeSlot) {
       return `
       <section class="countdown-card">
@@ -756,22 +756,22 @@
         </div>
         <div class="countdown-grid">
           <div class="countdown-box">
-            <div class="countdown-val" id="${esc(opts.daysId)}">${daysStr}</div>
+            <div class="countdown-val" id="${escAttr(opts.daysId)}">${daysStr}</div>
             <div class="countdown-lbl">${esc(opts.daysLabel)}</div>
           </div>
           <div class="countdown-box">
-            <div class="countdown-val" id="${esc(opts.hoursId)}">${String(cdParts.hours).padStart(2, "0")}</div>
+            <div class="countdown-val" id="${escAttr(opts.hoursId)}">${String(cdParts.hours).padStart(2, "0")}</div>
             <div class="countdown-lbl">${esc(opts.hoursLabel)}</div>
           </div>
           <div class="countdown-box">
-            <div class="countdown-val" id="${esc(opts.minsId)}">${String(cdParts.mins).padStart(2, "0")}</div>
+            <div class="countdown-val" id="${escAttr(opts.minsId)}">${String(cdParts.mins).padStart(2, "0")}</div>
             <div class="countdown-lbl">${esc(opts.minsLabel)}</div>
           </div>
         </div>
         ${hasPills ? `<div class="countdown-pills">
           ${opts.pills.map(
       (item) => `
-            <button type="button" class="countdown-pill ${item.subjectId === opts.selectedSubjectId ? "active" : ""}" data-cd-sub="${esc(item.subjectId)}">${esc(opts.useEn ? item.labelEn : item.labelHi)}</button>
+            <button type="button" class="countdown-pill ${item.subjectId === opts.selectedSubjectId ? "active" : ""}" data-cd-sub="${escAttr(item.subjectId)}">${esc(opts.useEn ? item.labelEn : item.labelHi)}</button>
           `
     ).join("")}
         </div>` : ""}
@@ -801,7 +801,7 @@
       <div style="font-size:13px;color:#334155;line-height:1.55">${esc(detailLine)}</div>
       <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
         📄 <strong>${sourceLabel}: ${esc(item.source || kindLabel)}</strong><br>
-        <a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;word-break:break-all">${esc(safeUrl)}</a>
+        <a href="${escAttr(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;word-break:break-all">${esc(safeUrl)}</a>
       </div>
     </article>`;
   }
@@ -814,7 +814,7 @@
     const newTag = isUnread ? ` · ${useEn ? "NEW" : "नया"}` : "";
     const openLbl = useEn ? "Official Portal / PDF" : "आधिकारिक पोर्टल / PDF";
     return `
-    <article class="notice-item ${isUnread ? "unread" : ""}" data-notice-read="${esc(id)}">
+    <article class="notice-item ${isUnread ? "unread" : ""}" data-notice-read="${escAttr(id)}">
       <div class="notice-meta">
         <span>${esc(n2.circularNo || "BSEB")} · ${esc(n2.category || "board")}${newTag}</span>
         <span class="tabular-nums">${esc(n2.issuedDate || "")}</span>
@@ -823,7 +823,7 @@
       ${summary ? `<div class="notice-summary">${esc(summary)}</div>` : ""}
       <div class="notice-actions-row">
         <span class="notice-source-text">${esc(sourceHost)}</span>
-        <a href="${esc(sanitizeHttpUrl(targetUrl, "https://biharboardonline.bihar.gov.in/"))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm notice-open-link" data-notice-open-id="${esc(id)}">🔗 ${openLbl}</a>
+        <a href="${escAttr(sanitizeHttpUrl(targetUrl, "https://biharboardonline.bihar.gov.in/"))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm notice-open-link" data-notice-open-id="${escAttr(id)}">🔗 ${openLbl}</a>
       </div>
     </article>
   `;

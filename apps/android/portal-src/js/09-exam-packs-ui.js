@@ -163,7 +163,7 @@
     <p class="ep-qtext">${esc(qText)}</p>
     <div class="ep-opts">${opts}</div>
     <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
-    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${esc(item.subject)}" data-report-chapter="${esc(item.chapter)}" data-report-qtype="${esc(item.qtype || "mcq")}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
+    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${escAttr(item.subject)}" data-report-chapter="${escAttr(item.chapter)}" data-report-qtype="${escAttr(item.qtype || "mcq")}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
   </div>`;
   }
   function formatMockClock(secs) {
@@ -307,7 +307,7 @@
     <p class="ep-qtext">${esc(qText)}</p>
     <div class="ep-opts">${opts}</div>
     <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
-    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${esc(qItem.subject)}" data-report-qtype="mcq" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
+    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${escAttr(qItem.subject)}" data-report-qtype="mcq" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
   </div>`;
   }
   function renderExamPackHtml(pack, opts) {
@@ -318,8 +318,8 @@
     const groupLabel = (lvl) => {
       const packs = EXAM_TRACK_PACKS.filter((p) => p.level === lvl);
       const label = lvl === "top" ? isEn ? "⭐ Top Level — Under-10 National Exams" : "⭐ टॉप लेवल — 10वीं से नीचे राष्ट्रीय परीक्षाएँ" : isEn ? "Foundation / State / School Olympiads" : "Foundation / राज्य / स्कूल ओलंपियाड";
-      const options = packs.map((p) => `<option value="${esc(p.trackId)}" ${p.trackId === selectedTrackId ? "selected" : ""}>${esc(isEn ? p.titleEn : p.titleHi)}</option>`).join("");
-      return `<optgroup label="${esc(label)}">${options}</optgroup>`;
+      const options = packs.map((p) => `<option value="${escAttr(p.trackId)}" ${p.trackId === selectedTrackId ? "selected" : ""}>${esc(isEn ? p.titleEn : p.titleHi)}</option>`).join("");
+      return `<optgroup label="${escAttr(label)}">${options}</optgroup>`;
     };
     const tabs = [
       { id: "notes", en: "📚 Notes", hi: "📚 Notes" },
@@ -336,14 +336,14 @@
     const cachedSets = epPyqSetsCache.get(pack.trackId);
     const pyqSetsHtml = pack.hasLazyPyqSets
       ? cachedSets
-        ? `<div data-ep-pyq-sets="${esc(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="loaded">${renderPyqSetsHtml(cachedSets, isEn)}</div>`
-        : `<div data-ep-pyq-sets="${esc(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="idle"><p class="ep-note">${isEn ? "Full practice paper sets load automatically when you open this tab." : "इस टैब को खोलने पर पूरे अभ्यास प्रश्नपत्र सेट अपने-आप लोड होंगे।"}</p></div>`
+        ? `<div data-ep-pyq-sets="${escAttr(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="loaded">${renderPyqSetsHtml(cachedSets, isEn)}</div>`
+        : `<div data-ep-pyq-sets="${escAttr(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="idle"><p class="ep-note">${isEn ? "Full practice paper sets load automatically when you open this tab." : "इस टैब को खोलने पर पूरे अभ्यास प्रश्नपत्र सेट अपने-आप लोड होंगे।"}</p></div>`
       : renderPyqSetsHtml(pack.pyqSets || [], isEn);
     const revisionHtml = pack.revision.map(
       (card) => `<div class="ep-revcard"><b>${esc(isEn ? card.titleEn : card.titleHi)}</b><span>${esc(isEn ? card.factEn : card.factHi)}</span></div>`
     ).join("");
     return `${EP_STYLE}
-<section class="ep-card ${isTop ? "" : "ep-foundation"}" aria-label="${esc(title)}">
+<section class="ep-card ${isTop ? "" : "ep-foundation"}" aria-label="${escAttr(title)}">
   <div class="ep-head">
     <div>
       <span class="ep-badge">${isTop ? isEn ? "⭐ TOP LEVEL" : "⭐ टॉप लेवल" : isEn ? "FOUNDATION" : "FOUNDATION"}</span>

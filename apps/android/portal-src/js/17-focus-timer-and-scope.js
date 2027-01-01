@@ -204,7 +204,7 @@
           </div>
           <div class="focus-clock-group">
             <div class="focus-clock-readout ${isRunningHere ? displayRemaining <= 60 ? "low" : "running" : ""}" data-portal-focus-clock>${formatPortalFocusClock(displayRemaining)}</div>
-            <button type="button" class="btn ${isRunningHere ? "" : "btn-primary"} btn-sm" id="btnPortalFocusStartPause" data-sub="${fn.esc(subjectId)}" data-ch="${chapterId}" data-title="${fn.esc(chapterTitle)}">
+            <button type="button" class="btn ${isRunningHere ? "" : "btn-primary"} btn-sm" id="btnPortalFocusStartPause" data-sub="${fn.escAttr(subjectId)}" data-ch="${chapterId}" data-title="${fn.escAttr(chapterTitle)}">
               ${isRunningHere ? `⏸ ${fn.t("Pause", "रोकें")}` : hasProgressHere ? `▶ ${fn.t("Resume", "जारी रखें")}` : `▶ ${fn.t("Start", "शुरू करें")}`}
             </button>
           </div>
@@ -215,7 +215,7 @@
         ${ft.statusMsg ? `<div class="focus-status-note">✓ ${fn.esc(ft.statusMsg)}</div>` : ""}
         <div class="focus-controls-row">
           <div class="focus-preset-group" role="group" aria-label="${fn.t("Timer duration", "टाइमर अवधि")}">
-            ${presets.map((m) => `<button type="button" class="focus-preset-btn ${activeDuration === m ? "active" : ""}" data-portal-focus-preset="${m}" data-sub="${fn.esc(subjectId)}" data-ch="${chapterId}" data-title="${fn.esc(chapterTitle)}">${m}m</button>`).join("")}
+            ${presets.map((m) => `<button type="button" class="focus-preset-btn ${activeDuration === m ? "active" : ""}" data-portal-focus-preset="${m}" data-sub="${fn.escAttr(subjectId)}" data-ch="${chapterId}" data-title="${fn.escAttr(chapterTitle)}">${m}m</button>`).join("")}
           </div>
           <div class="focus-action-btns">
             ${hasProgressHere ? `<button type="button" class="btn btn-ok btn-sm" id="btnPortalFocusLogNow">✓ ${fn.t("Complete & Log", "सत्र दर्ज करें")}</button>` : ""}
@@ -227,7 +227,7 @@
           <div class="focus-log-panel">
             <div class="focus-log-head">
               <span>${fn.t("Recent Sessions · This Chapter", "हाल के सत्र · यह अध्याय")}</span>
-              ${chHistory.length > 0 ? `<button type="button" class="btn btn-sm" id="btnPortalFocusClearLog" data-sub="${fn.esc(subjectId)}" data-ch="${chapterId}">${fn.t("Clear Chapter Log", "लॉग हटाएं")}</button>` : ""}
+              ${chHistory.length > 0 ? `<button type="button" class="btn btn-sm" id="btnPortalFocusClearLog" data-sub="${fn.escAttr(subjectId)}" data-ch="${chapterId}">${fn.t("Clear Chapter Log", "लॉग हटाएं")}</button>` : ""}
             </div>
             ${chHistory.length === 0 ? `<div style="font-size:11.6px;color:var(--muted);">${fn.t("No focus sessions logged for this chapter yet. Start the countdown to record your first revision block.", "इस अध्याय के लिए अभी कोई फ़ोकस सत्र दर्ज नहीं है। पहला रिवीज़न ब्लॉक रिकॉर्ड करने के लिए टाइमर शुरू करें।")}</div>` : `<div class="focus-log-list">
                   ${chHistory.map((entry) => {

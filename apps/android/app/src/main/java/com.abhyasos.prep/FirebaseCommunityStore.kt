@@ -275,15 +275,32 @@ object FirebaseCommunityStore {
         val modeTag = input.optString("modeTag", "practice").take(32)
         val nowIso = utcIsoNow()
 
+        val gu = GoogleSignInManager.currentUser(appCtx)
+        val badgesArr = input.optJSONArray("badges")
+        val badgesCount = if (input.has("badgesCount")) {
+            input.optInt("badgesCount", 0).coerceAtLeast(0)
+        } else {
+            badgesArr?.length() ?: 0
+        }
+        val streakDays = input.optInt("streakDays", 0).coerceIn(0, 3650)
+        val totalXp = input.optDouble("totalXp", input.optDouble("score", 0.0)).coerceAtLeast(0.0)
+
         val entry = JSONObject().apply {
             put("id", "fb_loc_${System.currentTimeMillis()}_${UUID.randomUUID().toString().take(6)}")
             put("device_uuid", uuid)
+            if (gu != null && gu.uid.isNotBlank()) put("uid", gu.uid)
             put("student_name", name)
             put("district", district)
             put("subject_id", input.optString("subjectId", "biology").take(32))
             put("event_id", input.optString("eventId").ifBlank { JSONObject.NULL })
             put("mode_tag", modeTag)
             put("score", input.optDouble("score", 0.0).coerceAtLeast(0.0))
+            if (modeTag.startsWith("xp:")) {
+                put("total_xp", totalXp)
+                put("composite_xp", totalXp)
+            }
+            put("streak_days", streakDays)
+            put("badges_count", badgesCount)
             put("max_marks", input.optDouble("maxMarks", 70.0).coerceAtLeast(1.0))
             put("accuracy_pct", input.optInt("accuracyPct", 0).coerceIn(0, 100))
             put("duration_sec", input.optInt("durationSec", 0).coerceAtLeast(0))
@@ -295,7 +312,9 @@ object FirebaseCommunityStore {
         updated.put(entry)
         for (i in 0 until cached.length()) {
             val item = cached.optJSONObject(i) ?: continue
-            if (modeTag.startsWith("xp:") && item.optString("device_uuid") == uuid && item.optString("mode_tag").startsWith("xp:")) {
+            val itemIsMe = item.optString("device_uuid") == uuid ||
+                (gu != null && gu.uid.isNotBlank() && (item.optString("device_uuid") == gu.uid || item.optString("uid") == gu.uid))
+            if (modeTag.startsWith("xp:") && itemIsMe && item.optString("mode_tag").startsWith("xp:")) {
                 continue
             }
             if (updated.length() < 200) updated.put(item)
@@ -303,13 +322,11 @@ object FirebaseCommunityStore {
         AppPreferences.saveCachedLeaderboardJson(appCtx, updated.toString())
 
         var syncedCloud = false
-        val gu = GoogleSignInManager.currentUser(appCtx)
         if (isConfigured(appCtx) && gu != null && gu.uid.isNotBlank()) {
             val token = fetchFreshIdToken(appCtx)
             if (token != null) {
                 val role = GoogleSignInManager.getResolvedUserRole(appCtx).ifBlank { "student" }
                 val avgScore = input.optInt("accuracyPct", 0).coerceIn(0, 100)
-                val streakDays = input.optInt("streakDays", 0).coerceIn(0, 3650)
                 val rosterOk = runCatching {
                     restCommitDoc(
                         "district_roster/${gu.uid}",
@@ -321,6 +338,8 @@ object FirebaseCommunityStore {
                             "state" to "Bihar",
                             "role" to role,
                             "avgScore" to avgScore,
+                            "totalXp" to totalXp.toLong(),
+                            "badgesCount" to badgesCount,
                             "streakDays" to streakDays,
                             "completedChapters" to input.optInt("completedChapters", 0).coerceAtLeast(0),
                             "testsCount" to input.optInt("testsCount", 1).coerceAtLeast(0),
@@ -340,6 +359,8 @@ object FirebaseCommunityStore {
                                 "district" to district,
                                 "state" to "Bihar",
                                 "avgScore" to avgScore,
+                                "totalXp" to totalXp.toLong(),
+                                "badgesCount" to badgesCount,
                                 "streakDays" to streakDays,
                                 "badgeUnlocked" to true,
                             ),
@@ -366,6 +387,7 @@ object FirebaseCommunityStore {
     ): JSONObject = withContext(Dispatchers.IO) {
         val appCtx = context.applicationContext
         val myUuid = AppPreferences.getOrCreateDeviceUuid(appCtx)
+        val myUid = GoogleSignInManager.currentUser(appCtx)?.uid.orEmpty()
         val configured = isConfigured(appCtx)
         var remoteSynced = false
         if (configured) {
@@ -376,21 +398,43 @@ object FirebaseCommunityStore {
                 val existingLocal = runCatching { JSONArray(AppPreferences.getCachedLeaderboardJson(appCtx)) }.getOrDefault(JSONArray())
                 val merged = JSONArray()
                 val seenIds = HashSet<String>()
+                val remoteUids = HashSet<String>()
+                val localByUid = HashMap<String, JSONObject>()
+                for (i in 0 until existingLocal.length()) {
+                    val item = existingLocal.optJSONObject(i) ?: continue
+                    val u = item.optString("uid").ifBlank { item.optString("device_uuid") }.trim()
+                    if (u.isNotBlank() && item.optString("mode_tag").startsWith("xp:") && !localByUid.containsKey(u)) {
+                        localByUid[u] = item
+                    }
+                }
                 remoteDocs.forEach { d ->
                     val uid = d.optString("uid").trim()
                     if (uid.isBlank()) return@forEach
+                    remoteUids.add(uid)
                     val rowId = "topper_$uid"
                     seenIds.add(rowId)
+                    val localXpRow = localByUid[uid]
+                    val remoteXp = d.optDouble("totalXp", localXpRow?.optDouble("total_xp", localXpRow.optDouble("score", 0.0)) ?: 0.0)
+                    val remoteStreak = d.optInt("streakDays", localXpRow?.optInt("streak_days", 0) ?: 0)
+                    val remoteBadges = d.optInt("badgesCount", localXpRow?.optInt("badges_count", 0) ?: 0)
+                    val remoteModeTag = localXpRow?.optString("mode_tag")?.takeIf { it.startsWith("xp:") } ?: "topper"
                     merged.put(JSONObject().apply {
                         put("id", rowId)
+                        put("uid", uid)
                         put("device_uuid", uid)
-                        put("student_name", d.optString("name", "Topper").take(36))
-                        put("district", d.optString("district", "Bihar").take(48))
-                        put("subject_id", "overall")
-                        put("mode_tag", "topper")
-                        put("score", d.optDouble("avgScore", 0.0))
-                        put("max_marks", 100.0)
-                        put("accuracy_pct", d.optInt("avgScore", 0).coerceIn(0, 100))
+                        put("student_name", d.optString("name", localXpRow?.optString("student_name") ?: "Topper").take(36))
+                        put("district", d.optString("district", localXpRow?.optString("district") ?: "Bihar").take(48))
+                        put("subject_id", localXpRow?.optString("subject_id")?.ifBlank { "overall" } ?: "overall")
+                        put("mode_tag", remoteModeTag)
+                        put("score", if (remoteXp > 0.0) remoteXp else d.optDouble("avgScore", 0.0))
+                        if (remoteXp > 0.0) {
+                            put("total_xp", remoteXp)
+                            put("composite_xp", remoteXp)
+                        }
+                        put("streak_days", remoteStreak)
+                        put("badges_count", remoteBadges)
+                        put("max_marks", if (remoteXp > 0.0) 1990.0 else 100.0)
+                        put("accuracy_pct", d.optInt("avgScore", localXpRow?.optInt("accuracy_pct", 0) ?: 0).coerceIn(0, 100))
                         put("duration_sec", 0)
                         put("created_at", d.optString("updatedAt").ifBlank { utcIsoNow() })
                     })
@@ -398,7 +442,10 @@ object FirebaseCommunityStore {
                 for (i in 0 until existingLocal.length()) {
                     val item = existingLocal.optJSONObject(i) ?: continue
                     val id = item.optString("id")
-                    if (!id.startsWith("topper_") && !seenIds.contains(id) && merged.length() < 200) {
+                    val itemUid = item.optString("uid").ifBlank { item.optString("device_uuid") }
+                    val dupXpMerged = item.optString("mode_tag").startsWith("xp:") &&
+                        ((myUid.isNotBlank() && myUid in remoteUids && (itemUid == myUid || itemUid == myUuid)) || itemUid in remoteUids)
+                    if (!id.startsWith("topper_") && !seenIds.contains(id) && !dupXpMerged && merged.length() < 200) {
                         merged.put(item)
                     }
                 }
@@ -414,17 +461,21 @@ object FirebaseCommunityStore {
             if (districtFilter.isNotBlank() && !districtFilter.equals("all", ignoreCase = true)) {
                 if (!row.optString("district").equals(districtFilter, ignoreCase = true)) continue
             }
+            val rowMode = row.optString("mode_tag")
             if (scope == "mega") {
                 if (eventId.isNotBlank() && row.optString("event_id") != eventId) continue
-                if (eventId.isBlank() && row.optString("mode_tag") != "mega") continue
-            } else if (scope == "weekly") {
-                val ts = parseIsoMs(row.optString("created_at"))
-                if (ts > 0L && ts < weekAgoMs) continue
+                if (eventId.isBlank() && rowMode != "mega") continue
+            } else {
+                if (rowMode == "mega") continue
+                if (scope == "weekly") {
+                    val ts = parseIsoMs(row.optString("created_at"))
+                    if (ts > 0L && ts < weekAgoMs) continue
+                }
             }
             list.add(row)
         }
 
-        list.sortWith(compareByDescending<JSONObject> { it.optDouble("score", 0.0) }
+        list.sortWith(compareByDescending<JSONObject> { it.optDouble("composite_xp", it.optDouble("total_xp", it.optDouble("score", 0.0))) }
             .thenByDescending { it.optInt("accuracy_pct", 0) }
             .thenBy { it.optInt("duration_sec", 0) })
 
@@ -433,7 +484,9 @@ object FirebaseCommunityStore {
         var myEntry: JSONObject? = null
         list.take(100).forEachIndexed { idx, row ->
             val rank = idx + 1
-            val isMe = row.optString("device_uuid") == myUuid
+            val rowDevice = row.optString("device_uuid")
+            val rowUid = row.optString("uid")
+            val isMe = rowDevice == myUuid || (myUid.isNotBlank() && (rowDevice == myUid || rowUid == myUid))
             val copy = JSONObject(row.toString()).apply {
                 put("rank", rank)
                 put("isMe", isMe)

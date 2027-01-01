@@ -82,7 +82,7 @@
         chaptersEl.innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap">${currentIdxs.map(({ c, i }) => chip(c, i)).join("")}` + (extraIdxs.length ? `<span data-abhyas-extra-chapters style="display:none">${extraIdxs.map(({ c, i }) => chip(c, i)).join("")}</span>` : "") + `</div>`;
         const showLabel = isEn ? `Show extra-syllabus chapters (${extraIdxs.length} hidden)` : `Extra-syllabus chapters दिखाएँ (${extraIdxs.length} छिपे हैं)`;
         const hideLabel = isEn ? `Hide extra-syllabus chapters (${extraIdxs.length})` : `Extra-syllabus chapters छिपाएँ (${extraIdxs.length})`;
-        extraSlotEl.innerHTML = extraIdxs.length > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : "";
+        extraSlotEl.innerHTML = extraIdxs.length > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${escAttr(showLabel)}" data-hide-label="${escAttr(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : "";
         const first = currentIdxs[0];
         if (first) {
           const firstBtn = chaptersEl.querySelector(`[data-abhyas-chapter-idx="${first.i}"]`);
@@ -112,7 +112,7 @@
       const renderSubjects = () => {
         const entries = ABHYAS_SUBJECT_BANKS[exam];
         subjectsEl.innerHTML = entries.map(
-          (e, i) => `<button type="button" class="ep-tab ${i === 0 ? "ep-active" : ""}" data-abhyas-subject-btn="${esc(e.subject)}">${esc(e.subject)}</button>`
+          (e, i) => `<button type="button" class="ep-tab ${i === 0 ? "ep-active" : ""}" data-abhyas-subject-btn="${escAttr(e.subject)}">${esc(e.subject)}</button>`
         ).join("");
         activeSubject = entries[0]?.subject || "";
         if (activeSubject) void ensureSubjectChapters(activeSubject);
@@ -504,7 +504,7 @@
     const filtered = scope === "all" ? attempts : attempts.filter((a) => a.scope === scope);
     const attempted = filtered.filter((a) => a.attempted);
     const skippedCount = filtered.length - attempted.length;
-    const wrap = (inner) => `${EP_STYLE}<section class="ep-card" data-analysis-card aria-label="${esc(title)}">
+    const wrap = (inner) => `${EP_STYLE}<section class="ep-card" data-analysis-card aria-label="${escAttr(title)}">
       <span class="ep-badge" style="background:#0f766e;color:#fff">📊 ANALYSIS</span>
       <h3 class="ep-title">${esc(title)}</h3>
       ${inner}
@@ -542,14 +542,14 @@
       const acc = accOf(g);
       const inner = `${esc(g.label)} · ${acc}% (${g.total}Q)`;
       const style = `border:1.5px solid #e2e8f0;border-radius:10px;padding:5px 9px;font-size:11.5px;font-weight:800;cursor:pointer;${heatColor(acc, g.total)}`;
-      return g.subjectId && g.chapterId ? `<button type="button" style="${style}" data-analysis-notes="${esc(g.subjectId)}|${g.chapterId}" title="${esc(g.label)}">${inner}</button>` : `<span style="${style}">${inner}</span>`;
+      return g.subjectId && g.chapterId ? `<button type="button" style="${style}" data-analysis-notes="${escAttr(g.subjectId)}|${g.chapterId}" title="${escAttr(g.label)}">${inner}</button>` : `<span style="${style}">${inner}</span>`;
     }).join("")}</div>`;
     const weakest = groups.filter((g) => g.total >= 3).sort((x, y) => accOf(x) - accOf(y)).slice(0, 8);
     const weakestHtml = weakest.length ? `<h4 class="ep-h4">${esc(L("Weakest chapters (revise these first)", "सबसे कमज़ोर chapters (पहले इन्हें दोहराएँ)"))}</h4>${weakest.map((g) => {
       const acc = accOf(g);
       const btns = [
-        g.subjectId && g.chapterId ? `<button type="button" class="ep-openbtn" data-analysis-notes="${esc(g.subjectId)}|${g.chapterId}" style="padding:4px 9px;font-size:11.5px">📚 ${esc(L("Notes", "Notes"))}</button>` : "",
-        g.subjectId ? `<button type="button" class="ep-openbtn" data-analysis-revision="${esc(g.subjectId)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${esc(L("Revise", "Revision"))}</button>` : ""
+        g.subjectId && g.chapterId ? `<button type="button" class="ep-openbtn" data-analysis-notes="${escAttr(g.subjectId)}|${g.chapterId}" style="padding:4px 9px;font-size:11.5px">📚 ${esc(L("Notes", "Notes"))}</button>` : "",
+        g.subjectId ? `<button type="button" class="ep-openbtn" data-analysis-revision="${escAttr(g.subjectId)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${esc(L("Revise", "Revision"))}</button>` : ""
       ].join(" ");
       return `<div style="padding:6px 0;border-bottom:1px solid #e2e8f0">
             <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px"><strong>${esc(g.label)}</strong><span>${acc}% · ${g.correct}/${g.total}</span></div>
@@ -611,7 +611,7 @@
       const h = 56;
       const pts = batches.map((b, i) => `${(i * w / Math.max(1, batches.length - 1)).toFixed(1)},${(52 - Math.max(0, Math.min(100, b.pct)) / 100 * 48).toFixed(1)}`).join(" ");
       trendHtml = `<h4 class="ep-h4">${esc(L("Mock score trend", "Mock score trend"))}</h4>
-      <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:300px;height:auto" role="img" aria-label="${esc(L("Mock score trend", "Mock score trend"))}">
+      <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:300px;height:auto" role="img" aria-label="${escAttr(L("Mock score trend", "Mock score trend"))}">
         <polyline points="${pts}" fill="none" stroke="#7c3aed" stroke-width="2.5"></polyline>
         ${batches.map((b, i) => `<circle cx="${(i * w / Math.max(1, batches.length - 1)).toFixed(1)}" cy="${(52 - Math.max(0, Math.min(100, b.pct)) / 100 * 48).toFixed(1)}" r="3" fill="#7c3aed"></circle>`).join("")}
       </svg>
@@ -643,7 +643,7 @@
       );
       if (alerts.length) {
         falseHtml = `<h4 class="ep-h4" style="color:#b91c1c">${esc(L("⚠ Marked done, but accuracy is low", "⚠ पूर्ण चिह्नित, लेकिन accuracy कम है"))}</h4>${alerts.map(
-          (g) => `<div style="background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:8px;margin:5px 0;font-size:12.5px"><strong>${esc(g.label)}</strong> — ${accOf(g)}% (${g.correct}/${g.total}) ${g.subjectId ? `<button type="button" class="ep-openbtn" data-analysis-revision="${esc(g.subjectId)}" style="background:#fff;color:#0f172a;padding:3px 8px;font-size:11px">🔁 ${esc(L("Revise now", "अभी revise करें"))}</button>` : ""}</div>`
+          (g) => `<div style="background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:8px;margin:5px 0;font-size:12.5px"><strong>${esc(g.label)}</strong> — ${accOf(g)}% (${g.correct}/${g.total}) ${g.subjectId ? `<button type="button" class="ep-openbtn" data-analysis-revision="${escAttr(g.subjectId)}" style="background:#fff;color:#0f172a;padding:3px 8px;font-size:11px">🔁 ${esc(L("Revise now", "अभी revise करें"))}</button>` : ""}</div>`
         ).join("")}`;
       }
     }
@@ -684,9 +684,9 @@
         ${reasonOptions.map((o) => `<option value="${o.v}">${esc(isEn ? o.en : o.hi)}</option>`).join("")}
       </select>
       <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "What is doubtful? (required)" : "शक क्या है? विस्तार से लिखें (आवश्यक)"}</label>
-      <textarea data-report-details rows="3" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${esc(isEn ? "e.g. Answer key says B, but NCERT line says C..." : "जैसे: उत्तर कुंजी B कहती है, लेकिन NCERT पंक्ति C कहती है...")}"></textarea>
+      <textarea data-report-details rows="3" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${escAttr(isEn ? "e.g. Answer key says B, but NCERT line says C..." : "जैसे: उत्तर कुंजी B कहती है, लेकिन NCERT पंक्ति C कहती है...")}"></textarea>
       <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "Correct answer should be (optional)" : "सही उत्तर क्या होना चाहिए? (optional)"}</label>
-      <input data-report-expected type="text" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${esc(isEn ? "e.g. Option C" : "जैसे: विकल्प C")}">
+      <input data-report-expected type="text" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${escAttr(isEn ? "e.g. Option C" : "जैसे: विकल्प C")}">
       <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "Your name (optional)" : "आपका नाम (optional)"}</label>
       <input data-report-name type="text" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px">
       <div data-report-status style="font-weight:800;font-size:12.5px;margin-top:8px;min-height:16px"></div>
@@ -948,7 +948,7 @@
   }
   function renderTeamTestSubjectOptionsHtml(scope, exam, classLevel, isEn) {
     const opts = scope && scope.length ? scope : teamSubjectOptions(exam, classLevel);
-    return opts.map((o) => `<option value="${esc(o.value)}">${esc(o.label)}</option>`).join("");
+    return opts.map((o) => `<option value="${escAttr(o.value)}">${esc(o.label)}</option>`).join("");
   }
   function renderTeamTestHubHtml(opts) {
     const { isEn, presetExam = "board", classLevel: optClassLevel, subjectScope } = opts;

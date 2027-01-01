@@ -76,7 +76,7 @@
         });
         const sciTitle = fn.t("Science", "विज्ञान");
         return `
-      <div class="onboarding-backdrop" id="portalSubjectDetailBackdrop" role="dialog" aria-modal="true" aria-label="${fn.esc(sciTitle)}">
+      <div class="onboarding-backdrop" id="portalSubjectDetailBackdrop" role="dialog" aria-modal="true" aria-label="${fn.escAttr(sciTitle)}">
         <div class="onboarding-modal sub-detail-modal-card">
           <div class="sub-detail-head">
             <div class="mastery-sub-left">
@@ -133,7 +133,7 @@
                       </div>
                       <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
                         <span class="sub-detail-topic-pct weak">${t.pct}%</span>
-                        <button type="button" class="btn btn-sm" data-portal-sub-weak-fix="${fn.esc(t.sampleSubjectId || sciSubs[0].id)}" data-portal-sub-weak-ch="${t.sampleChapterId}" style="padding:3px 8px;font-size:10.6px;">${fn.t("Fix", "अभ्यास")}</button>
+                        <button type="button" class="btn btn-sm" data-portal-sub-weak-fix="${fn.escAttr(t.sampleSubjectId || sciSubs[0].id)}" data-portal-sub-weak-ch="${t.sampleChapterId}" style="padding:3px 8px;font-size:10.6px;">${fn.t("Fix", "अभ्यास")}</button>
                       </div>
                     </div>
                   `).join("")}
@@ -159,9 +159,9 @@
             </div>
           </div>
           <div class="sub-detail-actions">
-            <button type="button" class="btn btn-sm" data-portal-sub-modal-notes="${fn.esc(firstUnreadSid)}" data-portal-sub-modal-ch="${firstUnreadCh}">📖 ${fn.t("Notes", "नोट्स")}</button>
-            <button type="button" class="btn btn-sm" data-portal-sub-modal-rev="${fn.esc(sciSubs[0].id)}">⚡ ${fn.t("Revision", "रिवीज़न")}</button>
-            <button type="button" class="btn btn-primary btn-sm" data-portal-sub-modal-practice="${fn.esc(sciSubs[0].id)}">🎯 ${fn.t("Practice", "अभ्यास")}</button>
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-notes="${fn.escAttr(firstUnreadSid)}" data-portal-sub-modal-ch="${firstUnreadCh}">📖 ${fn.t("Notes", "नोट्स")}</button>
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-rev="${fn.escAttr(sciSubs[0].id)}">⚡ ${fn.t("Revision", "रिवीज़न")}</button>
+            <button type="button" class="btn btn-primary btn-sm" data-portal-sub-modal-practice="${fn.escAttr(sciSubs[0].id)}">🎯 ${fn.t("Practice", "अभ्यास")}</button>
           </div>
         </div>
       </div>
@@ -213,7 +213,7 @@
       const subjectFocusMins = focusHist.filter((e) => e && e.subjectId === subObj.id).reduce((acc, e) => acc + Math.max(0, Number(e.minutes) || 0), 0);
       const mistakeCount = (state.quickRev && Array.isArray(state.quickRev.mistakes) ? state.quickRev.mistakes : []).filter((m) => m && m.subjectId === subObj.id).length;
       return `
-      <div class="onboarding-backdrop" id="portalSubjectDetailBackdrop" role="dialog" aria-modal="true" aria-label="${fn.esc(subTitle)}">
+      <div class="onboarding-backdrop" id="portalSubjectDetailBackdrop" role="dialog" aria-modal="true" aria-label="${fn.escAttr(subTitle)}">
         <div class="onboarding-modal sub-detail-modal-card">
           <div class="sub-detail-head">
             <div class="mastery-sub-left">
@@ -270,7 +270,7 @@
                       </div>
                       <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
                         <span class="sub-detail-topic-pct weak">${t.pct}%</span>
-                        <button type="button" class="btn btn-sm" data-portal-sub-weak-fix="${fn.esc(subObj.id)}" data-portal-sub-weak-ch="${t.sampleChapterId}" style="padding:3px 8px;font-size:10.6px;">${fn.t("Fix", "अभ्यास")}</button>
+                        <button type="button" class="btn btn-sm" data-portal-sub-weak-fix="${fn.escAttr(subObj.id)}" data-portal-sub-weak-ch="${t.sampleChapterId}" style="padding:3px 8px;font-size:10.6px;">${fn.t("Fix", "अभ्यास")}</button>
                       </div>
                     </div>
                   `).join("")}
@@ -296,9 +296,9 @@
             </div>
           </div>
           <div class="sub-detail-actions">
-            <button type="button" class="btn btn-sm" data-portal-sub-modal-notes="${fn.esc(subObj.id)}" data-portal-sub-modal-ch="${openChId}">📖 ${fn.t("Notes", "नोट्स")}</button>
-            <button type="button" class="btn btn-sm" data-portal-sub-modal-rev="${fn.esc(subObj.id)}">⚡ ${fn.t("Revision", "रिवीज़न")}</button>
-            <button type="button" class="btn btn-primary btn-sm" data-portal-sub-modal-practice="${fn.esc(subObj.id)}">🎯 ${fn.t("Practice", "अभ्यास")}</button>
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-notes="${fn.escAttr(subObj.id)}" data-portal-sub-modal-ch="${openChId}">📖 ${fn.t("Notes", "नोट्स")}</button>
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-rev="${fn.escAttr(subObj.id)}">⚡ ${fn.t("Revision", "रिवीज़न")}</button>
+            <button type="button" class="btn btn-primary btn-sm" data-portal-sub-modal-practice="${fn.escAttr(subObj.id)}">🎯 ${fn.t("Practice", "अभ्यास")}</button>
           </div>
         </div>
       </div>
@@ -495,19 +495,19 @@
         <div style="display:flex;flex-direction:column;gap:10px;">
           <div>
             <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Full Name", "पूरा नाम")}</label>
-            <input type="text" id="inputPortalObName" maxlength="48" value="${fn.esc(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:600;" />
+            <input type="text" id="inputPortalObName" maxlength="48" value="${fn.escAttr(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:600;" />
           </div>
           <div>
             <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("State", "राज्य")}</label>
             <select id="selectPortalObState" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;">
               <option value="" ${!d.studentState ? "selected" : ""}>${obT("Select state", "राज्य चुनें")}</option>
-              ${obStates.map((st) => `<option value="${fn.esc(st)}" ${d.studentState === st ? "selected" : ""}>${fn.esc(st)}</option>`).join("")}
+              ${obStates.map((st) => `<option value="${fn.escAttr(st)}" ${d.studentState === st ? "selected" : ""}>${fn.esc(st)}</option>`).join("")}
             </select>
           </div>
           <div>
             <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("District / City", "ज़िला / शहर")}</label>
-            <input type="text" id="selectPortalObDistrict" list="portalObDistrictList" maxlength="48" value="${fn.esc(d.studentDistrict || "")}" placeholder="${obT("Your district / city", "अपना ज़िला / शहर")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;" />
-            <datalist id="portalObDistrictList">${obDistrictOptions.map((dist) => `<option value="${fn.esc(dist)}"></option>`).join("")}</datalist>
+            <input type="text" id="selectPortalObDistrict" list="portalObDistrictList" maxlength="48" value="${fn.escAttr(d.studentDistrict || "")}" placeholder="${obT("Your district / city", "अपना ज़िला / शहर")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;" />
+            <datalist id="portalObDistrictList">${obDistrictOptions.map((dist) => `<option value="${fn.escAttr(dist)}"></option>`).join("")}</datalist>
           </div>
         </div>
       `;
@@ -544,9 +544,9 @@
         const obIsCompetitive = d.goalCategory === "competitive";
         const obExamChosen = !!state.portalObExamChosen;
         const obCompTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile("entrance", d.classLevel || "6th", d.board || "BSEB") : [];
-        const obLockedRowsHtml = obSpec.locked.map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></div>`).join("");
-        const obCheckRowsHtml = obSpec.checks.map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" data-p-ob-subject-check="${b}" ${obEnabledBases.has(b) ? "checked" : ""} aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
-        const obComingSoonRowsHtml = (obSpec.comingSoon || []).map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px dashed var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))} <span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;margin-left:6px;">${obT("Notes not available", "Notes उपलब्ध नहीं")}</span></span><input type="checkbox" data-p-ob-comingsoon-check="${b}" ${(d.comingSoonSubjects || []).includes(b) ? "checked" : ""} aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
+        const obLockedRowsHtml = obSpec.locked.map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.escAttr(portalObSubjectLabel(b, obIsEn))}"></div>`).join("");
+        const obCheckRowsHtml = obSpec.checks.map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" data-p-ob-subject-check="${b}" ${obEnabledBases.has(b) ? "checked" : ""} aria-label="${fn.escAttr(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
+        const obComingSoonRowsHtml = (obSpec.comingSoon || []).map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px dashed var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))} <span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;margin-left:6px;">${obT("Notes not available", "Notes उपलब्ध नहीं")}</span></span><input type="checkbox" data-p-ob-comingsoon-check="${b}" ${(d.comingSoonSubjects || []).includes(b) ? "checked" : ""} aria-label="${fn.escAttr(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
         body = `
         <div class="onboarding-title">${obIsEntrance ? `🎯 ${obT("Entrance Exam & Subjects", "प्रवेश परीक्षा और विषय")}` : obIsCompetitive ? `🏆 ${obT("Olympiad / Competitive Exam", "ओलंपियाड / प्रतियोगी परीक्षा")}` : `🏫 ${obT("Board, Class & Subjects", "बोर्ड, कक्षा और विषय")}`}</div>
         <div class="onboarding-sub">${obIsEntrance ? obT("Exam chunein, fir class aur vishay set karein.", "परीक्षा चुनें, फिर कक्षा और विषय सेट करें।") : obIsCompetitive ? obT("Apna exam chunein — class aur subjects usi ke hisaab se auto-set honge.", "अपना एग्ज़ाम चुनें — कक्षा और विषय उसी के हिसाब से auto-set होंगे।") : obT("Board chunein, fir class — uske baad vishay isi page par set honge.", "बोर्ड चुनें, फिर कक्षा — उसके बाद विषय इसी पेज पर सेट होंगे।")}</div>
@@ -576,7 +576,7 @@
           <label style="${obFieldLabel}">🏆 ${obT("Olympiad / Competitive Exam", "ओलंपियाड / प्रतियोगी परीक्षा")}</label>
           <select id="selectPortalObCompTrack" style="${obSelectStyle}">
             <option value="" ${!state.portalObCompChosen ? "selected" : ""}>${obT("Select exam", "परीक्षा चुनें")}</option>
-            ${obCompTracks.map((tr) => `<option value="${fn.esc(tr.id)}" ${d.targetTrackId === tr.id ? "selected" : ""}>${fn.esc(tr.badge || "🏆")} ${fn.esc(tr.name || tr.id)}</option>`).join("")}
+            ${obCompTracks.map((tr) => `<option value="${fn.escAttr(tr.id)}" ${d.targetTrackId === tr.id ? "selected" : ""}>${fn.esc(tr.badge || "🏆")} ${fn.esc(tr.name || tr.id)}</option>`).join("")}
           </select>
         </div>
         ${state.portalObCompChosen ? `
@@ -591,7 +591,7 @@
           <label style="${obFieldLabel}">${obT("Board", "बोर्ड")}</label>
           <select id="selectPortalObBoard" style="${obSelectStyle}">
             <option value="" ${!obBoardChosen ? "selected" : ""}>${obT("Select board", "बोर्ड चुनें")}</option>
-            ${boardOpts.map((b) => `<option value="${fn.esc(b)}" ${obBoardChosen && d.board === b ? "selected" : ""}>${fn.esc(b)}</option>`).join("")}
+            ${boardOpts.map((b) => `<option value="${fn.escAttr(b)}" ${obBoardChosen && d.board === b ? "selected" : ""}>${fn.esc(b)}</option>`).join("")}
           </select>
         </div>`}
         ${obBoardChosen && !obIsEntrance && !obIsCompetitive ? `
@@ -599,7 +599,7 @@
           <label style="${obFieldLabel}">${obT("Class", "कक्षा")}</label>
           <select id="selectPortalObClass" style="${obSelectStyle}">
             <option value="" ${!obClassChosen ? "selected" : ""}>${obT("Select class", "कक्षा चुनें")}</option>
-            ${classOpts.map((c) => `<option value="${fn.esc(c)}" ${obClassChosen && d.classLevel === c ? "selected" : ""}>${fn.esc(c)}</option>`).join("")}
+            ${classOpts.map((c) => `<option value="${fn.escAttr(c)}" ${obClassChosen && d.classLevel === c ? "selected" : ""}>${fn.esc(c)}</option>`).join("")}
           </select>
         </div>` : ""}
         ${obBoardChosen && !obIsEntrance && !obIsCompetitive && obClassChosen && obIsSenior ? `
@@ -623,8 +623,8 @@
         ${d.board === "BSEB" ? `
         <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;">
           <div style="${obFieldLabel}">⚛️ ${obT("Subjects", "विषय")}</div>
-          ${["science", "mathematics", "socialscience", "english"].map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></div>`).join("")}
-          ${state.portalObBiharLangChosen ? `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel("hindi", obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel("hindi", obIsEn))}"></div>` : ""}
+          ${["science", "mathematics", "socialscience", "english"].map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.escAttr(portalObSubjectLabel(b, obIsEn))}"></div>`).join("")}
+          ${state.portalObBiharLangChosen ? `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel("hindi", obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.escAttr(portalObSubjectLabel("hindi", obIsEn))}"></div>` : ""}
         </div>
         <div>
           <label style="${obFieldLabel}">🗣️ ${obT("Second Language", "दूसरी भाषा")}</label>
@@ -778,7 +778,7 @@
         <div class="target-wizard-step-label">2. ${fn.t("Focus Subject", "आज का मुख्य विषय")}</div>
         <div class="target-wizard-chips">
           <button type="button" class="target-wizard-chip ${p.focusSubjectId === "auto" ? "active" : ""}" data-ptw-sub="auto">✨ ${fn.t("Auto", "ऑटो")}</button>
-          ${subs.map((s) => `<button type="button" class="target-wizard-chip ${p.focusSubjectId === s.id ? "active" : ""}" data-ptw-sub="${fn.esc(s.id)}">${fn.esc(fn.subjectShortLabel(s))}</button>`).join("")}
+          ${subs.map((s) => `<button type="button" class="target-wizard-chip ${p.focusSubjectId === s.id ? "active" : ""}" data-ptw-sub="${fn.escAttr(s.id)}">${fn.esc(fn.subjectShortLabel(s))}</button>`).join("")}
         </div>
         <div class="target-wizard-step-label">3. ${fn.t("Daily Volume & Layer", "दैनिक लक्ष्य व स्तर")}</div>
         <div class="target-wizard-chips">
@@ -824,7 +824,7 @@
                 <div class="target-step-sub">${fn.esc(nextUnreadCh ? `${targetSubObj ? fn.formatSubjectName(targetSubObj) : ""} · Ch ${nextUnreadCh.id}: ${fn.chapterDisplayTitle(nextUnreadCh, fn.useEnglishFor(targetSubObj ? targetSubObj.id : "biology"))}` : fn.t("All chapters read!", "सभी अध्याय पूर्ण!"))}</div>
                 <div class="target-step-mini-bar"><div class="target-step-mini-fill" style="width:${step1Pct}%;"></div></div>
               </div>
-              <button type="button" class="btn btn-sm" id="btnPortalDaily1" data-dt-sub="${fn.esc(targetSubObj ? targetSubObj.id : "biology")}" data-dt-ch="${nextUnreadCh ? nextUnreadCh.id : 1}">📖 ${fn.t("Open", "खोलें")}</button>
+              <button type="button" class="btn btn-sm" id="btnPortalDaily1" data-dt-sub="${fn.escAttr(targetSubObj ? targetSubObj.id : "biology")}" data-dt-ch="${nextUnreadCh ? nextUnreadCh.id : 1}">📖 ${fn.t("Open", "खोलें")}</button>
             </div>
 
             <div class="target-step-card ${step2Done ? "done" : ""}">
@@ -834,7 +834,7 @@
                 <div class="target-step-sub">${dueTodayCnt > 0 ? `⏰ ${dueTodayCnt} ${fn.t("Due Today", "आज देय")}` : fn.t("Active recall flashcards & NCERT definitions", "फ्लैशकार्ड व NCERT परिभाषाएँ")}</div>
                 <div class="target-step-mini-bar"><div class="target-step-mini-fill" style="width:${step2Pct}%;"></div></div>
               </div>
-              <button type="button" class="btn btn-sm ${dueTodayCnt > 0 && !step2Done ? "btn-primary" : ""}" id="btnPortalDaily2" data-dt-sub="${fn.esc(targetSubObj ? targetSubObj.id : "biology")}">⚡ ${dueTodayCnt > 0 ? fn.t("Due", "देय") : fn.t("Start", "शुरू")}</button>
+              <button type="button" class="btn btn-sm ${dueTodayCnt > 0 && !step2Done ? "btn-primary" : ""}" id="btnPortalDaily2" data-dt-sub="${fn.escAttr(targetSubObj ? targetSubObj.id : "biology")}">⚡ ${dueTodayCnt > 0 ? fn.t("Due", "देय") : fn.t("Start", "शुरू")}</button>
             </div>
 
             <div class="target-step-card ${step3Done ? "done" : ""}">
@@ -844,7 +844,7 @@
                 <div class="target-step-sub">${step3Done ? fn.t("Completed today · launch more anytime", "आज पूर्ण · और अभ्यास शुरू करें") : fn.t("Anti-repetition NCERT & PYQ drill", "बिना दोहराव NCERT व PYQ अभ्यास")}</div>
                 <div class="target-step-mini-bar"><div class="target-step-mini-fill" style="width:${step3Done ? 100 : 0}%;"></div></div>
               </div>
-              <button type="button" class="btn btn-sm btn-primary" id="btnPortalDaily3" data-dt-sub="${fn.esc(targetSubObj ? targetSubObj.id : "biology")}">🎯 ${fn.t("Launch", "शुरू")}</button>
+              <button type="button" class="btn btn-sm btn-primary" id="btnPortalDaily3" data-dt-sub="${fn.escAttr(targetSubObj ? targetSubObj.id : "biology")}">🎯 ${fn.t("Launch", "शुरू")}</button>
             </div>
           </div>
         </div>

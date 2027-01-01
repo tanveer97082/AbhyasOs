@@ -564,7 +564,7 @@
           const prog2 = fn.getSubjectChapterProgress(sub2);
           const displayTitle = isUr2 ? fn.subjectShortLabel(sub2) : `${sub2.nameHindi} (${sub2.nameEnglish})`;
           html2 += `
-          <button type="button" class="test-sub-card" data-open-test-sub="${fn.esc(sub2.id)}">
+          <button type="button" class="test-sub-card" data-open-test-sub="${fn.escAttr(sub2.id)}">
             <div class="test-sub-title">${fn.esc(displayTitle)}</div>
             <div class="test-sub-blueprint">${bp2.totalMarks} ${fn.t("Marks", "अंक")} · 3h 15m · ${bp2.mcqTotal}→${bp2.mcqCap} MCQ · ${bp2.shortTotal}→${bp2.shortCap} (2M) · ${bp2.longTotal}→${bp2.longCap} (5M)</div>
             <div class="test-sub-meta">${(sub2.units || []).length} ${fn.t("Units", "इकाइयाँ")} · ${(sub2.chapterSummaries || []).length} ${fn.t("Chapters", "अध्याय")} · ${subSetsCount} ${fn.t("Offline Sets", "ऑफ़लाइन सेट")}${subSavedCount ? ` · ★ ${subSavedCount} ${fn.t("Saved", "सहेजे")}` : ""}</div>
@@ -634,7 +634,7 @@
                     <div style="font-size:11.2px;color:var(--brand-dark);font-weight:800;">${kindLbl} · Ch ${sq.chapterId || 1}${sq.year ? ` · ${fn.esc(sq.year)}` : ""}</div>
                     <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${fn.escMath(qText)}</div>
                   </div>
-                  <button type="button" class="btn btn-sm" data-remove-saved-q="${fn.esc(sq.key)}">✕</button>
+                  <button type="button" class="btn btn-sm" data-remove-saved-q="${fn.escAttr(sq.key)}">✕</button>
                 </div>
                 ${sq.kind === "mcq" && sq.options && sq.correctIndex !== void 0 ? `<div class="explain-box" style="margin-top:7px;"><strong>${fn.t("Answer:", "उत्तर:")}</strong> ${fn.escMath(useEn && sq.optionsEn && sq.optionsEn[sq.correctIndex] || sq.options[sq.correctIndex] || "")}</div>` : sq.answerPoints && sq.answerPoints.length ? `<div class="explain-box" style="margin-top:7px;">${(useEn && sq.answerPointsEn && sq.answerPointsEn.length ? sq.answerPointsEn : sq.answerPoints).map((pt) => `<div>• ${fn.escMath(pt)}</div>`).join("")}</div>` : ""}
               </div>
@@ -665,8 +665,8 @@
           <div class="row-actions" style="margin-top:4px;direction:ltr;">
             <span class="weak-meta">${item.mcqCount} MCQs${item.shortCount ? ` · ${item.shortCount} (2M)` : ""}${item.longCount ? ` · ${item.longCount} (5M)` : ""}</span>
             <div style="display:flex;gap:6px;">
-              <button type="button" class="btn btn-sm" data-print-set="${fn.esc(item.id)}">📄 ${fn.t("Print A4", "प्रिंट A4")}</button>
-              <button type="button" class="btn btn-primary btn-sm" data-start-set="${fn.esc(item.id)}">${isUr ? "▶ شروع کریں" : "▶ " + fn.t("Start Test", "टेस्ट शुरू करें")}</button>
+              <button type="button" class="btn btn-sm" data-print-set="${fn.escAttr(item.id)}">📄 ${fn.t("Print A4", "प्रिंट A4")}</button>
+              <button type="button" class="btn btn-primary btn-sm" data-start-set="${fn.escAttr(item.id)}">${isUr ? "▶ شروع کریں" : "▶ " + fn.t("Start Test", "टेस्ट शुरू करें")}</button>
             </div>
           </div>
         </div>`;
@@ -730,8 +730,8 @@
         return `
                   <div class="unit-accordion">
                     <div class="unit-check-row">
-                      <input type="checkbox" class="hub-unit-check" data-hub-unit="${fn.esc(unit.id)}" ${allInUnitSelected ? "checked" : ""} ${unitIndet ? 'data-indeterminate="true"' : ""} />
-                      <button type="button" class="unit-expand-btn" data-toggle-hub-unit="${fn.esc(unit.id)}">
+                      <input type="checkbox" class="hub-unit-check" data-hub-unit="${fn.escAttr(unit.id)}" ${allInUnitSelected ? "checked" : ""} ${unitIndet ? 'data-indeterminate="true"' : ""} />
+                      <button type="button" class="unit-expand-btn" data-toggle-hub-unit="${fn.escAttr(unit.id)}">
                         <div style="min-width:0;flex:1;">
                           <div style="font-size:12.6px;font-weight:800;color:var(--ink);line-height:1.4;word-break:break-word;">${fn.esc(unitTitle)}</div>
                           <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">${unitChapters.length} Ch · ${fn.esc(unit.bsebWeightage || "")}${selectedInUnit > 0 ? ` · ${selectedInUnit} ${fn.t("selected", "चयनित")}` : ""}</div>
@@ -746,7 +746,7 @@
           const chIndet = Boolean(chSt && chSt.indeterminate);
           const chProg = prog.byChapter[ch.id];
           const chName = isUr ? `سبق ${ch.id}: ${ch.titleHindi}` : `Ch ${ch.id}: ${fn.chapterDisplayTitle(ch, useEn)}`;
-          return `<label class="ch-check-item" data-sub-id="${fn.esc(sub.id)}"><span class="ch-check-main"><input type="checkbox" class="hub-ch-check" value="${ch.id}" ${checked ? "checked" : ""} ${chIndet ? 'data-indeterminate="true"' : ""} /><span style="min-width:0;flex:1;word-break:break-word;"><strong>${fn.esc(chName)}</strong>${chIndet && chSt ? ` <small style="color:var(--brand);font-weight:700;">(${chSt.selectedCount}/${chSt.totalCount})</small>` : ""}</span></span>${chProg ? `<span class="ch-done-tag ${chProg.pct >= 75 ? "strong" : chProg.pct >= 50 ? "practice" : "weak"}">✓ ${chProg.pct}%</span>` : ""}</label>`;
+          return `<label class="ch-check-item" data-sub-id="${fn.escAttr(sub.id)}"><span class="ch-check-main"><input type="checkbox" class="hub-ch-check" value="${ch.id}" ${checked ? "checked" : ""} ${chIndet ? 'data-indeterminate="true"' : ""} /><span style="min-width:0;flex:1;word-break:break-word;"><strong>${fn.esc(chName)}</strong>${chIndet && chSt ? ` <small style="color:var(--brand);font-weight:700;">(${chSt.selectedCount}/${chSt.totalCount})</small>` : ""}</span></span>${chProg ? `<span class="ch-done-tag ${chProg.pct >= 75 ? "strong" : chProg.pct >= 50 ? "practice" : "weak"}">✓ ${chProg.pct}%</span>` : ""}</label>`;
         }).join("")}
                     </div>` : ""}
                   </div>`;

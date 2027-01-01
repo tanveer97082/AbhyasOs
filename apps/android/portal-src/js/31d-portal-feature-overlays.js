@@ -259,8 +259,8 @@
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn btn-sm" id="btnPortalBackHistList" style="min-height:40px;">‹ ${fn.t("All Attempts", "सभी टेस्ट")}</button>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-sm" data-pth-retry="${fn.esc(reviewing.id)}" style="min-height:40px;">🔁 ${fn.t("Retry Mistakes", "गलत दोहराएँ")}</button>
-              <button type="button" class="btn btn-primary btn-sm" data-pth-pdf="${fn.esc(reviewing.id)}" style="min-height:40px;">📥 ${fn.t("Export PDF", "PDF एक्सपोर्ट")}</button>
+              <button type="button" class="btn btn-sm" data-pth-retry="${fn.escAttr(reviewing.id)}" style="min-height:40px;">🔁 ${fn.t("Retry Mistakes", "गलत दोहराएँ")}</button>
+              <button type="button" class="btn btn-primary btn-sm" data-pth-pdf="${fn.escAttr(reviewing.id)}" style="min-height:40px;">📥 ${fn.t("Export PDF", "PDF एक्सपोर्ट")}</button>
             </div>
           </div>
           <div class="th-attempt-card">
@@ -274,7 +274,7 @@
         } else if (state.testHistoryTabPortal === "history") {
           bodyHtml = `
           <div style="display:flex;flex-direction:column;gap:8px;">
-            <div class="th-filter-row">${chips.map((c) => `<button type="button" class="th-seg-btn ${state.testHistorySubFilterPortal === c.id ? "active" : ""}" data-pth-sub="${fn.esc(c.id)}">${fn.esc(c.label)}</button>`).join("")}</div>
+            <div class="th-filter-row">${chips.map((c) => `<button type="button" class="th-seg-btn ${state.testHistorySubFilterPortal === c.id ? "active" : ""}" data-pth-sub="${fn.escAttr(c.id)}">${fn.esc(c.label)}</button>`).join("")}</div>
             <div class="th-sort-row">
               <span style="font-size:11.6px;font-weight:800;color:var(--muted);flex-shrink:0;">${fn.t("Sort:", "क्रम:")}</span>
               <button type="button" class="th-seg-btn ${state.testHistorySortPortal === "latest" ? "active" : ""}" data-pth-sort="latest">${fn.t("Latest", "नवीनतम")}</button>

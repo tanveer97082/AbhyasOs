@@ -256,7 +256,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           ${a.error?`<div class="tt-alert is-err">${t.esc(a.error)}</div>`:""}
           <div class="tt-field">
             <label class="tt-label" for="ttInpTitle"><span>${t.t("Test Name (Optional)","टेस्ट का नाम (ऐच्छिक)")}</span></label>
-            <input type="text" class="tt-input" id="ttInpTitle" maxlength="32" value="${t.esc(n.title||"")}" placeholder="${t.t("e.g. Sunday Biology Mock","जैसे: Sunday Biology Mock")}">
+            <input type="text" class="tt-input" id="ttInpTitle" maxlength="32" value="${t.escAttr(n.title||"")}" placeholder="${t.t("e.g. Sunday Biology Mock","जैसे: Sunday Biology Mock")}">
           </div>
           <div class="tt-grid-2">
             <div class="tt-field">
@@ -278,7 +278,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           <div class="tt-field">
             <label class="tt-label" for="ttSelSubject"><span>${t.t("Subject / Pattern","विषय / पैटर्न")}</span></label>
             <select class="tt-select" id="ttSelSubject">
-              ${l.map(E=>`<option value="${t.esc(E.value)}" ${n.subjectValue===E.value?"selected":""}>${t.esc(E.label)}</option>`).join("")}
+              ${l.map(E=>`<option value="${t.escAttr(E.value)}" ${n.subjectValue===E.value?"selected":""}>${t.esc(E.label)}</option>`).join("")}
             </select>
           </div>
           ${$?`<div class="tt-field">
@@ -296,7 +296,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
                 </div>
               </div>
               <div class="tt-chapter-scroll">
-                ${p.length?p.map(E=>`<label class="tt-chapter-item"><input type="checkbox" data-tt-ch-key="${t.esc(E.key)}" ${F.has(E.key)?"checked":""}><span>${t.esc(E.title)}</span></label>`).join(""):`<div style="font-size:12px;color:var(--muted);padding:6px;">${t.t("No chapter list loaded yet; full subject pool will be used.","अध्याय सूची उपलब्ध नहीं है; पूरे विषय से प्रश्न लिए जाएँगे।")}</div>`}
+                ${p.length?p.map(E=>`<label class="tt-chapter-item"><input type="checkbox" data-tt-ch-key="${t.escAttr(E.key)}" ${F.has(E.key)?"checked":""}><span>${t.esc(E.title)}</span></label>`).join(""):`<div style="font-size:12px;color:var(--muted);padding:6px;">${t.t("No chapter list loaded yet; full subject pool will be used.","अध्याय सूची उपलब्ध नहीं है; पूरे विषय से प्रश्न लिए जाएँगे।")}</div>`}
               </div>
             </div>`:""}
           </div>`:""}
@@ -350,7 +350,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           ${a.error?`<div class="tt-alert is-err">${t.esc(a.error)}</div>`:""}
           <div class="tt-field">
             <label class="tt-label" for="ttInpJoinCode"><span>${t.t("Room Code or Offline T1 Code","रूम कोड या T1 ऑफ़लाइन कोड")}</span></label>
-            <input type="text" class="tt-input" id="ttInpJoinCode" value="${t.esc(a.joinCode||"")}" placeholder="${t.t("e.g. 12N-XXXXXX or T1...","जैसे: 12N-XXXXXX या T1...")}">
+            <input type="text" class="tt-input" id="ttInpJoinCode" value="${t.escAttr(a.joinCode||"")}" placeholder="${t.t("e.g. 12N-XXXXXX or T1...","जैसे: 12N-XXXXXX या T1...")}">
           </div>
           <button type="button" class="tt-primary-btn" id="btnTtJoinSubmit" ${a.busy?"disabled":""}>
             ${a.busy?t.t("Joining…","जुड़ रहे हैं…"):`🔗 ${t.t("Join Team Test","टेस्ट में जुड़ें")}`}
@@ -446,7 +446,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
             <label class="tt-label" for="ttInpOfflineResult"><span>${t.t("Add Friend's Result Code (R1...)","दोस्त का रिज़ल्ट कोड जोड़ें (R1...)")}</span></label>
             ${a.offlineResultError?`<div class="tt-alert is-err">${t.esc(a.offlineResultError)}</div>`:""}
             <div class="tt-join-row">
-              <input type="text" class="tt-input" id="ttInpOfflineResult" value="${t.esc(a.offlineResultInput||"")}" placeholder="R1...">
+              <input type="text" class="tt-input" id="ttInpOfflineResult" value="${t.escAttr(a.offlineResultInput||"")}" placeholder="R1...">
               <button type="button" class="tt-secondary-btn" id="btnTtAddOfflineResult">${t.t("Add","जोड़ें")}</button>
             </div>
             ${F.length?`<div class="tt-member-list" style="margin-top:6px;">
@@ -466,7 +466,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
             </div>
             ${L?`<div style="font-size:12px;color:var(--muted);line-height:1.45;padding-top:4px;border-top:1px dashed var(--border);"><strong>${t.t("Explanation","व्याख्या")}:</strong> ${t.escMath(L)}</div>`:""}
           </div>`}).join("")}return`
-        <div class="tt-modal-backdrop" id="ttModalBackdrop" role="dialog" aria-modal="true" aria-label="${t.esc(m)}">
+        <div class="tt-modal-backdrop" id="ttModalBackdrop" role="dialog" aria-modal="true" aria-label="${t.escAttr(m)}">
           <div class="tt-modal-card" id="ttModalCard">
             <header class="tt-modal-head">
               <div class="tt-modal-head-left">
@@ -608,8 +608,8 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn btn-sm" id="btnPortalBackHistList" style="min-height:40px;">‹ ${t.t("All Attempts","सभी टेस्ट")}</button>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-sm" data-pth-retry="${t.esc(p.id)}" style="min-height:40px;">🔁 ${t.t("Retry Mistakes","गलत दोहराएँ")}</button>
-              <button type="button" class="btn btn-primary btn-sm" data-pth-pdf="${t.esc(p.id)}" style="min-height:40px;">📥 ${t.t("Export PDF","PDF एक्सपोर्ट")}</button>
+              <button type="button" class="btn btn-sm" data-pth-retry="${t.escAttr(p.id)}" style="min-height:40px;">🔁 ${t.t("Retry Mistakes","गलत दोहराएँ")}</button>
+              <button type="button" class="btn btn-primary btn-sm" data-pth-pdf="${t.escAttr(p.id)}" style="min-height:40px;">📥 ${t.t("Export PDF","PDF एक्सपोर्ट")}</button>
             </div>
           </div>
           <div class="th-attempt-card">
@@ -621,7 +621,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           ${c?`<div class="th-filter-row">${["all","wrong","correct","subjective","unattempted"].map(j=>`<button type="button" class="th-seg-btn ${e.historyReviewFilterPortal===j?"active":""}" data-pth-rev-f="${j}">${j==="all"?t.t("All","सभी"):j==="wrong"?t.t("Wrong","गलत"):j==="correct"?t.t("Correct","सही"):j==="subjective"?"2M/5M":t.t("Skipped","छोड़े")}</button>`).join("")}</div>${X.length?X.join(""):`<div class="th-empty-box">${t.t("No questions match this filter.","इस फ़िल्टर के लिए कोई प्रश्न नहीं।")}</div>`}`:`<div class="th-empty-box">${t.t("Summary saved for this older attempt. Newly submitted tests include full Q-by-Q review & AI remarks.","इस पुराने प्रयास का सारांश सहेजा गया है। नए टेस्ट में पूरा समाधान समीक्षा सहित मिलता है।")}</div>`}
         `}else if(e.testHistoryTabPortal==="history")B=`
           <div style="display:flex;flex-direction:column;gap:8px;">
-            <div class="th-filter-row">${F.map(c=>`<button type="button" class="th-seg-btn ${e.testHistorySubFilterPortal===c.id?"active":""}" data-pth-sub="${t.esc(c.id)}">${t.esc(c.label)}</button>`).join("")}</div>
+            <div class="th-filter-row">${F.map(c=>`<button type="button" class="th-seg-btn ${e.testHistorySubFilterPortal===c.id?"active":""}" data-pth-sub="${t.escAttr(c.id)}">${t.esc(c.label)}</button>`).join("")}</div>
             <div class="th-sort-row">
               <span style="font-size:11.6px;font-weight:800;color:var(--muted);flex-shrink:0;">${t.t("Sort:","क्रम:")}</span>
               <button type="button" class="th-seg-btn ${e.testHistorySortPortal==="latest"?"active":""}" data-pth-sort="latest">${t.t("Latest","नवीनतम")}</button>
@@ -713,7 +713,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
         </button>`:""}
         <div class="test-sub-grid">
       `;O.forEach(h=>{const E=t.isUrduSubjectPortal(h.id),V=t.getBoardBlueprint(h.id),et=q.filter(R=>R.subjectId===h.id).length,X=e.savedQuestions.filter(R=>R.subjectId===h.id).length,j=t.getSubjectChapterProgress(h),K=E?t.subjectShortLabel(h):`${h.nameHindi} (${h.nameEnglish})`;f+=`
-          <button type="button" class="test-sub-card" data-open-test-sub="${t.esc(h.id)}">
+          <button type="button" class="test-sub-card" data-open-test-sub="${t.escAttr(h.id)}">
             <div class="test-sub-title">${t.esc(K)}</div>
             <div class="test-sub-blueprint">${V.totalMarks} ${t.t("Marks","अंक")} · 3h 15m · ${V.mcqTotal}→${V.mcqCap} MCQ · ${V.shortTotal}→${V.shortCap} (2M) · ${V.longTotal}→${V.longCap} (5M)</div>
             <div class="test-sub-meta">${(h.units||[]).length} ${t.t("Units","इकाइयाँ")} · ${(h.chapterSummaries||[]).length} ${t.t("Chapters","अध्याय")} · ${et} ${t.t("Offline Sets","ऑफ़लाइन सेट")}${X?` · ★ ${X} ${t.t("Saved","सहेजे")}`:""}</div>
@@ -747,7 +747,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
                     <div style="font-size:11.2px;color:var(--brand-dark);font-weight:800;">${f} · Ch ${c.chapterId||1}${c.year?` · ${t.esc(c.year)}`:""}</div>
                     <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${t.escMath(L)}</div>
                   </div>
-                  <button type="button" class="btn btn-sm" data-remove-saved-q="${t.esc(c.key)}">✕</button>
+                  <button type="button" class="btn btn-sm" data-remove-saved-q="${t.escAttr(c.key)}">✕</button>
                 </div>
                 ${c.kind==="mcq"&&c.options&&c.correctIndex!==void 0?`<div class="explain-box" style="margin-top:7px;"><strong>${t.t("Answer:","उत्तर:")}</strong> ${t.escMath(o&&c.optionsEn&&c.optionsEn[c.correctIndex]||c.options[c.correctIndex]||"")}</div>`:c.answerPoints&&c.answerPoints.length?`<div class="explain-box" style="margin-top:7px;">${(o&&c.answerPointsEn&&c.answerPointsEn.length?c.answerPointsEn:c.answerPoints).map(h=>`<div>• ${t.escMath(h)}</div>`).join("")}</div>`:""}
               </div>
@@ -766,8 +766,8 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           <div class="row-actions" style="margin-top:4px;direction:ltr;">
             <span class="weak-meta">${f.mcqCount} MCQs${f.shortCount?` · ${f.shortCount} (2M)`:""}${f.longCount?` · ${f.longCount} (5M)`:""}</span>
             <div style="display:flex;gap:6px;">
-              <button type="button" class="btn btn-sm" data-print-set="${t.esc(f.id)}">📄 ${t.t("Print A4","प्रिंट A4")}</button>
-              <button type="button" class="btn btn-primary btn-sm" data-start-set="${t.esc(f.id)}">${r?"▶ شروع کریں":"▶ "+t.t("Start Test","टेस्ट शुरू करें")}</button>
+              <button type="button" class="btn btn-sm" data-print-set="${t.escAttr(f.id)}">📄 ${t.t("Print A4","प्रिंट A4")}</button>
+              <button type="button" class="btn btn-primary btn-sm" data-start-set="${t.escAttr(f.id)}">${r?"▶ شروع کریں":"▶ "+t.t("Start Test","टेस्ट शुरू करें")}</button>
             </div>
           </div>
         </div>`}).join("")}</div>`}const C=t.gatherSubjectPools(u.id,Array.from(e.testHubSelectedChapters),"board"),s=e.testHubSelectedTopicIds.size>0||e.testHubSelectedSubTopicIds.size>0?t.prioritizeItemsByTopicScopePortal(C.allMcqs||[],c=>`${c.question||""} ${c.questionEn||""} ${(c.options||[]).join(" ")} ${c.explanation||""}`,c=>c.chapterId,u.id,e.testHubSelectedTopicIds,e.testHubSelectedSubTopicIds).matched:C.allMcqs||[],n=s.length,m=`mcq_${u.id}`,w=s.filter(c=>t.getSeenTsPortal(m,c.id||String(c.question||"").slice(0,64))===0).length,g=t.computeTreeSelectionStatesPortal(u.id,u.units||[],e.testHubSelectedChapters,e.testHubSelectedTopicIds,e.testHubSelectedSubTopicIds),S=A===0&&H.length===0,l=(e.analytics.history||[]).filter(c=>c.subjectId===u.id),p=l.length?Math.max(...l.map(c=>Number(c.percentage||0))):null,$=e.analytics.resumableTest&&!e.analytics.resumableTest.submitted&&e.analytics.resumableTest.subjectId===u.id?e.analytics.resumableTest:null,F=`
@@ -799,8 +799,8 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
               ${(u.units||[]).map(c=>{const L=(u.chapterSummaries||[]).filter(j=>(c.chapterIds||[]).includes(j.id)),f=e.testHubExpandedUnits.has(c.id),h=g.units.get(c.id),E=L.filter(j=>{const K=g.chapters.get(j.id);return!!(K&&(K.checked||K.indeterminate)||e.testHubSelectedChapters.has(j.id))}).length,V=!!(h&&h.checked),et=!!(h&&h.indeterminate),X=r?`${c.roman} — ${c.titleHindi}`:`${c.roman} · ${o&&c.titleEnglish?c.titleEnglish:c.titleHindi}`;return`
                   <div class="unit-accordion">
                     <div class="unit-check-row">
-                      <input type="checkbox" class="hub-unit-check" data-hub-unit="${t.esc(c.id)}" ${V?"checked":""} ${et?'data-indeterminate="true"':""} />
-                      <button type="button" class="unit-expand-btn" data-toggle-hub-unit="${t.esc(c.id)}">
+                      <input type="checkbox" class="hub-unit-check" data-hub-unit="${t.escAttr(c.id)}" ${V?"checked":""} ${et?'data-indeterminate="true"':""} />
+                      <button type="button" class="unit-expand-btn" data-toggle-hub-unit="${t.escAttr(c.id)}">
                         <div style="min-width:0;flex:1;">
                           <div style="font-size:12.6px;font-weight:800;color:var(--ink);line-height:1.4;word-break:break-word;">${t.esc(X)}</div>
                           <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">${L.length} Ch · ${t.esc(c.bsebWeightage||"")}${E>0?` · ${E} ${t.t("selected","चयनित")}`:""}</div>
@@ -809,7 +809,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
                       </button>
                     </div>
                     ${f?`<div class="unit-acc-body">
-                      ${L.map(j=>{const K=g.chapters.get(j.id),R=!!(K&&K.checked),G=!!(K&&K.indeterminate),st=y.byChapter[j.id],it=r?`سبق ${j.id}: ${j.titleHindi}`:`Ch ${j.id}: ${t.chapterDisplayTitle(j,o)}`;return`<label class="ch-check-item" data-sub-id="${t.esc(u.id)}"><span class="ch-check-main"><input type="checkbox" class="hub-ch-check" value="${j.id}" ${R?"checked":""} ${G?'data-indeterminate="true"':""} /><span style="min-width:0;flex:1;word-break:break-word;"><strong>${t.esc(it)}</strong>${G&&K?` <small style="color:var(--brand);font-weight:700;">(${K.selectedCount}/${K.totalCount})</small>`:""}</span></span>${st?`<span class="ch-done-tag ${st.pct>=75?"strong":st.pct>=50?"practice":"weak"}">✓ ${st.pct}%</span>`:""}</label>`}).join("")}
+                      ${L.map(j=>{const K=g.chapters.get(j.id),R=!!(K&&K.checked),G=!!(K&&K.indeterminate),st=y.byChapter[j.id],it=r?`سبق ${j.id}: ${j.titleHindi}`:`Ch ${j.id}: ${t.chapterDisplayTitle(j,o)}`;return`<label class="ch-check-item" data-sub-id="${t.escAttr(u.id)}"><span class="ch-check-main"><input type="checkbox" class="hub-ch-check" value="${j.id}" ${R?"checked":""} ${G?'data-indeterminate="true"':""} /><span style="min-width:0;flex:1;word-break:break-word;"><strong>${t.esc(it)}</strong>${G&&K?` <small style="color:var(--brand);font-weight:700;">(${K.selectedCount}/${K.totalCount})</small>`:""}</span></span>${st?`<span class="ch-done-tag ${st.pct>=75?"strong":st.pct>=50?"practice":"weak"}">✓ ${st.pct}%</span>`:""}</label>`}).join("")}
                     </div>`:""}
                   </div>`}).join("")}
             </div>
@@ -1064,7 +1064,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
                 <button type="button" class="btn-save-q ${$?"saved":""}" data-save-${s.kind}="${s.idx}">${$?"★":"🔖"}</button>
               </div>
               ${s.draft?`<div style="margin-top:8px;padding:9px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);font-size:13px;white-space:pre-wrap;" class="${k?"rtl-urdu":""}" dir="${k?"rtl":"ltr"}"><strong style="font-size:11.2px;color:var(--muted);display:block;margin-bottom:3px;direction:ltr;">${t.t("Your Submitted Answer:","आपका उत्तर:")}</strong>${t.esc(s.draft)}</div>`:`<div style="margin-top:6px;font-size:12px;color:var(--muted);">${s.hasPhoto?t.t("📷 Handwritten answer photo submitted.","📷 हस्तलिखित उत्तर फ़ोटो सबमिट की गई।"):t.t("Unattempted subjective question.","यह दीर्घ प्रश्न अनुत्तरित रहा।")}</div>`}
-              ${F?`<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:6px;"><img src="${t.esc(F)}" alt="Submitted handwritten answer" class="ocr-photo-thumb" /></div>`:""}
+              ${F?`<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:6px;"><img src="${t.escAttr(F)}" alt="Submitted handwritten answer" class="ocr-photo-thumb" /></div>`:""}
               ${t.renderPortalAutoGradeCard(m)}
               <div class="rubric-box" style="margin-top:8px;">
                 <div style="font-weight:800;font-size:12.4px;color:var(--brand-dark);">${t.t(`Official ${s.maxMarks}-Mark NCERT Marking Key:`,`आधिकारिक ${s.maxMarks}-अंक NCERT अंकन बिंदु:`)}</div>
@@ -1109,7 +1109,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
           </div>
           ${h?`<div class="cbt-voice-live-banner">🔴 ${t.t("Listening live...","लाइव सुन रहा है...")} ${e.cbtVoiceInterim?`<em>"${t.esc(e.cbtVoiceInterim)}"</em>`:""}</div>`:""}
           ${e.cbtVoiceStatus?`<div class="cbt-voice-status">${t.esc(e.cbtVoiceStatus)}</div>`:""}
-          ${F?`<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:8px;"><img src="${t.esc(F)}" alt="Scanned handwritten answer" class="ocr-photo-thumb" /><button type="button" class="btn btn-sm" data-cbt-clear-photo="${p}">✕ ${t.t("Remove Photo","फ़ोटो हटाएं")}</button></div>`:""}
+          ${F?`<div class="ocr-photo-preview-row" style="direction:ltr;margin-top:8px;"><img src="${t.escAttr(F)}" alt="Scanned handwritten answer" class="ocr-photo-thumb" /><button type="button" class="btn btn-sm" data-cbt-clear-photo="${p}">✕ ${t.t("Remove Photo","फ़ोटो हटाएं")}</button></div>`:""}
           <div class="cbt-editor-wrap">
             <textarea id="cbtSubjEditor" class="cbt-editor-ta ${f?"rtl-urdu":""}" dir="${f?"rtl":"ltr"}" ${f?'lang="ur"':""} data-cbt-subj-kind="${g}" data-cbt-subj-idx="${A}" placeholder="${T?"اپنا جواب یہاں لکھیں یا 🎙️ بول کر / 📷 فوٹو اسکین کر کے درج کریں...":t.t(`Type your ${l}-mark answer here, or use 🎙️ Voice Input / 📷 Photo Scan. Auto-graded after exam submit.`,`अपना ${l}-अंक का उत्तर यहाँ लिखें, या 🎙️ बोलकर लिखें / 📷 फ़ोटो स्कैन करें। परीक्षा सबमिट पर AI द्वारा स्वतः मूल्यांकन होगा।`)}">${t.esc($)}</textarea>
             <div class="cbt-editor-meta">
@@ -1156,7 +1156,7 @@ ${y?`<div class="ans-key"><strong>${N?"مختصر اور طویل سوالات �
             <div style="display:flex;align-items:center;gap:6px;">
               <span class="cbt-q-marks-pill">${e.activeSection==="A"?"1 Mark":e.activeSection==="B"?"2 Marks":"5 Marks"}</span>
               <span class="cbt-q-status-tag st-${H}">${W[H]||""}</span>
-              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${t.esc(e.activeTest.subjectId||"")}" data-report-chapter="${t.esc((b[A]||{}).chapterTitle||"")}" data-report-qtype="${e.activeSection==="A"?"mcq":"subjective"}" data-report-qtext="${t.esc(encodeURIComponent(String((b[A]||{}).questionEn||(b[A]||{}).question||"")))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
+              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${t.escAttr(e.activeTest.subjectId||"")}" data-report-chapter="${t.escAttr((b[A]||{}).chapterTitle||"")}" data-report-qtype="${e.activeSection==="A"?"mcq":"subjective"}" data-report-qtext="${t.escAttr(encodeURIComponent(String((b[A]||{}).questionEn||(b[A]||{}).question||"")))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
             </div>
           </div>
           ${n}

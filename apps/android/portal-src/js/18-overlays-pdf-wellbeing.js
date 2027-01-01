@@ -84,14 +84,14 @@
           <div style="font-weight:900;font-size:14.2px;color:var(--brand-dark);">${titleHtml}</div>
           ${subtitleHtml ? `<div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${subtitleHtml}</div>` : ""}
         </div>
-        <button type="button" class="btn btn-sm" id="${fn.esc(closeBtnId)}" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
+        <button type="button" class="btn btn-sm" id="${fn.escAttr(closeBtnId)}" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
       </div>
     `;
     }
     function renderPortalBottomSheetShellHtml(title, bodyHtml) {
       return `
       <div class="bs-backdrop" id="bsBackdrop">
-        <div class="bs-sheet" role="dialog" aria-modal="true" aria-label="${fn.esc(title)}">
+        <div class="bs-sheet" role="dialog" aria-modal="true" aria-label="${fn.escAttr(title)}">
           <div class="bs-handle" aria-hidden="true"></div>
           <div class="bs-header">
             <div class="bs-title">${fn.esc(title)}</div>
@@ -130,7 +130,14 @@
       state.portalTargetModalOpen = false;
       state.portalTargetWizardOpen = false;
       state.portalLeaderboardOpen = false;
+      state.portalLeaderboardPageOpen = false;
       state.portalXpModalOpen = false;
+      state.portalXpBadgesModalOpen = false;
+      state.portalXpBadgeDetailOpen = false;
+      state.portalXpBadgeDetailId = "";
+      state.portalXpBuffSheetOpen = false;
+      state.portalXpBuffSheetKind = "";
+      state.portalSpinModalOpen = false;
       state.portalAuthModalOpen = false;
       state.portalAuthGateAutoOpened = false;
       state.portalInfoPagesOpen = false;
@@ -182,6 +189,17 @@
           return true;
         }
         return false;
+      }
+      if (state.portalLeaderboardPageOpen) {
+        state.portalLeaderboardPageOpen = false;
+        if (window.AndroidBridge && typeof window.AndroidBridge.setLeaderboardPage === "function") {
+          try { window.AndroidBridge.setLeaderboardPage(false); } catch (_e) {}
+        }
+        if (state.portalLeaderboardReturnTo === "xp") {
+          state.portalXpModalOpen = true;
+        }
+        if (MODE === "dashboard" && typeof fn.renderDashboard === "function") fn.renderDashboard();
+        return true;
       }
       const hasOpen = Boolean(
         state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen && !isPortalAuthGateRequired() || state.portalInfoPagesOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || state.sheetPicker || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
@@ -415,7 +433,7 @@
           <div class="countdown-kicker">🏪 ${fn.esc(visible.label)}</div>
           <div class="countdown-sub">${fn.t("App Store update channel is live for your device.", "आपके डिवाइस के लिए ऐप स्टोर अपडेट उपलब्ध है।")}</div>
         </div>
-        <button type="button" class="btn btn-primary btn-sm" id="btnPortalOemStoreUpdate" data-oem-pkg="${fn.esc(visible.packageName)}" data-oem-url="${fn.esc(visible.url)}">📲 ${fn.t("Update", "अपडेट")}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPortalOemStoreUpdate" data-oem-pkg="${fn.escAttr(visible.packageName)}" data-oem-url="${fn.escAttr(visible.url)}">📲 ${fn.t("Update", "अपडेट")}</button>
       </div>
     </section>`;
     }
@@ -559,7 +577,7 @@
         ${items.map(function(it) {
         return `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--border);background:var(--bg);">
             <span style="font-size:12px;font-weight:700;color:var(--ink);">${it.done ? "✅" : it.icon} ${fn.esc(it.label)}</span>
-            ${it.done && it.action !== "open-guard" ? `<span style="font-size:11px;font-weight:800;color:var(--ok);">Done</span>` : `<button type="button" class="btn btn-sm" data-portal-pending-action="${fn.esc(it.action)}">${fn.esc(it.done ? fn.t("Manage", "प्रबंधित करें") : it.actionLabel)}</button>`}
+            ${it.done && it.action !== "open-guard" ? `<span style="font-size:11px;font-weight:800;color:var(--ok);">Done</span>` : `<button type="button" class="btn btn-sm" data-portal-pending-action="${fn.escAttr(it.action)}">${fn.esc(it.done ? fn.t("Manage", "प्रबंधित करें") : it.actionLabel)}</button>`}
           </div>`;
       }).join("")}
       </div>
@@ -787,7 +805,7 @@
       const popup = portalUninstallReleasePopup;
       if (!popup) return "";
       return `
-      <div class="focus-gate-overlay no-print" id="portalUninstallReleasePopup" role="alertdialog" aria-label="${fn.esc(popup.title)}">
+      <div class="focus-gate-overlay no-print" id="portalUninstallReleasePopup" role="alertdialog" aria-label="${fn.escAttr(popup.title)}">
         <div class="focus-gate-card">
           <h3>${fn.esc(popup.title)}</h3>
           <p style="font-size:13px;line-height:1.5;margin:0 0 8px;">${fn.esc(popup.message)}</p>
@@ -909,7 +927,7 @@
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
             ${subs.map(function(s) {
-        return `<button type="button" class="btn btn-sm ${s.id === activeSid ? "btn-primary" : ""}" data-pebook-sub="${fn.esc(s.id)}">${fn.esc(fn.subjectShortLabel(s))}</button>`;
+        return `<button type="button" class="btn btn-sm ${s.id === activeSid ? "btn-primary" : ""}" data-pebook-sub="${fn.escAttr(s.id)}">${fn.esc(fn.subjectShortLabel(s))}</button>`;
       }).join("")}
           </div>
           <div style="flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:7px;">
@@ -929,7 +947,7 @@
                       <div class="portal-ebook-row-title">Ch ${chNum}. ${fn.esc(chTitle)}</div>
                       <div class="portal-ebook-row-meta">${useEn ? "English" : fn.isUrduSubjectPortal(activeSid) ? "Urdu / BSEB" : "हिंदी"}${ch.bsebRationalized ? " · BSEB Archive" : ""}</div>
                     </div>
-                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${fn.esc(ebookId)}" data-pebook-url="${fn.esc(pdfUrl)}" data-pebook-title="${fn.esc(chTitle)}">👁️ ${fn.t("Open PDF", "PDF खोलें")}</button>` : fn.isPortalFeatureActive("ebook_download") ? `<button type="button" class="btn btn-sm" data-pebook-dl="${fn.esc(ebookId)}" data-pebook-url="${fn.esc(pdfUrl)}" data-pebook-title="${fn.esc(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + fn.t("Download", "डाउनलोड")}</button>` : `<span style="font-size:11px;color:var(--muted);">🔒 ${fn.t("Download Off", "डाउनलोड बंद")}</span>`}
+                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${fn.escAttr(ebookId)}" data-pebook-url="${fn.escAttr(pdfUrl)}" data-pebook-title="${fn.escAttr(chTitle)}">👁️ ${fn.t("Open PDF", "PDF खोलें")}</button>` : fn.isPortalFeatureActive("ebook_download") ? `<button type="button" class="btn btn-sm" data-pebook-dl="${fn.escAttr(ebookId)}" data-pebook-url="${fn.escAttr(pdfUrl)}" data-pebook-title="${fn.escAttr(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + fn.t("Download", "डाउनलोड")}</button>` : `<span style="font-size:11px;color:var(--muted);">🔒 ${fn.t("Download Off", "डाउनलोड बंद")}</span>`}
                   </div>`;
       }).join("")}
           </div>
@@ -963,7 +981,7 @@
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalUnlockUninstallGuard" style="width:100%;margin-bottom:10px;">🔑 ${fn.t("Verify & Remove Protection", "सत्यापित करें और सुरक्षा हटाएँ")}</button>
           <div style="padding-top:10px;border-top:1px dashed var(--border);">
             <label style="display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:4px;">${fn.t("Or Request Cloud Admin Approval", "या Cloud Admin Approval भेजें")}</label>
-            <input type="text" id="inpPortalUninstallReason" value="${fn.esc(portalUninstallRequestReason)}" placeholder="${fn.t("Reason (optional) — e.g. target complete", "कारण (वैकल्पिक)")}" style="${inputSm}margin-bottom:8px;" />
+            <input type="text" id="inpPortalUninstallReason" value="${fn.escAttr(portalUninstallRequestReason)}" placeholder="${fn.t("Reason (optional) — e.g. target complete", "कारण (वैकल्पिक)")}" style="${inputSm}margin-bottom:8px;" />
             <button type="button" class="btn btn-sm" id="btnPortalSubmitUninstallCloud" style="width:100%;">☁️ ${isSignedIn ? fn.t("Submit Cloud Unlock Request", "Cloud Unlock अनुरोध भेजें") : fn.t("Sign In to Request Cloud Unlock", "Cloud Unlock के लिए साइन इन करें")}</button>
           </div>
         `}

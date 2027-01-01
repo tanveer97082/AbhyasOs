@@ -19,7 +19,8 @@
       buildInteractiveDiagramSvg: _sharedBuildInteractiveDiagramSvg,
       buildLastHourSubjectDigest: _sharedBuildLastHourSubjectDigest,
       computeExamCountdown: _sharedComputeExamCountdown,
-      autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer
+      autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
+      escAttr: _sharedEscAttr
     } = shared;
     const ACTIVE_STUDY_DATES_KEY = "bseb_active_study_dates_v1";
     const CURATED_DIAGRAMS_PORTAL = _SHARED_CURATED_NCERT_DIAGRAMS.slice();
@@ -642,7 +643,8 @@
       mcqExplanationText,
       subjQuestionText,
       subjPointsList,
-      chapterDisplayTitle
+      chapterDisplayTitle,
+      escAttr: _sharedEscAttr
     };
     ctx.registerFn(api);
     return api;

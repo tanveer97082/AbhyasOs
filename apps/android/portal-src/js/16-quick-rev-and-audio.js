@@ -903,7 +903,7 @@
             <input type="file" id="portalSnapWebOcrFile" accept="image/*" capture="environment" style="display:none;" />
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
               <select id="portalSnapSubjectSel" style="flex:1;min-width:130px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft,#f8fafc);color:var(--ink);">
-                ${subs.map((s) => `<option value="${fn.esc(s.id)}" ${s.id === subId ? "selected" : ""}>${fn.esc(fn.formatSubjectName(s))}</option>`).join("")}
+                ${subs.map((s) => `<option value="${fn.escAttr(s.id)}" ${s.id === subId ? "selected" : ""}>${fn.esc(fn.formatSubjectName(s))}</option>`).join("")}
               </select>
               <select id="portalSnapChapterSel" style="flex:1.4;min-width:150px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft,#f8fafc);color:var(--ink);">
                 ${chSums.map((c) => `<option value="${c.id}" ${c.id === state.snapChapterId ? "selected" : ""}>Ch ${c.id}. ${fn.esc(fn.chapterDisplayTitle(c, fn.useEnglishFor(subId)).slice(0, 32))}</option>`).join("")}
@@ -935,7 +935,7 @@
                       <div style="font-size:11.8px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Ch ${fc.chapterId} · ${fn.escMath(fc.front)}</div>
                       <div style="font-size:11.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${fn.escMath(fc.back)}</div>
                     </div>
-                    <button type="button" class="btn btn-sm" data-del-snap-fc="${fn.esc(fc.id)}">✕</button>
+                    <button type="button" class="btn btn-sm" data-del-snap-fc="${fn.escAttr(fc.id)}">✕</button>
                   </div>`).join("")}
               </div>` : ""}
           </div>
@@ -953,7 +953,7 @@
           if (!hideRhs) {
             return `<div class="fp-formula-row"><span class="fp-lhs">${lhsHtml}</span><span class="fp-op">${fn.esc(op)}</span><span class="fp-rhs">${rhsHtml}</span></div>`;
           }
-          return `<button type="button" class="fp-formula-row recall-clickable ${isRev ? "recall-revealed" : ""}" data-fp-reveal-id="${fn.esc(key)}">
+          return `<button type="button" class="fp-formula-row recall-clickable ${isRev ? "recall-revealed" : ""}" data-fp-reveal-id="${fn.escAttr(key)}">
           <span class="fp-lhs">${lhsHtml}</span>
           <span class="fp-op">${fn.esc(op)}</span>
           ${isRev ? `<span class="fp-rhs">${rhsHtml}</span>` : `<span class="fp-rhs-hidden-wrap"><span class="fp-rhs">${rhsHtml}</span><span class="fp-rhs-tap-hint">👁 ${fn.t("Tap to Reveal", "देखने हेतु टैप")}</span></span>`}
@@ -976,7 +976,7 @@
             <div class="fp-toolbar-row">
               <select id="portalFormulaUnitSel" style="flex:1;min-width:155px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--ink);font-size:11.8px;font-weight:700;">
                 <option value="ALL" ${state.formulaSheetUnitKey === "ALL" ? "selected" : ""}>${fn.t("All Units (Complete Sheet)", "सभी इकाइयाँ (पूर्ण शीट)")}</option>
-                ${data.units.map((u) => `<option value="${fn.esc(u.id)}" ${state.formulaSheetUnitKey === u.id ? "selected" : ""}>${fn.esc(u.label)}</option>`).join("")}
+                ${data.units.map((u) => `<option value="${fn.escAttr(u.id)}" ${state.formulaSheetUnitKey === u.id ? "selected" : ""}>${fn.esc(u.label)}</option>`).join("")}
               </select>
               <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
                 <button type="button" class="btn btn-sm fp-recall-btn ${hideRhs ? "active" : ""}" id="btnPortalToggleHideRhs">${hideRhs ? `👁 ${fn.t("Show All RHS", "सभी सूत्र दिखाएँ")}` : `👁 ${fn.t("Hide RHS to Test Memory", "याददाश्त टेस्ट (RHS छिपाएँ)")}`}</button>

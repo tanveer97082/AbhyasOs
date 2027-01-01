@@ -299,7 +299,7 @@
               ${partialChCount > 0 ? `<span class="scope-count-badge">🎯 ${partialChCount} ${fn.t("Topic Filtered", "टॉपिक फ़िल्टर")}</span>` : ""}
             </div>
             <div class="bs-search-wrap">
-              <input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${fn.t("Search chapter, unit or topic...", "अध्याय, इकाई या टॉपिक खोजें...")}" value="${fn.esc(state.sheetPicker.searchQuery || "")}" />
+              <input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${fn.t("Search chapter, unit or topic...", "अध्याय, इकाई या टॉपिक खोजें...")}" value="${fn.escAttr(state.sheetPicker.searchQuery || "")}" />
             </div>
             <div class="bs-list ${isUr ? "rtl-urdu urdu-text" : ""}" ${isUr ? 'dir="rtl" lang="ur"' : ""}>
               ${units.map((u) => {
@@ -347,8 +347,8 @@
                 return `
                                 <div class="bs-topic-wrap">
                                   <div class="bs-topic-head">
-                                    <input type="checkbox" class="bs-hier-topic-chk" data-ch-id="${ch.id}" value="${fn.esc(tp.id)}" ${tpChecked ? "checked" : ""} ${tpIndet ? 'data-indeterminate="true"' : ""} />
-                                    <button type="button" class="bs-topic-toggle" data-bs-toggle-topic="${fn.esc(tp.id)}" style="text-align:${isUr ? "right" : "left"};">
+                                    <input type="checkbox" class="bs-hier-topic-chk" data-ch-id="${ch.id}" value="${fn.escAttr(tp.id)}" ${tpChecked ? "checked" : ""} ${tpIndet ? 'data-indeterminate="true"' : ""} />
+                                    <button type="button" class="bs-topic-toggle" data-bs-toggle-topic="${fn.escAttr(tp.id)}" style="text-align:${isUr ? "right" : "left"};">
                                       <span><span class="bs-topic-code">${fn.esc(tp.code || "")}</span> ${fn.esc(tpTitle)}</span>
                                       ${tpSubs.length > 0 ? `<span style="font-size:10.5px;color:${pickedSubsCnt > 0 ? "var(--brand)" : "var(--muted)"};flex-shrink:0;">${pickedSubsCnt > 0 ? `${pickedSubsCnt}/${tpSubs.length}` : tpSubs.length} ${isTpExp ? "▾" : "▸"}</span>` : ""}
                                     </button>
@@ -357,7 +357,7 @@
                                     ${filteredSubs.map((st) => {
                   const stTitle = useEn ? st.titleEn || st.titleHi : st.titleHi || st.titleEn;
                   const stChecked = draftSubs.has(st.id) || tpChecked;
-                  return `<label class="bs-subtopic-row"><input type="checkbox" class="bs-hier-subtopic-chk" data-ch-id="${ch.id}" data-topic-id="${fn.esc(tp.id)}" value="${fn.esc(st.id)}" ${stChecked ? "checked" : ""} /><span><span class="bs-topic-code">${fn.esc(st.code || "")}</span> ${fn.esc(stTitle)}</span></label>`;
+                  return `<label class="bs-subtopic-row"><input type="checkbox" class="bs-hier-subtopic-chk" data-ch-id="${ch.id}" data-topic-id="${fn.escAttr(tp.id)}" value="${fn.escAttr(st.id)}" ${stChecked ? "checked" : ""} /><span><span class="bs-topic-code">${fn.esc(st.code || "")}</span> ${fn.esc(stTitle)}</span></label>`;
                 }).join("")}
                                   </div>` : ""}
                                 </div>`;
@@ -377,8 +377,8 @@
             return `
                   <div class="bs-hier-unit">
                     <div class="bs-hier-head">
-                      <input type="checkbox" class="bs-hier-unit-chk" data-bs-unit="${fn.esc(u.id)}" ${allChecked ? "checked" : ""} ${unitIndet ? 'data-indeterminate="true"' : ""} />
-                      <button type="button" class="unit-expand-btn" data-bs-toggle-unit="${fn.esc(u.id)}" style="flex:1;text-align:${isUr ? "right" : "left"};">
+                      <input type="checkbox" class="bs-hier-unit-chk" data-bs-unit="${fn.escAttr(u.id)}" ${allChecked ? "checked" : ""} ${unitIndet ? 'data-indeterminate="true"' : ""} />
+                      <button type="button" class="unit-expand-btn" data-bs-toggle-unit="${fn.escAttr(u.id)}" style="flex:1;text-align:${isUr ? "right" : "left"};">
                         <div>
                           <div style="font-size:12.8px;font-weight:800;color:var(--ink);">${fn.esc(uTitle)}</div>
                           <div style="font-size:11px;color:var(--muted);">${selCnt}/${uChsAll.length} ${fn.t("chapters selected", "अध्याय चयनित")}</div>
@@ -405,12 +405,12 @@
       return fn.renderPortalBottomSheetShellHtml(
         state.sheetPicker.title,
         `
-          ${state.sheetPicker.searchable ? `<div class="bs-search-wrap"><input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${fn.t("Search...", "खोजें...")}" value="${fn.esc(state.sheetPicker.searchQuery)}" /></div>` : ""}
+          ${state.sheetPicker.searchable ? `<div class="bs-search-wrap"><input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${fn.t("Search...", "खोजें...")}" value="${fn.escAttr(state.sheetPicker.searchQuery)}" /></div>` : ""}
           <div class="bs-list">
             ${filtered.length === 0 ? fn.renderPortalEmptyStateHtml(fn.t("No matching options.", "कोई विकल्प नहीं मिला।")) : filtered.map((o) => {
           const sel = String(o.value) === String(state.sheetPicker.selectedValue);
           return `
-                    <button type="button" class="bs-option ${sel ? "selected" : ""}" data-bs-opt="${fn.esc(o.value)}">
+                    <button type="button" class="bs-option ${sel ? "selected" : ""}" data-bs-opt="${fn.escAttr(o.value)}">
                       <span style="min-width:0;flex:1;">
                         <span>${fn.esc(o.label)}</span>
                         ${o.sublabel ? `<span class="bs-option-sub">${fn.esc(o.sublabel)}</span>` : ""}

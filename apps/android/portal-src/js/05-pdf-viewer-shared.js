@@ -263,7 +263,7 @@
     ${bioDeckBar}
     <div class="bio-fc-filter-row">
       <div class="bio-fc-search-row">
-        <input type="search" class="bio-fc-search" id="inputQrFcSearch" value="${esc(searchQuery)}" placeholder="${t("Search term or definition…", "परिभाषा या शब्द खोजें…")}" />
+        <input type="search" class="bio-fc-search" id="inputQrFcSearch" value="${escAttr(searchQuery)}" placeholder="${t("Search term or definition…", "परिभाषा या शब्द खोजें…")}" />
         <button type="button" class="btn btn-sm bio-fc-shuffle-btn" id="btnQrFcShuffle" data-rev-action="fc-shuffle" title="${t("Shuffle Unseen Cards", "कार्ड शफल करें")}" aria-label="${t("Shuffle", "शफल")}">🔀</button>
       </div>
       <div class="bio-fc-filter-pills" role="group" aria-label="${t("Card filter", "कार्ड फ़िल्टर")}">
@@ -290,7 +290,7 @@
     <div class="fc-actions" style="margin-top:8px;">
       ${flipAttr ? `<button type="button" class="btn btn-sm" ${flipAttr}>↻ ${flipLabel || t("Flip Card", "पलटें")}</button>` : ""}
       <button type="button" class="btn btn-sm" ${prevAttr} title="${t("Previous (←)", "पिछला")}">◀ ${t("Prev", "पिछला")}</button>
-      ${resetAttr ? `<button type="button" class="btn btn-sm" ${resetId ? `id="${esc(resetId)}"` : ""} ${resetAttr}>↻ ${t("Reset", "रीसेट")}</button>` : ""}
+      ${resetAttr ? `<button type="button" class="btn btn-sm" ${resetId ? `id="${escAttr(resetId)}"` : ""} ${resetAttr}>↻ ${t("Reset", "रीसेट")}</button>` : ""}
       <button type="button" class="btn btn-sm" ${nextAttr} title="${t("Next (→)", "अगला")}">${t("Next", "अगला")} ▶</button>
     </div>
   `;
@@ -303,7 +303,7 @@
         <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="-1" aria-label="${t("Previous", "पिछला")}">◀</button>
         <button type="button" class="btn btn-primary btn-sm" id="btnAutoPlayToggle" data-rev-action="autoplay-toggle">${running ? `⏸ ${t("Pause", "रोकें")}` : `▶ ${t("Auto-Play", "ऑटो-प्ले")}`}</button>
         <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="1" aria-label="${t("Next", "अगला")}">▶</button>
-        ${showAudioBtn ? `<button type="button" class="btn btn-sm ${audioOn ? "btn-ok btn-primary" : ""}" id="${esc(audioBtnId)}" data-rev-action="${esc(audioActionAttr)}" title="${t("Read Aloud Audio", "बोलकर सुनाएं")}">${audioOn ? `🔊 ${t("Audio On", "ऑडियो चालू")}` : `🔇 ${t("Read Aloud", "सुनें")}`}</button>` : ""}
+        ${showAudioBtn ? `<button type="button" class="btn btn-sm ${audioOn ? "btn-ok btn-primary" : ""}" id="${escAttr(audioBtnId)}" data-rev-action="${escAttr(audioActionAttr)}" title="${t("Read Aloud Audio", "बोलकर सुनाएं")}">${audioOn ? `🔊 ${t("Audio On", "ऑडियो चालू")}` : `🔇 ${t("Read Aloud", "सुनें")}`}</button>` : ""}
       </div>
       <div class="seg-group" style="max-width:170px;">
         <button type="button" class="seg-btn ${speedMs === 2500 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="2500">2.5s</button>
@@ -447,7 +447,7 @@
     const lblCls = variant === "history" ? "th-kpi-label" : variant === "cbt-portal" ? "cbt-kpi-lbl" : "kpi-label";
     const valCls = variant === "history" ? "th-kpi-val" : variant === "cbt-portal" ? "cbt-kpi-val" : "kpi-val";
     return `<div class="${gridCls}">${cards.map(
-      (c) => `<div class="${cardCls}"><div class="${lblCls}">${esc(c.label)}</div><div class="${valCls}"${c.valueStyle ? ` style="${esc(c.valueStyle)}"` : ""}>${esc(c.value)}</div></div>`
+      (c) => `<div class="${cardCls}"><div class="${lblCls}">${esc(c.label)}</div><div class="${valCls}"${c.valueStyle ? ` style="${escAttr(c.valueStyle)}"` : ""}>${esc(c.value)}</div></div>`
     ).join("")}</div>`;
   }
   function renderQuestionStatusBadgeHtml(status, opts) {
@@ -512,7 +512,7 @@
             <span>⏱ ${esc(p.durationText)}</span>
           </div>
         </div>
-        <div class="th-score-chip ${esc(p.tierClass)}">
+        <div class="th-score-chip ${escAttr(p.tierClass)}">
           <span class="th-score-val">${p.percentage}%</span>
           <span class="th-score-lbl">${esc(p.scoreText)} · ${esc(p.tierLabel)}</span>
         </div>
@@ -525,7 +525,7 @@
         <span class="th-stat-sep" aria-hidden="true">·</span>
         <span class="th-stat-skip">○ ${p.leftCount} ${esc(p.leftLabel)}${esc(p.poolNote || "")}</span>
         <span class="th-stat-sep" aria-hidden="true">·</span>
-        <span class="th-integrity-inline ${esc(p.integrityClass)}">${esc(p.integrityText)}</span>
+        <span class="th-integrity-inline ${escAttr(p.integrityClass)}">${esc(p.integrityText)}</span>
       </div>
 
       <div class="th-attempt-actions">

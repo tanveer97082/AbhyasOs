@@ -118,7 +118,7 @@
           }
         }
         const chips = dualGroups.map((g) => g.ids.map(
-          (sid) => `<button type="button" class="btn btn-sm ${state.qrSubjectId === sid ? "btn-primary" : ""}" data-dual-rev-subject="${fn.esc(sid)}">${sid.includes("cb11") ? "11" : "12"} · ${fn.esc(g.subject)}</button>`
+          (sid) => `<button type="button" class="btn btn-sm ${state.qrSubjectId === sid ? "btn-primary" : ""}" data-dual-rev-subject="${fn.escAttr(sid)}">${sid.includes("cb11") ? "11" : "12"} · ${fn.esc(g.subject)}</button>`
         ).join("")).join("");
         return `<div class="rev-dual-banner">
         <div class="rev-dual-title">🔀 ${fn.t("Dual Revision — Board + NEET/JEE (Class 11 + 12)", "Dual Revision — बोर्ड + NEET/JEE (कक्षा 11 + 12)")}</div>
@@ -187,9 +187,9 @@
             </div>
           </div>
           <div class="fc-rate-row">
-            <button type="button" class="fc-rate-btn is-hard" data-rev-action="due-rate" data-due-rate="hard" data-due-kind="${fn.esc(item.kind)}" data-due-id="${fn.esc(item.id)}" data-due-sub="${fn.esc(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.esc(item.topic || "")}">↻ ${fn.t("Hard", "कठिन")}</button>
-            <button type="button" class="fc-rate-btn is-good" data-rev-action="due-rate" data-due-rate="good" data-due-kind="${fn.esc(item.kind)}" data-due-id="${fn.esc(item.id)}" data-due-sub="${fn.esc(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.esc(item.topic || "")}">👍 ${fn.t(`Good (+${nextDays}d)`, `ठीक (+${nextDays}d)`)}</button>
-            <button type="button" class="fc-rate-btn is-easy" data-rev-action="due-rate" data-due-rate="easy" data-due-kind="${fn.esc(item.kind)}" data-due-id="${fn.esc(item.id)}" data-due-sub="${fn.esc(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.esc(item.topic || "")}">✓ ${fn.t("Easy (+7d)", "आसान (+7d)")}</button>
+            <button type="button" class="fc-rate-btn is-hard" data-rev-action="due-rate" data-due-rate="hard" data-due-kind="${fn.escAttr(item.kind)}" data-due-id="${fn.escAttr(item.id)}" data-due-sub="${fn.escAttr(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.escAttr(item.topic || "")}">↻ ${fn.t("Hard", "कठिन")}</button>
+            <button type="button" class="fc-rate-btn is-good" data-rev-action="due-rate" data-due-rate="good" data-due-kind="${fn.escAttr(item.kind)}" data-due-id="${fn.escAttr(item.id)}" data-due-sub="${fn.escAttr(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.escAttr(item.topic || "")}">👍 ${fn.t(`Good (+${nextDays}d)`, `ठीक (+${nextDays}d)`)}</button>
+            <button type="button" class="fc-rate-btn is-easy" data-rev-action="due-rate" data-due-rate="easy" data-due-kind="${fn.escAttr(item.kind)}" data-due-id="${fn.escAttr(item.id)}" data-due-sub="${fn.escAttr(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${fn.escAttr(item.topic || "")}">✓ ${fn.t("Easy (+7d)", "आसान (+7d)")}</button>
           </div>
           ${_sharedRenderCardPrevNextBarHtml({
             flipAttr: 'data-rev-action="due-flip"',
@@ -266,7 +266,7 @@
             const note = selLbl ? fn.getDiagramPartNotePortal(selLbl.text, state.qrSubjectId, useEnQr) : null;
             labHtml = `
             ${note ? `<div class="diag-inspect-card"><div class="diag-inspect-head"><span class="diag-inspect-badge">${selPin}</span><strong>${fn.esc(note.title)}</strong><span class="diag-inspect-tag">NCERT Ch ${diag.chapterId}</span></div><p class="diag-inspect-fn">${fn.esc(note.fn)}</p><div class="diag-inspect-tip">💡 ${fn.esc(note.examTip)}</div></div>` : ""}
-            <div class="diag-part-pills">${baseLabels.map((lbl) => `<button type="button" class="diag-pin-chip ${lbl.num === selPin ? "active-inspect" : ""}" data-diagram-pin="${lbl.num}" data-diag-id="${fn.esc(diag.id)}"><span class="diag-pin-badge">${lbl.num}</span><span>${fn.esc(lbl.text)}</span></button>`).join("")}</div>`;
+            <div class="diag-part-pills">${baseLabels.map((lbl) => `<button type="button" class="diag-pin-chip ${lbl.num === selPin ? "active-inspect" : ""}" data-diagram-pin="${lbl.num}" data-diag-id="${fn.escAttr(diag.id)}"><span class="diag-pin-badge">${lbl.num}</span><span>${fn.esc(lbl.text)}</span></button>`).join("")}</div>`;
           } else if (dMode === "match") {
             const allDone = totalParts > 0 && matchedCnt === totalParts;
             const mistakes = state.qrDiagramMatchMistakes[diag.id] || 0;
@@ -281,7 +281,7 @@
             labHtml = allDone ? `<div class="diag-complete-banner">
                  <div class="diag-complete-head"><div><div class="diag-complete-title">🎉 ${fn.t(`All ${totalParts}/${totalParts} Parts Matched!`, `सभी ${totalParts}/${totalParts} भाग सही मिले!`)}</div><div class="diag-complete-sub">${fn.t(`Accuracy: ${acc}% · Ready for 5M Board Diagram`, `सटीकता: ${acc}% · 5M बोर्ड आरेख तैयार`)}</div></div><span class="diag-acc-pill">${acc}%</span></div>
                  <div class="diag-complete-badges">${baseLabels.map((l) => `<span class="diag-matched-tag">✓ (${l.num}) ${fn.esc(l.text)}</span>`).join("")}</div>
-                 <div class="diag-complete-actions"><button type="button" class="btn btn-sm" id="btnPortalDiagReset" data-diag-id="${fn.esc(diag.id)}">↻ ${fn.t("Retry", "पुनः प्रयास")}</button><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagNext" data-diag-total="${diagrams.length}">${fn.t("Next Diagram →", "अगला आरेख →")}</button></div>
+                 <div class="diag-complete-actions"><button type="button" class="btn btn-sm" id="btnPortalDiagReset" data-diag-id="${fn.escAttr(diag.id)}">↻ ${fn.t("Retry", "पुनः प्रयास")}</button><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagNext" data-diag-total="${diagrams.length}">${fn.t("Next Diagram →", "अगला आरेख →")}</button></div>
                </div>` : `<div class="diag-match-instruction"><span>${fn.esc(matchPrompt)}</span><span class="diag-progress-pill">${fn.t("Matched", "मिले")}: ${matchedCnt} / ${totalParts} ✓</span></div>
                ${lastMatched && lastMatchedNote ? `<div class="diag-match-tooltip"><div class="diag-match-tooltip-title">✓ (${lastMatched.num}) ${fn.esc(lastMatchedNote.title)}</div><div>${fn.esc(lastMatchedNote.fn)}</div><div style="margin-top:3px;font-weight:700;font-size:11.2px;opacity:.92;">💡 ${fn.esc(lastMatchedNote.examTip)}</div></div>` : ""}
                <div class="diag-pin-slot-row">${baseLabels.map((l) => {
@@ -290,7 +290,7 @@
               const isSel = selPin !== null && Number(selPin) === pinN;
               const isW = Boolean(wrongInfo && Number(wrongInfo.pin) === pinN);
               const inlineStyle = isM ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
-              return `<button type="button" class="diag-slot-btn ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-pin="${pinN}" data-diag-id="${fn.esc(diag.id)}" ${isM ? "disabled" : ""}>${isM ? "✓ " + pinN : "Pin " + pinN}</button>`;
+              return `<button type="button" class="diag-slot-btn ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-pin="${pinN}" data-diag-id="${fn.escAttr(diag.id)}" ${isM ? "disabled" : ""}>${isM ? "✓ " + pinN : "Pin " + pinN}</button>`;
             }).join("")}</div>
                <div class="diagram-pins-grid">${shuffledLbls.map((lbl) => {
               const lblN = Number(lbl.num);
@@ -298,7 +298,7 @@
               const isSel = selLblNum !== null && Number(selLblNum) === lblN;
               const isW = Boolean(wrongInfo && Number(wrongInfo.labelNum) === lblN);
               const inlineStyle = isM ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
-              return `<button type="button" class="diag-match-pill ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-label="${lblN}" data-diag-match-label="${lblN}" data-diag-label-text="${fn.esc(lbl.text)}" data-diag-id="${fn.esc(diag.id)}" ${isM ? "disabled" : ""}><span>${isM ? "✓" : isW ? "✕" : isSel ? "●" : "•"}</span><span>${fn.esc(lbl.text)}</span></button>`;
+              return `<button type="button" class="diag-match-pill ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-label="${lblN}" data-diag-match-label="${lblN}" data-diag-label-text="${fn.escAttr(lbl.text)}" data-diag-id="${fn.escAttr(diag.id)}" ${isM ? "disabled" : ""}><span>${isM ? "✓" : isW ? "✕" : isSel ? "●" : "•"}</span><span>${fn.esc(lbl.text)}</span></button>`;
             }).join("")}</div>`;
           } else {
             const qDone = totalParts > 0 && qAnsweredCnt >= totalParts;
@@ -308,7 +308,7 @@
               labHtml = `<div class="diag-complete-banner ${qPct >= 75 ? "" : "review"}">
               <div class="diag-complete-head"><div><div class="diag-complete-title">🏆 ${fn.t(`Diagram Quiz Complete · ${qz.score}/${totalParts}`, `आरेख क्विज़ पूर्ण · ${qz.score}/${totalParts}`)}</div><div class="diag-complete-sub">${missedCnt ? fn.t(`${missedCnt} missed part(s) logged to Weak Topics.`, `${missedCnt} छूटे भाग Weak Topics में सेव।`) : fn.t("Perfect recall on every NCERT label!", "हर NCERT लेबल बिल्कुल सही!")}</div></div><span class="diag-acc-pill">${qPct}%</span></div>
               <div class="diag-complete-badges">${baseLabels.map((l) => `<span class="${qz.results[l.num] === "correct" ? "diag-matched-tag" : "diag-missed-tag"}">${qz.results[l.num] === "correct" ? "✓" : "✕"} (${l.num}) ${fn.esc(l.text)}</span>`).join("")}</div>
-              <div class="diag-complete-actions"><button type="button" class="btn btn-sm" id="btnPortalDiagReset" data-diag-id="${fn.esc(diag.id)}">↻ ${fn.t("Retry Quiz", "पुनः क्विज़")}</button><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagNext" data-diag-total="${diagrams.length}">${fn.t("Next Diagram →", "अगला आरेख →")}</button></div>
+              <div class="diag-complete-actions"><button type="button" class="btn btn-sm" id="btnPortalDiagReset" data-diag-id="${fn.escAttr(diag.id)}">↻ ${fn.t("Retry Quiz", "पुनः क्विज़")}</button><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagNext" data-diag-total="${diagrams.length}">${fn.t("Next Diagram →", "अगला आरेख →")}</button></div>
             </div>`;
             } else if (activeQTarget !== null) {
               const tLbl = baseLabels.find((l) => l.num === activeQTarget) || baseLabels[0];
@@ -324,9 +324,9 @@
                   if (op.num === tLbl.num) cls = "is-correct";
                   else if (qz.chosenOpt === op.num) cls = "is-wrong";
                 }
-                return `<button type="button" class="diag-quiz-opt ${cls}" data-diag-quiz-opt="${op.num}" data-diag-quiz-target="${tLbl.num}" data-diag-id="${fn.esc(diag.id)}" data-diag-ch="${diag.chapterId}" data-diag-target-text="${fn.esc(tLbl.text)}"><span>${fn.esc(op.text)}</span>${ansState && op.num === tLbl.num ? "<span>✓</span>" : ""}${ansState && qz.chosenOpt === op.num && op.num !== tLbl.num ? "<span>✕</span>" : ""}</button>`;
+                return `<button type="button" class="diag-quiz-opt ${cls}" data-diag-quiz-opt="${op.num}" data-diag-quiz-target="${tLbl.num}" data-diag-id="${fn.escAttr(diag.id)}" data-diag-ch="${diag.chapterId}" data-diag-target-text="${fn.escAttr(tLbl.text)}"><span>${fn.esc(op.text)}</span>${ansState && op.num === tLbl.num ? "<span>✓</span>" : ""}${ansState && qz.chosenOpt === op.num && op.num !== tLbl.num ? "<span>✕</span>" : ""}</button>`;
               }).join("")}</div>
-              ${ansState ? `<div class="diag-quiz-feedback ${ansState === "correct" ? "is-correct" : "is-wrong"}"><div style="font-weight:800;margin-bottom:3px;">${ansState === "correct" ? "✓ " + fn.t("Correct!", "सही!") + " — " + fn.esc(tLbl.text) : "✕ " + fn.t("Correct:", "सही उत्तर:") + " " + fn.esc(tLbl.text)}</div><div style="font-size:11.5px;">${fn.esc(note.fn)}</div><div style="margin-top:8px;display:flex;justify-content:flex-end;"><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagQuizNext" data-diag-id="${fn.esc(diag.id)}">${qz.idx + 1 < totalParts ? fn.t("Next Part →", "अगला भाग →") : fn.t("View Result →", "परिणाम देखें →")}</button></div></div>` : ""}
+              ${ansState ? `<div class="diag-quiz-feedback ${ansState === "correct" ? "is-correct" : "is-wrong"}"><div style="font-weight:800;margin-bottom:3px;">${ansState === "correct" ? "✓ " + fn.t("Correct!", "सही!") + " — " + fn.esc(tLbl.text) : "✕ " + fn.t("Correct:", "सही उत्तर:") + " " + fn.esc(tLbl.text)}</div><div style="font-size:11.5px;">${fn.esc(note.fn)}</div><div style="margin-top:8px;display:flex;justify-content:flex-end;"><button type="button" class="btn btn-primary btn-sm" id="btnPortalDiagQuizNext" data-diag-id="${fn.escAttr(diag.id)}">${qz.idx + 1 < totalParts ? fn.t("Next Part →", "अगला भाग →") : fn.t("View Result →", "परिणाम देखें →")}</button></div></div>` : ""}
             </div>`;
             }
           }
@@ -343,9 +343,9 @@
             <button type="button" class="diag-mode-btn ${dMode === "explore" ? "active" : ""}" data-diag-mode="explore">🔍 ${fn.t("Explore Parts", "भाग जानें")}</button>
             <button type="button" class="diag-mode-btn ${dMode === "match" ? "active" : ""}" data-diag-mode="match">🧩 ${fn.t("Match Labels", "लेबल मिलाएँ")}</button>
             <button type="button" class="diag-mode-btn ${dMode === "quiz" ? "active" : ""}" data-diag-mode="quiz">🎯 ${fn.t("Diagram Quiz", "आरेख क्विज़")}</button>
-            <button type="button" class="diag-mode-reset" id="btnPortalDiagResetTop" data-diag-id="${fn.esc(diag.id)}">↻ ${fn.t("Reset", "रीसेट")}</button>
+            <button type="button" class="diag-mode-reset" id="btnPortalDiagResetTop" data-diag-id="${fn.escAttr(diag.id)}">↻ ${fn.t("Reset", "रीसेट")}</button>
           </div>
-          <div class="diagram-quiz-stage" data-diag-id="${fn.esc(diag.id)}" data-diag-mode="${dMode}">${rendered.maskedSvg}</div>
+          <div class="diagram-quiz-stage" data-diag-id="${fn.escAttr(diag.id)}" data-diag-mode="${dMode}">${rendered.maskedSvg}</div>
           ${labHtml}`;
         }
       } else if (state.qrMode === "last_hour") {
@@ -421,8 +421,8 @@
                   <div class="weak-topic-meta">${fn.esc(r2.chPath)} · ${fn.esc(statusTxt)}</div>
                 </div>
                 <div style="display:flex;gap:6px;direction:ltr;">
-                  <button type="button" class="btn btn-sm" data-rev-action="drill-topic-fc" data-drill-topic-fc="${fn.esc(r2.topic)}">🃏 ${fn.t("Cards", "कार्ड")}</button>
-                  <button type="button" class="btn btn-primary btn-sm" data-rev-action="drill-topic-tf" data-drill-topic-tf="${fn.esc(r2.topic)}">✓/✕ ${fn.t("Drill", "ड्रिल")}</button>
+                  <button type="button" class="btn btn-sm" data-rev-action="drill-topic-fc" data-drill-topic-fc="${fn.escAttr(r2.topic)}">🃏 ${fn.t("Cards", "कार्ड")}</button>
+                  <button type="button" class="btn btn-primary btn-sm" data-rev-action="drill-topic-tf" data-drill-topic-tf="${fn.escAttr(r2.topic)}">✓/✕ ${fn.t("Drill", "ड्रिल")}</button>
                 </div>
               </div>`;
         }).join("")}
@@ -440,7 +440,7 @@
           <div class="rapid-sheet-box ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""} style="margin-bottom:10px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
               <strong>⚡ Ch ${chItem.id}. ${fn.esc(fn.chapterDisplayTitle(chItem, useEnQr))}</strong>
-              <button type="button" class="btn btn-sm" data-rev-action="open-notes" data-rev-open-notes="${fn.esc(state.qrSubjectId)}" data-rev-ch="${chItem.id}">📖 ${fn.t("Full A4 Notes", "पूर्ण A4 नोट्स")}</button>
+              <button type="button" class="btn btn-sm" data-rev-action="open-notes" data-rev-open-notes="${fn.escAttr(state.qrSubjectId)}" data-rev-ch="${chItem.id}">📖 ${fn.t("Full A4 Notes", "पूर्ण A4 नोट्स")}</button>
             </div>
             ${facts.length ? `<h4>${isUrQr ? "اہم فارمولے اور VVI نکات" : fn.t("Key Formulas, Exceptions & VVI Facts", "मुख्य सूत्र, अपवाद और VVI तथ्य")}</h4><ul>${facts.slice(0, 6).map((f) => `<li>${fn.escMath(f)}</li>`).join("")}</ul>` : ""}
             ${keyGroups.length ? `<h4>${isUrQr ? "فوری نظرثانی خلاصہ" : fn.t("High-Yield Concept Summary", "त्वरित अवधारणा सारांश")}</h4><ul>${keyGroups.slice(0, 4).map((g) => `<li><strong>${fn.escMath(g.heading)}:</strong> ${fn.escMath((g.points || []).slice(0, 2).join(" · "))}</li>`).join("")}</ul>` : ""}
@@ -570,8 +570,8 @@
               <div class="autoplay-text">${fn.escMath(curTf.statement)}</div>
             </div>
             <div class="tf-btn-row">
-              <button type="button" class="tf-choice-btn ${answered ? curTf.isTrue ? "correct" : picked === true ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="true" data-tf-id="${fn.esc(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${fn.esc(curTf.topic || "")}" ${answered ? "disabled" : ""}>✓ ${fn.t("TRUE", "सत्य")}</button>
-              <button type="button" class="tf-choice-btn ${answered ? !curTf.isTrue ? "correct" : picked === false ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="false" data-tf-id="${fn.esc(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${fn.esc(curTf.topic || "")}" ${answered ? "disabled" : ""}>✕ ${fn.t("FALSE", "असत्य")}</button>
+              <button type="button" class="tf-choice-btn ${answered ? curTf.isTrue ? "correct" : picked === true ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="true" data-tf-id="${fn.escAttr(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${fn.escAttr(curTf.topic || "")}" ${answered ? "disabled" : ""}>✓ ${fn.t("TRUE", "सत्य")}</button>
+              <button type="button" class="tf-choice-btn ${answered ? !curTf.isTrue ? "correct" : picked === false ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="false" data-tf-id="${fn.escAttr(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${fn.escAttr(curTf.topic || "")}" ${answered ? "disabled" : ""}>✕ ${fn.t("FALSE", "असत्य")}</button>
             </div>
             ${answered ? `<div class="explain-box" style="margin-top:10px;"><strong>${isRight ? "✓ " + fn.t("Correct!", "बिल्कुल सही!") : "✕ " + fn.t("Incorrect.", "गलत।")}</strong> ${fn.t("Correct answer:", "सही उत्तर:")} <strong>${fn.escMath(curTf.answerText)}</strong>${curTf.explanation ? " — " + fn.escMath(curTf.explanation) : ""}</div>` : ""}
           </div>
@@ -628,13 +628,13 @@
                 badge = " ✕";
               }
             }
-            return `<button type="button" class="${cls}" data-rev-action="fb-pick" data-fb-id="${fn.esc(curFb.id)}" data-fb-choice="${fn.esc(chOpt)}" data-fb-answer="${fn.esc(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.esc(curFb.topic || "")}" ${answered ? "disabled" : ""}><strong>(${labels[ci] || ci + 1})</strong><span>${fn.escMath(chOpt)}${badge}</span></button>`;
+            return `<button type="button" class="${cls}" data-rev-action="fb-pick" data-fb-id="${fn.escAttr(curFb.id)}" data-fb-choice="${fn.escAttr(chOpt)}" data-fb-answer="${fn.escAttr(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.escAttr(curFb.topic || "")}" ${answered ? "disabled" : ""}><strong>(${labels[ci] || ci + 1})</strong><span>${fn.escMath(chOpt)}${badge}</span></button>`;
           }).join("")}
             </div>
             ${!answered ? `
               <div class="fb-text-form">
-                <input type="text" class="fb-text-input ${isUrQr ? "rtl-urdu" : ""}" dir="${isUrQr ? "rtl" : "ltr"}" ${isUrQr ? 'lang="ur"' : ""} id="inputPortalFbAnswer" placeholder="${fn.t("Or type exact answer here…", "या यहाँ सही उत्तर टाइप करें…")}" data-fb-id="${fn.esc(curFb.id)}" data-fb-answer="${fn.esc(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.esc(curFb.topic || "")}" />
-                <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-submit-text" data-fb-id="${fn.esc(curFb.id)}" data-fb-answer="${fn.esc(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.esc(curFb.topic || "")}">${fn.t("Check", "जाँचें")} ✓</button>
+                <input type="text" class="fb-text-input ${isUrQr ? "rtl-urdu" : ""}" dir="${isUrQr ? "rtl" : "ltr"}" ${isUrQr ? 'lang="ur"' : ""} id="inputPortalFbAnswer" placeholder="${fn.t("Or type exact answer here…", "या यहाँ सही उत्तर टाइप करें…")}" data-fb-id="${fn.escAttr(curFb.id)}" data-fb-answer="${fn.escAttr(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.escAttr(curFb.topic || "")}" />
+                <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-submit-text" data-fb-id="${fn.escAttr(curFb.id)}" data-fb-answer="${fn.escAttr(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${fn.escAttr(curFb.topic || "")}">${fn.t("Check", "जाँचें")} ✓</button>
               </div>` : ""}
             ${answered ? `<div class="explain-box" style="margin-top:10px;">
               <strong>${isCorrect ? "✓ " + fn.t("Correct!", "बिल्कुल सही!") : "✕ " + fn.t("Incorrect.", "गलत।")}</strong>
@@ -644,7 +644,7 @@
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;justify-content:space-between;">
             <button type="button" class="btn btn-sm" data-rev-action="fb-nav" data-fb-nav="-1">◀ ${fn.t("Prev", "पिछला")}</button>
-            ${answered ? `<button type="button" class="btn btn-sm" data-rev-action="fb-reset" data-fb-id="${fn.esc(curFb.id)}">↻ ${fn.t("Retry", "पुनः प्रयास")}</button>` : ""}
+            ${answered ? `<button type="button" class="btn btn-sm" data-rev-action="fb-reset" data-fb-id="${fn.escAttr(curFb.id)}">↻ ${fn.t("Retry", "पुनः प्रयास")}</button>` : ""}
             <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-nav" data-fb-nav="1">${fn.t("Next", "अगला")} ▶</button>
           </div>
         `;
@@ -696,7 +696,7 @@
             const isWrong = !isMatched && wrongLeftId === itemId;
             const cls = `match-item ${isMatched ? "matched" : isWrong ? "wrong" : isSel ? "selected" : ""}`;
             const inlineStyle = isMatched ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
-            return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-left="${fn.esc(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(li.text)}</button>`;
+            return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-left="${fn.escAttr(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(li.text)}</button>`;
           }).join("")}
             </div>
             <div class="match-col">
@@ -707,7 +707,7 @@
             const isWrong = !isMatched && wrongRightId === itemId;
             const cls = `match-item ${isMatched ? "matched" : isWrong ? "wrong" : isSel ? "selected" : ""}`;
             const inlineStyle = isMatched ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
-            return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-right="${fn.esc(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(ri.text)}</button>`;
+            return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-right="${fn.escAttr(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(ri.text)}</button>`;
           }).join("")}
             </div>
           </div>
@@ -773,8 +773,8 @@
                     ${isSubj && Array.isArray(mk.missedPoints) && mk.missedPoints.length ? `<div style="margin-top:4px;font-size:11.3px;color:var(--danger);"><strong>${fn.t("Missed NCERT Points:", "छूटे NCERT बिंदु:")}</strong> ${fn.escMath(mk.missedPoints.slice(0, 2).join(" · "))}</div>` : ""}
                     ${rev ? isSubj ? `<div class="drill-ans"><strong>✓ ${fn.t("Official NCERT Marking Key:", "आधिकारिक NCERT मार्किंग बिंदु:")}</strong><ul style="margin:4px 0 0 16px;padding:0;">${pts.map((p) => `<li>${fn.escMath(p)}</li>`).join("")}</ul></div>` : `<div class="drill-ans"><strong>✓ ${fn.escMath(opts[Number(mk.correctIndex) || 0] || "")}</strong>${fn.mcqExplanationText(mk, useEnM) ? " — " + fn.escMath(fn.mcqExplanationText(mk, useEnM)) : ""}</div>` : ""}
                     <div style="display:flex;gap:6px;margin-top:6px;direction:ltr;">
-                      <button type="button" class="btn btn-sm" data-rev-action="drill-reveal" data-qr-reveal="${fn.esc(mk.id)}">${rev ? fn.t("Hide", "छुपाएं") : fn.t("Reveal Answer", "उत्तर देखें")}</button>
-                      <button type="button" class="btn btn-ok btn-sm" data-rev-action="mistake-master" data-qr-master-mistake="${fn.esc(mk.id)}">✓ ${fn.t("Mastered", "याद हो गया")}</button>
+                      <button type="button" class="btn btn-sm" data-rev-action="drill-reveal" data-qr-reveal="${fn.escAttr(mk.id)}">${rev ? fn.t("Hide", "छुपाएं") : fn.t("Reveal Answer", "उत्तर देखें")}</button>
+                      <button type="button" class="btn btn-ok btn-sm" data-rev-action="mistake-master" data-qr-master-mistake="${fn.escAttr(mk.id)}">✓ ${fn.t("Mastered", "याद हो गया")}</button>
                     </div>
                   </div>`;
         }).join("")}
@@ -788,7 +788,7 @@
                 <div style="font-weight:700;font-size:12.4px;">${fn.escMath(dr.prompt)}</div>
                 ${rev ? `<div class="drill-ans">${fn.escMath(dr.answer)}</div>` : ""}
                 <div style="margin-top:6px;direction:ltr;">
-                  <button type="button" class="btn btn-sm" data-rev-action="drill-reveal" data-qr-reveal="${fn.esc(dr.id)}">${rev ? fn.t("Hide Key", "छुपाएं") : fn.t("Check Answer", "उत्तर जांचें")}</button>
+                  <button type="button" class="btn btn-sm" data-rev-action="drill-reveal" data-qr-reveal="${fn.escAttr(dr.id)}">${rev ? fn.t("Hide Key", "छुपाएं") : fn.t("Check Answer", "उत्तर जांचें")}</button>
                 </div>
               </div>`;
         }).join("")}

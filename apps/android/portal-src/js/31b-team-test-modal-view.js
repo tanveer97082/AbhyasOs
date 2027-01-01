@@ -545,7 +545,7 @@
           ${m.error ? `<div class="tt-alert is-err">${fn.esc(m.error)}</div>` : ""}
           <div class="tt-field">
             <label class="tt-label" for="ttInpTitle"><span>${fn.t("Test Name (Optional)", "टेस्ट का नाम (ऐच्छिक)")}</span></label>
-            <input type="text" class="tt-input" id="ttInpTitle" maxlength="32" value="${fn.esc(d.title || "")}" placeholder="${fn.t("e.g. Sunday Biology Mock", "जैसे: Sunday Biology Mock")}">
+            <input type="text" class="tt-input" id="ttInpTitle" maxlength="32" value="${fn.escAttr(d.title || "")}" placeholder="${fn.t("e.g. Sunday Biology Mock", "जैसे: Sunday Biology Mock")}">
           </div>
           <div class="tt-grid-2">
             <div class="tt-field">
@@ -567,7 +567,7 @@
           <div class="tt-field">
             <label class="tt-label" for="ttSelSubject"><span>${fn.t("Subject / Pattern", "विषय / पैटर्न")}</span></label>
             <select class="tt-select" id="ttSelSubject">
-              ${subOpts.map((o) => `<option value="${fn.esc(o.value)}" ${d.subjectValue === o.value ? "selected" : ""}>${fn.esc(o.label)}</option>`).join("")}
+              ${subOpts.map((o) => `<option value="${fn.escAttr(o.value)}" ${d.subjectValue === o.value ? "selected" : ""}>${fn.esc(o.label)}</option>`).join("")}
             </select>
           </div>
           ${allowChapters ? `<div class="tt-field">
@@ -585,7 +585,7 @@
                 </div>
               </div>
               <div class="tt-chapter-scroll">
-                ${chapters.length ? chapters.map((ch) => `<label class="tt-chapter-item"><input type="checkbox" data-tt-ch-key="${fn.esc(ch.key)}" ${chSet.has(ch.key) ? "checked" : ""}><span>${fn.esc(ch.title)}</span></label>`).join("") : `<div style="font-size:12px;color:var(--muted);padding:6px;">${fn.t("No chapter list loaded yet; full subject pool will be used.", "अध्याय सूची उपलब्ध नहीं है; पूरे विषय से प्रश्न लिए जाएँगे।")}</div>`}
+                ${chapters.length ? chapters.map((ch) => `<label class="tt-chapter-item"><input type="checkbox" data-tt-ch-key="${fn.escAttr(ch.key)}" ${chSet.has(ch.key) ? "checked" : ""}><span>${fn.esc(ch.title)}</span></label>`).join("") : `<div style="font-size:12px;color:var(--muted);padding:6px;">${fn.t("No chapter list loaded yet; full subject pool will be used.", "अध्याय सूची उपलब्ध नहीं है; पूरे विषय से प्रश्न लिए जाएँगे।")}</div>`}
               </div>
             </div>` : ""}
           </div>` : ""}
@@ -641,7 +641,7 @@
           ${m.error ? `<div class="tt-alert is-err">${fn.esc(m.error)}</div>` : ""}
           <div class="tt-field">
             <label class="tt-label" for="ttInpJoinCode"><span>${fn.t("Room Code or Offline T1 Code", "रूम कोड या T1 ऑफ़लाइन कोड")}</span></label>
-            <input type="text" class="tt-input" id="ttInpJoinCode" value="${fn.esc(m.joinCode || "")}" placeholder="${fn.t("e.g. 12N-XXXXXX or T1...", "जैसे: 12N-XXXXXX या T1...")}">
+            <input type="text" class="tt-input" id="ttInpJoinCode" value="${fn.escAttr(m.joinCode || "")}" placeholder="${fn.t("e.g. 12N-XXXXXX or T1...", "जैसे: 12N-XXXXXX या T1...")}">
           </div>
           <button type="button" class="tt-primary-btn" id="btnTtJoinSubmit" ${m.busy ? "disabled" : ""}>
             ${m.busy ? fn.t("Joining…", "जुड़ रहे हैं…") : `🔗 ${fn.t("Join Team Test", "टेस्ट में जुड़ें")}`}
@@ -774,7 +774,7 @@
             <label class="tt-label" for="ttInpOfflineResult"><span>${fn.t("Add Friend's Result Code (R1...)", "दोस्त का रिज़ल्ट कोड जोड़ें (R1...)")}</span></label>
             ${m.offlineResultError ? `<div class="tt-alert is-err">${fn.esc(m.offlineResultError)}</div>` : ""}
             <div class="tt-join-row">
-              <input type="text" class="tt-input" id="ttInpOfflineResult" value="${fn.esc(m.offlineResultInput || "")}" placeholder="R1...">
+              <input type="text" class="tt-input" id="ttInpOfflineResult" value="${fn.escAttr(m.offlineResultInput || "")}" placeholder="R1...">
               <button type="button" class="tt-secondary-btn" id="btnTtAddOfflineResult">${fn.t("Add", "जोड़ें")}</button>
             </div>
             ${offlineList.length ? `<div class="tt-member-list" style="margin-top:6px;">
@@ -813,7 +813,7 @@
         }).join("");
       }
       return `
-        <div class="tt-modal-backdrop" id="ttModalBackdrop" role="dialog" aria-modal="true" aria-label="${fn.esc(titleText)}">
+        <div class="tt-modal-backdrop" id="ttModalBackdrop" role="dialog" aria-modal="true" aria-label="${fn.escAttr(titleText)}">
           <div class="tt-modal-card" id="ttModalCard">
             <header class="tt-modal-head">
               <div class="tt-modal-head-left">

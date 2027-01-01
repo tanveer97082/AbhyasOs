@@ -398,7 +398,7 @@
           <div class="fc-swipe-stamp stamp-right">✓ ${fn.t("Easy", "आसान")}</div>
           <div class="fc-swipe-stamp stamp-left">↻ ${fn.t("Hard", "कठिन")}</div>
           <div class="fc-scene ${isCardUrdu ? "rtl-urdu urdu-text" : ""}" ${isCardUrdu ? 'dir="rtl" lang="ur"' : ""}>
-            <div class="fc-card ${state.qrCardFlipped ? "flipped" : ""}" id="qrFlipCard" data-rev-action="fc-flip" data-card-id="${fn.esc(card.id)}" role="button" tabindex="0">
+            <div class="fc-card ${state.qrCardFlipped ? "flipped" : ""}" id="qrFlipCard" data-rev-action="fc-flip" data-card-id="${fn.escAttr(card.id)}" role="button" tabindex="0">
               <div class="fc-face fc-front">
                 <div class="fc-tag">${fn.esc(card.tag)}${card.topic ? " · " + fn.esc(card.topic.slice(0, 32)) : ""}</div>
                 <div class="fc-body">${fn.escMath(card.front)}</div>
@@ -414,7 +414,7 @@
         </div>
       </div>
       <div class="tts-audio-bar">
-        <button type="button" class="btn btn-sm btn-report-subtle" data-report-btn data-report-subject="${fn.esc(state.qrSubjectId)}" data-report-qtype="flashcard">🚩 ${fn.t("Report", "रिपोर्ट")}</button>
+        <button type="button" class="btn btn-sm btn-report-subtle" data-report-btn data-report-subject="${fn.escAttr(state.qrSubjectId)}" data-report-qtype="flashcard">🚩 ${fn.t("Report", "रिपोर्ट")}</button>
         <button type="button" class="btn btn-sm" id="btnQrListenCard" data-rev-action="fc-listen">${isSpeakingCard ? `⏹ ${fn.t("Stop", "रोकें")}` : `🔊 ${fn.t("Listen", "सुनें")}`}</button>
         <div class="tts-speed-group">
           ${fn.PORTAL_TTS_SPEEDS.map((sp) => `<button type="button" class="tts-speed-btn ${state.portalTtsRate === sp ? "active" : ""}" data-rev-action="tts-rate" data-portal-tts-rate="${sp}">${sp}x</button>`).join("")}
@@ -422,9 +422,9 @@
         <button type="button" class="btn btn-sm tts-flip-btn" data-rev-action="fc-flip">↻ ${state.qrCardFlipped ? fn.t("Question", "प्रश्न") : fn.t("Answer", "उत्तर")}</button>
       </div>
       <div class="fc-rate-row">
-        <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-qr-rate="hard" data-qr-card="${fn.esc(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.esc(card.topic || "")}">↻ ${fn.t("Hard", "कठिन")}</button>
-        <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-qr-rate="good" data-qr-card="${fn.esc(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.esc(card.topic || "")}">👍 ${fn.t("Good", "ठीक")}</button>
-        <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-qr-rate="easy" data-qr-card="${fn.esc(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.esc(card.topic || "")}">✓ ${fn.t("Easy", "आसान")}</button>
+        <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-qr-rate="hard" data-qr-card="${fn.escAttr(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.escAttr(card.topic || "")}">↻ ${fn.t("Hard", "कठिन")}</button>
+        <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-qr-rate="good" data-qr-card="${fn.escAttr(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.escAttr(card.topic || "")}">👍 ${fn.t("Good", "ठीक")}</button>
+        <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-qr-rate="easy" data-qr-card="${fn.escAttr(card.id)}" data-qr-ch="${card.chapterId || state.qrChapterId}" data-qr-topic="${fn.escAttr(card.topic || "")}">✓ ${fn.t("Easy", "आसान")}</button>
       </div>
       ${_sharedRenderCardPrevNextBarHtml({
         prevAttr: 'data-rev-action="fc-nav" data-qr-nav="-1"',

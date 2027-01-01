@@ -112,11 +112,11 @@ function applyGlobalLang() {
 
   document.querySelectorAll('[data-i18n]').forEach((node) => {
     const key = node.dataset.i18n;
-    if (key) node.textContent = tr(key);
+    if (key && Object.prototype.hasOwnProperty.call(I18N.en, key)) node.textContent = I18N.en[key];
   });
   document.querySelectorAll('[data-i18n-placeholder]').forEach((node) => {
     const key = node.dataset.i18nPlaceholder;
-    if (key) node.setAttribute('placeholder', tr(key));
+    if (key && Object.prototype.hasOwnProperty.call(I18N.en, key)) node.setAttribute('placeholder', I18N.en[key]);
   });
 
   const authModal = document.getElementById('authModal');

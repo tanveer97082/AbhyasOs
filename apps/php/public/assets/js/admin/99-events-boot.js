@@ -179,16 +179,6 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
     targetInput?.focus();
   }
 });
-document.getElementById('wpLangToggle')?.addEventListener('click', () => {
-  if (uiLang === 'en') uiLang = 'hi';
-  else if (uiLang === 'hi') uiLang = 'ur';
-  else uiLang = 'en';
-  try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
-  applyAdminLang();
-  if (allowedTabs.length) switchTab(activeTab);
-  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
-  toast(msg, 'info');
-});
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
   btn.addEventListener('click', () => {
     cmsPreviewMode = btn.dataset.previewMode;

@@ -360,7 +360,7 @@ function openRoleModal(role = null) {
   form.reset();
   const keyInput = form.elements.roleKey;
   if (role) {
-    title.textContent = uiLang === 'hi' ? `भूमिका संपादित करें: ${role.display_name}` : `Edit Role: ${role.display_name}`;
+    title.textContent = `Edit Role: ${role.display_name}`;
     keyInput.value = role.role_key;
     keyInput.readOnly = true;
     form.elements.displayName.value = role.display_name;

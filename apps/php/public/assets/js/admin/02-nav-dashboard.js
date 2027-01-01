@@ -2,7 +2,7 @@
 function switchTab(tab) {
   if (!allowedTabs.includes(tab)) return;
   activeTab = tab;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
+  const titles = SECTION_TITLES;
   document.getElementById('wpSectionTitle').textContent = titles[tab] || tab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[tab] || tab;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
@@ -40,7 +40,7 @@ function applyAuthUi(overview = null) {
   const authLabel = document.getElementById('wpAuthBtnLabel');
   const roleBadge = document.getElementById('wpRoleBadge');
   const newMenu = document.getElementById('wpNewMenu');
-  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+  const dict = ADMIN_I18N.en;
 
   if (!currentUser || !overview) {
     allowedTabs = [];
@@ -385,7 +385,7 @@ function openTeamModal(team = null) {
   if (!form || !title) return;
   form.reset();
   if (team && team.id) {
-    title.textContent = uiLang === 'hi' ? `टीम संपादित करें: ${team.code}` : `Edit Team: ${team.code}`;
+    title.textContent = `Edit Team: ${team.code}`;
     form.elements.id.value = String(team.id);
     form.elements.name.value = team.name || '';
     form.elements.classId.value = team.class_id || 'class12';

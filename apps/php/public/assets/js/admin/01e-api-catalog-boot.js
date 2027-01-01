@@ -37,7 +37,7 @@ async function api(path, opts = {}) {
       const rtt = Date.now() - startMs;
       if (rtt > SLOW_RTT_MS && networkState === 'online') {
         networkState = 'slow';
-        const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+        const dict = ADMIN_I18N.en;
         toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
       }
       const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
@@ -86,12 +86,10 @@ async function api(path, opts = {}) {
 }
 
 function applyAdminLang() {
-  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
-  // Set document direction and language for RTL (Urdu) / LTR (English/Hindi)
-  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
-  document.documentElement.lang = uiLang === 'ur' ? 'ur' : (uiLang === 'hi' ? 'hi' : 'en');
-  document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : (uiLang === 'ur' ? 'اردو → EN' : 'EN → हिं');
+  const dict = ADMIN_I18N.en;
+  const titles = SECTION_TITLES;
+  document.documentElement.dir = 'ltr';
+  document.documentElement.lang = 'en';
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
 

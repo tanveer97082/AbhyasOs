@@ -161,7 +161,6 @@ $classOptions = [
       <button type="button" id="wpCmdPaletteToggle" class="wp-bar-btn" aria-label="Command palette (Ctrl+K / Cmd+K)" title="Command palette (Ctrl+K / Cmd+K)">
         <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
       </button>
-      <button type="button" id="wpLangToggle" class="wp-bar-btn" title="Switch interface language">EN / हिं</button>
       <span id="wpHealthBadge" class="wp-bar-meta wp-hide-mobile">
         <?= adminSvgIcon('check-circle', 'wp-svg wp-svg-sm') ?>
         <span id="wpHealthLabel">Ready</span>

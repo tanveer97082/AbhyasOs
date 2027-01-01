@@ -8,11 +8,7 @@ let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
-let uiLang = 'en';
-try {
-  const stored = localStorage.getItem('abhyas_lang');
-  uiLang = (stored === 'hi' || stored === 'ur') ? stored : 'en';
-} catch { /* ignore */ }
+const uiLang = 'en';
 
 // ---- Missing-string reporting (Phase 8.3) ----
 // Tracks keys that had no translation in the current language nor in English fallback.
@@ -70,7 +66,7 @@ function classifyNetworkState() {
 function showNetworkIndicator() {
   const state = classifyNetworkState();
   networkState = state;
-  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+  const dict = ADMIN_I18N.en;
   if (state === 'offline') {
     toast(dict.offline_indicator || 'Offline — ऑफ़लाइन मोड', 'warn');
   } else if (state === 'slow') {
@@ -139,7 +135,7 @@ function clearOfflineCache() {
   } catch { /* ignore */ }
 }
 
-function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; const v = d[key] ?? ADMIN_I18N.en[key] ?? key; if (v === key && !(ADMIN_I18N.en[key] ?? null)) registerMissingI18nKey(key); return v; }
+function t(key) { const v = ADMIN_I18N.en[key] ?? key; if (v === key && !(ADMIN_I18N.en[key] ?? null)) registerMissingI18nKey(key); return v; }
 
 // Client-side mirror of the server `can(...)` action rules exposed via
 // /api/admin/overview (`overview.can`). UI hide/show for individual actions

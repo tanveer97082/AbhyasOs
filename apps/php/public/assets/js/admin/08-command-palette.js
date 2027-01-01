@@ -37,7 +37,7 @@ let cmdPaletteIndex = -1;
 let cmdPaletteItems = [];
 
 function cmdPaletteLabel(target) {
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
+  const titles = SECTION_TITLES;
   return titles[target.id] || target.label || target.id;
 }
 

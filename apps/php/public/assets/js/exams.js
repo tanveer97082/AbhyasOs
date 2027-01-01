@@ -767,21 +767,6 @@
         loadActiveSection();
       });
     }
-
-    const langToggle = document.getElementById('globalLangToggle');
-    if (langToggle) {
-      langToggle.addEventListener('click', () => {
-        setTimeout(() => {
-          applyStaticLabels();
-          renderCategoryTabs();
-          renderExamGrid();
-          if (state.activeExamId) {
-            renderDrawerHeader();
-            loadActiveSection();
-          }
-        }, 0);
-      });
-    }
   }
 
   applyStaticLabels();

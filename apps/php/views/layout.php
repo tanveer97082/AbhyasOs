@@ -364,10 +364,6 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
             </option>
           <?php endforeach; ?>
         </select>
-        <button type="button" id="globalLangToggle" class="btn btn-ghost btn-sm" title="Switch language (Hindi / English)">
-          <?= portalSvg('globe', 'ui-svg ui-svg-sm lang-toggle-icon') ?>
-          <span id="globalLangLabel">HI / EN</span>
-        </button>
         <button type="button" id="themeToggle" class="icon-btn" title="Switch Light / Dark theme" aria-label="Switch Light or Dark theme">
           <span id="themeToggleIcon"><?= portalSvg('moon', 'ui-svg ui-svg-sm') ?></span>
         </button>

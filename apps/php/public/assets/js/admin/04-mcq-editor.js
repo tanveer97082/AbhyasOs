@@ -61,7 +61,7 @@ function updateBulkBar() {
   if (!bar || !count) return;
   if (mcqSelectedIds.size > 0) {
     bar.hidden = false;
-    count.textContent = uiLang === 'hi' ? `${mcqSelectedIds.size} चयनित` : `${mcqSelectedIds.size} selected`;
+    count.textContent = `${mcqSelectedIds.size} selected`;
   } else {
     bar.hidden = true;
   }

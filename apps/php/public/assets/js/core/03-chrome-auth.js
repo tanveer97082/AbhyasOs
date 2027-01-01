@@ -87,18 +87,18 @@ function applyTheme(theme, silent = false) {
 }
 
 function applyGlobalLang() {
-  document.documentElement.lang = medium;
+  document.documentElement.lang = 'en';
   const lbl = document.getElementById('globalLangLabel');
   if (lbl) lbl.textContent = tr('langBtn');
   const fc = document.getElementById('footerCopy');
   if (fc) fc.textContent = tr('footer');
 
-  const navDict = I18N[medium]?.nav || I18N.en.nav;
+  const navDict = I18N.en.nav;
   document.querySelectorAll('[data-nav-key]').forEach((a) => {
     const span = a.querySelector('.nav-text');
     if (span && navDict[a.dataset.navKey]) span.textContent = navDict[a.dataset.navKey];
   });
-  const bottomDict = I18N[medium]?.bottom || I18N.en.bottom;
+  const bottomDict = I18N.en.bottom;
   document.querySelectorAll('[data-bottom-key]').forEach((a) => {
     const span = a.querySelector('.bottom-tab-lbl');
     if (span && bottomDict[a.dataset.bottomKey]) span.textContent = bottomDict[a.dataset.bottomKey];
@@ -106,9 +106,7 @@ function applyGlobalLang() {
 
   const siteBanner = document.getElementById('siteCountdownBanner');
   if (siteBanner) {
-    const bannerTxt = medium === 'hi'
-      ? (siteBanner.dataset.textHi || siteBanner.dataset.textEn || '')
-      : (siteBanner.dataset.textEn || siteBanner.dataset.textHi || '');
+    const bannerTxt = siteBanner.dataset.textEn || siteBanner.dataset.textHi || '';
     if (bannerTxt) siteBanner.textContent = bannerTxt;
   }
 
@@ -694,15 +692,6 @@ function initChrome() {
         tabs[nextIdx].click();
       }
     }
-  });
-
-  document.getElementById('globalLangToggle')?.addEventListener('click', () => {
-    medium = medium === 'hi' ? 'en' : 'hi';
-    try { localStorage.setItem('abhyas_lang', medium); } catch { /* ignore */ }
-    applyGlobalLang();
-    window.dispatchEvent(new CustomEvent('abhyas:lang', { detail: { lang: medium } }));
-    if (document.body.dataset.page === 'dashboard') initDashboard();
-    toast(medium === 'hi' ? 'भाषा: हिंदी माध्यम' : 'Language: English Medium', 'info');
   });
 
   document.getElementById('themeToggle')?.addEventListener('click', () => {

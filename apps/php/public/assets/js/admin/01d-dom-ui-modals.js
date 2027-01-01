@@ -221,7 +221,7 @@ function renderPagination(container, page, total, perPage, onPage) {
   const totalPages = Math.max(1, Math.ceil(total / perPage));
   const start = (page - 1) * perPage + 1;
   const end = Math.min(total, page * perPage);
-  const info = el('span', { class: 'wp-tabular', text: uiLang === 'hi' ? `दिखा रहे हैं ${start}–${end} / ${total}` : `Showing ${start}–${end} of ${total}` });
+  const info = el('span', { class: 'wp-tabular', text: `Showing ${start}–${end} of ${total}` });
   const btns = el('div', { class: 'wp-page-btns' });
 
   const addBtn = (label, target, disabled, active) => {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:52:50.793Z",
+  "generatedAt": "2027-01-01T11:02:41.681Z",
   "history": {
     "jeeMain": "AIEEE 2002-2012, renamed JEE (Main) in 2013 (first JEE Main exam 2013)",
     "jeeAdvanced": "IIT-JEE first conducted 1961, renamed JEE (Advanced) in 2013 (official online archive 2007-present)",
@@ -90,6 +90,18 @@
       "title": "Inviting Online Applications for Joint Entrance Examination (Main)-2026 Session 2 – Reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260201612425163.pdf",
       "source": "JEE Main Public Notices 2026"
+    },
+    {
+      "year": 2026,
+      "title": "Schedule of Joint Entrance Examination (Main) 2027 – (Session 1)-reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/20261231874113077.pdf",
+      "source": "JEE Main (NTA)"
+    },
+    {
+      "year": 2026,
+      "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) – 2027 (Session 1) examination -reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612311271073850.pdf",
+      "source": "JEE Main (NTA)"
     },
     {
       "year": 2026,
@@ -619,7 +631,7 @@
       "name": "JEE Main notifications/papers (NTA categories)",
       "url": "https://jeemain.nta.nic.in/",
       "status": "ok",
-      "count": 46
+      "count": 48
     }
   ]
 }

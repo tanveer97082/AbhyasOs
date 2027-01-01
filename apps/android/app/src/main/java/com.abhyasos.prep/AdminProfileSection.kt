@@ -1,6 +1,7 @@
 package com.abhyasos.prep
 
 import android.annotation.SuppressLint
+import android.app.Activity
 import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -220,7 +221,7 @@ internal fun StudentProfileActivity.saveAdminProfileAndFinish() {
 
     Toast.makeText(this, "✓ Admin profile saved ($cleanDesignation)", Toast.LENGTH_SHORT).show()
     setResult(
-        RESULT_OK,
+        Activity.RESULT_OK,
         Intent()
             .putExtra(StudentProfileActivity.EXTRA_ACTION, StudentProfileActivity.ACTION_SAVED)
             .putExtra(StudentProfileActivity.EXTRA_PROFILE_MODE, StudentProfileActivity.MODE_ADMIN)

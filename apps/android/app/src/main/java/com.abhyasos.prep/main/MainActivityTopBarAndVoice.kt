@@ -300,12 +300,10 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
         binding.btnNotesModeA4.text = "📝 A4 Chapter Notes"
         binding.btnNotesModeEbooks.text = "📚 NCERT / BSEB E-Books"
         binding.ebooksSubjectsView.tvEbooksLandingTitle.text = "NCERT / BSEB E-Books"
-        binding.ebooksSubjectsView.tvEbooksLandingSub.text =
-            "Official NCERT chapters + BSEB rationalized syllabus chapters saved offline."
+        binding.ebooksSubjectsView.tvEbooksLandingSub.visibility = View.GONE
 
         binding.notesSubjectsLanding.tvNotesLandingTitle.text = "A4 Notes & PDF Studio"
-        binding.notesSubjectsLanding.tvNotesLandingSub.text =
-            "Choose a subject to explore units and open clean A4 study sheets."
+        binding.notesSubjectsLanding.tvNotesLandingSub.visibility = View.GONE
         binding.notesUnitsBrowser.btnNotesBackToSubjects.text = "‹"
         binding.notesUnitsBrowser.btnOpenMultiChapterPicker.text = "🎯 Custom Study"
         binding.notesUnitsBrowser.btnOpenFullBook.text = "📄 PDF Builder"

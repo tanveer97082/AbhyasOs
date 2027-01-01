@@ -11,7 +11,6 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Collaborative Practice Lobby</p>
       <h1>Team Study Hub</h1>
     </div>
   </div>

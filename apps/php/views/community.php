@@ -9,7 +9,6 @@ $classes = Catalog::all();
 <section class="section community-section">
   <div class="section-head">
     <div>
-      <p class="eyebrow" data-i18n="commEyebrow">Community Chat</p>
       <h1 data-i18n="communityTitle">Class-wise Anonymous Groups</h1>
     </div>
     <p id="communityStatus" class="muted" role="status" aria-live="polite" style="margin:0;font-size:12px;"></p>

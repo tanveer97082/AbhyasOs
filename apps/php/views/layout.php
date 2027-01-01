@@ -510,7 +510,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span id="footerCopy">AbhyasOS · Class 6–12 BSEB/CBSE &amp; NEET/JEE Study Portal</span>
+      <span id="footerCopy">AbhyasOS</span>
       <span id="sessionIndicator" class="muted">Guest session</span>
     </div>
   </footer>

@@ -229,7 +229,6 @@ declare(strict_types=1);
 <section class="section" id="examsHubPage">
   <div class="section-head">
     <div>
-      <p class="eyebrow" id="examsEyebrow">AbhyasOS v2 · Entrance, Competitive &amp; Additional Boards</p>
       <h1 id="examsPageTitle">Entrance &amp; Board Exams</h1>
       <p class="muted" id="examsPageSubtitle" style="margin:4px 0 0;">Browse all 26 exams with live 2027 countdowns, chapter-wise notes, PYQs, practice tests, and revision sheets.</p>
     </div>

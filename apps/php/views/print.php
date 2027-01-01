@@ -7,7 +7,6 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head no-print">
     <div>
-      <p class="eyebrow">Custom A4 PDF Builder</p>
       <h1>Print Studio &amp; A4 Export</h1>
       <p class="muted">Build clean, print-ready A4 study sheets with selected chapters, formulas, diagrams, subjective Q&amp;A, and MCQs.</p>
     </div>

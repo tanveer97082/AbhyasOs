@@ -256,7 +256,7 @@
         daysId: "pCdDays",
         hoursId: "pCdHours",
         minsId: "pCdMins",
-        kickerText: fn.t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`),
+        kickerText: fn.t(`Board Exam ${activeCal.year}`, `Board Exam ${activeCal.year}`),
         yearAriaLabel: fn.t("Exam Session Year", "परीक्षा सत्र वर्ष"),
         daysLabel: fn.t("DAYS", "दिन"),
         hoursLabel: fn.t("HOURS", "घंटे"),

@@ -43,7 +43,7 @@ function normalizeTheme(raw) {
 const I18N = {
   en: {
     langBtn: 'HI / EN',
-    footer: 'AbhyasOS · Class 6–12 BSEB/CBSE & NEET/JEE Study Portal',
+    footer: 'AbhyasOS',
     signIn: 'Sign In',
     signOut: 'Sign Out',
     guest: 'Guest session',

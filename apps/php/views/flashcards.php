@@ -7,7 +7,6 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Concept &amp; Formula Pocket · Active Recall</p>
       <h1>Flashcards &amp; Concept Pocket</h1>
     </div>
     <span id="fcMasteryBadge" class="badge">0 / 0 Mastered</span>

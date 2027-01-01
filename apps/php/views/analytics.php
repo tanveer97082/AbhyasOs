@@ -4,7 +4,6 @@ declare(strict_types=1);
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow" id="anaEyebrow">Performance Intelligence</p>
       <h1>Test History &amp; Analytics</h1>
     </div>
     <button type="button" id="anaRefreshBtn" class="btn btn-sm">Refresh Analytics</button>

@@ -7,7 +7,6 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow" id="revEyebrow">Targeted Recovery</p>
       <h1>Quick Revision &amp; Mistake Book</h1>
     </div>
     <button type="button" id="revRefreshBtn" class="btn btn-sm">Refresh Revision</button>

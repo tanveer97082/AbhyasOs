@@ -119,9 +119,8 @@ var en=Object.defineProperty;var R=(fe,Ae)=>en(fe,"name",{value:Ae,configurable:
         `;J==="welcome"?E=`
           <div class="portal-auth-head">
             <span class="portal-auth-emblem" aria-hidden="true">📚</span>
-            <span class="portal-auth-eyebrow">${e.t("AbhyasOS Study Portal","AbhyasOS अध्ययन पोर्टल")}</span>
+            <div class="portal-auth-eyebrow-spacer"></div>
             <div class="portal-auth-title">${e.t("Welcome to AbhyasOS","AbhyasOS में आपका स्वागत है")}</div>
-            <div class="portal-auth-sub">${e.t("Sign in to sync your progress across devices, or explore offline as a guest.","अपनी प्रगति सिंक करने के लिए साइन इन करें, या अतिथि के रूप में बिना लॉगिन पढ़ें।")}</div>
           </div>
 
           ${v?`
@@ -171,7 +170,6 @@ var en=Object.defineProperty;var R=(fe,Ae)=>en(fe,"name",{value:Ae,configurable:
 
           <div class="portal-auth-head">
             <div class="portal-auth-title">${u?e.t("Create your account","अपना नया खाता बनाएँ"):e.t("Sign in with Email","ईमेल से साइन इन करें")}</div>
-            <div class="portal-auth-sub">${u?e.t("Save your study streak, bookmarks & cloud progress across devices.","अपनी स्ट्रीक, बुकमार्क और प्रगति क्लाउड में सुरक्षित रखें।"):e.t("Enter your registered email and password to continue.","जारी रखने के लिए अपना पंजीकृत ईमेल व पासवर्ड डालें।")}</div>
           </div>
 
           ${f}
@@ -221,7 +219,6 @@ var en=Object.defineProperty;var R=(fe,Ae)=>en(fe,"name",{value:Ae,configurable:
 
           <div class="portal-auth-head">
             <div class="portal-auth-title">${e.t("Sign in with Mobile / Quick OTP","मोबाइल / त्वरित OTP लॉगिन")}</div>
-            <div class="portal-auth-sub">${e.t("Verify via SMS code or quick OTP without remembering a password.","बिना पासवर्ड याद रखे SMS या त्वरित OTP से सत्यापित करें।")}</div>
           </div>
 
           ${H?`

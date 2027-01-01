@@ -119,9 +119,8 @@ function createCommunityAndAuthOtp(tt){const _sn=(f,n)=>{try{Object.defineProper
         `;u==="welcome"?I=`
           <div class="portal-auth-head">
             <span class="portal-auth-emblem" aria-hidden="true">📚</span>
-            <span class="portal-auth-eyebrow">${t.t("AbhyasOS Study Portal","AbhyasOS अध्ययन पोर्टल")}</span>
+            <div class="portal-auth-eyebrow-spacer"></div>
             <div class="portal-auth-title">${t.t("Welcome to AbhyasOS","AbhyasOS में आपका स्वागत है")}</div>
-            <div class="portal-auth-sub">${t.t("Sign in to sync your progress across devices, or explore offline as a guest.","अपनी प्रगति सिंक करने के लिए साइन इन करें, या अतिथि के रूप में बिना लॉगिन पढ़ें।")}</div>
           </div>
 
           ${$?`
@@ -171,7 +170,6 @@ function createCommunityAndAuthOtp(tt){const _sn=(f,n)=>{try{Object.defineProper
 
           <div class="portal-auth-head">
             <div class="portal-auth-title">${P?t.t("Create your account","अपना नया खाता बनाएँ"):t.t("Sign in with Email","ईमेल से साइन इन करें")}</div>
-            <div class="portal-auth-sub">${P?t.t("Save your study streak, bookmarks & cloud progress across devices.","अपनी स्ट्रीक, बुकमार्क और प्रगति क्लाउड में सुरक्षित रखें।"):t.t("Enter your registered email and password to continue.","जारी रखने के लिए अपना पंजीकृत ईमेल व पासवर्ड डालें।")}</div>
           </div>
 
           ${b}
@@ -221,7 +219,6 @@ function createCommunityAndAuthOtp(tt){const _sn=(f,n)=>{try{Object.defineProper
 
           <div class="portal-auth-head">
             <div class="portal-auth-title">${t.t("Sign in with Mobile / Quick OTP","मोबाइल / त्वरित OTP लॉगिन")}</div>
-            <div class="portal-auth-sub">${t.t("Verify via SMS code or quick OTP without remembering a password.","बिना पासवर्ड याद रखे SMS या त्वरित OTP से सत्यापित करें।")}</div>
           </div>
 
           ${y?`

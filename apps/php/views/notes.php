@@ -7,7 +7,6 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Topic-Locked Bilingual Reader</p>
       <h1>Notes Reader &amp; Scoped Practice</h1>
     </div>
     <div class="toolbar">

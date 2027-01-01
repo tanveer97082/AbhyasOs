@@ -7,7 +7,6 @@ use App\Support\Http;
 <section class="section aiclass-section">
   <div class="section-head">
     <div>
-      <p class="eyebrow" id="aiClassEyebrow">OpenCode BYO-API-Key · Interactive Tutor</p>
       <h1 id="aiClassHeading">AI Online Class</h1>
       <p class="muted" id="aiClassLead">Start an interactive chapter-grounded lecture, doubt-clearing session, board exam practice, or quick revision class using your OpenCode / OpenRouter / Gemini / OpenAI / Groq API key — with instant Offline NCERT Tutor fallback.</p>
     </div>

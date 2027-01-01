@@ -9,7 +9,6 @@ $subjectCount = count($subjects);
 ?>
 <section class="hero">
   <div>
-    <p class="eyebrow">AbhyasOS · Oracle Cloud PHP Portal</p>
     <h1>Focused Study, Topic-Scoped Practice &amp; Timed CBT Mocks</h1>
     <p class="lead">
       Browse bilingual Class 6–12 BSEB &amp; CBSE notes, practice only the MCQs tied to your current topic and exam tier,

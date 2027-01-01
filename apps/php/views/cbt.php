@@ -18,7 +18,6 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
 <section class="section cbt-page-section">
   <div class="section-head">
     <div>
-      <p class="eyebrow" id="cbtEyebrow">Server-Scored Simulator</p>
       <h1>CBT Exam Studio</h1>
     </div>
     <div class="toolbar no-print">

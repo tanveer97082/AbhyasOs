@@ -442,10 +442,19 @@ internal fun MainActivity.bridgeSetPreLoginGateActive(active: Boolean) {
 
 internal fun MainActivity.bridgeSetGuestModeActive(active: Boolean) {
     val host = this
-    val nextGuest = active && GoogleSignInManager.currentUser(host) == null
+    val signedOut = GoogleSignInManager.currentUser(host) == null
+    val nextGuest = active && signedOut
+    val nextPreLoginGate = !nextGuest && GoogleSignInManager.isConfigured() && signedOut
+    val prefGuest = AppPreferences.isPortalGuestModeActive(host)
+    if (host.isPortalGuestMode == nextGuest &&
+        host.isPreLoginGateActive == nextPreLoginGate &&
+        prefGuest == nextGuest
+    ) {
+        return
+    }
     AppPreferences.setPortalGuestModeActive(host, nextGuest)
     host.isPortalGuestMode = nextGuest
-    host.isPreLoginGateActive = !nextGuest && GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(host) == null
+    host.isPreLoginGateActive = nextPreLoginGate
     host.updateTopBarVisibility()
     host.applyMediumLocalizationToChrome()
     host.refreshGoogleAuthTopBarChip()

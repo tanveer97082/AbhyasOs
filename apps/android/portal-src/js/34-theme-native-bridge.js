@@ -256,21 +256,28 @@
           if (data.classLevel) state.portalOnboardingDraft.classLevel = String(data.classLevel);
           if (data.stream) state.portalOnboardingDraft.stream = String(data.stream);
           if (data.targetTrackId) {
-            state.portalOnboardingDraft.targetTrackId = String(data.targetTrackId);
-            state.portalExamPackTrackId = String(data.targetTrackId);
-            changed = true;
+            const nextTrack = String(data.targetTrackId);
+            if (state.portalOnboardingDraft.targetTrackId !== nextTrack || state.portalExamPackTrackId !== nextTrack) {
+              state.portalOnboardingDraft.targetTrackId = nextTrack;
+              state.portalExamPackTrackId = nextTrack;
+              changed = true;
+            }
           }
-          if (typeof data.featureControlsJson === "string" && data.featureControlsJson) {
+          if (typeof data.featureControlsJson === "string" && data.featureControlsJson && !state.portalAdminFeatureDirty) {
             try {
               const parsedFc = JSON.parse(data.featureControlsJson);
               if (parsedFc && typeof parsedFc === "object") {
-                state.portalFeatureControls = parsedFc;
-                fn.enforcePortalAllowedThemeIfNeeded();
-                try {
-                  localStorage.setItem(fn.PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc));
-                } catch (_e) {
+                const nextFcStr = JSON.stringify(parsedFc);
+                const prevFcStr = JSON.stringify(state.portalFeatureControls || {});
+                if (nextFcStr !== prevFcStr) {
+                  state.portalFeatureControls = parsedFc;
+                  fn.enforcePortalAllowedThemeIfNeeded();
+                  try {
+                    localStorage.setItem(fn.PORTAL_FEATURE_CONTROLS_KEY, nextFcStr);
+                  } catch (_e) {
+                  }
+                  changed = true;
                 }
-                changed = true;
               }
             } catch (_e) {
             }

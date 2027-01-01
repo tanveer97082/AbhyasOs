@@ -18,21 +18,30 @@
       const a = state.portalGoogleAuth || {};
       return a.configured === true && !a.signedIn && !state.portalGuestMode;
     }
+    let _lastChromeGateKey = "";
+    let _lastChromeOnbKey = "";
+    let _lastChromeGuestKey = "";
     function syncNativePreLoginAndGuestChrome() {
       if (MODE !== "dashboard") return;
       const bridge = window.AndroidBridge;
       const gateLocked = isPortalAuthGateRequired();
       const onboardingLocked = Boolean(state.portalOnboardingOpen) && !gateLocked;
-      if (bridge && typeof bridge.setOnboardingWizardOpen === "function") {
+      const a = state.portalGoogleAuth || {};
+      const nextGuest = !gateLocked && !a.signedIn && Boolean(state.portalGuestMode);
+      const onbKey = `${onboardingLocked}|${Boolean(a.signedIn)}`;
+      if (onbKey !== _lastChromeOnbKey && bridge && typeof bridge.setOnboardingWizardOpen === "function") {
+        _lastChromeOnbKey = onbKey;
         try {
           bridge.setOnboardingWizardOpen(onboardingLocked);
         } catch (_e) {
         }
       }
+      const gateKey = `${gateLocked}|${nextGuest}|${Boolean(a.signedIn)}`;
       if (gateLocked) {
         state.portalAuthModalOpen = true;
         state.portalAuthGateAutoOpened = true;
-        if (bridge && typeof bridge.setPreLoginGateActive === "function") {
+        if (gateKey !== _lastChromeGateKey && bridge && typeof bridge.setPreLoginGateActive === "function") {
+          _lastChromeGateKey = gateKey;
           try {
             bridge.setPreLoginGateActive(true);
           } catch (_e) {
@@ -48,16 +57,18 @@
           }
         }
       } else {
-        if (bridge && typeof bridge.setPreLoginGateActive === "function") {
+        if (gateKey !== _lastChromeGateKey && bridge && typeof bridge.setPreLoginGateActive === "function") {
+          _lastChromeGateKey = gateKey;
           try {
             bridge.setPreLoginGateActive(false);
           } catch (_e) {
           }
         }
-        if (bridge && typeof bridge.setGuestModeActive === "function") {
-          const a = state.portalGoogleAuth || {};
+        const guestKey = `${nextGuest}|${Boolean(a.signedIn)}`;
+        if (guestKey !== _lastChromeGuestKey && bridge && typeof bridge.setGuestModeActive === "function") {
+          _lastChromeGuestKey = guestKey;
           try {
-            bridge.setGuestModeActive(!a.signedIn && Boolean(state.portalGuestMode));
+            bridge.setGuestModeActive(nextGuest);
           } catch (_e) {
           }
         }

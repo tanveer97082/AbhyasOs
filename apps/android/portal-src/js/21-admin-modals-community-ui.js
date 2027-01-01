@@ -1708,39 +1708,65 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           </div>
         </div>
       </div>`:""}
-    `)}_sn(ot,"renderPortalXpBreakdownModalHtml");function spinHtml(){if(!t.portalSpinModalOpen)return"";const gm=typeof e.loadPortalGamification=="function"?e.loadPortalGamification():{spins:{remainingToday:0,history:[]},buffs:{}},slices=Array.isArray(e.PORTAL_SPIN_SLICES)?e.PORTAL_SPIN_SLICES:[],rem=gm.spins&&typeof gm.spins.remainingToday=="number"?gm.spins.remainingToday:0,hist=gm.spins&&Array.isArray(gm.spins.history)?gm.spins.history.slice(0,5):[],cx=130,cy=130,rad=118,n=slices.length||8,stepDeg=360/n,ptXY=_sn(function(angDeg,dist){const a=angDeg*Math.PI/180;return[cx+dist*Math.cos(a),cy+dist*Math.sin(a)]},"spinPtXY"),wedges=slices.map((sl,idx)=>{const midDeg=-90+idx*stepDeg,startDeg=midDeg-stepDeg/2,endDeg=midDeg+stepDeg/2,[x1,y1]=ptXY(startDeg,rad),[x2,y2]=ptXY(endDeg,rad),[tx,ty]=ptXY(midDeg,rad*.64),lbl=e.t(sl.shortEn,sl.shortHi),rotTxt=midDeg+90;return`<path d="M ${cx} ${cy} L ${x1.toFixed(1)} ${y1.toFixed(1)} A ${rad} ${rad} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${sl.color}" stroke="#ffffff" stroke-width="1.5"></path><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" fill="#ffffff" font-size="9.5" font-weight="900" text-anchor="middle" dominant-baseline="middle" transform="rotate(${rotTxt.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${e.esc(lbl)}</text>`}).join(""),res=t.portalSpinResult;return`
+    `)}_sn(ot,"renderPortalXpBreakdownModalHtml");function spinHtml(){if(!t.portalSpinModalOpen)return"";const gm=typeof e.loadPortalGamification=="function"?e.loadPortalGamification():{spins:{remainingToday:0,history:[]},buffs:{}},slices=typeof e.getPortalSpinSlices=="function"?e.getPortalSpinSlices():(Array.isArray(e.PORTAL_SPIN_SLICES)?e.PORTAL_SPIN_SLICES:[]),poolCount=Array.isArray(e.PORTAL_SPIN_REWARD_POOL)?e.PORTAL_SPIN_REWARD_POOL.length:slices.length,rem=gm.spins&&typeof gm.spins.remainingToday=="number"?gm.spins.remainingToday:0,hist=gm.spins&&Array.isArray(gm.spins.history)?gm.spins.history.slice(0,5):[],cx=140,cy=140,rad=118,n=Math.max(1,slices.length),stepDeg=360/n,ptXY=_sn(function(angDeg,dist){const a=angDeg*Math.PI/180;return[cx+dist*Math.cos(a),cy+dist*Math.sin(a)]},"spinPtXY"),wedges=slices.map((sl,idx)=>{const midDeg=-90+idx*stepDeg,startDeg=midDeg-stepDeg/2,endDeg=midDeg+stepDeg/2,[x1,y1]=ptXY(startDeg,rad),[x2,y2]=ptXY(endDeg,rad),[ix,iy]=ptXY(midDeg,rad*.80),[tx,ty]=ptXY(midDeg,rad*.54),lbl=e.t(sl.shortEn,sl.shortHi),ico=sl.ico||"⭐",rotTxt=midDeg+90,fs=lbl.length>9?7.8:8.6;return`<path d="M ${cx} ${cy} L ${x1.toFixed(1)} ${y1.toFixed(1)} A ${rad} ${rad} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${sl.color}" stroke="rgba(255,255,255,.45)" stroke-width="1.6"></path><text x="${ix.toFixed(1)}" y="${iy.toFixed(1)}" font-size="13.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(${rotTxt.toFixed(1)} ${ix.toFixed(1)} ${iy.toFixed(1)})">${ico}</text><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" fill="#ffffff" font-size="${fs}" font-weight="900" text-anchor="middle" dominant-baseline="middle" style="text-shadow:0 1px 2px rgba(0,0,0,.45)" transform="rotate(${rotTxt.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${e.esc(lbl)}</text>`}).join(""),pegs=Array.from({length:20},function(_,pi){const ang=-90+pi*18,[px,py]=ptXY(ang,127),col=pi%2===0?"#fde047":"#ffffff";return`<circle class="xp-wheel-peg" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="2.6" fill="${col}"></circle>`}).join(""),res=t.portalSpinResult;return`
       <div class="onboarding-backdrop xp-spin-backdrop" id="portalSpinBackdrop" role="dialog" aria-modal="true" aria-label="${e.t("Daily 5-Spin Target Wheel","दैनिक 5-स्पिन टारगेट व्हील")}">
         <div class="onboarding-modal xp-spin-modal">
-          <div class="xp-modal-head" style="margin-bottom:8px;">
+          <div class="xp-modal-head" style="margin-bottom:6px;">
             <div>
-              <div class="xp-modal-title">🎡 ${e.t("Daily 5-Spin Booster Wheel","दैनिक 5-स्पिन बूस्टर व्हील")}</div>
-              <div class="xp-modal-sub">${rem>0?e.t(`${rem} free spin(s) left today · Win XP & target perks`,`आज ${rem} मुफ़्त स्पिन शेष · XP और टारगेट लाभ जीतें`):e.t("All 5 daily spins used today · Come back tomorrow!","आज के 5 स्पिन पूरे हुए · कल फिर आएँ!")}</div>
+              <div class="xp-modal-title">🎡 ${e.t("Daily 5-Spin Reward Wheel","डेली 5-स्पिन रिवॉर्ड व्हील")}</div>
+              <div class="xp-modal-sub">${rem>0?e.t(`${rem} spin(s) available · Win XP, 2x Boost, Mystery Box & Free Spins`,`${rem} स्पिन उपलब्ध · XP, 2x बूस्ट, मिस्ट्री बॉक्स और फ्री स्पिन जीतें`):e.t("All daily spins used · Shuffle or check back tomorrow!","आज के सभी स्पिन पूर्ण · शफल करें या कल फिर आएँ!")}</div>
             </div>
             <button type="button" class="btn btn-sm" id="btnClosePortalSpin" aria-label="${e.t("Close","बंद करें")}">✕</button>
           </div>
-          <div class="xp-wheel-wrap">
-            <div class="xp-wheel-pointer" aria-hidden="true">▼</div>
-            <svg class="xp-wheel-svg" id="xpSpinWheelSvg" viewBox="0 0 260 260" style="transform:rotate(${Number(t.portalSpinWheelDeg||0).toFixed(1)}deg);">
-              <circle cx="130" cy="130" r="124" fill="var(--bg)" stroke="var(--brand)" stroke-width="4"></circle>
+          <div class="xp-wheel-wrap ${t.portalSpinRolling?"is-spinning":""}" id="xpWheelWrap">
+            <div class="xp-wheel-pointer" id="xpWheelPointer" aria-hidden="true">
+              <svg width="26" height="32" viewBox="0 0 26 32" style="display:block;">
+                <defs><linearGradient id="xpPtrGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#facc15"/><stop offset="100%" stop-color="#ea580c"/></linearGradient></defs>
+                <path d="M13 30 L3 7 A10 10 0 0 1 23 7 Z" fill="url(#xpPtrGrad)" stroke="#ffffff" stroke-width="2"></path>
+                <circle cx="13" cy="9" r="3.2" fill="#0f172a" stroke="#fde047" stroke-width="1.2"></circle>
+              </svg>
+            </div>
+            <svg class="xp-wheel-svg" id="xpSpinWheelSvg" viewBox="0 0 280 280" style="transform:rotate(${Number(t.portalSpinWheelDeg||0).toFixed(1)}deg);">
+              <defs>
+                <radialGradient id="xpWheelSheen" cx="50%" cy="42%" r="58%">
+                  <stop offset="0%" stop-color="rgba(255,255,255,.22)"/>
+                  <stop offset="68%" stop-color="rgba(255,255,255,0)"/>
+                  <stop offset="100%" stop-color="rgba(0,0,0,.22)"/>
+                </radialGradient>
+                <linearGradient id="xpRimGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1e293b"/>
+                  <stop offset="50%" stop-color="#0f172a"/>
+                  <stop offset="100%" stop-color="#334155"/>
+                </linearGradient>
+              </defs>
+              <circle cx="140" cy="140" r="136" fill="url(#xpRimGrad)" stroke="#facc15" stroke-width="2.5"></circle>
+              <circle cx="140" cy="140" r="120" fill="#0f172a"></circle>
               ${wedges}
-              <circle cx="130" cy="130" r="22" fill="var(--card)" stroke="var(--brand)" stroke-width="3"></circle>
-              <text x="130" y="131" fill="var(--brand)" font-size="11" font-weight="900" text-anchor="middle" dominant-baseline="middle">XP</text>
+              <circle cx="140" cy="140" r="118" fill="url(#xpWheelSheen)" pointer-events="none"></circle>
+              <circle cx="140" cy="140" r="118" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.6"></circle>
+              ${pegs}
+              <circle cx="140" cy="140" r="25" fill="#0f172a" stroke="#facc15" stroke-width="3"></circle>
+              <circle cx="140" cy="140" r="19" fill="var(--brand)" stroke="rgba(255,255,255,.65)" stroke-width="1.5"></circle>
+              <text x="140" y="141" fill="#ffffff" font-size="10.5" font-weight="900" letter-spacing=".5" text-anchor="middle" dominant-baseline="middle">SPIN</text>
             </svg>
           </div>
           ${res?`
-            <div class="xp-spin-result-card" role="status">
-              <div class="xp-spin-res-title">🎉 ${e.esc(e.t(res.slice.labelEn,res.slice.labelHi))}</div>
+            <div class="xp-spin-result-card is-reveal" role="status">
+              <div class="xp-spin-res-badge">${res.mysteryPick?e.t("Mystery Chest Opened!","मिस्ट्री चेस्ट खुला!"):e.t("Reward Unlocked","इनाम अनलॉक")}</div>
+              <div class="xp-spin-res-title">${res.slice.ico||"🎉"} ${e.esc(e.t(res.slice.labelEn,res.slice.labelHi))}</div>
               <div class="xp-spin-res-sub">${e.esc(e.t(res.noteEn,res.noteHi))}</div>
             </div>
           `:""}
           <div class="xp-spin-cta-row">
-            <button type="button" class="btn btn-primary xp-spin-go-btn" id="btnSpinDailyWheel" ${rem<=0||t.portalSpinRolling?"disabled":""}>${t.portalSpinRolling?`⏳ ${e.t("Spinning…","घूम रहा है…")}`:rem>0?`🎡 ${e.t(`Spin Now (${rem} left)`,`अभी स्पिन करें (${rem} शेष)`)}`:`✓ ${e.t("All 5 Spins Used","सभी 5 स्पिन पूर्ण")}`}</button>
+            <button type="button" class="btn btn-primary xp-spin-go-btn" id="btnSpinDailyWheel" ${rem<=0||t.portalSpinRolling?"disabled":""}>${t.portalSpinRolling?`⏳ ${e.t("Spinning…","घूम रहा है…")}`:rem>0?`🎡 ${e.t(`Spin Now (${rem} left)`,`अभी स्पिन करें (${rem} शेष)`)}`:`✓ ${e.t("All Daily Spins Used","सभी स्पिन पूर्ण")}`}</button>
+            <button type="button" class="btn btn-sm xp-spin-shuffle-btn" id="btnSpinShuffleWheel" ${t.portalSpinRolling?"disabled":""} title="${e.t("Shuffle wheel order & swap rewards from prize pool","व्हील और इनाम शफल करें")}">🔀 ${e.t("Shuffle","शफल")}</button>
             ${t.portalXpModalOpen?"":`<button type="button" class="btn btn-sm" id="btnSpinGoHub">⭐ ${e.t("XP Hub","XP हब")}</button>`}
           </div>
+          <div class="xp-spin-pool-note">🎁 ${e.t(`${slices.length} active slots shuffled from ${poolCount} total rewards (incl. +100 Jackpot, Mystery Box & Free Spin)`,`${poolCount} इनामों में से ${slices.length} स्लॉट (जैकपॉट, मिस्ट्री बॉक्स व फ्री स्पिन सहित)`)}</div>
           ${hist.length>0?`
             <div class="xp-spin-log">
               <div class="xp-spin-log-lbl">${e.t("Recent Spins","हाल के स्पिन")}:</div>
-              <div class="xp-spin-log-list">${hist.map(item=>`<span>• ${e.esc(e.t(item.labelEn,item.labelHi))}</span>`).join(" ")}</div>
+              <div class="xp-spin-log-list">${hist.map(item=>`<span class="xp-spin-log-chip">• ${e.esc(e.t(item.labelEn,item.labelHi))}</span>`).join("")}</div>
             </div>
           `:""}
         </div>

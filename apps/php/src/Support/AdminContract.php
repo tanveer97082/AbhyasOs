@@ -25,9 +25,8 @@ use App\Middleware\RoleMiddleware;
  *    inferred from a matching email. A Firebase actor gains PHP capabilities
  *    only through an explicit, verified `account_links` row (both credentials
  *    presented in one request — see POST /api/v1/admin/account-links).
- *  - Published study content source of truth is R2 + bundles/index.json,
- *    written only by the Cloudflare Worker. PHP NOTES_DATA_DIR is the working
- *    copy; a local PHP save is NOT proof of publication.
+ *  - Published study content source of truth lives on Oracle Server 1 (PHP
+ *    `/api/content/*` + `NOTES_DATA_DIR`).
  */
 final class AdminContract
 {
@@ -45,10 +44,10 @@ final class AdminContract
             [
                 'domain' => 'content.published',
                 'label' => 'Published study content & bundle catalog',
-                'canonicalStore' => 'R2 (notes_data objects) + bundles/index.json',
-                'writer' => 'Cloudflare Worker only (services/content-api), Firebase ID token verified',
+                'canonicalStore' => 'Oracle Server 1 NOTES_DATA_DIR JSON + /api/content/*',
+                'writer' => 'PHP CMS / Oracle deploy pipeline',
                 'readers' => ['web', 'android', 'php'],
-                'note' => 'Published source of truth. PHP save never writes R2 directly.',
+                'note' => 'Published source of truth served directly from Oracle Server 1.',
             ],
             [
                 'domain' => 'content.working_copy',
@@ -56,7 +55,7 @@ final class AdminContract
                 'canonicalStore' => 'PHP NOTES_DATA_DIR JSON (subjects_index, topic_taxonomy, chapter files, practice banks)',
                 'writer' => 'PHP CMS via NotesRepository::writeSafeJson (capability chapters.update / chapters.save_notes)',
                 'readers' => ['php-admin', 'web'],
-                'note' => 'Working/runtime copy that feeds the R2 publish pipeline; not proof of publication.',
+                'note' => 'Working/runtime copy served on Oracle Server 1.',
             ],
             [
                 'domain' => 'media.bytes',

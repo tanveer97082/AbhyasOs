@@ -17,7 +17,7 @@ use App\Support\UploadSecurity;
  * Community chat: class-wise anonymous groups + threaded replies + moderation.
  *
  * Image upload priority:
- *   1. Cloudflare R2 (when R2_ACCOUNT_ID, R2_ACCESS_KEY, R2_SECRET_KEY are set)
+ *   1. Multi-Bot Telegram Channel Pool (when configured)
  *   2. Local disk under public/uploads/ (validated by UploadSecurity + compressed via GD)
  *
  * Endpoints:
@@ -37,53 +37,16 @@ final class CommunityController
     private const ALLOWED_IMAGE_MIMES = ['image/jpeg', 'image/png', 'image/webp'];
     private const ALLOWED_TIERS = ['foundation', 'board', 'neet', 'jee'];
 
-    private static bool $r2Initialized = false;
-    private static bool $r2Enabled = false;
-    private static string $r2AccountId = '';
-    private static string $r2AccessKey = '';
-    private static string $r2SecretKey = '';
-    private static string $r2Bucket = 'abhyasos-community';
-    private static string $r2Endpoint = '';
-    private static string $r2PublicBaseUrl = '';
-
-    /** Initialize R2 configuration from env vars once. */
-    public static function initR2Config(): void
-    {
-        if (self::$r2Initialized) {
-            return;
-        }
-        self::$r2Initialized = true;
-        self::$r2AccountId = trim(Env::get('R2_ACCOUNT_ID', ''));
-        self::$r2AccessKey = trim(Env::get('R2_ACCESS_KEY', ''));
-        self::$r2SecretKey = trim(Env::get('R2_SECRET_KEY', ''));
-        self::$r2Bucket = trim(Env::get('R2_BUCKET', 'abhyasos-community')) ?: 'abhyasos-community';
-        self::$r2PublicBaseUrl = rtrim(trim(Env::get('R2_PUBLIC_URL', '')), '/');
-        self::$r2Enabled = self::$r2AccountId !== ''
-            && self::$r2AccessKey !== ''
-            && self::$r2SecretKey !== '';
-        if (self::$r2Enabled) {
-            self::$r2Endpoint = 'https://' . self::$r2AccountId . '.r2.cloudflarestorage.com';
-        }
-    }
-
     /**
      * Upload image with automatic storage selection:
-     *   1. Cloudflare R2 (if configured)
-     *   2. Multi-Bot Telegram Channel Pool (if configured)
-     *   3. Local compressed disk storage fallback
+     *   1. Multi-Bot Telegram Channel Pool (if configured)
+     *   2. Local compressed disk storage fallback
      *
      * @param array<string, mixed> $file
      * @return array{url: string, mime: string, size: int}|null
      */
     private function uploadImageToStorage(array $file): ?array
     {
-        self::initR2Config();
-        if (self::$r2Enabled) {
-            $r2 = $this->uploadToR2($file);
-            if ($r2 !== null) {
-                return $r2;
-            }
-        }
         if (TelegramMediaStorage::isEnabled()) {
             $localTmp = $this->uploadLocallyCompressed($file);
             $destPath = Env::baseDir() . '/public' . $localTmp['url'];
@@ -95,105 +58,6 @@ final class CommunityController
             return $localTmp;
         }
         return $this->uploadLocallyCompressed($file);
-    }
-
-    /**
-     * Upload validated image to Cloudflare R2 using AWS Signature Version 4.
-     *
-     * @param array<string, mixed> $file
-     * @return array{url: string, mime: string, size: int}|null
-     */
-    private function uploadToR2(array $file): ?array
-    {
-        if (!function_exists('curl_init')) {
-            return null;
-        }
-        $uploadDir = Env::baseDir() . '/public/uploads';
-        if (!is_dir($uploadDir)) {
-            @mkdir($uploadDir, 0755, true);
-        }
-        try {
-            $security = new UploadSecurity([
-                'uploadDir' => $uploadDir,
-                'maxBytes' => self::MAX_IMAGE_UPLOAD,
-            ]);
-            $validated = $security->validate($file, self::ALLOWED_IMAGE_MIMES);
-        } catch (\ValueError) {
-            return null;
-        }
-
-        $tmpName = (string) $file['tmp_name'];
-        $body = @file_get_contents($tmpName);
-        if ($body === false || $body === '') {
-            return null;
-        }
-
-        $mime = $validated['mime'];
-        $ext = strtolower(pathinfo($validated['name'], PATHINFO_EXTENSION)) ?: 'jpg';
-        $r2Key = 'community/chat_' . bin2hex(random_bytes(8)) . '.' . $ext;
-        $host = self::$r2AccountId . '.r2.cloudflarestorage.com';
-        $canonicalUri = '/' . rawurlencode(self::$r2Bucket) . '/' . str_replace('%2F', '/', rawurlencode($r2Key));
-        $url = self::$r2Endpoint . $canonicalUri;
-
-        $amzDate = gmdate('Ymd\THis\Z');
-        $dateStamp = gmdate('Ymd');
-        $region = 'auto';
-        $service = 's3';
-        $payloadHash = hash('sha256', $body);
-
-        $canonicalHeaders = "content-type:{$mime}\n"
-            . "host:{$host}\n"
-            . "x-amz-content-sha256:{$payloadHash}\n"
-            . "x-amz-date:{$amzDate}\n";
-        $signedHeaders = 'content-type;host;x-amz-content-sha256;x-amz-date';
-        $canonicalRequest = "PUT\n{$canonicalUri}\n\n{$canonicalHeaders}\n{$signedHeaders}\n{$payloadHash}";
-
-        $credentialScope = "{$dateStamp}/{$region}/{$service}/aws4_request";
-        $stringToSign = "AWS4-HMAC-SHA256\n{$amzDate}\n{$credentialScope}\n" . hash('sha256', $canonicalRequest);
-
-        $kDate = hash_hmac('sha256', $dateStamp, 'AWS4' . self::$r2SecretKey, true);
-        $kRegion = hash_hmac('sha256', $region, $kDate, true);
-        $kService = hash_hmac('sha256', $service, $kRegion, true);
-        $kSigning = hash_hmac('sha256', 'aws4_request', $kService, true);
-        $signature = hash_hmac('sha256', $stringToSign, $kSigning);
-
-        $authHeader = "AWS4-HMAC-SHA256 Credential=" . self::$r2AccessKey
-            . "/{$credentialScope}, SignedHeaders={$signedHeaders}, Signature={$signature}";
-
-        $ch = curl_init($url);
-        if ($ch === false) {
-            return null;
-        }
-        curl_setopt_array($ch, [
-            CURLOPT_CUSTOMREQUEST => 'PUT',
-            CURLOPT_POSTFIELDS => $body,
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT => 15,
-            CURLOPT_HTTPHEADER => [
-                'Content-Type: ' . $mime,
-                'Content-Length: ' . strlen($body),
-                'Host: ' . $host,
-                'x-amz-content-sha256: ' . $payloadHash,
-                'x-amz-date: ' . $amzDate,
-                'Authorization: ' . $authHeader,
-            ],
-        ]);
-
-        curl_exec($ch);
-        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-
-        if ($httpCode >= 200 && $httpCode < 300) {
-            $publicUrl = self::$r2PublicBaseUrl !== ''
-                ? self::$r2PublicBaseUrl . '/' . $r2Key
-                : $url;
-            return [
-                'url' => $publicUrl,
-                'mime' => $mime,
-                'size' => strlen($body),
-            ];
-        }
-
-        return null;
     }
 
     /**
@@ -290,15 +154,6 @@ final class CommunityController
         }
         if (preg_match('#^/api/v1/media/tg/[a-zA-Z0-9_-]{1,32}/[a-zA-Z0-9_-]{10,200}$#', $url) === 1) {
             return $url;
-        }
-        self::initR2Config();
-        if (str_starts_with($url, 'https://')) {
-            if (self::$r2PublicBaseUrl !== '' && str_starts_with($url, self::$r2PublicBaseUrl . '/')) {
-                return $url;
-            }
-            if (self::$r2Enabled && str_starts_with($url, self::$r2Endpoint . '/')) {
-                return $url;
-            }
         }
         return null;
     }

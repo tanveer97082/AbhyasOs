@@ -431,7 +431,7 @@ async function loadDashboard() {
   }
   try { renderDashboard(await api('/api/admin/overview')); } catch (err) {
     clear(grid);
-    grid.appendChild(renderErrorEmpty('डैशबोर्ड लोड नहीं हुआ', err.message, loadDashboard));
+    grid.appendChild(renderErrorEmpty('Failed to load dashboard', err.message, loadDashboard));
     toast(err.message, 'error');
   }
 }

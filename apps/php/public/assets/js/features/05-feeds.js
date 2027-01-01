@@ -169,7 +169,7 @@
 
     function applyFeedsStaticI18n() {
       const lang = ctx().getLang ? ctx().getLang() : 'en';
-      const isHi = lang === 'hi';
+      const isHi = false;
       const eyebrow = document.getElementById('feedsEyebrow');
       if (eyebrow) eyebrow.textContent = isHi ? 'सत्यापित अपडेट और पाठ्यपुस्तकें' : 'Verified Updates & Textbooks';
       const tabLabels = {
@@ -200,7 +200,7 @@
       });
       clear(box);
       const lang = ctx().getLang ? ctx().getLang() : 'en';
-      const isHi = lang === 'hi';
+      const isHi = false;
       setStatus('feedsStatus', isHi ? 'आधिकारिक फ़ीड लोड हो रही है...' : 'Loading official feed...');
       try {
         const apiType = tab === 'notices' ? 'bseb' : tab;

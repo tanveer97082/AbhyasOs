@@ -14,9 +14,9 @@ function initTeam() {
       const res = await api(`/api/subjects?class=${encodeURIComponent(teamClassSel.value)}&compact=1`, { signal: teamSubjectsAbort.signal });
       const list = res.subjects || [];
       clear(teamSubjSel);
-      teamSubjSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'विषय चुनें…' : 'Select subject…' }));
+      teamSubjSel.appendChild(el('option', { value: '', text: false ? 'विषय चुनें…' : 'Select subject…' }));
       for (const s of list) {
-        const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+        const label = false ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
         teamSubjSel.appendChild(el('option', { value: s.i, text: label }));
       }
     } catch (_e) { /* keep existing */ }
@@ -60,7 +60,7 @@ function initTeam() {
       clear(myTeamsList);
       return;
     }
-    const isHi = medium === 'hi';
+    const isHi = false;
     myTeamsSection.hidden = false;
     clear(myTeamsList);
     myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'आपके टीम रूम लोड हो रहे हैं...' : 'Loading your team rooms…' }));
@@ -126,7 +126,7 @@ function initTeam() {
   function renderTeam(data) {
     const t = data.team;
     const inviteUrl = buildLiveInviteUrl(t);
-    const isHi = medium === 'hi';
+    const isHi = false;
     details.hidden = false;
     clear(details);
 
@@ -245,7 +245,7 @@ function initTeam() {
       codeInput.value = data.team.code;
       await lookup(data.team.code);
       loadMyTeams();
-      toast(medium === 'hi' ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
+      toast(false ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
     }
@@ -259,7 +259,7 @@ function initTeam() {
       await api('/api/team/join', { method: 'POST', body: { code } });
       await lookup(code);
       loadMyTeams();
-      toast(medium === 'hi' ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
+      toast(false ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
     }
@@ -316,7 +316,7 @@ function initSettings() {
   const avatarPicker = document.getElementById('avatarPicker');
   const avatarInput = document.getElementById('avatarInput');
   const settingsThemeSel = document.getElementById('settingsThemeSelect');
-  const isHi = medium === 'hi';
+  const isHi = false;
   if (!form || !saveBtn) return;
 
   const GUEST_PROFILE_KEY = 'abhyas_php_profile';

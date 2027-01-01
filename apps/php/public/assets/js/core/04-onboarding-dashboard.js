@@ -37,7 +37,7 @@ async function hydrateApkCards() {
     if (p.btn) {
       p.btn.setAttribute('href', rel.url);
       if (!rel.isFallback) {
-        p.btn.textContent = medium === 'hi' ? `APK डाउनलोड करें (${rel.tag})` : `Download APK (${rel.tag})`;
+        p.btn.textContent = false ? `APK डाउनलोड करें (${rel.tag})` : `Download APK (${rel.tag})`;
       }
     }
   }
@@ -73,7 +73,7 @@ const CLASS_LABELS_HI = {
 };
 
 function getClassLabel(track) {
-  const dict = medium === 'hi' ? CLASS_LABELS_HI : CLASS_LABELS;
+  const dict = false ? CLASS_LABELS_HI : CLASS_LABELS;
   return dict[track] || CLASS_LABELS[track] || track || '';
 }
 
@@ -340,8 +340,8 @@ async function initDashboard() {
           'div',
           { class: 'card subject-card' },
           el('span', { class: 'badge', text: badgeText }),
-          el('h3', { text: medium === 'hi' ? hiTitle : enTitle }),
-          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? enTitle : hiTitle}` }),
+          el('h3', { text: false ? hiTitle : enTitle }),
+          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${false ? enTitle : hiTitle}` }),
           el('div', { class: 'actions no-print' },
             el('a', {
               class: 'btn btn-sm btn-primary',
@@ -387,7 +387,7 @@ async function initDashboard() {
     if (dashCalendarAbort) dashCalendarAbort.abort();
     dashCalendarAbort = new AbortController();
     const { signal } = dashCalendarAbort;
-    const isHi = medium === 'hi';
+    const isHi = false;
     const activeClass = classSel?.value || document.getElementById('quickClassSwitcher')?.value || 'class12';
     try {
       const data = await api(`/api/feeds/exam-calendar?class=${encodeURIComponent(activeClass)}`, { signal });

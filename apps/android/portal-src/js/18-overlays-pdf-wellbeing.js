@@ -694,7 +694,7 @@
       const a = state.portalGoogleAuth || {};
       const uid = a.uid ? String(a.uid).trim() : "";
       if (!a.signedIn || !uid) {
-        state.portalUninstallStatus = fn.t("Pehle sign-in karo (Google) — request tumhare UID se jayegi.", "पहले साइन इन करें — अनुरोध आपके UID से भेजा जाएगा।");
+        state.portalUninstallStatus = fn.t("Please sign in with Google first — the request is sent with your account UID.", "Please sign in with Google first.");
         renderPortalGlobalOverlays();
         if (MODE === "dashboard") fn.renderDashboard();
         return Promise.resolve(false);
@@ -759,7 +759,7 @@
           }).join("/"));
         });
       }).catch(function() {
-        state.portalUninstallStatus = fn.t("Request nahi ja payi (network/sign-in check karo).", "अनुरोध नहीं जा सका (नेटवर्क/साइन-इन जांचें)।");
+        state.portalUninstallStatus = fn.t("Could not submit request. Please check your network and sign-in status.", "Could not submit request.");
         renderPortalGlobalOverlays();
         if (MODE === "dashboard") fn.renderDashboard();
         return false;
@@ -840,7 +840,7 @@
       <div class="focus-gate-overlay no-print" id="portalPhoneFocusGate" role="alertdialog" aria-label="${fn.t("Focus Mode Required", "फ़ोकस मोड आवश्यक")}">
         <div class="focus-gate-card">
           <h3>🔒 ${fn.t("Focus Mode Required", "फ़ोकस मोड आवश्यक")}</h3>
-          <p style="font-size:13px;line-height:1.5;margin:0;">${fn.t("AbhyasOS kholne se pehle phone ka Focus / Do-Not-Disturb mode ON karo, taaki distraction-free study ho.", "AbhyasOS खोलने से पहले फोन का Focus / DND मोड चालू करें।")}</p>
+          <p style="font-size:13px;line-height:1.5;margin:0;">${fn.t("Turn on Focus / Do-Not-Disturb mode on your phone before opening AbhyasOS for distraction-free study.", "Turn on Focus / Do-Not-Disturb mode before opening AbhyasOS.")}</p>
           <div class="focus-gate-actions">
             <button type="button" class="btn btn-primary btn-sm" id="btnPortalGateOpenPhoneFocus">⚙️ ${fn.t("Open Phone Focus Mode", "Phone Focus Mode खोलें")}</button>
             <button type="button" class="btn btn-sm" id="btnPortalGateDisableReq">${fn.t("Turn Off Focus Gate", "फ़ोकस गेट बंद करें")}</button>

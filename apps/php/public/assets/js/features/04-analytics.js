@@ -13,7 +13,7 @@
     }
 
     function applyAnalyticsStaticI18n() {
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       const setText = (id, en, hi) => {
         const node = document.getElementById(id);
         if (node) node.textContent = isHi ? hi : en;
@@ -32,7 +32,7 @@
 
     function renderEmptyCard(container, msgEn, msgHi, { showSignIn = false, showCbt = true } = {}) {
       if (!container) return;
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       clear(container);
       const actions = el('div', { class: 'actions', style: 'margin-top:8px;' });
       if (showSignIn) {
@@ -57,7 +57,7 @@
     }
 
     async function load() {
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       if (!hasToken()) {
         if (guestBanner) guestBanner.hidden = false;
         clear(kpis);

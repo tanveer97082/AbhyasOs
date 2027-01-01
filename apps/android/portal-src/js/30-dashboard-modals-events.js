@@ -728,7 +728,7 @@
         obRows.push([obT("Daily Target", "दैनिक लक्ष्य"), `${qGoal} ${obT("Qs", "प्रश्न")} · ${cGoal} ${obT("cards", "कार्ड")} · ${chGoal} ${obT("chapters", "अध्याय")} (~${estMins} ${obT("min/day", "मिनट/दिन")})`]);
         body = `
         <div class="onboarding-title">✅ ${obT("Review Your Setup", "अपना सेटअप देखें")}</div>
-        <div class="onboarding-sub">${obT("Sab sahi hai to Start dabao — peeche jaakar kabhi bhi badal sakte ho.", "सब सही है तो शुरू करें दबाएँ — पीछे जाकर कभी भी बदल सकते हैं।")}</div>
+        <div class="onboarding-sub">${obT("If everything looks right, tap Start — you can go back and change it anytime.", "If everything looks right, tap Start.")}</div>
         <div style="border:1px solid var(--border);border-radius:12px;background:var(--bg);padding:2px 12px;">
           ${obRows.map((r, ri) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;${ri < obRows.length - 1 ? "border-bottom:1px solid var(--border);" : ""}"><span style="font-size:12px;color:var(--muted);flex-shrink:0;">${fn.esc(r[0])}</span><span style="font-size:13px;font-weight:700;color:var(--ink);text-align:right;min-width:0;">${fn.esc(r[1])}</span></div>`).join("")}
         </div>

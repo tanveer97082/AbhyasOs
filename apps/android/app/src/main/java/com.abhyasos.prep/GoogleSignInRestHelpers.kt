@@ -45,18 +45,18 @@ internal object GoogleSignInRestHelpers {
                 "Too many attempts. Please try again later."
             msg.contains("INVALID_EMAIL") -> "Please enter a valid email address."
             msg.contains("INVALID_PHONE_NUMBER") || msg.contains("MISSING_PHONE_NUMBER") ->
-                "Sahi mobile number dalen — jaise +91 98765 43210."
+                "Enter a valid mobile number (e.g., +91 98765 43210)."
             msg.contains("INVALID_VERIFICATION_CODE") || msg.contains("INVALID_CODE") ->
-                "Galat OTP hai. Sahi code dalen."
+                "Invalid OTP. Please enter the correct code."
             msg.contains("CODE_EXPIRED") || msg.contains("SESSION_EXPIRED") ->
-                "OTP expire ho gaya hai. Dobara OTP mangao."
+                "OTP expired. Please request a new OTP."
             msg.contains("QUOTA_EXCEEDED") ->
                 "Aaj ke OTP ki limit poori ho gayi hai. Thodi der baad try karen."
             msg.contains("APP_NOT_AUTHORIZED") || msg.contains("APP_VERIFICATION") ||
                 msg.contains("RECAPTCHA") || msg.contains("PLAY_INTEGRITY") ||
                 msg.contains("SAFETYNET") || msg.contains("UNABLE_TO_VERIFY") ||
                 msg.contains("MISSING_CLIENT_IDENTIFIER") ->
-                "Phone verification fail hua (${(ex as? FirebaseAuthException)?.errorCode ?: "APP_VERIFY"}). Firebase Console me SHA-1/SHA-256 ya Play Integrity check karen."
+                "Phone verification failed (${(ex as? FirebaseAuthException)?.errorCode ?: "APP_VERIFY"}). Check SHA-1/SHA-256 or Play Integrity in Firebase Console."
             msg.contains("BILLING_NOT_ENABLED") ->
                 "Firebase project me Phone Auth SMS quota/billing limit active hai."
             else -> ex.message ?: "Authentication failed. Please try again."

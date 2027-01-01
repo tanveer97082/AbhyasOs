@@ -68,9 +68,9 @@ function showNetworkIndicator() {
   networkState = state;
   const dict = ADMIN_I18N.en;
   if (state === 'offline') {
-    toast(dict.offline_indicator || 'Offline — ऑफ़लाइन मोड', 'warn');
+    toast(dict.offline_indicator || 'Offline mode', 'warn');
   } else if (state === 'slow') {
-    toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+    toast(dict.slow_network || 'Slow network', 'warn');
   }
   return state;
 }

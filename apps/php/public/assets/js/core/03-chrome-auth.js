@@ -82,7 +82,7 @@ function applyTheme(theme, silent = false) {
   });
   if (!silent) {
     const lbl = THEME_LABELS[currentTheme];
-    toast(lbl ? (medium === 'hi' ? lbl.hi : lbl.en) : currentTheme, 'info');
+    toast(lbl ? (false ? lbl.hi : lbl.en) : currentTheme, 'info');
   }
 }
 
@@ -158,8 +158,8 @@ function applyGlobalLang() {
   }
   const notesLangBtn = document.getElementById('langToggleBtn');
   if (notesLangBtn) {
-    notesLangBtn.textContent = medium === 'hi' ? 'माध्यम: हिंदी' : 'Medium: English';
-    notesLangBtn.setAttribute('aria-label', medium === 'hi' ? 'माध्यम बदलें (वर्तमान: हिंदी)' : 'Switch medium (currently English)');
+    notesLangBtn.textContent = false ? 'माध्यम: हिंदी' : 'Medium: English';
+    notesLangBtn.setAttribute('aria-label', false ? 'माध्यम बदलें (वर्तमान: हिंदी)' : 'Switch medium (currently English)');
   }
   const offlineText = document.getElementById('offlineStatusText');
   if (offlineText) {
@@ -202,7 +202,7 @@ async function api(path, options = {}) {
   return data;
 }
 
-function formatRoleLabel(role, isHi = medium === 'hi') {
+function formatRoleLabel(role, isHi = false) {
   const r = String(role || 'student').toLowerCase().trim();
   const map = {
     super_admin: isHi ? 'सुपर एडमिन' : 'Super Admin',
@@ -252,7 +252,7 @@ function updateSessionUi() {
     if (drawerMeta) drawerMeta.textContent = trackLabel ? `${trackLabel} · ${tr('guest')}` : tr('guest');
     if (drawerAvatar) {
       clear(drawerAvatar);
-      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: medium === 'hi' ? 'अ' : 'G' }));
+      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: false ? 'अ' : 'G' }));
     }
   }
 
@@ -295,7 +295,7 @@ function updateSessionUi() {
         href: '/admin',
         'data-nav-key': 'admin',
         class: `nav-drawer-item${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
-      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: medium === 'hi' ? 'एडमिन कंसोल' : 'Admin Console' }));
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: false ? 'एडमिन कंसोल' : 'Admin Console' }));
       portalList.appendChild(a);
     }
   }
@@ -724,12 +724,12 @@ function initChrome() {
         currentUser = null;
         try { localStorage.removeItem('abhyas_class_uid'); } catch { /* ignore */ }
         updateSessionUi();
-        toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
+        toast(false ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
         // Full redirect so session fully clears and guest UI re-renders
         setTimeout(() => { location.href = '/'; }, 300);
       } catch (err) {
-        toast(err?.message || (medium === 'hi' ? 'लॉग आउट विफल रहा। कृपया पेज रीफ़्रेश करें।' : 'Sign out failed. Please refresh and try again.'), 'error');
+        toast(err?.message || (false ? 'लॉग आउट विफल रहा। कृपया पेज रीफ़्रेश करें।' : 'Sign out failed. Please refresh and try again.'), 'error');
       } finally {
         if (authBtn) authBtn.disabled = false;
       }
@@ -841,7 +841,7 @@ function initChrome() {
         }
       }
       if (code === 'auth/unauthorized-domain') {
-        setStatus('authStatus', medium === 'hi' ? 'इस डोमेन के लिए Google लॉगिन अधिकृत नहीं है। कृपया ईमेल से लॉग इन करें।' : 'Google sign-in is not authorized for this domain yet. Please sign in with email.', 'error');
+        setStatus('authStatus', false ? 'इस डोमेन के लिए Google लॉगिन अधिकृत नहीं है। कृपया ईमेल से लॉग इन करें।' : 'Google sign-in is not authorized for this domain yet. Please sign in with email.', 'error');
         return;
       }
       setStatus('authStatus', err?.message || tr('googleError'), 'error');

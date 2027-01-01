@@ -603,7 +603,7 @@ const ADMIN_I18N = {
     settings_logo_url: 'Site Logo URL',
     settings_favicon_url: 'Site Favicon URL',
     settings_default_lang: 'Default Language',
-    settings_hi: 'Hindi (हिंदी)',
+    settings_hi: 'Hindi',
     settings_en: 'English',
     settings_save: 'Save Settings',
     // Security (Phase 9.1 — Staff account protection)
@@ -756,9 +756,9 @@ const ADMIN_I18N = {
     auth_login_btn: 'Log In',
     saving: 'Saving…',
     field_required: 'This field is required.',
-    offline_indicator: 'Offline — ऑफ़लाइन मोड',
-    slow_network: 'Slow network — धीमा नेटवर्क',
-    online_indicator: 'Online — ऑनलाइन',
+    offline_indicator: 'Offline mode',
+    slow_network: 'Slow network',
+    online_indicator: 'Online',
     // Access Reviews, Search, Email, FCM, AdSense, SEO, GA
     access_presets_title: 'Least-Privilege Role Presets',
     access_presets_desc: 'Apply a minimal capability template to a staff user. Presets: Read-Only Auditor, Content Editor Only, Helpdesk.',
@@ -876,9 +876,9 @@ function showNetworkIndicator() {
   networkState = state;
   const dict = ADMIN_I18N.en;
   if (state === 'offline') {
-    toast(dict.offline_indicator || 'Offline — ऑफ़लाइन मोड', 'warn');
+    toast(dict.offline_indicator || 'Offline mode', 'warn');
   } else if (state === 'slow') {
-    toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+    toast(dict.slow_network || 'Slow network', 'warn');
   }
   return state;
 }
@@ -1506,10 +1506,10 @@ async function api(path, opts = {}) {
   if (isIdempotent && !navigator.onLine && !skipCache) {
     const cached = getCachedGetResponse(path);
     if (cached !== null) {
-      toast('ऑफलाइन कैश से लोड हो रहा है · Loading from offline cache', 'info');
+      toast('Loading from offline cache', 'info');
       return cached;
     }
-    throw new Error('ऑफलाइन हैं और कैश भी उपलब्ध नहीं है · Offline and no cached data available.');
+    throw new Error('Offline and no cached data available.');
   }
 
   const runAttempt = async (attemptNo) => {
@@ -1527,7 +1527,7 @@ async function api(path, opts = {}) {
       if (rtt > SLOW_RTT_MS && networkState === 'online') {
         networkState = 'slow';
         const dict = ADMIN_I18N.en;
-        toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+        toast(dict.slow_network || 'Slow network', 'warn');
       }
       const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
       if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
@@ -1566,7 +1566,7 @@ async function api(path, opts = {}) {
     if (isIdempotent && !skipCache) {
       const cached = getCachedGetResponse(path);
       if (cached !== null) {
-        toast('नेटवर्क त्रुटि — कैश किया गया डेटा दिखाया जा रहा है · Network error — showing cached data', 'warn');
+        toast('Network error — showing cached data', 'warn');
         return cached;
       }
     }
@@ -2142,7 +2142,7 @@ async function loadDashboard() {
   }
   try { renderDashboard(await api('/api/admin/overview')); } catch (err) {
     clear(grid);
-    grid.appendChild(renderErrorEmpty('डैशबोर्ड लोड नहीं हुआ', err.message, loadDashboard));
+    grid.appendChild(renderErrorEmpty('Failed to load dashboard', err.message, loadDashboard));
     toast(err.message, 'error');
   }
 }
@@ -2670,7 +2670,7 @@ function renderTaxonomyVisual() {
       writeTaxJson(taxObj);
     });
 
-    const hiIn = el('input', { type: 'text', placeholder: 'शीर्षक (हिंदी)' });
+    const hiIn = el('input', { type: 'text', placeholder: 'Title (Hindi)' });
     hiIn.value = hiVal;
     hiIn.addEventListener('input', () => {
       topic.titleHi = hiIn.value;
@@ -2689,7 +2689,7 @@ function renderTaxonomyVisual() {
       stEn.value = st.titleEn ?? st.titleEnglish ?? '';
       stEn.addEventListener('input', () => { st.titleEn = stEn.value; writeTaxJson(taxObj); });
 
-      const stHi = el('input', { type: 'text', placeholder: 'उप-विषय (हिंदी)' });
+      const stHi = el('input', { type: 'text', placeholder: 'Sub-topic (Hindi)' });
       stHi.value = st.titleHi ?? st.titleHindi ?? '';
       stHi.addEventListener('input', () => { st.titleHi = stHi.value; writeTaxJson(taxObj); });
 
@@ -3198,7 +3198,7 @@ function bindCmsEvents() {
       id: `${cmsTaxSubjectKey}-${chId}-t${nextIdx}`,
       code: `${chId}.${nextIdx}`,
       titleEn: 'New Topic',
-      titleHi: 'नया विषय',
+      titleHi: 'New Topic',
       subTopics: [],
     });
     writeTaxJson(taxObj);
@@ -3450,7 +3450,7 @@ function renderMcqCards() {
       tierWrap
     );
 
-    const qHi = el('textarea', { rows: '2', placeholder: 'प्रश्न (हिंदी)...' });
+    const qHi = el('textarea', { rows: '2', placeholder: 'Question (Hindi)...' });
     qHi.value = m.question || '';
     qHi.addEventListener('input', () => { m.question = qHi.value; });
 
@@ -3494,12 +3494,12 @@ function renderMcqCards() {
         rowList.push(row);
         return row;
       };
-      optsHiCol.appendChild(makeRow('hi', m.options, hiRows, `विकल्प ${letter}`));
+      optsHiCol.appendChild(makeRow('hi', m.options, hiRows, `Option ${letter}`));
       optsEnCol.appendChild(makeRow('en', m.optionsEn, enRows, `Option ${letter}`));
     });
     const optsGrid = el('div', { class: 'wp-bilingual-opts' }, optsHiCol, optsEnCol);
 
-    const expHi = el('textarea', { rows: '2', placeholder: 'व्याख्या (हिंदी)...' });
+    const expHi = el('textarea', { rows: '2', placeholder: 'Explanation (Hindi)...' });
     expHi.value = m.explanation || '';
     expHi.addEventListener('input', () => { m.explanation = expHi.value; });
 
@@ -3620,7 +3620,7 @@ async function loadMcqs() {
   } catch (err) {
     clear(box);
     clear(document.getElementById('mcqPagination'));
-    box.appendChild(renderErrorEmpty('MCQ लोड नहीं हुए', err.message, loadMcqs));
+    box.appendChild(renderErrorEmpty('Failed to load MCQs', err.message, loadMcqs));
     toast(err.message, 'error');
   }
 }
@@ -4128,10 +4128,10 @@ async function loadMedia() {
     }
   } catch (err) {
     clear(list);
-    list.appendChild(renderErrorEmpty('मीडिया फाइलें लोड नहीं हुईं', err.message, loadMedia));
+    list.appendChild(renderErrorEmpty('Failed to load media files', err.message, loadMedia));
     if (ebooksBox) {
       clear(ebooksBox);
-      ebooksBox.appendChild(renderErrorEmpty('ईबुक सूची लोड नहीं हुई', err.message, loadMedia));
+      ebooksBox.appendChild(renderErrorEmpty('Failed to load e-book list', err.message, loadMedia));
     }
     toast(err.message, 'error');
   }
@@ -4239,7 +4239,7 @@ async function loadFeeds() {
     renderNoticesList();
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('सूचनाएं लोड नहीं हुईं', err.message, loadFeeds));
+    box.appendChild(renderErrorEmpty('Failed to load notices', err.message, loadFeeds));
     toast(err.message, 'error');
   }
 }
@@ -4393,7 +4393,7 @@ async function loadRoles() {
   } catch (err) {
     if (matrix) {
       clear(matrix);
-      matrix.appendChild(renderErrorEmpty('रोल्स लोड नहीं हुए', err.message, loadRoles));
+      matrix.appendChild(renderErrorEmpty('Failed to load roles', err.message, loadRoles));
     }
     toast(err.message, 'error');
   }
@@ -4537,7 +4537,7 @@ async function loadUsers() {
     renderUsersPage();
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('यूज़र्स लोड नहीं हुए', err.message, loadUsers));
+    box.appendChild(renderErrorEmpty('Failed to load users', err.message, loadUsers));
     toast(err.message, 'error');
   }
 }
@@ -5067,7 +5067,7 @@ async function loadMyReports(status = 'all') {
     }
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, () => loadMyReports(status)));
+    box.appendChild(renderErrorEmpty('Failed to load reports', err.message, () => loadMyReports(status)));
     toast(err.message, 'error');
   }
 }
@@ -5117,7 +5117,7 @@ async function refreshReports() {
     if (!(data.reports || []).length) box.appendChild(renderEmpty('No reports found', 'Switch status filters to view past moderation items.'));
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
+    box.appendChild(renderErrorEmpty('Failed to load reports', err.message, loadReports));
     toast(err.message, 'error');
   }
 
@@ -5233,7 +5233,7 @@ async function loadToolHealth() {
     }
   } catch (err) {
     clear(hb);
-    hb.appendChild(renderErrorEmpty('हेल्थ चेक विफल', err.message, loadToolHealth));
+    hb.appendChild(renderErrorEmpty('Health check failed', err.message, loadToolHealth));
     toast(err.message, 'error');
   }
 }
@@ -5267,7 +5267,7 @@ async function loadAuditLogs() {
     }
   } catch (err) {
     clear(ab);
-    ab.appendChild(renderErrorEmpty('ऑडिट लॉग लोड नहीं हुए', err.message, loadAuditLogs));
+    ab.appendChild(renderErrorEmpty('Failed to load audit logs', err.message, loadAuditLogs));
     toast(err.message, 'error');
   }
 }

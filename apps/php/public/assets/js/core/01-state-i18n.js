@@ -157,10 +157,7 @@ const I18N = {
 };
 
 function readInitialLang() {
-  try {
-    const saved = localStorage.getItem('abhyas_lang');
-    if (saved === 'hi' || saved === 'en') return saved;
-  } catch { /* ignore */ }
+  // Website UI stays strictly English; notes-reader manages subject content medium separately.
   return 'en';
 }
 

@@ -2212,7 +2212,7 @@
     }
 
     function applyAnalyticsStaticI18n() {
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       const setText = (id, en, hi) => {
         const node = document.getElementById(id);
         if (node) node.textContent = isHi ? hi : en;
@@ -2231,7 +2231,7 @@
 
     function renderEmptyCard(container, msgEn, msgHi, { showSignIn = false, showCbt = true } = {}) {
       if (!container) return;
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       clear(container);
       const actions = el('div', { class: 'actions', style: 'margin-top:8px;' });
       if (showSignIn) {
@@ -2256,7 +2256,7 @@
     }
 
     async function load() {
-      const isHi = getLang() === 'hi';
+      const isHi = false;
       if (!hasToken()) {
         if (guestBanner) guestBanner.hidden = false;
         clear(kpis);
@@ -2716,7 +2716,7 @@
 
     function applyFeedsStaticI18n() {
       const lang = ctx().getLang ? ctx().getLang() : 'en';
-      const isHi = lang === 'hi';
+      const isHi = false;
       const eyebrow = document.getElementById('feedsEyebrow');
       if (eyebrow) eyebrow.textContent = isHi ? 'सत्यापित अपडेट और पाठ्यपुस्तकें' : 'Verified Updates & Textbooks';
       const tabLabels = {
@@ -2747,7 +2747,7 @@
       });
       clear(box);
       const lang = ctx().getLang ? ctx().getLang() : 'en';
-      const isHi = lang === 'hi';
+      const isHi = false;
       setStatus('feedsStatus', isHi ? 'आधिकारिक फ़ीड लोड हो रही है...' : 'Loading official feed...');
       try {
         const apiType = tab === 'notices' ? 'bseb' : tab;

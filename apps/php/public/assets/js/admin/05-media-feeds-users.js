@@ -237,10 +237,10 @@ async function loadMedia() {
     }
   } catch (err) {
     clear(list);
-    list.appendChild(renderErrorEmpty('मीडिया फाइलें लोड नहीं हुईं', err.message, loadMedia));
+    list.appendChild(renderErrorEmpty('Failed to load media files', err.message, loadMedia));
     if (ebooksBox) {
       clear(ebooksBox);
-      ebooksBox.appendChild(renderErrorEmpty('ईबुक सूची लोड नहीं हुई', err.message, loadMedia));
+      ebooksBox.appendChild(renderErrorEmpty('Failed to load e-book list', err.message, loadMedia));
     }
     toast(err.message, 'error');
   }
@@ -348,7 +348,7 @@ async function loadFeeds() {
     renderNoticesList();
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('सूचनाएं लोड नहीं हुईं', err.message, loadFeeds));
+    box.appendChild(renderErrorEmpty('Failed to load notices', err.message, loadFeeds));
     toast(err.message, 'error');
   }
 }
@@ -502,7 +502,7 @@ async function loadRoles() {
   } catch (err) {
     if (matrix) {
       clear(matrix);
-      matrix.appendChild(renderErrorEmpty('रोल्स लोड नहीं हुए', err.message, loadRoles));
+      matrix.appendChild(renderErrorEmpty('Failed to load roles', err.message, loadRoles));
     }
     toast(err.message, 'error');
   }
@@ -646,7 +646,7 @@ async function loadUsers() {
     renderUsersPage();
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('यूज़र्स लोड नहीं हुए', err.message, loadUsers));
+    box.appendChild(renderErrorEmpty('Failed to load users', err.message, loadUsers));
     toast(err.message, 'error');
   }
 }

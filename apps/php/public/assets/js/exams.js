@@ -99,7 +99,7 @@
   };
 
   function isHi() {
-    return getLang() === 'hi';
+    return false;
   }
 
   function formatSubjectName(sid) {

@@ -36,7 +36,7 @@ async function loadMyReports(status = 'all') {
     }
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, () => loadMyReports(status)));
+    box.appendChild(renderErrorEmpty('Failed to load reports', err.message, () => loadMyReports(status)));
     toast(err.message, 'error');
   }
 }
@@ -86,7 +86,7 @@ async function refreshReports() {
     if (!(data.reports || []).length) box.appendChild(renderEmpty('No reports found', 'Switch status filters to view past moderation items.'));
   } catch (err) {
     clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
+    box.appendChild(renderErrorEmpty('Failed to load reports', err.message, loadReports));
     toast(err.message, 'error');
   }
 
@@ -202,7 +202,7 @@ async function loadToolHealth() {
     }
   } catch (err) {
     clear(hb);
-    hb.appendChild(renderErrorEmpty('हेल्थ चेक विफल', err.message, loadToolHealth));
+    hb.appendChild(renderErrorEmpty('Health check failed', err.message, loadToolHealth));
     toast(err.message, 'error');
   }
 }
@@ -236,7 +236,7 @@ async function loadAuditLogs() {
     }
   } catch (err) {
     clear(ab);
-    ab.appendChild(renderErrorEmpty('ऑडिट लॉग लोड नहीं हुए', err.message, loadAuditLogs));
+    ab.appendChild(renderErrorEmpty('Failed to load audit logs', err.message, loadAuditLogs));
     toast(err.message, 'error');
   }
 }

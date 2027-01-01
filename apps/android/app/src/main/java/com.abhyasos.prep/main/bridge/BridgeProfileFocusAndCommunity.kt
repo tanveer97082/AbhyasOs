@@ -527,7 +527,7 @@ internal fun MainActivity.bridgeRequestPhoneSendCode(phone: String?) {
         if (result.isSuccess && GoogleSignInManager.currentUser(host) == null) {
             obj.put("phoneStep", "code_sent")
         }
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP bhejna fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to send OTP") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
             if (GoogleSignInManager.currentUser(host) != null) {
@@ -543,7 +543,7 @@ internal fun MainActivity.bridgeRequestPhoneSendCode(phone: String?) {
             if (GoogleSignInManager.currentUser(host) != null &&
                 !host.isFinishing && !host.isDestroyed
             ) {
-                host.showActionError("Phone sign-in ho gaya!")
+                host.showActionError("Phone sign-in successful.")
             }
         }
     }
@@ -605,7 +605,7 @@ internal fun MainActivity.bridgeLinkEmailPassword(email: String?, password: Stri
         }
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Email aur password account se link ho gaya!")
+                host.showActionError("Email and password linked to your account.")
             }
         }
     }
@@ -618,7 +618,7 @@ internal fun MainActivity.bridgeUpdatePassword(newPassword: String?) {
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
             .getOrDefault(JSONObject())
         if (result.isSuccess) obj.put("passwordUpdated", true)
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Password update fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to update password") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
             host.broadcastJsEvent(
@@ -627,7 +627,7 @@ internal fun MainActivity.bridgeUpdatePassword(newPassword: String?) {
         }
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Password update ho gaya!")
+                host.showActionError("Password updated.")
             }
         }
     }
@@ -643,7 +643,7 @@ internal fun MainActivity.bridgeSendPhoneLinkCode(phone: String?) {
                 val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
                     .getOrDefault(JSONObject())
                 if (result.isSuccess) obj.put("linkedProvider", "phone")
-                result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Phone link fail hua") }
+                result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to link phone number") }
                 val payload = obj.toString()
                 if (!host.isFinishing && !host.isDestroyed) {
                     host.refreshGoogleAuthTopBarChip()
@@ -686,7 +686,7 @@ internal fun MainActivity.bridgeVerifyPhoneLinkCode(code: String?) {
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
             .getOrDefault(JSONObject())
         if (result.isSuccess) obj.put("linkedProvider", "phone")
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Phone OTP verify fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to verify phone OTP") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null
@@ -700,7 +700,7 @@ internal fun MainActivity.bridgeVerifyPhoneLinkCode(code: String?) {
         }
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Phone number verify aur link ho gaya!")
+                host.showActionError("Phone number verified and linked.")
             }
         }
     }
@@ -712,7 +712,7 @@ internal fun MainActivity.bridgeUnlinkProvider(providerId: String?) {
         val result = GoogleSignInManager.unlinkProvider(host, providerId.orEmpty())
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
             .getOrDefault(JSONObject())
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Unlink fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to unlink provider") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null

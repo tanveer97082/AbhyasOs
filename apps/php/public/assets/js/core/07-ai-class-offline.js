@@ -81,7 +81,7 @@ function saveOpenCodeConfig(cfg) {
   const preset = OPENCODE_PRESETS[cfg.providerId] || OPENCODE_PRESETS[cur.providerId] || OPENCODE_PRESETS.opencode_zen;
   const cleanUrl = String(cfg.baseUrl ?? cur.baseUrl ?? '').trim().replace(/\/+$/, '');
   if (cleanUrl && !/^https:\/\//i.test(cleanUrl)) {
-    throw new Error(medium === 'hi' ? 'Base URL https:// से शुरू होना चाहिए।' : 'Base URL must start with https://');
+    throw new Error(false ? 'Base URL https:// से शुरू होना चाहिए।' : 'Base URL must start with https://');
   }
   const next = {
     enabled: Boolean(cfg.enabled),
@@ -97,7 +97,7 @@ function saveOpenCodeConfig(cfg) {
 
 function maskKeyString(key) {
   const k = String(key || '').trim();
-  if (!k) return medium === 'hi' ? 'सेट नहीं' : 'Not set';
+  if (!k) return false ? 'सेट नहीं' : 'Not set';
   if (k.length <= 4) return '••••';
   return `••••${k.slice(-4)}`;
 }
@@ -114,9 +114,9 @@ function extractOpenAiContent(data) {
 
 async function sendOpenCodeChat({ messages, systemPrompt = '', temperature = 0.35, maxTokens = 1200 }) {
   const cfg = readOpenCodeConfig();
-  if (!cfg.enabled) throw new Error(medium === 'hi' ? 'OpenCode Online AI बंद है।' : 'OpenCode Online AI is disabled.');
-  if (!cfg.apiKey) throw new Error(medium === 'hi' ? 'कृपया अपनी OpenCode / AI API Key जोड़ें।' : 'Please add your OpenCode / AI API key.');
-  if (!cfg.model) throw new Error(medium === 'hi' ? 'Model ID आवश्यक है।' : 'Model ID is required.');
+  if (!cfg.enabled) throw new Error(false ? 'OpenCode Online AI बंद है।' : 'OpenCode Online AI is disabled.');
+  if (!cfg.apiKey) throw new Error(false ? 'कृपया अपनी OpenCode / AI API Key जोड़ें।' : 'Please add your OpenCode / AI API key.');
+  if (!cfg.model) throw new Error(false ? 'Model ID आवश्यक है।' : 'Model ID is required.');
   if (!/^https:\/\//i.test(cfg.baseUrl)) throw new Error('HTTPS Base URL is required.');
 
   const fullMessages = [];
@@ -226,7 +226,7 @@ function formatBytesWeb(bytes) {
 
 // ---------------- Settings Extensions (Theme Accent, Selected-Class Offline, Storage, OpenCode) ----------------
 function initSettingsExtensions() {
-  const isHi = medium === 'hi';
+  const isHi = false;
   // 1. Custom Accent Picker
   const accentColorInput = document.getElementById('webAccentColorInput');
   let curAccent = '';
@@ -593,7 +593,7 @@ function initAiClass() {
   }
 
   function syncAiClassEngineUi() {
-    const isHi = medium === 'hi';
+    const isHi = false;
     const ready = window.AbhyasOpenCode.isReady();
     const cfg = readOpenCodeConfig();
     if (engineBadge) {
@@ -657,7 +657,7 @@ function initAiClass() {
       });
       syncAiClassEngineUi();
       closeOcModal();
-      toast(medium === 'hi' ? 'OpenCode सेटअप लागू हो गया!' : 'OpenCode configured!', 'ok');
+      toast(false ? 'OpenCode सेटअप लागू हो गया!' : 'OpenCode configured!', 'ok');
     } catch (err) {
       setStatus('ocModalStatus', err.message, 'error');
     }
@@ -676,7 +676,7 @@ function initAiClass() {
       if (ocKey) ocKey.value = '';
       syncAiClassEngineUi();
       ocTest.disabled = true;
-      setStatus('ocModalStatus', medium === 'hi' ? 'कनेक्शन जाँचा जा रहा है…' : 'Testing API connection…');
+      setStatus('ocModalStatus', false ? 'कनेक्शन जाँचा जा रहा है…' : 'Testing API connection…');
       const rep = await sendOpenCodeChat({
         messages: [{ role: 'user', content: 'Reply with: AbhyasOS Connected' }],
         systemPrompt: 'One concise line.',
@@ -696,17 +696,17 @@ function initAiClass() {
     if (ocKey) ocKey.value = '';
     if (ocMask) ocMask.textContent = maskKeyString('');
     syncAiClassEngineUi();
-    setStatus('ocModalStatus', medium === 'hi' ? 'API key हटाई गई।' : 'API key cleared.', 'info');
+    setStatus('ocModalStatus', false ? 'API key हटाई गई।' : 'API key cleared.', 'info');
   });
 
   async function loadSubjectsForClass() {
     const cls = classSel.value || 'class12';
     clear(subjSel);
-    subjSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'सभी विषय / सामान्य' : 'All Subjects / General' }));
+    subjSel.appendChild(el('option', { value: '', text: false ? 'सभी विषय / सामान्य' : 'All Subjects / General' }));
     try {
       const res = await api(`/api/subjects?class=${encodeURIComponent(cls)}&compact=1&withChapters=1`);
       for (const s of (res.subjects || [])) {
-        const label = medium === 'hi' ? `${s.h || s.e}` : `${s.e || s.h}`;
+        const label = false ? `${s.h || s.e}` : `${s.e || s.h}`;
         const opt = el('option', { value: s.i, text: label });
         opt.dataset.chapters = JSON.stringify(s.c || []);
         subjSel.appendChild(opt);
@@ -718,13 +718,13 @@ function initAiClass() {
 
   function syncChaptersForSubject() {
     clear(chSel);
-    chSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'पूरा विषय / कस्टम टॉपिक' : 'Entire Subject / Custom Topic' }));
+    chSel.appendChild(el('option', { value: '', text: false ? 'पूरा विषय / कस्टम टॉपिक' : 'Entire Subject / Custom Topic' }));
     cachedChapterData = null;
     const opt = subjSel.options[subjSel.selectedIndex];
     let chs = [];
     try { chs = JSON.parse(opt?.dataset?.chapters || '[]'); } catch { chs = []; }
     for (const ch of chs) {
-      const title = medium === 'hi' ? (ch.h || ch.e) : (ch.e || ch.h);
+      const title = false ? (ch.h || ch.e) : (ch.e || ch.h);
       chSel.appendChild(el('option', { value: String(ch.i), text: `Ch ${ch.i}: ${title}` }));
     }
     if (chs.length > 0) chSel.selectedIndex = 1;
@@ -744,7 +744,7 @@ function initAiClass() {
       const res = await api(`/api/chapter?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(sid)}&id=${encodeURIComponent(cid)}`);
       cachedChapterData = res.chapter || null;
       if (ctxHint) {
-        const chTitle = medium === 'hi' ? (cachedChapterData?.title || cachedChapterData?.titleEn || `Ch ${cid}`) : (cachedChapterData?.titleEn || cachedChapterData?.title || `Ch ${cid}`);
+        const chTitle = false ? (cachedChapterData?.title || cachedChapterData?.titleEn || `Ch ${cid}`) : (cachedChapterData?.titleEn || cachedChapterData?.title || `Ch ${cid}`);
         ctxHint.textContent = `${getClassLabel ? getClassLabel(cls) : cls} · ${chTitle}`;
       }
     } catch {
@@ -760,7 +760,7 @@ function initAiClass() {
     const isUser = role === 'user';
     const card = el('div', { class: `aiclass-msg ${isUser ? 'is-user' : 'is-ai'}` });
     const head = el('div', { class: 'aiclass-msg-head' },
-      el('strong', { text: isUser ? (medium === 'hi' ? 'आप' : 'You') : (badgeLabel || 'AbhyasOS AI Teacher') })
+      el('strong', { text: isUser ? (false ? 'आप' : 'You') : (badgeLabel || 'AbhyasOS AI Teacher') })
     );
     const body = el('div', { class: 'aiclass-msg-body' });
     // Escape HTML before rendering lightweight bold/linebreaks + KaTeX safely
@@ -783,20 +783,20 @@ function initAiClass() {
         el('button', {
           type: 'button',
           class: 'btn btn-sm btn-ghost',
-          text: medium === 'hi' ? 'कॉपी' : 'Copy',
-          onclick: () => copyText(text, medium === 'hi' ? 'उत्तर कॉपी हुआ!' : 'Copied reply!'),
+          text: false ? 'कॉपी' : 'Copy',
+          onclick: () => copyText(text, false ? 'उत्तर कॉपी हुआ!' : 'Copied reply!'),
         })
       );
       if ('speechSynthesis' in window) {
         actions.appendChild(el('button', {
           type: 'button',
           class: 'btn btn-sm btn-ghost',
-          text: medium === 'hi' ? '🔊 सुनें' : '🔊 Listen',
+          text: false ? '🔊 सुनें' : '🔊 Listen',
           onclick: () => {
             try {
               window.speechSynthesis.cancel();
               const utt = new SpeechSynthesisUtterance(text.replace(/[*`$]/g, ' ').slice(0, 1200));
-              utt.lang = medium === 'hi' ? 'hi-IN' : 'en-IN';
+              utt.lang = false ? 'hi-IN' : 'en-IN';
               window.speechSynthesis.speak(utt);
             } catch { /* ignore */ }
           },
@@ -844,7 +844,7 @@ function initAiClass() {
       lines.push(`**${subjLabel}${chLabel ? ` — ${chLabel}` : ''}**`);
       if (ov) lines.push(String(ov).slice(0, 550));
       if (facts.length) {
-        lines.push(medium === 'hi' ? '**मुख्य NCERT बिंदु:**' : '**Key NCERT Points:**');
+        lines.push(false ? '**मुख्य NCERT बिंदु:**' : '**Key NCERT Points:**');
         facts.slice(0, 5).forEach((f) => lines.push(`• ${f}`));
       }
     } else {
@@ -891,7 +891,7 @@ function initAiClass() {
 
     const offlineText = buildOfflineFallbackReply(text);
     history.push({ role: 'assistant', content: offlineText });
-    appendChatBubble('assistant', offlineText, medium === 'hi' ? 'ऑफ़लाइन NCERT ट्यूटर' : 'Offline NCERT Tutor');
+    appendChatBubble('assistant', offlineText, false ? 'ऑफ़लाइन NCERT ट्यूटर' : 'Offline NCERT Tutor');
     if (sendBtn) sendBtn.disabled = false;
   }
 

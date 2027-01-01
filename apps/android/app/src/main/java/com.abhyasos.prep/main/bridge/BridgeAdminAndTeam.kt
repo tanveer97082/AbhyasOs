@@ -123,13 +123,13 @@ internal fun MainActivity.bridgeAdminTriggerBackup(callbackId: String?) {
             onSuccess = {
                 org.json.JSONObject()
                     .put("ok", true)
-                    .put("message", "Backup trigger shuru ho gaya!")
+                    .put("message", "Backup triggered.")
                     .toString()
             },
             onFailure = {
                 org.json.JSONObject()
                     .put("ok", false)
-                    .put("error", it.message ?: "Backup trigger fail hua")
+                    .put("error", it.message ?: "Failed to trigger backup")
                     .toString()
             }
         )
@@ -150,7 +150,7 @@ internal fun MainActivity.bridgeAdminFetchDashboard() {
                 "error",
                 AdminPanelManager.formatFirestoreErrorForUi(
                     it,
-                    "Admin data load fail hua"
+                    "Failed to load admin data"
                 )
             ).toString()
         }
@@ -171,7 +171,7 @@ internal fun MainActivity.bridgeAdminInspectStudent(uid: String?) {
                 "error",
                 AdminPanelManager.formatFirestoreErrorForUi(
                     it,
-                    "Student vault load fail hua"
+                    "Failed to load student vault"
                 )
             ).toString()
         }
@@ -189,7 +189,7 @@ internal fun MainActivity.bridgeAdminUpdateUserRole(uid: String?, role: String?)
         val result = AdminPanelManager.updateUserRole(host, uid.orEmpty(), role.orEmpty())
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("User role update ho gaya!")
+                host.showActionError("User role updated.")
                 bridgeAdminFetchDashboard()
             }
         }.onFailure {
@@ -197,7 +197,7 @@ internal fun MainActivity.bridgeAdminUpdateUserRole(uid: String?, role: String?)
                 host.showActionError(
                     AdminPanelManager.formatFirestoreErrorForUi(
                         it,
-                        "Role update fail hua"
+                        "Failed to update role"
                     )
                 )
             }
@@ -215,7 +215,7 @@ internal fun MainActivity.bridgeAdminUpdateCrashStatus(reportId: String?, status
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Status update fail hua")
+                host.showActionError(it.message ?: "Failed to update status")
             }
         }
     }
@@ -232,7 +232,7 @@ internal fun MainActivity.bridgeAdminEndLiveTest(testId: String?) {
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Live test band nahi ho paya")
+                host.showActionError(it.message ?: "Could not end live test")
             }
         }
     }
@@ -251,7 +251,7 @@ internal fun MainActivity.bridgeAdminPublishLiveTest(payloadJson: String?) {
         )
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Live Test launch ho gaya!")
+                host.showActionError("Live test launched.")
                 bridgeAdminFetchDashboard()
                 val commJson = FirebaseCommunityStore.fetchLiveCommunityState(host).toString()
                 host.broadcastJsEvent(
@@ -260,7 +260,7 @@ internal fun MainActivity.bridgeAdminPublishLiveTest(payloadJson: String?) {
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Live test launch fail hua")
+                host.showActionError(it.message ?: "Failed to launch live test")
             }
         }
     }
@@ -288,7 +288,7 @@ internal fun MainActivity.bridgeAdminPublishBroadcast(payloadJson: String?) {
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Notification publish fail hua")
+                host.showActionError(it.message ?: "Failed to publish notification")
             }
         }
     }
@@ -300,7 +300,7 @@ internal fun MainActivity.bridgeAdminSaveQuestionOverride(payloadJson: String?) 
         val result = AdminPanelManager.saveQuestionOverride(host, payloadJson.orEmpty())
         result.onSuccess { overridesJson ->
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Question update save ho gaya!")
+                host.showActionError("Question update saved.")
                 host.broadcastJsEvent(
                     "if (window.onNativeQuestionOverridesUpdated) window.onNativeQuestionOverridesUpdated(${JSONObject.quote(overridesJson)});"
                 )
@@ -308,7 +308,7 @@ internal fun MainActivity.bridgeAdminSaveQuestionOverride(payloadJson: String?) 
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Question save fail hua")
+                host.showActionError(it.message ?: "Failed to save question")
             }
         }
     }
@@ -321,7 +321,7 @@ internal fun MainActivity.bridgeSubmitUninstallRequest(reason: String?) {
         val payload = result.getOrElse {
             JSONObject()
                 .put("ok", false)
-                .put("error", it.message ?: "Uninstall request submit fail hua")
+                .put("error", it.message ?: "Failed to submit uninstall request")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -331,7 +331,7 @@ internal fun MainActivity.bridgeSubmitUninstallRequest(reason: String?) {
             result.onSuccess {
                 host.showActionError("Uninstall approval request bhej diya gaya!")
             }.onFailure {
-                host.showActionError(it.message ?: "Uninstall request submit fail hua")
+                host.showActionError(it.message ?: "Failed to submit uninstall request")
             }
         }
     }
@@ -344,7 +344,7 @@ internal fun MainActivity.bridgeFetchOwnUninstallLock() {
         val payload = result.getOrElse {
             JSONObject()
                 .put("ok", false)
-                .put("error", it.message ?: "Uninstall lock status load fail hua")
+                .put("error", it.message ?: "Failed to load uninstall lock status")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -364,7 +364,7 @@ internal fun MainActivity.bridgeFetchAppConfig(docId: String?, callbackId: Strin
         val payload = result.getOrElse {
             JSONObject()
                 .put("ok", false)
-                .put("error", it.message ?: "App config load fail hua")
+                .put("error", it.message ?: "Failed to load app config")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -385,7 +385,7 @@ internal fun MainActivity.bridgeAdminListCollection(collectionName: String?, cal
             JSONObject()
                 .put("ok", false)
                 .put("collection", safeCol)
-                .put("error", it.message ?: "Collection load fail hua")
+                .put("error", it.message ?: "Failed to load collection")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -406,7 +406,7 @@ internal fun MainActivity.bridgeAdminUpsertDoc(relDocPath: String?, payloadJson:
             JSONObject()
                 .put("ok", false)
                 .put("path", safePath)
-                .put("error", it.message ?: "Document update fail hua")
+                .put("error", it.message ?: "Failed to update document")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -414,10 +414,10 @@ internal fun MainActivity.bridgeAdminUpsertDoc(relDocPath: String?, payloadJson:
                 "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safePath)}, ${JSONObject.quote(resJson)});"
             )
             result.onSuccess {
-                host.showActionError("Document update save ho gaya!")
+                host.showActionError("Document update saved.")
                 bridgeAdminFetchDashboard()
             }.onFailure {
-                host.showActionError(it.message ?: "Document update fail hua")
+                host.showActionError(it.message ?: "Failed to update document")
             }
         }
     }
@@ -434,7 +434,7 @@ internal fun MainActivity.bridgeAdminResolveUninstallRequest(uid: String?, appro
             JSONObject()
                 .put("ok", false)
                 .put("uid", safeUid)
-                .put("error", it.message ?: "Uninstall request update fail hua")
+                .put("error", it.message ?: "Failed to update uninstall request")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -443,11 +443,11 @@ internal fun MainActivity.bridgeAdminResolveUninstallRequest(uid: String?, appro
             )
             result.onSuccess {
                 host.showActionError(
-                    if (approve) "Uninstall request approve ho gaya!" else "Uninstall request reject ho gaya."
+                    if (approve) "Uninstall request approved." else "Uninstall request rejected."
                 )
                 bridgeAdminFetchDashboard()
             }.onFailure {
-                host.showActionError(it.message ?: "Uninstall request update fail hua")
+                host.showActionError(it.message ?: "Failed to update uninstall request")
             }
         }
     }
@@ -461,7 +461,7 @@ internal fun MainActivity.bridgeAdminFetchCustomRoles(callbackId: String?) {
         val payload = result.getOrElse {
             JSONObject()
                 .put("ok", false)
-                .put("error", it.message ?: "Custom roles load fail hua")
+                .put("error", it.message ?: "Failed to load custom roles")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -485,8 +485,8 @@ internal fun MainActivity.bridgeAdminFetchChapterNotes(classId: String?, subject
             JSONObject()
                 .put("ok", false)
                 .put("op", "fetch")
-                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Chapter notes load fail hua"))
-                .put("detail", it.message ?: "Chapter notes load fail hua")
+                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Failed to load chapter notes"))
+                .put("detail", it.message ?: "Failed to load chapter notes")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -506,8 +506,8 @@ internal fun MainActivity.bridgeAdminSaveChapterNotes(payloadJson: String?, call
             JSONObject()
                 .put("ok", false)
                 .put("op", "save")
-                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Chapter notes save fail hua"))
-                .put("detail", it.message ?: "Chapter notes save fail hua")
+                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Failed to save chapter notes"))
+                .put("detail", it.message ?: "Failed to save chapter notes")
                 .toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
@@ -517,7 +517,7 @@ internal fun MainActivity.bridgeAdminSaveChapterNotes(payloadJson: String?, call
             result.onSuccess {
                 host.showActionError("Chapter notes save ho gaye!")
             }.onFailure {
-                host.showActionError(it.message ?: "Chapter notes save fail hua")
+                host.showActionError(it.message ?: "Failed to save chapter notes")
             }
         }
     }
@@ -551,8 +551,8 @@ internal fun MainActivity.bridgeAdminFetchContentStatus(classId: String?, subjec
             onFailure = {
                 JSONObject()
                     .put("ok", false)
-                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status load fail hua"))
-                    .put("detail", it.message ?: "Content status load fail hua")
+                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Failed to load content status"))
+                    .put("detail", it.message ?: "Failed to load content status")
                     .toString()
             }
         )
@@ -597,8 +597,8 @@ internal fun MainActivity.bridgeAdminUpdateContentStatus(
             onFailure = {
                 JSONObject()
                     .put("ok", false)
-                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status update fail hua"))
-                    .put("detail", it.message ?: "Content status update fail hua")
+                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Failed to update content status"))
+                    .put("detail", it.message ?: "Failed to update content status")
                     .toString()
             }
         )
@@ -607,9 +607,9 @@ internal fun MainActivity.bridgeAdminUpdateContentStatus(
                 "if (window.onNativeAdminContentStatusUpdateResult) window.onNativeAdminContentStatusUpdateResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(resJson)});"
             )
             result.onSuccess {
-                host.showActionError("Content status update ho gaya!")
+                host.showActionError("Content status updated.")
             }.onFailure {
-                host.showActionError(it.message ?: "Content status update fail hua")
+                host.showActionError(it.message ?: "Failed to update content status")
             }
         }
     }

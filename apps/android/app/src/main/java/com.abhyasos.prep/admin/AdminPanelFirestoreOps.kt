@@ -98,7 +98,7 @@ suspend fun AdminPanelManager.updateUserRole(context: Context, targetUid: String
             throw IllegalArgumentException("Invalid role: $cleanRole")
         }
         if (cleanUid == adminUid && cleanRole != "admin") {
-            throw IllegalStateException("Aap apna khud ka admin role nahi hata sakte.")
+            throw IllegalStateException("You cannot remove your own admin role.")
         }
 
         val existingUser = runCatching { AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid", token) }.getOrNull()
@@ -521,7 +521,7 @@ suspend fun AdminPanelManager.fetchCustomRolesAndPolicy(context: Context): Resul
 suspend fun AdminPanelManager.submitOwnUninstallRequest(context: Context, reason: String): Result<String> = withContext(Dispatchers.IO) {
     try {
         val user = GoogleSignInManager.currentUser(context)
-            ?: throw IllegalStateException("Pehle sign in karein.")
+            ?: throw IllegalStateException("Please sign in first.")
         val uid = user.uid.trim()
         if (uid.isBlank() || uid.contains("/") || uid.contains("..")) {
             throw IllegalStateException("Valid user UID missing.")
@@ -550,7 +550,7 @@ suspend fun AdminPanelManager.submitOwnUninstallRequest(context: Context, reason
 suspend fun AdminPanelManager.fetchOwnUninstallLock(context: Context): Result<String> = withContext(Dispatchers.IO) {
     try {
         val user = GoogleSignInManager.currentUser(context)
-            ?: throw IllegalStateException("Pehle sign in karein.")
+            ?: throw IllegalStateException("Please sign in first.")
         val uid = user.uid.trim()
         if (uid.isBlank() || uid.contains("/") || uid.contains("..")) {
             throw IllegalStateException("Valid user UID missing.")

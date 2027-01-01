@@ -679,7 +679,7 @@ object GoogleSignInManager {
     ): Result<Unit> {
         val phone = normalizePhone(phoneRaw)
             ?: return Result.failure(
-                IllegalStateException("Sahi mobile number dalen — jaise +91 98765 43210.")
+                IllegalStateException("Enter a valid mobile number (e.g., +91 98765 43210).")
             )
         if (!isSdkReady()) {
             return Result.failure(
@@ -743,11 +743,11 @@ object GoogleSignInManager {
     suspend fun verifyPhoneCode(context: Context, code: String): Result<GoogleUser> {
         val verificationId = pendingPhoneVerificationId
             ?: return Result.failure(
-                IllegalStateException("OTP session expire ho gaya hai. Dobara OTP mangao.")
+                IllegalStateException("OTP session expired. Please request a new OTP.")
             )
         val cleanCode = code.trim()
         if (cleanCode.length < 4) {
-            return Result.failure(IllegalStateException("Sahi OTP dalen."))
+            return Result.failure(IllegalStateException("Enter a valid OTP."))
         }
         return try {
             val credential = PhoneAuthProvider.getCredential(verificationId, cleanCode)
@@ -767,16 +767,16 @@ object GoogleSignInManager {
     ): Result<GoogleUser> {
         val cleanEmail = email.trim().lowercase()
         if (!cleanEmail.contains("@") || !cleanEmail.contains(".")) {
-            return Result.failure(IllegalStateException("Sahi email address dalen."))
+            return Result.failure(IllegalStateException("Enter a valid email address."))
         }
         if (password.length < 6) {
             return Result.failure(IllegalStateException("Password kam se kam 6 akshar ka hona chahiye."))
         }
         if (!isSdkReady()) {
-            return Result.failure(IllegalStateException("Firebase Auth SDK ready nahi hai."))
+            return Result.failure(IllegalStateException("Firebase Auth SDK is not ready."))
         }
         val fu = FirebaseAuth.getInstance().currentUser
-            ?: return Result.failure(IllegalStateException("Pehle sign in karein."))
+            ?: return Result.failure(IllegalStateException("Please sign in first."))
         return try {
             val cred = EmailAuthProvider.getCredential(cleanEmail, password)
             val res = fu.linkWithCredential(cred).await()
@@ -795,10 +795,10 @@ object GoogleSignInManager {
             return Result.failure(IllegalStateException("Password kam se kam 6 akshar ka hona chahiye."))
         }
         if (!isSdkReady()) {
-            return Result.failure(IllegalStateException("Firebase Auth SDK ready nahi hai."))
+            return Result.failure(IllegalStateException("Firebase Auth SDK is not ready."))
         }
         val fu = FirebaseAuth.getInstance().currentUser
-            ?: return Result.failure(IllegalStateException("Pehle sign in karein."))
+            ?: return Result.failure(IllegalStateException("Please sign in first."))
         return try {
             fu.updatePassword(newPassword).await()
             Result.success(Unit)
@@ -818,12 +818,12 @@ object GoogleSignInManager {
         onFailed: (String) -> Unit
     ) {
         if (!isSdkReady() || FirebaseAuth.getInstance().currentUser == null) {
-            onFailed("Pehle sign in karein.")
+            onFailed("Please sign in first.")
             return
         }
         val phone = normalizePhone(phoneRaw)
         if (phone == null) {
-            onFailed("Sahi 10-digit mobile number dalen (jaise 9876543210 ya +919876543210).")
+            onFailed("Enter a valid 10-digit mobile number (e.g., 9876543210 or +919876543210).")
             return
         }
         val callbacks = object : PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
@@ -831,7 +831,7 @@ object GoogleSignInManager {
                 callbackScope.launch {
                     val result = try {
                         val fu = FirebaseAuth.getInstance().currentUser
-                            ?: throw IllegalStateException("Pehle sign in karein.")
+                            ?: throw IllegalStateException("Please sign in first.")
                         val res = fu.linkWithCredential(credential).await()
                         Result.success(saveFirebaseSdkSession(activity, res.user ?: fu))
                     } catch (ex: CancellationException) {
@@ -878,17 +878,17 @@ object GoogleSignInManager {
     suspend fun verifyPhoneLinkCode(context: Context, code: String): Result<GoogleUser> {
         val verificationId = pendingPhoneVerificationId
             ?: return Result.failure(
-                IllegalStateException("OTP session expire ho gaya hai. Dobara OTP mangao.")
+                IllegalStateException("OTP session expired. Please request a new OTP.")
             )
         val cleanCode = code.trim()
         if (cleanCode.length < 4) {
-            return Result.failure(IllegalStateException("Sahi OTP dalen."))
+            return Result.failure(IllegalStateException("Enter a valid OTP."))
         }
         if (!isSdkReady()) {
-            return Result.failure(IllegalStateException("Firebase Auth SDK ready nahi hai."))
+            return Result.failure(IllegalStateException("Firebase Auth SDK is not ready."))
         }
         val fu = FirebaseAuth.getInstance().currentUser
-            ?: return Result.failure(IllegalStateException("Pehle sign in karein."))
+            ?: return Result.failure(IllegalStateException("Please sign in first."))
         return try {
             val credential = PhoneAuthProvider.getCredential(verificationId, cleanCode)
             val res = fu.linkWithCredential(credential).await()
@@ -903,10 +903,10 @@ object GoogleSignInManager {
 
     suspend fun unlinkProvider(context: Context, providerId: String): Result<GoogleUser> {
         if (!isSdkReady()) {
-            return Result.failure(IllegalStateException("Firebase Auth SDK ready nahi hai."))
+            return Result.failure(IllegalStateException("Firebase Auth SDK is not ready."))
         }
         val fu = FirebaseAuth.getInstance().currentUser
-            ?: return Result.failure(IllegalStateException("Pehle sign in karein."))
+            ?: return Result.failure(IllegalStateException("Please sign in first."))
         return try {
             val res = fu.unlink(providerId).await()
             Result.success(saveFirebaseSdkSession(context, res.user ?: fu))

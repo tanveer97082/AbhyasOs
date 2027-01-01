@@ -161,10 +161,7 @@ const I18N = {
 };
 
 function readInitialLang() {
-  try {
-    const saved = localStorage.getItem('abhyas_lang');
-    if (saved === 'hi' || saved === 'en') return saved;
-  } catch { /* ignore */ }
+  // Website UI stays strictly English; notes-reader manages subject content medium separately.
   return 'en';
 }
 
@@ -488,7 +485,7 @@ function applyTheme(theme, silent = false) {
   });
   if (!silent) {
     const lbl = THEME_LABELS[currentTheme];
-    toast(lbl ? (medium === 'hi' ? lbl.hi : lbl.en) : currentTheme, 'info');
+    toast(lbl ? (false ? lbl.hi : lbl.en) : currentTheme, 'info');
   }
 }
 
@@ -564,8 +561,8 @@ function applyGlobalLang() {
   }
   const notesLangBtn = document.getElementById('langToggleBtn');
   if (notesLangBtn) {
-    notesLangBtn.textContent = medium === 'hi' ? 'माध्यम: हिंदी' : 'Medium: English';
-    notesLangBtn.setAttribute('aria-label', medium === 'hi' ? 'माध्यम बदलें (वर्तमान: हिंदी)' : 'Switch medium (currently English)');
+    notesLangBtn.textContent = false ? 'माध्यम: हिंदी' : 'Medium: English';
+    notesLangBtn.setAttribute('aria-label', false ? 'माध्यम बदलें (वर्तमान: हिंदी)' : 'Switch medium (currently English)');
   }
   const offlineText = document.getElementById('offlineStatusText');
   if (offlineText) {
@@ -608,7 +605,7 @@ async function api(path, options = {}) {
   return data;
 }
 
-function formatRoleLabel(role, isHi = medium === 'hi') {
+function formatRoleLabel(role, isHi = false) {
   const r = String(role || 'student').toLowerCase().trim();
   const map = {
     super_admin: isHi ? 'सुपर एडमिन' : 'Super Admin',
@@ -658,7 +655,7 @@ function updateSessionUi() {
     if (drawerMeta) drawerMeta.textContent = trackLabel ? `${trackLabel} · ${tr('guest')}` : tr('guest');
     if (drawerAvatar) {
       clear(drawerAvatar);
-      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: medium === 'hi' ? 'अ' : 'G' }));
+      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: false ? 'अ' : 'G' }));
     }
   }
 
@@ -701,7 +698,7 @@ function updateSessionUi() {
         href: '/admin',
         'data-nav-key': 'admin',
         class: `nav-drawer-item${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
-      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: medium === 'hi' ? 'एडमिन कंसोल' : 'Admin Console' }));
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: false ? 'एडमिन कंसोल' : 'Admin Console' }));
       portalList.appendChild(a);
     }
   }
@@ -1130,12 +1127,12 @@ function initChrome() {
         currentUser = null;
         try { localStorage.removeItem('abhyas_class_uid'); } catch { /* ignore */ }
         updateSessionUi();
-        toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
+        toast(false ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
         // Full redirect so session fully clears and guest UI re-renders
         setTimeout(() => { location.href = '/'; }, 300);
       } catch (err) {
-        toast(err?.message || (medium === 'hi' ? 'लॉग आउट विफल रहा। कृपया पेज रीफ़्रेश करें।' : 'Sign out failed. Please refresh and try again.'), 'error');
+        toast(err?.message || (false ? 'लॉग आउट विफल रहा। कृपया पेज रीफ़्रेश करें।' : 'Sign out failed. Please refresh and try again.'), 'error');
       } finally {
         if (authBtn) authBtn.disabled = false;
       }
@@ -1247,7 +1244,7 @@ function initChrome() {
         }
       }
       if (code === 'auth/unauthorized-domain') {
-        setStatus('authStatus', medium === 'hi' ? 'इस डोमेन के लिए Google लॉगिन अधिकृत नहीं है। कृपया ईमेल से लॉग इन करें।' : 'Google sign-in is not authorized for this domain yet. Please sign in with email.', 'error');
+        setStatus('authStatus', false ? 'इस डोमेन के लिए Google लॉगिन अधिकृत नहीं है। कृपया ईमेल से लॉग इन करें।' : 'Google sign-in is not authorized for this domain yet. Please sign in with email.', 'error');
         return;
       }
       setStatus('authStatus', err?.message || tr('googleError'), 'error');
@@ -1438,7 +1435,7 @@ async function hydrateApkCards() {
     if (p.btn) {
       p.btn.setAttribute('href', rel.url);
       if (!rel.isFallback) {
-        p.btn.textContent = medium === 'hi' ? `APK डाउनलोड करें (${rel.tag})` : `Download APK (${rel.tag})`;
+        p.btn.textContent = false ? `APK डाउनलोड करें (${rel.tag})` : `Download APK (${rel.tag})`;
       }
     }
   }
@@ -1474,7 +1471,7 @@ const CLASS_LABELS_HI = {
 };
 
 function getClassLabel(track) {
-  const dict = medium === 'hi' ? CLASS_LABELS_HI : CLASS_LABELS;
+  const dict = false ? CLASS_LABELS_HI : CLASS_LABELS;
   return dict[track] || CLASS_LABELS[track] || track || '';
 }
 
@@ -1741,8 +1738,8 @@ async function initDashboard() {
           'div',
           { class: 'card subject-card' },
           el('span', { class: 'badge', text: badgeText }),
-          el('h3', { text: medium === 'hi' ? hiTitle : enTitle }),
-          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? enTitle : hiTitle}` }),
+          el('h3', { text: false ? hiTitle : enTitle }),
+          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${false ? enTitle : hiTitle}` }),
           el('div', { class: 'actions no-print' },
             el('a', {
               class: 'btn btn-sm btn-primary',
@@ -1788,7 +1785,7 @@ async function initDashboard() {
     if (dashCalendarAbort) dashCalendarAbort.abort();
     dashCalendarAbort = new AbortController();
     const { signal } = dashCalendarAbort;
-    const isHi = medium === 'hi';
+    const isHi = false;
     const activeClass = classSel?.value || document.getElementById('quickClassSwitcher')?.value || 'class12';
     try {
       const data = await api(`/api/feeds/exam-calendar?class=${encodeURIComponent(activeClass)}`, { signal });
@@ -1933,9 +1930,9 @@ function initTeam() {
       const res = await api(`/api/subjects?class=${encodeURIComponent(teamClassSel.value)}&compact=1`, { signal: teamSubjectsAbort.signal });
       const list = res.subjects || [];
       clear(teamSubjSel);
-      teamSubjSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'विषय चुनें…' : 'Select subject…' }));
+      teamSubjSel.appendChild(el('option', { value: '', text: false ? 'विषय चुनें…' : 'Select subject…' }));
       for (const s of list) {
-        const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+        const label = false ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
         teamSubjSel.appendChild(el('option', { value: s.i, text: label }));
       }
     } catch (_e) { /* keep existing */ }
@@ -1979,7 +1976,7 @@ function initTeam() {
       clear(myTeamsList);
       return;
     }
-    const isHi = medium === 'hi';
+    const isHi = false;
     myTeamsSection.hidden = false;
     clear(myTeamsList);
     myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'आपके टीम रूम लोड हो रहे हैं...' : 'Loading your team rooms…' }));
@@ -2045,7 +2042,7 @@ function initTeam() {
   function renderTeam(data) {
     const t = data.team;
     const inviteUrl = buildLiveInviteUrl(t);
-    const isHi = medium === 'hi';
+    const isHi = false;
     details.hidden = false;
     clear(details);
 
@@ -2164,7 +2161,7 @@ function initTeam() {
       codeInput.value = data.team.code;
       await lookup(data.team.code);
       loadMyTeams();
-      toast(medium === 'hi' ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
+      toast(false ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
     }
@@ -2178,7 +2175,7 @@ function initTeam() {
       await api('/api/team/join', { method: 'POST', body: { code } });
       await lookup(code);
       loadMyTeams();
-      toast(medium === 'hi' ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
+      toast(false ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
     }
@@ -2235,7 +2232,7 @@ function initSettings() {
   const avatarPicker = document.getElementById('avatarPicker');
   const avatarInput = document.getElementById('avatarInput');
   const settingsThemeSel = document.getElementById('settingsThemeSelect');
-  const isHi = medium === 'hi';
+  const isHi = false;
   if (!form || !saveBtn) return;
 
   const GUEST_PROFILE_KEY = 'abhyas_php_profile';
@@ -2683,7 +2680,7 @@ function initGlobalSearch() {
           href: it.url,
           target: isExternal ? '_blank' : null,
           rel: isExternal ? 'noopener noreferrer' : null,
-          text: medium === 'hi' ? 'खोलें' : 'Open',
+          text: false ? 'खोलें' : 'Open',
         }));
       }
       card.appendChild(left);
@@ -2727,8 +2724,8 @@ function initGlobalSearch() {
         const haystack = `${titleHi} ${titleEn} ${s.e || ''} ${s.h || ''}`.toLowerCase();
         if (haystack.includes(term)) {
           items.push({
-            title: medium === 'hi' ? (titleHi || titleEn) : (titleEn || titleHi),
-            subtitle: `${medium === 'hi' ? (s.h || s.e || '') : (s.e || s.h || '')} · Ch ${ch.i}${ch.m ? ` · ${ch.m}` : ''}`,
+            title: false ? (titleHi || titleEn) : (titleEn || titleHi),
+            subtitle: `${false ? (s.h || s.e || '') : (s.e || s.h || '')} · Ch ${ch.i}${ch.m ? ` · ${ch.m}` : ''}`,
             url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(ch.i)}`,
           });
           if (items.length >= 25) break;
@@ -2750,8 +2747,8 @@ function initGlobalSearch() {
             const hay = `${t.code || ''} ${t.titleEn || ''} ${t.titleHi || ''}`.toLowerCase();
             if (hay.includes(term)) {
               items.push({
-                title: `${t.code ? `${t.code} ` : ''}${medium === 'hi' ? (t.titleHi || t.titleEn) : (t.titleEn || t.titleHi)}`,
-                subtitle: `${medium === 'hi' ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Topic`,
+                title: `${t.code ? `${t.code} ` : ''}${false ? (t.titleHi || t.titleEn) : (t.titleEn || t.titleHi)}`,
+                subtitle: `${false ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Topic`,
                 url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(chId)}&topicId=${encodeURIComponent(t.id || '')}`,
               });
               if (items.length >= 25) break;
@@ -2761,8 +2758,8 @@ function initGlobalSearch() {
                 const stHay = `${st.code || ''} ${st.titleEn || ''} ${st.titleHi || ''}`.toLowerCase();
                 if (stHay.includes(term)) {
                   items.push({
-                    title: `${st.code ? `${st.code} ` : ''}${medium === 'hi' ? (st.titleHi || st.titleEn) : (st.titleEn || st.titleHi)}`,
-                    subtitle: `${medium === 'hi' ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Sub-topic`,
+                    title: `${st.code ? `${st.code} ` : ''}${false ? (st.titleHi || st.titleEn) : (st.titleEn || st.titleHi)}`,
+                    subtitle: `${false ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Sub-topic`,
                     url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(chId)}&topicId=${encodeURIComponent(t.id || '')}`,
                   });
                   if (items.length >= 25) break;
@@ -2782,7 +2779,7 @@ function initGlobalSearch() {
       for (const n of notices) {
         if (!n || typeof n !== 'object') continue;
         if (n.status === 'trash' || n.deletedAt) continue;
-        const rawTitle = medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
+        const rawTitle = false ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
         const decodedTitle = decodeHtmlEntities(rawTitle);
         const haystack = `${decodeHtmlEntities(n.titleEn || '')} ${decodeHtmlEntities(n.titleHi || '')} ${decodeHtmlEntities(n.summaryEn || '')} ${decodeHtmlEntities(n.summaryHi || '')} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
         if (haystack.includes(term)) {
@@ -2860,7 +2857,7 @@ function initNetworkStatusBanner() {
       wasOffline = true;
     } else if (wasOffline) {
       wasOffline = false;
-      toast(medium === 'hi' ? 'इंटरनेट वापस आ गया है।' : 'Back online.', 'ok');
+      toast(false ? 'इंटरनेट वापस आ गया है।' : 'Back online.', 'ok');
     }
   }
 
@@ -2875,7 +2872,7 @@ function showSwUpdateToast(waitingWorker) {
   const region = document.getElementById('appToastRegion');
   if (!region || region.querySelector('[data-sw-update="1"]')) return;
 
-  const isHi = medium === 'hi';
+  const isHi = false;
   const card = el('div', {
     class: 'toast toast-update',
     role: 'status',
@@ -2977,7 +2974,7 @@ function showExamPopupBanner(item) {
   const mainEl = document.querySelector('main.main-content');
   if (!mainEl || !item || document.querySelector('[data-exam-popup="1"]')) return;
 
-  const isHi = medium === 'hi';
+  const isHi = false;
   const cleanTitle = decodeHtmlEntities(item.title || '').slice(0, 140);
   const banner = el('div', {
     class: 'exam-notice-banner no-print',
@@ -3231,7 +3228,7 @@ function saveOpenCodeConfig(cfg) {
   const preset = OPENCODE_PRESETS[cfg.providerId] || OPENCODE_PRESETS[cur.providerId] || OPENCODE_PRESETS.opencode_zen;
   const cleanUrl = String(cfg.baseUrl ?? cur.baseUrl ?? '').trim().replace(/\/+$/, '');
   if (cleanUrl && !/^https:\/\//i.test(cleanUrl)) {
-    throw new Error(medium === 'hi' ? 'Base URL https:// से शुरू होना चाहिए।' : 'Base URL must start with https://');
+    throw new Error(false ? 'Base URL https:// से शुरू होना चाहिए।' : 'Base URL must start with https://');
   }
   const next = {
     enabled: Boolean(cfg.enabled),
@@ -3247,7 +3244,7 @@ function saveOpenCodeConfig(cfg) {
 
 function maskKeyString(key) {
   const k = String(key || '').trim();
-  if (!k) return medium === 'hi' ? 'सेट नहीं' : 'Not set';
+  if (!k) return false ? 'सेट नहीं' : 'Not set';
   if (k.length <= 4) return '••••';
   return `••••${k.slice(-4)}`;
 }
@@ -3264,9 +3261,9 @@ function extractOpenAiContent(data) {
 
 async function sendOpenCodeChat({ messages, systemPrompt = '', temperature = 0.35, maxTokens = 1200 }) {
   const cfg = readOpenCodeConfig();
-  if (!cfg.enabled) throw new Error(medium === 'hi' ? 'OpenCode Online AI बंद है।' : 'OpenCode Online AI is disabled.');
-  if (!cfg.apiKey) throw new Error(medium === 'hi' ? 'कृपया अपनी OpenCode / AI API Key जोड़ें।' : 'Please add your OpenCode / AI API key.');
-  if (!cfg.model) throw new Error(medium === 'hi' ? 'Model ID आवश्यक है।' : 'Model ID is required.');
+  if (!cfg.enabled) throw new Error(false ? 'OpenCode Online AI बंद है।' : 'OpenCode Online AI is disabled.');
+  if (!cfg.apiKey) throw new Error(false ? 'कृपया अपनी OpenCode / AI API Key जोड़ें।' : 'Please add your OpenCode / AI API key.');
+  if (!cfg.model) throw new Error(false ? 'Model ID आवश्यक है।' : 'Model ID is required.');
   if (!/^https:\/\//i.test(cfg.baseUrl)) throw new Error('HTTPS Base URL is required.');
 
   const fullMessages = [];
@@ -3376,7 +3373,7 @@ function formatBytesWeb(bytes) {
 
 // ---------------- Settings Extensions (Theme Accent, Selected-Class Offline, Storage, OpenCode) ----------------
 function initSettingsExtensions() {
-  const isHi = medium === 'hi';
+  const isHi = false;
   // 1. Custom Accent Picker
   const accentColorInput = document.getElementById('webAccentColorInput');
   let curAccent = '';
@@ -3743,7 +3740,7 @@ function initAiClass() {
   }
 
   function syncAiClassEngineUi() {
-    const isHi = medium === 'hi';
+    const isHi = false;
     const ready = window.AbhyasOpenCode.isReady();
     const cfg = readOpenCodeConfig();
     if (engineBadge) {
@@ -3807,7 +3804,7 @@ function initAiClass() {
       });
       syncAiClassEngineUi();
       closeOcModal();
-      toast(medium === 'hi' ? 'OpenCode सेटअप लागू हो गया!' : 'OpenCode configured!', 'ok');
+      toast(false ? 'OpenCode सेटअप लागू हो गया!' : 'OpenCode configured!', 'ok');
     } catch (err) {
       setStatus('ocModalStatus', err.message, 'error');
     }
@@ -3826,7 +3823,7 @@ function initAiClass() {
       if (ocKey) ocKey.value = '';
       syncAiClassEngineUi();
       ocTest.disabled = true;
-      setStatus('ocModalStatus', medium === 'hi' ? 'कनेक्शन जाँचा जा रहा है…' : 'Testing API connection…');
+      setStatus('ocModalStatus', false ? 'कनेक्शन जाँचा जा रहा है…' : 'Testing API connection…');
       const rep = await sendOpenCodeChat({
         messages: [{ role: 'user', content: 'Reply with: AbhyasOS Connected' }],
         systemPrompt: 'One concise line.',
@@ -3846,17 +3843,17 @@ function initAiClass() {
     if (ocKey) ocKey.value = '';
     if (ocMask) ocMask.textContent = maskKeyString('');
     syncAiClassEngineUi();
-    setStatus('ocModalStatus', medium === 'hi' ? 'API key हटाई गई।' : 'API key cleared.', 'info');
+    setStatus('ocModalStatus', false ? 'API key हटाई गई।' : 'API key cleared.', 'info');
   });
 
   async function loadSubjectsForClass() {
     const cls = classSel.value || 'class12';
     clear(subjSel);
-    subjSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'सभी विषय / सामान्य' : 'All Subjects / General' }));
+    subjSel.appendChild(el('option', { value: '', text: false ? 'सभी विषय / सामान्य' : 'All Subjects / General' }));
     try {
       const res = await api(`/api/subjects?class=${encodeURIComponent(cls)}&compact=1&withChapters=1`);
       for (const s of (res.subjects || [])) {
-        const label = medium === 'hi' ? `${s.h || s.e}` : `${s.e || s.h}`;
+        const label = false ? `${s.h || s.e}` : `${s.e || s.h}`;
         const opt = el('option', { value: s.i, text: label });
         opt.dataset.chapters = JSON.stringify(s.c || []);
         subjSel.appendChild(opt);
@@ -3868,13 +3865,13 @@ function initAiClass() {
 
   function syncChaptersForSubject() {
     clear(chSel);
-    chSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'पूरा विषय / कस्टम टॉपिक' : 'Entire Subject / Custom Topic' }));
+    chSel.appendChild(el('option', { value: '', text: false ? 'पूरा विषय / कस्टम टॉपिक' : 'Entire Subject / Custom Topic' }));
     cachedChapterData = null;
     const opt = subjSel.options[subjSel.selectedIndex];
     let chs = [];
     try { chs = JSON.parse(opt?.dataset?.chapters || '[]'); } catch { chs = []; }
     for (const ch of chs) {
-      const title = medium === 'hi' ? (ch.h || ch.e) : (ch.e || ch.h);
+      const title = false ? (ch.h || ch.e) : (ch.e || ch.h);
       chSel.appendChild(el('option', { value: String(ch.i), text: `Ch ${ch.i}: ${title}` }));
     }
     if (chs.length > 0) chSel.selectedIndex = 1;
@@ -3894,7 +3891,7 @@ function initAiClass() {
       const res = await api(`/api/chapter?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(sid)}&id=${encodeURIComponent(cid)}`);
       cachedChapterData = res.chapter || null;
       if (ctxHint) {
-        const chTitle = medium === 'hi' ? (cachedChapterData?.title || cachedChapterData?.titleEn || `Ch ${cid}`) : (cachedChapterData?.titleEn || cachedChapterData?.title || `Ch ${cid}`);
+        const chTitle = false ? (cachedChapterData?.title || cachedChapterData?.titleEn || `Ch ${cid}`) : (cachedChapterData?.titleEn || cachedChapterData?.title || `Ch ${cid}`);
         ctxHint.textContent = `${getClassLabel ? getClassLabel(cls) : cls} · ${chTitle}`;
       }
     } catch {
@@ -3910,7 +3907,7 @@ function initAiClass() {
     const isUser = role === 'user';
     const card = el('div', { class: `aiclass-msg ${isUser ? 'is-user' : 'is-ai'}` });
     const head = el('div', { class: 'aiclass-msg-head' },
-      el('strong', { text: isUser ? (medium === 'hi' ? 'आप' : 'You') : (badgeLabel || 'AbhyasOS AI Teacher') })
+      el('strong', { text: isUser ? (false ? 'आप' : 'You') : (badgeLabel || 'AbhyasOS AI Teacher') })
     );
     const body = el('div', { class: 'aiclass-msg-body' });
     // Escape HTML before rendering lightweight bold/linebreaks + KaTeX safely
@@ -3933,20 +3930,20 @@ function initAiClass() {
         el('button', {
           type: 'button',
           class: 'btn btn-sm btn-ghost',
-          text: medium === 'hi' ? 'कॉपी' : 'Copy',
-          onclick: () => copyText(text, medium === 'hi' ? 'उत्तर कॉपी हुआ!' : 'Copied reply!'),
+          text: false ? 'कॉपी' : 'Copy',
+          onclick: () => copyText(text, false ? 'उत्तर कॉपी हुआ!' : 'Copied reply!'),
         })
       );
       if ('speechSynthesis' in window) {
         actions.appendChild(el('button', {
           type: 'button',
           class: 'btn btn-sm btn-ghost',
-          text: medium === 'hi' ? '🔊 सुनें' : '🔊 Listen',
+          text: false ? '🔊 सुनें' : '🔊 Listen',
           onclick: () => {
             try {
               window.speechSynthesis.cancel();
               const utt = new SpeechSynthesisUtterance(text.replace(/[*`$]/g, ' ').slice(0, 1200));
-              utt.lang = medium === 'hi' ? 'hi-IN' : 'en-IN';
+              utt.lang = false ? 'hi-IN' : 'en-IN';
               window.speechSynthesis.speak(utt);
             } catch { /* ignore */ }
           },
@@ -3994,7 +3991,7 @@ function initAiClass() {
       lines.push(`**${subjLabel}${chLabel ? ` — ${chLabel}` : ''}**`);
       if (ov) lines.push(String(ov).slice(0, 550));
       if (facts.length) {
-        lines.push(medium === 'hi' ? '**मुख्य NCERT बिंदु:**' : '**Key NCERT Points:**');
+        lines.push(false ? '**मुख्य NCERT बिंदु:**' : '**Key NCERT Points:**');
         facts.slice(0, 5).forEach((f) => lines.push(`• ${f}`));
       }
     } else {
@@ -4041,7 +4038,7 @@ function initAiClass() {
 
     const offlineText = buildOfflineFallbackReply(text);
     history.push({ role: 'assistant', content: offlineText });
-    appendChatBubble('assistant', offlineText, medium === 'hi' ? 'ऑफ़लाइन NCERT ट्यूटर' : 'Offline NCERT Tutor');
+    appendChatBubble('assistant', offlineText, false ? 'ऑफ़लाइन NCERT ट्यूटर' : 'Offline NCERT Tutor');
     if (sendBtn) sendBtn.disabled = false;
   }
 

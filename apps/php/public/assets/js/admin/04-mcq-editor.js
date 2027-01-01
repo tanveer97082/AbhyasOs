@@ -156,7 +156,7 @@ function renderMcqCards() {
       tierWrap
     );
 
-    const qHi = el('textarea', { rows: '2', placeholder: 'प्रश्न (हिंदी)...' });
+    const qHi = el('textarea', { rows: '2', placeholder: 'Question (Hindi)...' });
     qHi.value = m.question || '';
     qHi.addEventListener('input', () => { m.question = qHi.value; });
 
@@ -200,12 +200,12 @@ function renderMcqCards() {
         rowList.push(row);
         return row;
       };
-      optsHiCol.appendChild(makeRow('hi', m.options, hiRows, `विकल्प ${letter}`));
+      optsHiCol.appendChild(makeRow('hi', m.options, hiRows, `Option ${letter}`));
       optsEnCol.appendChild(makeRow('en', m.optionsEn, enRows, `Option ${letter}`));
     });
     const optsGrid = el('div', { class: 'wp-bilingual-opts' }, optsHiCol, optsEnCol);
 
-    const expHi = el('textarea', { rows: '2', placeholder: 'व्याख्या (हिंदी)...' });
+    const expHi = el('textarea', { rows: '2', placeholder: 'Explanation (Hindi)...' });
     expHi.value = m.explanation || '';
     expHi.addEventListener('input', () => { m.explanation = expHi.value; });
 
@@ -326,7 +326,7 @@ async function loadMcqs() {
   } catch (err) {
     clear(box);
     clear(document.getElementById('mcqPagination'));
-    box.appendChild(renderErrorEmpty('MCQ लोड नहीं हुए', err.message, loadMcqs));
+    box.appendChild(renderErrorEmpty('Failed to load MCQs', err.message, loadMcqs));
     toast(err.message, 'error');
   }
 }

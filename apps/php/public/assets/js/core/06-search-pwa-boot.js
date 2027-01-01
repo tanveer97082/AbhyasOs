@@ -87,7 +87,7 @@ function initGlobalSearch() {
           href: it.url,
           target: isExternal ? '_blank' : null,
           rel: isExternal ? 'noopener noreferrer' : null,
-          text: medium === 'hi' ? 'खोलें' : 'Open',
+          text: false ? 'खोलें' : 'Open',
         }));
       }
       card.appendChild(left);
@@ -131,8 +131,8 @@ function initGlobalSearch() {
         const haystack = `${titleHi} ${titleEn} ${s.e || ''} ${s.h || ''}`.toLowerCase();
         if (haystack.includes(term)) {
           items.push({
-            title: medium === 'hi' ? (titleHi || titleEn) : (titleEn || titleHi),
-            subtitle: `${medium === 'hi' ? (s.h || s.e || '') : (s.e || s.h || '')} · Ch ${ch.i}${ch.m ? ` · ${ch.m}` : ''}`,
+            title: false ? (titleHi || titleEn) : (titleEn || titleHi),
+            subtitle: `${false ? (s.h || s.e || '') : (s.e || s.h || '')} · Ch ${ch.i}${ch.m ? ` · ${ch.m}` : ''}`,
             url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(ch.i)}`,
           });
           if (items.length >= 25) break;
@@ -154,8 +154,8 @@ function initGlobalSearch() {
             const hay = `${t.code || ''} ${t.titleEn || ''} ${t.titleHi || ''}`.toLowerCase();
             if (hay.includes(term)) {
               items.push({
-                title: `${t.code ? `${t.code} ` : ''}${medium === 'hi' ? (t.titleHi || t.titleEn) : (t.titleEn || t.titleHi)}`,
-                subtitle: `${medium === 'hi' ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Topic`,
+                title: `${t.code ? `${t.code} ` : ''}${false ? (t.titleHi || t.titleEn) : (t.titleEn || t.titleHi)}`,
+                subtitle: `${false ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Topic`,
                 url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(chId)}&topicId=${encodeURIComponent(t.id || '')}`,
               });
               if (items.length >= 25) break;
@@ -165,8 +165,8 @@ function initGlobalSearch() {
                 const stHay = `${st.code || ''} ${st.titleEn || ''} ${st.titleHi || ''}`.toLowerCase();
                 if (stHay.includes(term)) {
                   items.push({
-                    title: `${st.code ? `${st.code} ` : ''}${medium === 'hi' ? (st.titleHi || st.titleEn) : (st.titleEn || st.titleHi)}`,
-                    subtitle: `${medium === 'hi' ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Sub-topic`,
+                    title: `${st.code ? `${st.code} ` : ''}${false ? (st.titleHi || st.titleEn) : (st.titleEn || st.titleHi)}`,
+                    subtitle: `${false ? (s.h || s.e || s.i) : (s.e || s.h || s.i)} · Ch ${chId} · Sub-topic`,
                     url: `/notes?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(s.i)}&id=${encodeURIComponent(chId)}&topicId=${encodeURIComponent(t.id || '')}`,
                   });
                   if (items.length >= 25) break;
@@ -186,7 +186,7 @@ function initGlobalSearch() {
       for (const n of notices) {
         if (!n || typeof n !== 'object') continue;
         if (n.status === 'trash' || n.deletedAt) continue;
-        const rawTitle = medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
+        const rawTitle = false ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
         const decodedTitle = decodeHtmlEntities(rawTitle);
         const haystack = `${decodeHtmlEntities(n.titleEn || '')} ${decodeHtmlEntities(n.titleHi || '')} ${decodeHtmlEntities(n.summaryEn || '')} ${decodeHtmlEntities(n.summaryHi || '')} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
         if (haystack.includes(term)) {
@@ -264,7 +264,7 @@ function initNetworkStatusBanner() {
       wasOffline = true;
     } else if (wasOffline) {
       wasOffline = false;
-      toast(medium === 'hi' ? 'इंटरनेट वापस आ गया है।' : 'Back online.', 'ok');
+      toast(false ? 'इंटरनेट वापस आ गया है।' : 'Back online.', 'ok');
     }
   }
 
@@ -279,7 +279,7 @@ function showSwUpdateToast(waitingWorker) {
   const region = document.getElementById('appToastRegion');
   if (!region || region.querySelector('[data-sw-update="1"]')) return;
 
-  const isHi = medium === 'hi';
+  const isHi = false;
   const card = el('div', {
     class: 'toast toast-update',
     role: 'status',
@@ -381,7 +381,7 @@ function showExamPopupBanner(item) {
   const mainEl = document.querySelector('main.main-content');
   if (!mainEl || !item || document.querySelector('[data-exam-popup="1"]')) return;
 
-  const isHi = medium === 'hi';
+  const isHi = false;
   const cleanTitle = decodeHtmlEntities(item.title || '').slice(0, 140);
   const banner = el('div', {
     class: 'exam-notice-banner no-print',

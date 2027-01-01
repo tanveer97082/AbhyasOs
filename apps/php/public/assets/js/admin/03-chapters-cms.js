@@ -520,7 +520,7 @@ function renderTaxonomyVisual() {
       writeTaxJson(taxObj);
     });
 
-    const hiIn = el('input', { type: 'text', placeholder: 'शीर्षक (हिंदी)' });
+    const hiIn = el('input', { type: 'text', placeholder: 'Title (Hindi)' });
     hiIn.value = hiVal;
     hiIn.addEventListener('input', () => {
       topic.titleHi = hiIn.value;
@@ -539,7 +539,7 @@ function renderTaxonomyVisual() {
       stEn.value = st.titleEn ?? st.titleEnglish ?? '';
       stEn.addEventListener('input', () => { st.titleEn = stEn.value; writeTaxJson(taxObj); });
 
-      const stHi = el('input', { type: 'text', placeholder: 'उप-विषय (हिंदी)' });
+      const stHi = el('input', { type: 'text', placeholder: 'Sub-topic (Hindi)' });
       stHi.value = st.titleHi ?? st.titleHindi ?? '';
       stHi.addEventListener('input', () => { st.titleHi = stHi.value; writeTaxJson(taxObj); });
 
@@ -1048,7 +1048,7 @@ function bindCmsEvents() {
       id: `${cmsTaxSubjectKey}-${chId}-t${nextIdx}`,
       code: `${chId}.${nextIdx}`,
       titleEn: 'New Topic',
-      titleHi: 'नया विषय',
+      titleHi: 'New Topic',
       subTopics: [],
     });
     writeTaxJson(taxObj);

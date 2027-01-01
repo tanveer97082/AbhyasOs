@@ -17,10 +17,10 @@ async function api(path, opts = {}) {
   if (isIdempotent && !navigator.onLine && !skipCache) {
     const cached = getCachedGetResponse(path);
     if (cached !== null) {
-      toast('ऑफलाइन कैश से लोड हो रहा है · Loading from offline cache', 'info');
+      toast('Loading from offline cache', 'info');
       return cached;
     }
-    throw new Error('ऑफलाइन हैं और कैश भी उपलब्ध नहीं है · Offline and no cached data available.');
+    throw new Error('Offline and no cached data available.');
   }
 
   const runAttempt = async (attemptNo) => {
@@ -38,7 +38,7 @@ async function api(path, opts = {}) {
       if (rtt > SLOW_RTT_MS && networkState === 'online') {
         networkState = 'slow';
         const dict = ADMIN_I18N.en;
-        toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+        toast(dict.slow_network || 'Slow network', 'warn');
       }
       const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
       if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
@@ -77,7 +77,7 @@ async function api(path, opts = {}) {
     if (isIdempotent && !skipCache) {
       const cached = getCachedGetResponse(path);
       if (cached !== null) {
-        toast('नेटवर्क त्रुटि — कैश किया गया डेटा दिखाया जा रहा है · Network error — showing cached data', 'warn');
+        toast('Network error — showing cached data', 'warn');
         return cached;
       }
     }

@@ -528,7 +528,7 @@ const ADMIN_I18N = {
     settings_logo_url: 'Site Logo URL',
     settings_favicon_url: 'Site Favicon URL',
     settings_default_lang: 'Default Language',
-    settings_hi: 'Hindi (हिंदी)',
+    settings_hi: 'Hindi',
     settings_en: 'English',
     settings_save: 'Save Settings',
     // Security (Phase 9.1 — Staff account protection)
@@ -681,9 +681,9 @@ const ADMIN_I18N = {
     auth_login_btn: 'Log In',
     saving: 'Saving…',
     field_required: 'This field is required.',
-    offline_indicator: 'Offline — ऑफ़लाइन मोड',
-    slow_network: 'Slow network — धीमा नेटवर्क',
-    online_indicator: 'Online — ऑनलाइन',
+    offline_indicator: 'Offline mode',
+    slow_network: 'Slow network',
+    online_indicator: 'Online',
     // Access Reviews, Search, Email, FCM, AdSense, SEO, GA
     access_presets_title: 'Least-Privilege Role Presets',
     access_presets_desc: 'Apply a minimal capability template to a staff user. Presets: Read-Only Auditor, Content Editor Only, Helpdesk.',

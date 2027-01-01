@@ -1778,17 +1778,14 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
           ${rt?rt({isEn:!0,activeClassLevel:g.classLevel,activeBoard:g.board,activeTrackId:g.targetTrackId,activeStream:t.portalOnboardingDraft&&t.portalOnboardingDraft.stream?t.portalOnboardingDraft.stream:"pcmb",showAllCourses:t.portalCourseChangerShowAll}):""}
         </div>
       </div>
-    `}_sn(dt,"renderPortalCourseChangerModalHtml");function nt(){return t.portalInfoPagesOpen?`
+    `}_sn(dt,"renderPortalCourseChangerModalHtml");function nt(){if(!t.portalInfoPagesOpen)return"";const pgMeta=t.portalInfoPageActive==="terms"?{ico:"📜",title:e.t("Terms & Rules","नियम व शर्तें")}:{ico:"🔒",title:e.t("Privacy Policy","गोपनीयता नीति")};return`
       <div class="onboarding-backdrop" id="portalInfoPagesBackdrop" style="z-index:1780;">
         <div class="onboarding-modal" style="max-width:600px;max-height:86vh;overflow-y:auto;">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
-            <div>
-              <div style="font-size:15.5px;font-weight:900;">🛡️ ${e.t("Policies, Rules & About","नीतियाँ, नियम व परिचय")}</div>
-              <div style="font-size:11.5px;color:var(--muted);">${e.t("AbhyasOS Offline-First Student Guidelines","AbhyasOS छात्र मार्गदर्शिका व नियम")}</div>
-            </div>
+            <div style="font-size:15.5px;font-weight:900;">${pgMeta.ico} ${pgMeta.title}</div>
             <button type="button" class="btn btn-sm portal-info-close" id="btnClosePortalInfoPages" aria-label="${e.t("Close","बंद करें")}">✕</button>
           </div>
           ${mt?mt(t.portalInfoPageActive,!0):""}
         </div>
       </div>
-    `:""}_sn(nt,"renderPortalInfoPagesModalHtml");const st={getAdminQuestionsList:X,renderPortalAdminModalHtml:bt,renderPortalCommunityBannersHtml:function(i,h){return""},renderPortalLiveSyllabusModalHtml:H,renderPortalXpBreakdownModalHtml:ot,renderPortalSpinModalHtml:spinHtml,renderPortalLeaderboardModalHtml:K,renderPortalCourseChangerModalHtml:dt,renderPortalInfoPagesModalHtml:nt};return tt.registerFn(st),st}
+    `}_sn(nt,"renderPortalInfoPagesModalHtml");const st={getAdminQuestionsList:X,renderPortalAdminModalHtml:bt,renderPortalCommunityBannersHtml:function(i,h){return""},renderPortalLiveSyllabusModalHtml:H,renderPortalXpBreakdownModalHtml:ot,renderPortalSpinModalHtml:spinHtml,renderPortalLeaderboardModalHtml:K,renderPortalCourseChangerModalHtml:dt,renderPortalInfoPagesModalHtml:nt};return tt.registerFn(st),st}

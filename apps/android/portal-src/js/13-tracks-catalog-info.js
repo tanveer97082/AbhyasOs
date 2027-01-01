@@ -715,13 +715,6 @@
   function renderInfoPagesModalHtml(activePageId, isEn) {
     const active = IN_APP_INFO_PAGES.find((p) => p.id === activePageId) || IN_APP_INFO_PAGES[0];
     return `
-    <div class="info-pages-tabs" role="tablist">
-      ${IN_APP_INFO_PAGES.map(
-      (pg) => `<button type="button" role="tab" class="info-page-tab ${pg.id === active.id ? "active" : ""}" data-info-page-tab="${pg.id}">
-          ${pg.icon} ${esc(isEn ? pg.labelEn : pg.labelHi)}
-        </button>`
-    ).join("")}
-    </div>
     <div class="info-page-body">
       ${isEn ? active.bodyHtmlEn : active.bodyHtmlHi}
     </div>

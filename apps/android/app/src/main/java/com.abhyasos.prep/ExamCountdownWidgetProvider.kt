@@ -264,7 +264,7 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             appWidgetManager: AppWidgetManager,
             appWidgetId: Int
         ) {
-            val isEn = AppPreferences.getStudyMedium(context) == StudyMedium.ENGLISH
+            val isEn = true
             val enabledSubs = AppPreferences.getEnabledSubjects(context)
             val nowMs = System.currentTimeMillis()
             val activeYear = resolveActiveExamYear(nowMs)

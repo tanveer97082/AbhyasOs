@@ -58,7 +58,7 @@ internal fun SettingsActivity.setupAppearanceSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showThemeGallerySheet() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val allowed = AppPreferences.getAllowedThemesCached(this)
     if (allowed.isEmpty()) return
     val descriptors = NativeThemePaletteResolver.allThemeDescriptors().filter { it.mode in allowed }
@@ -178,7 +178,7 @@ internal fun SettingsActivity.showThemeGallerySheet() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showAccentPickerSheet() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val currentHex = AppPreferences.getCustomAccentHex(this)
     val pal = NativeThemePaletteResolver.resolve(this)
     val dp = resources.displayMetrics.density
@@ -273,7 +273,7 @@ internal fun SettingsActivity.showAccentPickerSheet() {
 }
 
 internal fun SettingsActivity.showTextScaleDialog() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val scales = listOf(0.9f to "90% (Compact)", 1.0f to "100% (Default)", 1.12f to "112% (Large)", 1.25f to "125% (Extra Large)")
     val curScale = AppPreferences.getUiScale(this)
     val curIdx = scales.indexOfFirst { kotlin.math.abs(it.first - curScale) < 0.04f }.coerceAtLeast(1)
@@ -293,7 +293,7 @@ internal fun SettingsActivity.showTextScaleDialog() {
 
 internal fun SettingsActivity.showCustomHexInputDialog() {
     val hostActivity = this
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val input = EditText(this).apply {
         inputType = InputType.TYPE_CLASS_TEXT
         hint = "#0F4C5C"

@@ -726,7 +726,7 @@ internal fun MainActivity.styleNotesModeSwitchButtons(brandSolid: Int, primaryIn
 
 
 internal fun MainActivity.syncQuickReadingControlsUi() {
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     binding.notesReaderStage.tvQuickFontVal.text = String.format(Locale.US, "%.1fpx", printState.fontSizePx)
     binding.notesReaderStage.btnQuickFontStyle.text = if (printState.useHandwrittenFont) {
         if (isEn) "Kalam Hand" else "कलम शैली"
@@ -744,7 +744,7 @@ internal fun MainActivity.syncQuickReadingControlsUi() {
 
 
 internal fun MainActivity.showQuickSectionsPickerDialog() {
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val labels = arrayOf(
         if (isEn) "Theory & NCERT Key Facts" else "थ्योरी व NCERT तथ्य",
         if (isEn) "Comparison & Data Tables" else "सारणियाँ (Tables)",

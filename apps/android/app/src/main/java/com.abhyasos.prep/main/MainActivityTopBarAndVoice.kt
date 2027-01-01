@@ -47,7 +47,7 @@ internal fun MainActivity.setupTopBar() {
             AppPreferences.cycleStudyReadingTheme(this)
         }
         applyLiveThemeToUi()
-        val isEn = printState.studyMedium == StudyMedium.ENGLISH
+        val isEn = true
         val msg = when (next) {
             AppThemeMode.EDITORIAL -> if (isEn) "📜 Editorial Paper" else "📜 एडिटोरियल पेपर थीम"
             AppThemeMode.SEPIA -> if (isEn) "📖 Warm Sepia" else "📖 वॉर्म सेपिया थीम"
@@ -188,7 +188,7 @@ internal fun MainActivity.refreshGoogleAuthTopBarChip() {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
         val user = GoogleSignInManager.currentUser(this)
-        val isEn = printState.studyMedium == StudyMedium.ENGLISH
+        val isEn = true
         binding.topAppBar.btnTopBarGoogleAuth.text = when {
             user == null && isPortalGuestMode -> "🔑"
             user == null -> "G"
@@ -261,28 +261,19 @@ internal fun MainActivity.shareInstalledApkFromMain() {
 internal fun MainActivity.applyMediumLocalizationToChrome() {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
-        val isEn = printState.studyMedium == StudyMedium.ENGLISH
         val rawName = AppPreferences.getStudentName(this).trim()
         val displayUserName = when {
             rawName.isNotBlank() && !rawName.equals("Student", ignoreCase = true) -> rawName
-            GoogleSignInManager.currentUser(this) == null && isPortalGuestMode -> if (isEn) "Guest" else "अतिथि"
+            GoogleSignInManager.currentUser(this) == null && isPortalGuestMode -> "Guest"
             rawName.isNotBlank() -> rawName
             else -> "Student"
         }
         val firstName = displayUserName.split(Regex("\\s+")).firstOrNull()?.takeIf { it.isNotBlank() } ?: "Student"
         val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
-        val greeting = if (isEn) {
-            when {
-                hour < 12 -> "Good Morning"
-                hour < 17 -> "Good Afternoon"
-                else -> "Good Evening"
-            }
-        } else {
-            when {
-                hour < 12 -> "सुप्रभात"
-                hour < 17 -> "नमस्कार"
-                else -> "शुभ संध्या"
-            }
+        val greeting = when {
+            hour < 12 -> "Good Morning"
+            hour < 17 -> "Good Afternoon"
+            else -> "Good Evening"
         }
         val studentChrome = isStudentChromeVisible()
         val roleLabelPrefix = if (!studentChrome) {
@@ -300,46 +291,40 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
         } else {
             "$greeting, $firstName"
         }
-        binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = if (isEn) "Dashboard" else "डैशबोर्ड"
-        binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = if (isEn) "Notes & E-Books" else "नोट्स व ई-बुक"
-        binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = if (isEn) "Revision" else "रिवीज़न"
-        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = if (isEn) "Tests" else "टेस्ट व सेट्स"
-        binding.bottomNav.menu.findItem(R.id.nav_community)?.title = if (isEn) "Community" else "कम्युनिटी"
+        binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = "Dashboard"
+        binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = "Notes & E-Books"
+        binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = "Revision"
+        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = "Tests"
+        binding.bottomNav.menu.findItem(R.id.nav_community)?.title = "Community"
 
-        binding.btnNotesModeA4.text = if (isEn) "📝 A4 Chapter Notes" else "📝 A4 चैप्टर नोट्स"
-        binding.btnNotesModeEbooks.text = if (isEn) "📚 NCERT / BSEB E-Books" else "📚 NCERT / BSEB ई-बुक"
-        binding.ebooksSubjectsView.tvEbooksLandingTitle.text = if (isEn) "NCERT / BSEB E-Books" else "NCERT / BSEB ई-बुक"
-        binding.ebooksSubjectsView.tvEbooksLandingSub.text = if (isEn) {
+        binding.btnNotesModeA4.text = "📝 A4 Chapter Notes"
+        binding.btnNotesModeEbooks.text = "📚 NCERT / BSEB E-Books"
+        binding.ebooksSubjectsView.tvEbooksLandingTitle.text = "NCERT / BSEB E-Books"
+        binding.ebooksSubjectsView.tvEbooksLandingSub.text =
             "Official NCERT chapters + BSEB rationalized syllabus chapters saved offline."
-        } else {
-            "आधिकारिक NCERT अध्याय + बिहार बोर्ड पाठ्यक्रम के सभी अध्याय (ऑफ़लाइन PDF)।"
-        }
 
-        binding.notesSubjectsLanding.tvNotesLandingTitle.text = if (isEn) "A4 Notes & PDF Studio" else "A4 नोट्स और PDF स्टूडियो"
-        binding.notesSubjectsLanding.tvNotesLandingSub.text = if (isEn) {
+        binding.notesSubjectsLanding.tvNotesLandingTitle.text = "A4 Notes & PDF Studio"
+        binding.notesSubjectsLanding.tvNotesLandingSub.text =
             "Choose a subject to explore units and open clean A4 study sheets."
-        } else {
-            "इकाइयाँ और अध्याय देखने के लिए कोई विषय चुनें।"
-        }
         binding.notesUnitsBrowser.btnNotesBackToSubjects.text = "‹"
-        binding.notesUnitsBrowser.btnOpenMultiChapterPicker.text = if (isEn) "🎯 Custom Study" else "🎯 कस्टम अध्ययन"
-        binding.notesUnitsBrowser.btnOpenFullBook.text = if (isEn) "📄 PDF Builder" else "📄 PDF स्टूडियो"
-        binding.notesReaderStage.btnToggleReadingControls.text = if (isEn) "📖 Reading Controls" else "📖 पठन नियंत्रण"
-        binding.notesReaderStage.btnOpenPrintStudio.text = if (isEn) "🖨️ Print Studio" else "🖨️ प्रिंट स्टूडियो"
-        binding.notesReaderStage.btnQuickDownloadPdf.text = if (isEn) "📥 PDF" else "📥 PDF"
-        binding.notesReaderStage.btnQuickSharePdf.text = if (isEn) "📤 Share" else "📤 शेयर"
-        binding.updateReadyBanner.btnBannerInstallUpdate.text = if (isEn) "Install" else "इंस्टॉल"
-        binding.notesReaderStage.btnJumpTheory.text = if (isEn) "Theory" else "थ्योरी"
-        binding.notesReaderStage.btnJumpTables.text = if (isEn) "Tables & SVGs" else "सारणी व चित्र"
-        binding.notesReaderStage.btnJumpPyqs.text = if (isEn) "2011–2026 PYQs" else "2011–2026 PYQ"
-        binding.notesReaderStage.btnToggleChapterSearch.text = if (isEn) "🔍 Search" else "🔍 खोजें"
+        binding.notesUnitsBrowser.btnOpenMultiChapterPicker.text = "🎯 Custom Study"
+        binding.notesUnitsBrowser.btnOpenFullBook.text = "📄 PDF Builder"
+        binding.notesReaderStage.btnToggleReadingControls.text = "📖 Reading Controls"
+        binding.notesReaderStage.btnOpenPrintStudio.text = "🖨️ Print Studio"
+        binding.notesReaderStage.btnQuickDownloadPdf.text = "📥 PDF"
+        binding.notesReaderStage.btnQuickSharePdf.text = "📤 Share"
+        binding.updateReadyBanner.btnBannerInstallUpdate.text = "Install"
+        binding.notesReaderStage.btnJumpTheory.text = "Theory"
+        binding.notesReaderStage.btnJumpTables.text = "Tables & SVGs"
+        binding.notesReaderStage.btnJumpPyqs.text = "2011–2026 PYQs"
+        binding.notesReaderStage.btnToggleChapterSearch.text = "🔍 Search"
         binding.notesReaderStage.btnNotesBackToUnits.text = "‹"
-        binding.notesReaderStage.btnToggleFullScreen.text = if (isEn) "⛶ Full Screen" else "⛶ फ़ुल स्क्रीन"
+        binding.notesReaderStage.btnToggleFullScreen.text = "⛶ Full Screen"
         binding.notesReaderStage.btnToggleNotesToolsDrawer.visibility = View.GONE
         binding.notesReaderStage.notesToolsDrawer.visibility = View.GONE
         refreshTopBarStreakBadge()
-        binding.notesReaderStage.etChapterSearchInput.hint = if (isEn) "Search inside chapter..." else "अध्याय में खोजें..."
-        binding.notesReaderStage.btnExitFullScreen.text = if (isEn) "✕ Exit Full Screen" else "✕ फुल स्क्रीन बंद करें"
+        binding.notesReaderStage.etChapterSearchInput.hint = "Search inside chapter..."
+        binding.notesReaderStage.btnExitFullScreen.text = "✕ Exit Full Screen"
         syncQuickReadingControlsUi()
     }
 }

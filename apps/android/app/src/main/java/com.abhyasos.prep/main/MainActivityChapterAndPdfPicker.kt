@@ -49,7 +49,7 @@ internal fun MainActivity.getTopicsForChapter(subjectId: String, chapterId: Int)
 internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = "book") {
     val hostActivity = this
     val summary = activeSubjectSummary ?: return
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val isUrdu = summary.id == "urdu"
     val useEnSub = !isUrdu && (summary.id == "english" || (isEn && AppPreferences.supportsMediumToggle(summary.id)))
     val subName = when {

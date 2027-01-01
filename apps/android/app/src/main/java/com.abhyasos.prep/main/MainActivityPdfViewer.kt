@@ -328,7 +328,7 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     var nightInvert = AppPreferences.isDarkThemeActive(this)
     var chromeVisible = true
 
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val themeKey = AppPreferences.getResolvedThemeKey(this)
     val pal = resolveNativeThemePalette()
     val displayTitle = resolveEbookDisplayTitle(ebookId)

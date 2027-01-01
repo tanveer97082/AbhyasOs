@@ -11,7 +11,7 @@ import kotlin.math.roundToInt
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.applyMediumLocalization() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val themeStr = themeLabel(AppPreferences.getThemeMode(this), isEn)
     val accentStr = accentLabel(AppPreferences.getCustomAccentHex(this), isEn)
     val scalePct = (AppPreferences.getUiScale(this) * 100f).roundToInt()

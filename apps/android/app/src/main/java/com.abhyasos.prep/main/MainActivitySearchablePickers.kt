@@ -43,7 +43,7 @@ internal fun MainActivity.showSearchableChapterUnitPicker(
     dialog.setContentView(pBind.root)
 
     val palette = resolveNativeThemePalette()
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val panelBg = palette.panelBg
     val inputBg = palette.inputBg
     val primaryInk = palette.primaryInk

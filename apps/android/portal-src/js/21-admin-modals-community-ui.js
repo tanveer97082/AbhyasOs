@@ -1775,7 +1775,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <div style="font-size:15.5px;font-weight:900;">🎯 ${e.t("Switch Course & Class","कोर्स व कक्षा बदलें")}</div>
             <button type="button" class="btn btn-sm" id="btnClosePortalCourseChanger">✕</button>
           </div>
-          ${rt?rt({isEn:t.studyMedium==="en",activeClassLevel:g.classLevel,activeBoard:g.board,activeTrackId:g.targetTrackId,activeStream:t.portalOnboardingDraft&&t.portalOnboardingDraft.stream?t.portalOnboardingDraft.stream:"pcmb",showAllCourses:t.portalCourseChangerShowAll}):""}
+          ${rt?rt({isEn:!0,activeClassLevel:g.classLevel,activeBoard:g.board,activeTrackId:g.targetTrackId,activeStream:t.portalOnboardingDraft&&t.portalOnboardingDraft.stream?t.portalOnboardingDraft.stream:"pcmb",showAllCourses:t.portalCourseChangerShowAll}):""}
         </div>
       </div>
     `}_sn(dt,"renderPortalCourseChangerModalHtml");function nt(){return t.portalInfoPagesOpen?`
@@ -1788,7 +1788,7 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             </div>
             <button type="button" class="btn btn-sm portal-info-close" id="btnClosePortalInfoPages" aria-label="${e.t("Close","बंद करें")}">✕</button>
           </div>
-          ${mt?mt(t.portalInfoPageActive,t.studyMedium==="en"):""}
+          ${mt?mt(t.portalInfoPageActive,!0):""}
         </div>
       </div>
     `:""}_sn(nt,"renderPortalInfoPagesModalHtml");const st={getAdminQuestionsList:X,renderPortalAdminModalHtml:bt,renderPortalCommunityBannersHtml:function(i,h){return""},renderPortalLiveSyllabusModalHtml:H,renderPortalXpBreakdownModalHtml:ot,renderPortalSpinModalHtml:spinHtml,renderPortalLeaderboardModalHtml:K,renderPortalCourseChangerModalHtml:dt,renderPortalInfoPagesModalHtml:nt};return tt.registerFn(st),st}

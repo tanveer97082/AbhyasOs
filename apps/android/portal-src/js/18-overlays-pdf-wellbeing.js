@@ -1049,7 +1049,7 @@
         host.id = "portalGlobalOverlayHost";
         document.body.appendChild(host);
       }
-      let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(state.studyMedium === "en") : "";
+      let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(true) : "";
       if (MODE !== "dashboard") {
         const wantsCommModal = Boolean(
           state.portalAuthModalOpen ||

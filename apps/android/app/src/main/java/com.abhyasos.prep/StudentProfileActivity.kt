@@ -161,7 +161,7 @@ class StudentProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun isEnglishUi(): Boolean = selectedMedium == StudyMedium.ENGLISH
+    private fun isEnglishUi(): Boolean = true
 
     private fun accentTextColor(): Int =
         if (NativeThemePaletteResolver.isLightColorInt(palette.accentColor)) {

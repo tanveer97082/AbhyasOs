@@ -37,7 +37,7 @@ internal fun showOpenCodeConfigSheet(
     activity: AppCompatActivity,
     onSaved: (OpenCodeConfigSnapshot) -> Unit
 ) {
-    val isEn = AppPreferences.getStudyMedium(activity) == StudyMedium.ENGLISH
+    val isEn = true
     val pal: NativeThemePalette = NativeThemePaletteResolver.resolve(activity)
     val dp = activity.resources.displayMetrics.density
     val cfg = OpenCodeAiClient.getConfig(activity)

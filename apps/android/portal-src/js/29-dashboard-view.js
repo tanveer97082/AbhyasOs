@@ -252,7 +252,7 @@
         activeSlot: activeCd,
         pills: cdPills,
         selectedSubjectId: state.countdownSubjectId,
-        useEn: state.studyMedium === "en",
+        useEn: true,
         daysId: "pCdDays",
         hoursId: "pCdHours",
         minsId: "pCdMins",
@@ -266,9 +266,9 @@
         // Generic Exam Pack card (e.g. Navodaya JNVST) removed from the
         // dashboard for every track; only JEE/NEET official + dual views remain.
         if (state.portalExamPackTrackId === "jee_main_adv" && _sharedRenderJeeOfficialCardHtml) {
-          html += _sharedRenderJeeOfficialCardHtml(state.portalJeeFeedCache, state.studyMedium === "en", "JEE", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
+          html += _sharedRenderJeeOfficialCardHtml(state.portalJeeFeedCache, true, "JEE", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
         } else if (state.portalExamPackTrackId === "neet_ug" && _sharedRenderJeeOfficialCardHtml) {
-          html += _sharedRenderJeeOfficialCardHtml(state.portalNeetFeedCache, state.studyMedium === "en", "NEET", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
+          html += _sharedRenderJeeOfficialCardHtml(state.portalNeetFeedCache, true, "NEET", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
         } else if (state.portalExamPackTrackId === "board_neet_jee" && _sharedRenderDualDashboardHtml) {
           const dualGroups = [
             { subject: "Physics", neet: true, jee: true, ids: ["physicscb11", "physics"] },
@@ -373,7 +373,7 @@
             }
           ];
           html += _sharedRenderDualDashboardHtml({
-            isEn: state.studyMedium === "en",
+            isEn: true,
             overallPct: dualTotalAll > 0 ? Math.round(dualDoneAll / dualTotalAll * 100) : 0,
             overallDone: dualDoneAll,
             overallTotal: dualTotalAll,
@@ -515,7 +515,7 @@
           ${obNaBases.length > 0 ? `
           <div style="margin-top:10px;border-top:1px solid var(--border);padding-top:10px;">
             <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:6px;">⚛️ ${fn.t("Syllabus Subjects", "सिलेबस विषय")}</div>
-            ${obNaBases.map((b) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 2px;opacity:.65;"><span style="font-size:12.5px;font-weight:700;color:var(--ink);">${fn.esc(typeof fn.portalObSubjectLabel === "function" ? fn.portalObSubjectLabel(b, state.studyMedium === "en") : b)}</span><span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;">${fn.t("Notes not available", "Notes उपलब्ध नहीं")}</span></div>`).join("")}
+            ${obNaBases.map((b) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 2px;opacity:.65;"><span style="font-size:12.5px;font-weight:700;color:var(--ink);">${fn.esc(typeof fn.portalObSubjectLabel === "function" ? fn.portalObSubjectLabel(b, true) : b)}</span><span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;">${fn.t("Notes not available", "Notes not available")}</span></div>`).join("")}
           </div>` : ""}
         </div>
       `;

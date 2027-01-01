@@ -115,7 +115,7 @@ internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
 internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     if (isPreLoginGateActive) return
     val hostActivity = this
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val pal = resolveNoticeDrawerPalette()
     val panelBg = pal[0]
     val cardBg = pal[1]

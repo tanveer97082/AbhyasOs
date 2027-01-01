@@ -50,7 +50,7 @@ internal fun SettingsActivity.setupUpdatesAndAccountSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshGoogleAuthUi() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val user = GoogleSignInManager.currentUser(this)
     if (user != null) {
         val role = GoogleSignInManager.getResolvedUserRole(this)
@@ -154,7 +154,7 @@ internal fun SettingsActivity.refreshOemStoreUpdateButton() {
         row.setOnClickListener(null)
         return
     }
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     row.visibility = View.VISIBLE
     div.visibility = View.VISIBLE
     binding.cardUpdates.tvOemTitle.text = if (isEn) "Update via ${target.storeLabel}" else "${target.storeLabel} से अपडेट करें"
@@ -201,7 +201,7 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
     binding.cardUpdates.rowGoogleAuth.isEnabled = false
     lifecycleScope.launch {
         try {
-            val isEn = AppPreferences.getStudyMedium(hostActivity) == StudyMedium.ENGLISH
+            val isEn = true
             if (GoogleSignInManager.currentUser(hostActivity) != null) {
                 GoogleSignInManager.signOut(hostActivity)
                 refreshGoogleAuthUi()

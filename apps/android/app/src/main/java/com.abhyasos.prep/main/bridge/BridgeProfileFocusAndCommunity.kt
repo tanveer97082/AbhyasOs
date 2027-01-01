@@ -380,7 +380,7 @@ internal fun MainActivity.bridgeRequestGoogleSignIn() {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Google sign-in failed") }
         val payload = obj.toString()
         host.syncAuthResultToChromeAndWebView(payload)
-        val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
+        val isEn = true
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
                 val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
@@ -463,7 +463,7 @@ internal fun MainActivity.bridgeTriggerAutoGoogleOneTap() {
         if (result.isSuccess && !host.isFinishing && !host.isDestroyed) {
             val payload = GoogleSignInManager.authStateJson(host)
             host.syncAuthResultToChromeAndWebView(payload)
-            val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
+            val isEn = true
             result.getOrNull()?.let { user ->
                 val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
                 host.showActionError(if (isEn) "Welcome, $name!" else "स्वागत है, $name!")
@@ -510,7 +510,7 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
         host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
-                val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
+                val isEn = true
                 val name = user.email.ifBlank { if (isEn) "Student" else "छात्र" }
                 host.showActionError(if (isEn) "Welcome, $name!" else "स्वागत है, $name!")
             }
@@ -555,12 +555,12 @@ internal fun MainActivity.bridgeRequestPhoneVerifyCode(code: String?) {
         val result = GoogleSignInManager.verifyPhoneCode(host, code.orEmpty())
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
             .getOrDefault(JSONObject())
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP verify fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP verification failed") }
         val payload = obj.toString()
         host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Phone sign-in ho gaya!")
+                host.showActionError("Phone sign-in successful.")
             }
         }
     }
@@ -573,9 +573,9 @@ internal fun MainActivity.bridgeSendPasswordResetEmail(email: String?) {
         if (!host.isFinishing && !host.isDestroyed) {
             val ok = result.isSuccess
             val msg = if (ok) {
-                "Password reset email bhej diya — apna inbox check karo."
+                "Password reset email sent — please check your inbox."
             } else {
-                result.exceptionOrNull()?.message ?: "Password reset email nahi bhej paya. Dobara try karo."
+                result.exceptionOrNull()?.message ?: "Could not send password reset email. Please try again."
             }
             host.broadcastJsEvent(
                 "if (window.onNativePasswordResetResult) window.onNativePasswordResetResult($ok, ${JSONObject.quote(msg)});"
@@ -591,7 +591,7 @@ internal fun MainActivity.bridgeLinkEmailPassword(email: String?, password: Stri
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
             .getOrDefault(JSONObject())
         if (result.isSuccess) obj.put("linkedProvider", "password")
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Email/password link fail hua") }
+        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Failed to link email and password") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null

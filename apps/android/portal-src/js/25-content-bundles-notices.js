@@ -202,7 +202,7 @@
       }
     };
     function portalNoticeFeedCardHtml(item, kindLabel) {
-      return _sharedRenderNoticeFeedCardHtml(item, kindLabel, state.studyMedium === "en");
+      return _sharedRenderNoticeFeedCardHtml(item, kindLabel, true);
     }
     let portalBoardNoticesCache = null;
     function fetchPortalBoardNoticesAsync() {
@@ -277,7 +277,7 @@
         parts.push(`<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
         <div style="font-weight:800;font-size:14px;color:#0f172a">📋 ${fn.t("Board Notices (BSEB / CBSE)", "बोर्ड सूचनाएँ (BSEB / CBSE)")}</div>
         <div style="font-size:13px;color:#334155;line-height:1.55;margin:5px 0">${fn.t("Board circulars with full details and PDF source are shown in the official board notices drawer.", "पूरी जानकारी और PDF source के साथ बोर्ड परिपत्र आधिकारिक बोर्ड notices drawer में दिखते हैं।")}</div>
-        ${boardItems.length ? boardItems.map((bn) => _sharedRenderBoardNoticeItemHtml(bn || {}, state.studyMedium === "en", false)).join("") : ""}
+        ${boardItems.length ? boardItems.map((bn) => _sharedRenderBoardNoticeItemHtml(bn || {}, true, false)).join("") : ""}
         <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenBoardNotices">${fn.t("Open Board Notices", "बोर्ड सूचनाएँ खोलें")}</button>
       </article>`);
       }
@@ -341,7 +341,7 @@
         "यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।"
       )}</p>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
-        ${_sharedRenderNoticesFilterChipsHtml(chips, state.portalNoticesFilter, state.studyMedium === "en", "data-portal-notices-filter", "btn-primary", "btn btn-sm")}
+        ${_sharedRenderNoticesFilterChipsHtml(chips, state.portalNoticesFilter, true, "data-portal-notices-filter", "btn-primary", "btn btn-sm")}
       </div>
       <div data-portal-notices-list>${fn.t("Loading notices…", "सूचनाएँ लोड हो रही हैं…")}</div>
     </div>`;

@@ -133,8 +133,9 @@
         activeLanguageSubject: state.activeLanguageSubject
       });
     }
-    function t(en, hi) {
-      return state.studyMedium === "en" ? en : hi;
+    function t(en, _hi) {
+      // App UI chrome stays strictly in English; subject content still follows studyMedium.
+      return en;
     }
     function supportsMediumToggle(subjectId) {
       const base = baseSubjectIdPortal(subjectId);
@@ -484,7 +485,7 @@
         const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
         out.push({
           iso,
-          dayShort: state.studyMedium === "en" ? daysEn[d.getDay()] : daysHi[d.getDay()],
+          dayShort: daysEn[d.getDay()],
           dateNum: d.getDate(),
           active: activeSet.has(iso) || off === 0,
           isToday: off === 0

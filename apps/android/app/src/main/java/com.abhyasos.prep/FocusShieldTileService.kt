@@ -36,7 +36,7 @@ class FocusShieldTileService : TileService() {
         AppPreferences.setFocusShieldEnabled(this, nextEnabled)
         refreshTileState()
 
-        val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+        val isEn = true
         if (nextEnabled) {
             Toast.makeText(
                 applicationContext,

@@ -101,7 +101,7 @@ internal fun MainActivity.renderEbooksSubjectsLanding() {
     container.removeAllViews()
     val catalog = loadOfficialEbooksCatalog() ?: return
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val pal = resolveNativeThemePalette()
     val cardBg = pal.panelBg
     val cardStroke = pal.borderColor
@@ -211,7 +211,7 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
     val catalog = loadOfficialEbooksCatalog() ?: return
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
     val sub = subjectsObj.optJSONObject(sid) ?: return
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isEn = true
     val useEnPdf = (AppPreferences.baseSubjectIdOf(sid) == "english") || (isEn && AppPreferences.baseSubjectIdOf(sid) != "hindi" && AppPreferences.baseSubjectIdOf(sid) != "urdu")
     val pal = resolveNativeThemePalette()
     val cardBg = pal.panelBg

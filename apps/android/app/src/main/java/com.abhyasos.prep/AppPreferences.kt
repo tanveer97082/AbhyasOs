@@ -264,7 +264,7 @@ object AppPreferences {
     fun supportsMediumToggle(subjectId: String): Boolean = subjectId in MEDIUM_SWITCHABLE_SUBJECTS
 
     fun getStudyMedium(context: Context): StudyMedium =
-        StudyMedium.fromPref(prefs(context).getString(KEY_STUDY_MEDIUM, StudyMedium.HINDI.prefValue))
+        StudyMedium.fromPref(prefs(context).getString(KEY_STUDY_MEDIUM, StudyMedium.ENGLISH.prefValue))
 
     fun setStudyMedium(context: Context, medium: StudyMedium) {
         prefs(context).edit().putString(KEY_STUDY_MEDIUM, medium.prefValue).apply()

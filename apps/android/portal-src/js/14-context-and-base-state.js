@@ -237,7 +237,7 @@
       portalJeeFeedCache: null,
       portalNeetFeedCache: null,
       portalNoticesFilter: "all",
-      studyMedium: window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === "en" ? "en" : "hi",
+      studyMedium: window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === "hi" ? "hi" : "en",
       activeLanguageSubject: window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === "urdu" ? "urdu" : "hindi",
       enabledSubjectsSet,
       countdownExamYear: Math.max(2027, _sharedResolveActiveExamYear()),
@@ -370,6 +370,7 @@
       portalAuthError: "",
       portalAuthNameVal: "",
       portalAuthEmailVal: "",
+      portalAuthPasswordVal: "",
       portalPhoneStage: "enter",
       portalPhoneNumberVal: "",
       portalAuthNotice: "",
@@ -661,7 +662,7 @@
         return [];
       })(),
       studentAvatar: state.portalStudentAvatar,
-      studyMedium: state.studyMedium === "en" ? "en" : "hi",
+      studyMedium: state.studyMedium === "hi" ? "hi" : "en",
       enabledSubjects: ["biology", "physics", "chemistry", "mathematics", "english", "hindi"],
       themeMode: (function() {
         try {

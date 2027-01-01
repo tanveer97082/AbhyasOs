@@ -123,7 +123,7 @@ android {
 
     androidResources {
         // Strip 80+ unused locales pulled in by transitive dependencies (keep only app languages).
-        localeFilters += listOf("en", "hi", "ur")
+        localeFilters += listOf("en")
     }
 
     splits {

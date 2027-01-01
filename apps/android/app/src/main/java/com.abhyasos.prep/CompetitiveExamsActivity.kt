@@ -144,7 +144,7 @@ class CompetitiveExamsActivity : AppCompatActivity() {
 
         repository = NotesRepository(this)
         pal = NativeThemePaletteResolver.resolve(this)
-        isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+        isEn = true
 
         buildLayout()
         registerBackHandler()

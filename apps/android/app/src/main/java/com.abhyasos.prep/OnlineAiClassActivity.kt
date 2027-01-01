@@ -112,7 +112,7 @@ class OnlineAiClassActivity : AppCompatActivity() {
         applyThemeAndLocalization()
     }
 
-    private fun isEnglishUi(): Boolean = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    private fun isEnglishUi(): Boolean = true
 
     private fun openApiKeySetup() {
         showOpenCodeConfigSheet(this) {

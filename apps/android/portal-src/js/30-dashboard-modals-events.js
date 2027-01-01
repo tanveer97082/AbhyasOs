@@ -426,7 +426,7 @@
       if (!state.portalOnboardingOpen) return "";
       if (fn.isPortalAuthGateRequired()) return "";
       const d = state.portalOnboardingDraft;
-      const obT = (en, hi) => d.studyMedium === "en" ? en : hi;
+      const obT = (en, _hi) => en;
       const stepKeys = getPortalOnboardingStepKeys();
       const totalSteps = stepKeys.length;
       if (state.portalOnboardingStep > totalSteps) state.portalOnboardingStep = totalSteps;
@@ -537,7 +537,7 @@
         const obStreamChosen = !!state.portalObStreamChosen;
         const obEnabledBases = new Set((d.enabledSubjects || []).map((id) => fn.baseSubjectIdPortal(id)));
         const obSpec = getPortalObStreamSpec(d.stream);
-        const obIsEn = d.studyMedium === "en";
+        const obIsEn = true;
         const obSelectStyle = "width:100%;min-height:48px;padding:10px 11px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;";
         const obFieldLabel = "display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;";
         const obIsEntrance = d.goalCategory === "entrance";
@@ -711,7 +711,7 @@
         }
         const obSubjectLbls = (d.enabledSubjects || []).map((sid) => {
           const match = subOpts.find((s) => s.id === sid);
-          return match ? match.lbl : portalObSubjectLabel(fn.baseSubjectIdPortal(sid), d.studyMedium === "en");
+          return match ? match.lbl : portalObSubjectLabel(fn.baseSubjectIdPortal(sid), true);
         });
         const obRows = [
           [obT("Name", "नाम"), d.studentName || "—"],
@@ -953,7 +953,7 @@
               else state.portalJeeFeedCache = feed;
             }
             if (_sharedRenderJeeOfficialCardHtml) {
-              el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, state.studyMedium === "en", kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(fn.loadCompletedChaptersMap()), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
+              el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, true, kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(fn.loadCompletedChaptersMap()), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
               const newCard = document.querySelector("[data-official-feed-card]");
               if (newCard && _sharedBindExamPackEvents) {
                 _sharedBindExamPackEvents(newCard, {
@@ -1470,7 +1470,7 @@
         };
       });
       const syncPortalObIntensityReadout = function() {
-        const isEnOb = state.portalOnboardingDraft.studyMedium === "en";
+        const isEnOb = true;
         const qVal = Number(state.portalOnboardingDraft.dailyTargetGoal) || 10;
         const cVal = Number(state.portalOnboardingDraft.cardsGoal) || 5;
         const chVal = Number(state.portalOnboardingDraft.chaptersGoal) || 1;

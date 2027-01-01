@@ -272,12 +272,8 @@ class Level3ReadinessTest {
         assertTrue("Drawer student header must open StudentProfileActivity", navDrawerKt.contains("openStudentProfileScreen()"))
 
         val enStrings = readAppFile("src/main/res/values/strings.xml")
-        val hiStrings = readAppFile("src/main/res/values-hi/strings.xml")
-        val urStrings = readAppFile("src/main/res/values-ur/strings.xml")
         listOf("student_profile_title", "cd_back_student_profile", "hint_student_name", "btn_save_profile").forEach { key ->
             assertTrue("values/strings.xml must define $key", enStrings.contains("name=\"$key\""))
-            assertTrue("values-hi/strings.xml must define $key", hiStrings.contains("name=\"$key\""))
-            assertTrue("values-ur/strings.xml must define $key", urStrings.contains("name=\"$key\""))
         }
     }
 }

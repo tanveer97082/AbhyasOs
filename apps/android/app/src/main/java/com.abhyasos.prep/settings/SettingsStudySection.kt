@@ -34,7 +34,7 @@ internal fun SettingsActivity.setupStudyAndOfflineSection() {
 }
 
 internal fun SettingsActivity.showEvaluatorPickerDialog() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val modelActive = OfflineAiTutorEngine.getStatus(this).state == AiModelState.SMALL_MODEL_ACTIVE
     val openCfg = OpenCodeAiClient.getConfig(this)
     val aiLabel = when {
@@ -63,7 +63,7 @@ internal fun SettingsActivity.showEvaluatorPickerDialog() {
 }
 
 internal fun SettingsActivity.showStudyMediumPickerDialog() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val items = arrayOf("हिंदी माध्यम (Hindi Medium)", "English Medium")
     val currentIdx = if (isEn) 1 else 0
     MaterialAlertDialogBuilder(this)
@@ -81,7 +81,7 @@ internal fun SettingsActivity.showStudyMediumPickerDialog() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshOfflineAndStorageSummaryUi() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val syncSummary = OfflineClassContentManager.getLastSyncSummary(this)
     val plan = OfflineClassContentManager.buildDownloadPlan(this, includeAllClassSubjects = false, includeEbooks = false)
 
@@ -124,7 +124,7 @@ internal fun SettingsActivity.refreshOfflineAndStorageSummaryUi() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
     val host = this
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val isEn = true
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheetBinding = SheetSettingsOfflineStorageBinding.inflate(layoutInflater)
     activeOfflineStorageBinding = sheetBinding

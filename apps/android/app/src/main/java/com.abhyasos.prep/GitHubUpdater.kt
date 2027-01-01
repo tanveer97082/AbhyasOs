@@ -21,6 +21,14 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.security.MessageDigest
 import java.util.Locale
+import java.util.zip.ZipFile
+
+internal enum class InstalledApkVariant {
+    UNIVERSAL,
+    ARM64_V8A,
+    ARMEABI_V7A,
+    UNKNOWN
+}
 
 data class GitHubReleaseInfo(
     val tagName: String,
@@ -176,6 +184,7 @@ object GitHubUpdater {
             var chosenScore = -1
 
             if (assets != null) {
+                val installedVariant = detectInstalledApkVariant(context.applicationContext)
                 val prefers64Bit = Build.SUPPORTED_64_BIT_ABIS.isNotEmpty()
                 val supportsArm32 = Build.SUPPORTED_32_BIT_ABIS.any { it.contains("armeabi-v7a", ignoreCase = true) }
                 for (i in 0 until assets.length()) {
@@ -192,7 +201,8 @@ object GitHubUpdater {
                         val score = scoreApkAssetForDevice(
                             name = name,
                             prefers64Bit = prefers64Bit,
-                            supportsArm32 = supportsArm32
+                            supportsArm32 = supportsArm32,
+                            installedVariant = installedVariant
                         )
                         if (score > chosenScore) {
                             chosenScore = score
@@ -242,10 +252,69 @@ object GitHubUpdater {
         }
     }
 
+    internal fun detectInstalledApkVariantFromEntries(entryNames: Sequence<String>): InstalledApkVariant {
+        var hasArm64 = false
+        var hasArm32 = false
+        for (entry in entryNames) {
+            if (!hasArm64 && entry.startsWith("lib/arm64-v8a/")) {
+                hasArm64 = true
+            } else if (!hasArm32 && entry.startsWith("lib/armeabi-v7a/")) {
+                hasArm32 = true
+            }
+            if (hasArm64 && hasArm32) break
+        }
+        return when {
+            hasArm64 && hasArm32 -> InstalledApkVariant.UNIVERSAL
+            hasArm64 -> InstalledApkVariant.ARM64_V8A
+            hasArm32 -> InstalledApkVariant.ARMEABI_V7A
+            else -> InstalledApkVariant.UNKNOWN
+        }
+    }
+
+    internal fun detectInstalledApkVariant(context: Context): InstalledApkVariant {
+        return try {
+            val appInfo = context.applicationInfo
+            val apkPaths = buildList {
+                appInfo.sourceDir?.takeIf { it.isNotBlank() }?.let { add(it) }
+                appInfo.splitSourceDirs?.forEach { split ->
+                    if (!split.isNullOrBlank()) add(split)
+                }
+            }
+            if (apkPaths.isEmpty()) return InstalledApkVariant.UNKNOWN
+            val allLibEntries = sequence {
+                for (path in apkPaths) {
+                    val file = File(path)
+                    if (!file.isFile) continue
+                    ZipFile(file).use { zip ->
+                        val entries = zip.entries()
+                        while (entries.hasMoreElements()) {
+                            val name = entries.nextElement().name
+                            if (name.startsWith("lib/")) yield(name)
+                        }
+                    }
+                }
+            }
+            detectInstalledApkVariantFromEntries(allLibEntries)
+        } catch (_: Exception) {
+            InstalledApkVariant.UNKNOWN
+        }
+    }
+
+    internal fun isApkNameMatchingVariant(name: String, variant: InstalledApkVariant): Boolean {
+        val lower = name.lowercase(Locale.US)
+        return when (variant) {
+            InstalledApkVariant.UNIVERSAL -> lower.contains("universal")
+            InstalledApkVariant.ARM64_V8A -> lower.contains("arm64-v8a")
+            InstalledApkVariant.ARMEABI_V7A -> lower.contains("armeabi-v7a")
+            InstalledApkVariant.UNKNOWN -> true
+        }
+    }
+
     internal fun scoreApkAssetForDevice(
         name: String,
         prefers64Bit: Boolean,
-        supportsArm32: Boolean
+        supportsArm32: Boolean,
+        installedVariant: InstalledApkVariant = InstalledApkVariant.UNKNOWN
     ): Int {
         val lowerName = name.lowercase(Locale.US)
         if (!lowerName.endsWith(".apk") || lowerName.contains("debug")) return -1
@@ -254,6 +323,30 @@ object GitHubUpdater {
         val isUniversal = lowerName.contains("universal")
         val isX86 = lowerName.contains("x86_64") || lowerName.contains("x86")
         if (isX86 && !isUniversal) return -1
+
+        val variantScore = when (installedVariant) {
+            InstalledApkVariant.UNIVERSAL -> when {
+                isUniversal -> 120
+                prefers64Bit && isArm64 -> 80
+                !prefers64Bit && isArm32 -> 80
+                prefers64Bit && isArm32 && supportsArm32 -> 20
+                else -> -1
+            }
+            InstalledApkVariant.ARM64_V8A -> when {
+                isArm64 -> 120
+                isUniversal -> 80
+                prefers64Bit && isArm32 && supportsArm32 -> 20
+                else -> -1
+            }
+            InstalledApkVariant.ARMEABI_V7A -> when {
+                isArm32 -> 120
+                isUniversal -> 80
+                else -> -1
+            }
+            InstalledApkVariant.UNKNOWN -> null
+        }
+        if (variantScore != null) return variantScore
+
         return when {
             prefers64Bit && isArm64 -> 100
             !prefers64Bit && isArm32 -> 100
@@ -565,7 +658,10 @@ object GitHubUpdater {
             return null
         }
         val installed = context.applicationContext.getInstalledAppVersion()
-        if (!isRemoteVersionNewer(tag, installed.name, installed.code)) {
+        val installedVariant = detectInstalledApkVariant(context.applicationContext)
+        if (!isRemoteVersionNewer(tag, installed.name, installed.code) ||
+            !isApkNameMatchingVariant(file.name, installedVariant)
+        ) {
             AppPreferences.clearReadyApkInfo(context)
             return null
         }

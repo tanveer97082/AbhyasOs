@@ -4,6 +4,7 @@ declare(strict_types=1);
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\SessionService;
 
 /** @var string $teamCode */
 $ssrClassVal = (string) ($ssrClass ?? 'class12');
@@ -33,6 +34,7 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
   </div>
 
   <form id="cbtSetupForm" class="card filter-bar">
+  <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
     <label class="field field-compact">
       <span data-cbt-i18n="lblClass">Class</span>
       <select name="class" id="cbtClass" data-class-sync>

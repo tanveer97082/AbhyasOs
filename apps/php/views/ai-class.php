@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 ?>
 <section class="section aiclass-section">
   <div class="section-head">
@@ -76,6 +77,7 @@ use App\Support\Http;
     <div id="aiClassMessages" class="aiclass-messages" aria-live="polite"></div>
 
     <form id="aiClassComposerForm" class="aiclass-composer">
+    <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
       <textarea id="aiClassPromptInput" rows="2" maxlength="4000" placeholder="Ask any concept, numerical, or click a mode above to start class…"></textarea>
       <div class="actions" style="justify-content:space-between; align-items:center;">
         <span id="aiClassContextHint" class="muted" style="font-size:12px;">Ready</span>

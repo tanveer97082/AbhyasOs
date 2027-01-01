@@ -141,7 +141,8 @@ final class IdempotencyHelper
             $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
             $stmt->execute([':k' => $settingKey]);
             return $stmt->fetch();
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
             // site_settings may not exist yet → treat as not processed.
             return null;
         }

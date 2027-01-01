@@ -2,6 +2,7 @@
 declare(strict_types=1);
 
 use App\Support\Catalog;
+use App\Support\SessionService;
 
 $selectedGroupId = isset($_GET['group']) ? (int) $_GET['group'] : 0;
 $classes = Catalog::all();
@@ -23,6 +24,7 @@ $classes = Catalog::all();
       </div>
 
       <form id="createGroupForm" class="mini-form" hidden>
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="text" name="name" id="newGroupName" required minlength="2" maxlength="120"
                data-i18n-placeholder="commGroupNamePh" placeholder="e.g. Patna Physics Batch" />
         <div class="community-form-row">

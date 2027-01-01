@@ -269,6 +269,7 @@ $classOptions = [
             </div>
           </div>
           <form id="wpSetupForm" class="wp-stack">
+          <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
             <label class="wp-field"><span data-i18n="auth_full_name">Full Name</span><input type="text" name="name" required maxlength="120" placeholder="Administrator" /></label>
             <label class="wp-field"><span data-i18n="auth_email">Email Address</span><input type="email" name="email" required maxlength="190" placeholder="admin@abhyasos.in" /></label>
             <label class="wp-field"><span data-i18n="auth_password">Password (min 10 characters)</span><input type="password" name="password" required minlength="10" autocomplete="new-password" /></label>
@@ -285,6 +286,7 @@ $classOptions = [
             </div>
           </div>
           <form id="wpLoginForm" class="wp-stack">
+          <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
             <label class="wp-field"><span data-i18n="auth_login_email">Email Address</span><input type="email" name="email" required autocomplete="username" placeholder="you@abhyasos.in" /></label>
             <label class="wp-field"><span data-i18n="auth_login_password">Password</span><input type="password" name="password" required autocomplete="current-password" placeholder="Enter your password" /></label>
             <button type="submit" class="wp-btn wp-btn-primary wp-btn-block" data-i18n="auth_login_btn">Log In</button>
@@ -307,6 +309,7 @@ $classOptions = [
                 <span class="wp-badge wp-badge-neutral wp-dash-order-badge" title="Panel order">1</span>
               </div>
               <form id="wpQuickNoticeForm" class="wp-stack">
+              <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
                 <label class="wp-field"><span data-i18n="dashboard_notice_title">Notice Title</span><input type="text" name="titleEn" required maxlength="300" placeholder="BSEB / NEET / JEE Update" /></label>
                 <div class="wp-grid-2">
                   <label class="wp-field"><span data-i18n="dashboard_category">Category</span><input type="text" name="category" value="Official Update" /></label>
@@ -415,6 +418,7 @@ $classOptions = [
           </div>
           <div class="wp-card-body">
             <form id="wpReportModalForm" class="wp-stack">
+            <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
               <div class="wp-grid-2">
                 <label class="wp-field">
                   <span>Target Type</span>
@@ -505,6 +509,7 @@ $classOptions = [
         </div>
 
         <form id="cmsSaveForm" class="wp-card wp-stack">
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-editor-meta">
             <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEnglish" id="cmsTitleEn" placeholder="Electric Charges and Fields" /></label>
             <label class="wp-field"><span data-i18n="cms_title_hi">Title (Hindi)</span><input type="text" name="titleHindi" id="cmsTitleHi" placeholder="विद्युत आवेश तथा क्षेत्र" /></label>
@@ -801,7 +806,8 @@ $classOptions = [
                 <p class="wp-muted" data-i18n="media_upload_desc">Allowed: PDF, PNG, JPG, JPEG, WEBP up to 5 MB.</p>
               </div>
             </div>
-            <form id="mediaUploadForm" class="wp-stack">
+            <form id="mediaUploadForm" class="wp-stack" enctype="multipart/form-data">
+            <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
               <label class="wp-dropzone" for="mediaFileInput">
                 <?= adminSvgIcon('upload') ?>
                 <strong data-i18n="media_choose_file">Choose a PDF or image file</strong>
@@ -864,6 +870,7 @@ $classOptions = [
               </summary>
               <div class="wp-details-body">
                 <form id="ebookSaveForm" class="wp-stack">
+                <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
                   <div class="wp-grid-2">
                 <label class="wp-field">
                   <span data-i18n="cms_subject">Subject</span>
@@ -1143,7 +1150,8 @@ $classOptions = [
                   <p class="wp-muted" data-i18n="import_dryrun_desc">Validate rows without writing, then import with rollback snapshot.</p>
                 </div>
               </div>
-              <form id="wpImportForm" class="wp-stack">
+              <form id="wpImportForm" class="wp-stack" enctype="multipart/form-data">
+              <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
                 <label class="wp-field">
                   <span data-i18n="import_source">Source</span>
                   <select id="wpImportSource" required>
@@ -1256,6 +1264,7 @@ $classOptions = [
       <!-- 9. Appearance & Feature Flags -->
       <section class="wp-panel" data-wp-panel="appearance" hidden>
         <form id="wpFlagsForm" class="wp-card wp-stack">
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="appearance_title">Appearance &amp; Feature Flags</h2>
@@ -1396,6 +1405,7 @@ $classOptions = [
       <!-- 11. Settings -->
       <section class="wp-panel" data-wp-panel="settings" hidden>
         <form id="wpSettingsForm" class="wp-card wp-stack wp-form-narrow">
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="settings_title">General Settings</h2>
@@ -1572,6 +1582,7 @@ $classOptions = [
       <section class="wp-panel" data-wp-panel="ai" hidden>
         <div class="wp-grid-2">
           <form id="wpAiSettingsForm" class="wp-card wp-stack">
+          <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
             <div class="wp-card-head">
               <div>
                 <h2>AI &amp; Model Configuration</h2>
@@ -1635,6 +1646,7 @@ $classOptions = [
               <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-ai-preset="Write a concise registration reminder popup alert (Title + 1-line summary) for NEET &amp; JEE aspirants.">Registration Alert</button>
             </div>
             <form id="wpAiRunForm" class="wp-stack">
+            <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
               <label class="wp-field">
                 <span>Prompt / Task</span>
                 <textarea id="wpAiPrompt" rows="4" required placeholder="Ask AI to format notices, draft study cards, summarize updates, etc..."></textarea>
@@ -1651,6 +1663,7 @@ $classOptions = [
               <div class="wp-divider"></div>
               <h3>Publish Direct Popup Notice (Super Admin)</h3>
               <form id="wpAiPublishNoticeForm" class="wp-stack">
+              <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
                 <label class="wp-field">
                   <span>Headline (max 140 chars)</span>
                   <input type="text" id="wpAiNoticeTitle" maxlength="140" required placeholder="JEE Main 2027 Registration Open — Apply Before Deadline" />
@@ -1735,6 +1748,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpUserModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpUserModalForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="hidden" id="wpModalUserId" />
         <label class="wp-field">
           <span data-i18n="users_assigned_role">Assigned Role</span>
@@ -1771,6 +1785,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpPasswordModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpPasswordForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="hidden" id="wpPwUserId" />
         <label class="wp-field">
           <span data-i18n="users_new_pw">New Password (8–128 chars)</span>
@@ -1796,6 +1811,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpRoleModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpRoleBuilderForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="wp-grid-2">
           <label class="wp-field"><span data-i18n="users_role_key">Role Key</span><input type="text" name="roleKey" required pattern="[a-z0-9_]{2,48}" placeholder="content_reviewer" /></label>
           <label class="wp-field"><span data-i18n="users_display_name">Display Name</span><input type="text" name="displayName" required maxlength="80" placeholder="Content Reviewer" /></label>
@@ -1828,6 +1844,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpImageModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpImageForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <label class="wp-field"><span data-i18n="image_url">Image URL</span><input type="text" id="wpImgUrl" required placeholder="/uploads/diagram_abc123.png or https://..." /></label>
         <label class="wp-field"><span data-i18n="image_alt">Alt Text / Caption</span><input type="text" id="wpImgAlt" placeholder="Electric field lines around a dipole" /></label>
         <div class="wp-field">
@@ -1853,7 +1870,8 @@ $classOptions = [
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpMcqImportModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
-      <form id="wpMcqImportForm" class="wp-stack">
+      <form id="wpMcqImportForm" class="wp-stack" enctype="multipart/form-data">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <label class="wp-field">
           <span data-i18n="import_choose_file">Choose CSV or JSON file</span>
           <input type="file" id="wpMcqImportFile" accept=".csv,.json,text/csv,application/json" />
@@ -1890,6 +1908,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpCreateUserModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpCreateUserForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="wp-grid-2">
           <label class="wp-field"><span data-i18n="users_full_name">Full Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Student or Staff Name" /></label>
           <label class="wp-field"><span data-i18n="users_email">Email Address</span><input type="email" name="email" required maxlength="190" placeholder="user@abhyasos.in" /></label>
@@ -1938,6 +1957,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpNoticeModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpNoticeModalForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="hidden" name="id" />
         <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEn" required maxlength="300" /></label>
         <label class="wp-field"><span data-i18n="cms_title_hi">Title (Hindi)</span><input type="text" name="titleHi" maxlength="300" /></label>
@@ -1968,6 +1988,7 @@ $classOptions = [
         <button type="button" class="wp-modal-close" data-close-modal="wpTeamModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpTeamModalForm" class="wp-stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="hidden" name="id" value="0" />
         <label class="wp-field"><span data-i18n="teams_modal_team_name">Team / Batch Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Class 12 Physics Batch A" /></label>
         <div class="wp-grid-2">

@@ -134,6 +134,20 @@ CREATE TABLE IF NOT EXISTS rate_limits (
 );
 CREATE INDEX IF NOT EXISTS idx_rate_window ON rate_limits(window_start);
 
+CREATE TABLE IF NOT EXISTS exams (
+  id              TEXT PRIMARY KEY,
+  title           TEXT NOT NULL,
+  title_hi        TEXT NOT NULL DEFAULT '',
+  date            TEXT NOT NULL,
+  subject         TEXT NOT NULL DEFAULT '',
+  type            TEXT NOT NULL DEFAULT 'board',
+  classes         TEXT NOT NULL DEFAULT '[]',
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_exams_date ON exams(date);
+CREATE INDEX IF NOT EXISTS idx_exams_type ON exams(type);
+
 CREATE TABLE IF NOT EXISTS flashcard_mastery (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,
   user_id         INTEGER NOT NULL,

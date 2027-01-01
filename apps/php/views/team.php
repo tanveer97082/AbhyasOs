@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /** @var string $teamCode */
 $classes = Catalog::all();
@@ -17,6 +18,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
 
   <div class="grid-2 team-hub-grid">
     <form id="teamCreateForm" class="card stack">
+    <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
       <span class="badge">TEAM TEST HUB</span>
       <h2>Create a Team Room</h2>
       <p class="muted">Create a synced quiz lobby and share the live invite link or 6-character code with classmates.</p>
@@ -64,6 +66,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
     </form>
 
     <form id="teamJoinForm" class="card stack">
+    <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
       <span class="badge badge-spark">JOIN BY CODE</span>
       <h2>Join or View Lobby</h2>
       <p class="muted">Enter a 6-character room code or open an invite link (<code>/?team=CODE</code>) to enter the lobby and leaderboard.</p>

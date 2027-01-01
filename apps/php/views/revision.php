@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 ?>
 <section class="section">
   <div class="section-head">
@@ -225,6 +226,7 @@ use App\Support\Http;
         <p class="muted" id="pinFormGuestMsg">Sign in above to pin topics to your personal recall list.</p>
       </div>
       <form id="pinTopicForm" class="stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="grid-2">
           <label class="field">
             <span id="revSubjectLabel">Subject</span>

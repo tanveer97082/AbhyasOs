@@ -197,6 +197,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 <html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https:; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com; base-uri 'self'; form-action 'self';">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title><?= Http::esc($pageTitle) ?></title>
   <meta name="description" content="AbhyasOS — Class 6–12 BSEB/CBSE + NEET/JEE bilingual notes, topic-scoped MCQs, CBT mocks, flashcards, and team rooms." />
@@ -551,6 +552,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <button type="button" class="tab" data-auth-tab="register" data-i18n="authCreateAccount" role="tab" aria-selected="false" tabindex="-1">Create Account</button>
       </div>
       <form id="authForm" class="stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="field social-signin">
           <button type="button" id="authGoogleBtn" class="btn btn-social btn-block" style="width:100%; margin-bottom:10px;">
             <span style="display:inline-flex; align-items:center; gap:8px; width:100%; justify-content:center;">
@@ -625,6 +627,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       </div>
       <p id="setupWizardDesc" class="muted" data-i18n="setupDesc">Tell us your name and class to personalize notes, flashcards, and tests. Switch anytime from the top bar.</p>
       <form id="setupWizardForm" class="stack">
+      <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <label class="field">
           <span data-i18n="setupNameLabel">Your Name</span>
           <input type="text" name="studentName" maxlength="60" data-i18n-placeholder="setupNamePh" placeholder="Enter your name" />

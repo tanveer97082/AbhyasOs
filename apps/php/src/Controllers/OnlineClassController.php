@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
+use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Support\Http;
 
@@ -36,6 +37,7 @@ final class OnlineClassController
     public function opencodeChat(): never
     {
         RateLimitMiddleware::check('ai_opencode', 30, 60);
+        AuthMiddleware::requireUser();
 
         if (!function_exists('curl_init')) {
             Http::error('Server HTTP client extension is unavailable.', 503);

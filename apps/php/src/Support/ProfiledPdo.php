@@ -18,6 +18,8 @@ use RuntimeException;
  */
 final class ProfiledPdo
 {
+    private const SLOW_QUERY_MS = 500.0;
+
     private PDO $pdo;
     private ?string $route = null;
 
@@ -115,13 +117,12 @@ final class ProfiledPdo
     private function maybeReport(string $sql, float $start): void
     {
         $latencyMs = (microtime(true) - $start) * 1000.0;
-        if ($latencyMs < RequestLogger::SLOW_QUERY_MS) {
+        if ($latencyMs < self::SLOW_QUERY_MS) {
             return;
         }
-        RequestLogger::slowQuery(
+        RequestLogger::logSlowQuery(
             hash('sha256', $sql),
             $latencyMs,
-            $this->route,
         );
     }
 }
@@ -234,13 +235,12 @@ final class ProfiledStatement
     private function maybeReport(float $start): void
     {
         $latencyMs = (microtime(true) - $start) * 1000.0;
-        if ($latencyMs < RequestLogger::SLOW_QUERY_MS) {
+        if ($latencyMs < ProfiledPdo::SLOW_QUERY_MS) {
             return;
         }
-        RequestLogger::slowQuery(
+        RequestLogger::logSlowQuery(
             hash('sha256', $this->sql),
             $latencyMs,
-            $this->route,
         );
     }
 }

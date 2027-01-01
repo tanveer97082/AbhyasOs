@@ -27,7 +27,7 @@ final class QuizController
     public function generate(): never
     {
         RateLimitMiddleware::check('quiz_generate', 40);
-        $user = AuthMiddleware::optionalUser();
+        $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? $body['classId'] ?? 'class12'));
@@ -185,7 +185,7 @@ final class QuizController
     public function generateFromPaper(): never
     {
         RateLimitMiddleware::check('quiz_generate_from_paper', 30);
-        $user = AuthMiddleware::optionalUser();
+        $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 
         $paperId = strtolower(trim((string) ($body['paperId'] ?? '')));
@@ -625,6 +625,7 @@ final class QuizController
     public function localize(): never
     {
         RateLimitMiddleware::check('quiz_localize', 60);
+        AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));

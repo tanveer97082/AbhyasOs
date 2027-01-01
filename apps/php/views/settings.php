@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 $ssrClassVal = (string) ($ssrClass ?? 'class12');
 $ssrClassLbl = 'Class 12 BSEB';
 foreach (Catalog::all() as $cItem) {
@@ -282,6 +283,7 @@ foreach (Catalog::all() as $cItem) {
       </summary>
       <div class="settings-subpanel">
         <form id="profileForm" class="stack" novalidate>
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="grid-2">
             <label class="field">
               <span>Full Name</span>
@@ -395,6 +397,7 @@ foreach (Catalog::all() as $cItem) {
       </summary>
       <div class="settings-subpanel stack">
         <form id="resetRequestForm" class="stack" novalidate>
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <label class="field">
             <span>Email</span>
             <input type="email" name="email" required maxlength="190" placeholder="you@example.com" />
@@ -404,6 +407,7 @@ foreach (Catalog::all() as $cItem) {
         <div id="resetRequestMsg" class="status" role="status" style="margin-top:6px;"></div>
 
         <form id="resetForm" class="stack" hidden novalidate>
+        <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <label class="field">
             <span>Reset Token</span>
             <input type="text" name="token" required maxlength="120" placeholder="Paste the reset token" />

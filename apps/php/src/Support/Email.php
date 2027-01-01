@@ -183,7 +183,8 @@ final class Email
             $stmt->execute([':k' => $key]);
             $row = $stmt->fetch();
             return is_array($row) ? (string) ($row['setting_value'] ?? '') : '';
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
             return '';
         }
     }

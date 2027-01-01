@@ -1,0 +1,22 @@
+# PHP portal local runtime artifacts
+.env
+.env.local
+.env.*.local
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+database/.jwt_secret
+database/cache/
+database/backups/
+data/cache/
+data/logs/
+data/sessions/
+data/sessions*/
+data/uploads_*/
+database/import_snapshots/
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Composer
+vendor/
+composer.lock

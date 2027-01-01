@@ -218,8 +218,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 
     $isMaintenanceBypass = $path === '/api/health'
         || $path === '/api/content/health'
-        || str_starts_with($path, '/api/auth/')
-        || str_starts_with($path, '/api/admin/');
+        || str_starts_with($path, '/api/auth/');
     if (!$isMaintenanceBypass) {
         try {
             $mStmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');

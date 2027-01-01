@@ -405,7 +405,8 @@ final class AdminController
         }
 
         $pdo = Database::pdo();
-        $pdo->executeStatement("DELETE FROM exams WHERE id = ?", [$id]);
+        $stmt = $pdo->prepare('DELETE FROM exams WHERE id = ?');
+        $stmt->execute([$id]);
 
         Http::json(['success' => true]);
     }

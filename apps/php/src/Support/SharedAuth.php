@@ -161,7 +161,8 @@ final class SharedAuth
             $stmt->execute([':uid' => $firebaseUid]);
             $row = $stmt->fetch();
             return is_array($row) ? $row : null;
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, $e->getMessage());
             return null;
         }
     }

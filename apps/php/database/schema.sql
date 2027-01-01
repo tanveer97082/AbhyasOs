@@ -150,6 +150,20 @@ CREATE TABLE IF NOT EXISTS rate_limits (
   INDEX idx_rate_window (window_start)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+CREATE TABLE IF NOT EXISTS exams (
+  id              CHAR(36) PRIMARY KEY,
+  title           VARCHAR(255) NOT NULL,
+  title_hi        VARCHAR(255) NOT NULL DEFAULT '',
+  date            DATETIME NOT NULL,
+  subject         VARCHAR(64) NOT NULL DEFAULT '',
+  type            VARCHAR(32) NOT NULL DEFAULT 'board',
+  classes         JSON NOT NULL DEFAULT (JSON_ARRAY()),
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_exams_date (date),
+  INDEX idx_exams_type (type)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 CREATE TABLE IF NOT EXISTS flashcard_mastery (
   id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   user_id         BIGINT UNSIGNED NOT NULL,

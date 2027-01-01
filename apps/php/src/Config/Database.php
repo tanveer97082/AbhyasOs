@@ -355,6 +355,30 @@ final class Database
         )");
         $pdo->exec('CREATE INDEX IF NOT EXISTS idx_class_schedule_class ON class_schedule(class_id, start_date)');
 
+        // Ensure rate_limits table exists (idempotent upgrade for pre-existing DBs)
+        $pdo->exec("CREATE TABLE IF NOT EXISTS rate_limits (
+          bucket_key   TEXT NOT NULL,
+          window_start INTEGER NOT NULL,
+          hits         INTEGER NOT NULL DEFAULT 1,
+          PRIMARY KEY (bucket_key, window_start)
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_rate_window ON rate_limits(window_start)');
+
+        // Ensure exams table exists (idempotent upgrade for pre-existing DBs)
+        $pdo->exec("CREATE TABLE IF NOT EXISTS exams (
+          id              TEXT PRIMARY KEY,
+          title           TEXT NOT NULL,
+          title_hi        TEXT NOT NULL DEFAULT '',
+          date            TEXT NOT NULL,
+          subject         TEXT NOT NULL DEFAULT '',
+          type            TEXT NOT NULL DEFAULT 'board',
+          classes         TEXT NOT NULL DEFAULT '[]',
+          created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+          updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_exams_date ON exams(date)');
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_exams_type ON exams(type)');
+
         // Phase 9.1 — Staff account protection: ensure login_alerts, user_sessions and user_mfa
         // tables exist on pre-existing databases created before Phase 9.1. These tables live only
         // in schema.sqlite.sql, which is skipped when all 7 core tables already exist, so they are

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 ?>
 <section class="section">
   <div class="section-head no-print">
@@ -16,6 +17,7 @@ use App\Support\Http;
   </div>
 
   <form id="printStudioForm" class="card stack no-print">
+  <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
     <div class="grid-2">
       <label class="field">
         <span>Class / Exam Track</span>

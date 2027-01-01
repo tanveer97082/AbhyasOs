@@ -49,6 +49,8 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOpenMultiChapterPicker"
+
+            android:contentDescription="@string/cd_open_multi_chapter_picker"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
@@ -69,6 +71,8 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOpenFullBook"
+
+            android:contentDescription="@string/cd_open_full_book"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
             android:layout_marginStart="6dp"
@@ -80,7 +84,7 @@
             android:paddingStart="10dp"
             android:paddingEnd="10dp"
             android:text="@string/btn_pdf_builder"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="11.2sp"
             android:textStyle="bold"
             app:backgroundTint="@color/brand_topbar"

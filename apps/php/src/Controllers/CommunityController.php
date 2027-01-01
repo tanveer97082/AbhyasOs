@@ -622,9 +622,11 @@ final class CommunityController
         $reportCount = (int) $cntStmt->fetchColumn();
         $autoHidden = false;
         if ($reportCount >= 3) {
-            $hide = $pdo->prepare('UPDATE community_messages SET is_deleted = 1 WHERE id = :id');
+            // Flag for moderator review instead of auto-hiding — a coordinated group
+            // must not be able to silence any speaker without review.
+            $hide = $pdo->prepare('UPDATE community_messages SET flagged_for_review = 1 WHERE id = :id');
             $hide->execute([':id' => $messageId]);
-            $autoHidden = true;
+            $autoHidden = false;
         }
         Http::json(['ok' => true, 'messageId' => $messageId, 'reportCount' => $reportCount, 'autoHidden' => $autoHidden]);
     }
@@ -726,6 +728,7 @@ final class CommunityController
     /** GET /api/v1/media/tg/{botId}/{fileId} — Token-safe Telegram media proxy */
     public function telegramMedia(string $botId, string $fileId): never
     {
+        AuthMiddleware::requireUser();
         TelegramMediaStorage::streamMedia($botId, $fileId);
     }
 

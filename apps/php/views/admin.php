@@ -5,6 +5,9 @@ use App\Support\Http;
 use App\Support\SessionService;
 
 /** @var string $pageTitle */
+/** @var array<string, string> $siteSettings */
+
+$defaultLang = (($siteSettings['default_language'] ?? 'en') === 'hi') ? 'hi' : 'en';
 
 function adminSvgIcon(string $name, string $class = 'wp-svg'): string
 {
@@ -108,9 +111,10 @@ $classOptions = [
 ];
 ?>
 <!DOCTYPE html>
-<html lang="en" dir="<?= Http::esc($defaultLang ?? 'en') === 'ur' ? 'rtl' : 'ltr' ?>">
+<html lang="<?= Http::esc($defaultLang) ?>" dir="<?= Http::esc($defaultLang === 'ur' ? 'rtl' : 'ltr') ?>">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title><?= Http::esc($pageTitle) ?></title>
   <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
@@ -184,6 +188,14 @@ $classOptions = [
             <span>Sync Alerts &amp; Counts</span>
           </button>
         </div>
+      </div>
+      <div class="wp-lang-switch" role="group" aria-label="Admin language">
+        <label for="wpAdminLangSelect" class="wp-bar-meta wp-hide-mobile">Language</label>
+        <select id="wpAdminLangSelect" class="wp-select" aria-label="Admin language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option>
+        </select>
       </div>
       <button type="button" id="wpAuthBtn" class="wp-bar-btn wp-auth-icon-btn" aria-label="Sign In or Logout" title="Sign In / Logout">
         <?= adminSvgIcon('logout', 'wp-svg wp-svg-sm') ?>
@@ -259,7 +271,7 @@ $classOptions = [
       </div>
 
       <!-- Inline Login / First-Run Super Admin Claim Card -->
-      <section id="wpAuthGate" class="wp-card wp-gate" hidden>
+      <section id="wpAuthGate" class="card wp-gate" hidden>
         <div id="wpSetupWrap" hidden>
           <div class="wp-gate-head">
             <span class="wp-gate-icon"><?= adminSvgIcon('shield') ?></span>
@@ -300,7 +312,7 @@ $classOptions = [
         <div class="wp-grid-2">
           <!-- Reorderable dashboard panels container (persisted in sessionStorage per admin) -->
           <div id="wpDashboardPanels" class="wp-stack" data-wp-dashboard-panels>
-            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="quick-notice">
+            <div class="card wp-stack wp-dash-panel" data-wp-dash-panel="quick-notice">
               <div class="wp-card-head">
                 <div>
                   <h2 data-i18n="dashboard_quick_notice">Quick Notice</h2>
@@ -325,7 +337,7 @@ $classOptions = [
                 </div>
               </form>
             </div>
-            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="recent-activity">
+            <div class="card wp-stack wp-dash-panel" data-wp-dash-panel="recent-activity">
               <div class="wp-card-head">
                 <div>
                   <h2 data-i18n="dashboard_recent_activity">Recent Activity</h2>
@@ -338,7 +350,7 @@ $classOptions = [
                 <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="tools" data-i18n="dashboard_audit_logs">Audit Logs</button>
               </div>
             </div>
-            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="pending-reports">
+            <div class="card wp-stack wp-dash-panel" data-wp-dash-panel="pending-reports">
               <div class="wp-card-head">
                 <div>
                   <h2 data-i18n="dashboard_pending_reports">Pending Reports</h2>
@@ -354,7 +366,7 @@ $classOptions = [
             </div>
           </div>
           <div class="wp-stack">
-            <div class="wp-card wp-stack">
+            <div class="card wp-stack">
               <div class="wp-card-head">
                 <div>
                   <h2>7-Day Quiz Activity</h2>
@@ -364,7 +376,7 @@ $classOptions = [
               </div>
               <div id="wpQuizTrendChart" class="wp-chart-box" aria-label="7-Day Quiz Activity Chart"></div>
             </div>
-            <div class="wp-card wp-stack">
+            <div class="card wp-stack">
               <div class="wp-card-head">
                 <div>
                   <h2>Users by Role</h2>
@@ -374,7 +386,7 @@ $classOptions = [
               </div>
               <div id="wpRoleBreakdown" class="wp-role-bars"></div>
             </div>
-            <div class="wp-card wp-stack">
+            <div class="card wp-stack">
               <div class="wp-card-head">
                 <div>
                   <h2>Live Student Activity</h2>
@@ -389,7 +401,7 @@ $classOptions = [
 
       <!-- 8.5 Feedback & Notices - My Reports -->
       <section class="wp-panel" data-wp-panel="my-reports" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="reports_my_title">My Reports</h2>
@@ -409,7 +421,7 @@ $classOptions = [
 
       <!-- Submit Report -->
       <section class="wp-panel" data-wp-panel="report-submission" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="reports_submit_title">Report Content or Question</h2>
@@ -467,7 +479,7 @@ $classOptions = [
 
       <!-- 2. Chapters & Notes CMS -->
       <section class="wp-panel" data-wp-panel="chapters" hidden>
-        <div class="wp-card wp-selector-bar">
+        <div class="card wp-selector-bar">
           <div class="wp-selector-grid">
             <label class="wp-field">
               <span data-i18n="cms_class">Class</span>
@@ -508,7 +520,7 @@ $classOptions = [
           </div>
         </div>
 
-        <form id="cmsSaveForm" class="wp-card wp-stack" method="post" action="/api/admin/content/chapter-notes">
+        <form id="cmsSaveForm" class="card wp-stack" method="post" action="/api/admin/content/chapter-notes">
         <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-editor-meta">
             <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEnglish" id="cmsTitleEn" placeholder="Electric Charges and Fields" /></label>
@@ -629,7 +641,7 @@ $classOptions = [
               <span>Unpublish</span>
             </button>
           </div>
-          <div id="cmsRevisionsPanel" class="wp-card wp-stack" style="margin-top:8px;" hidden>
+          <div id="cmsRevisionsPanel" class="card wp-stack" style="margin-top:8px;" hidden>
             <div class="wp-row">
               <strong>Chapter Revisions</strong>
               <button type="button" id="cmsRevisionsCloseBtn" class="wp-btn wp-btn-ghost wp-btn-sm">Close</button>
@@ -638,7 +650,7 @@ $classOptions = [
           </div>
         </form>
 
-        <details class="wp-card wp-details" id="cmsTaxonomyDetails">
+        <details class="card wp-details" id="cmsTaxonomyDetails">
           <summary class="wp-details-sum">
             <span data-i18n="cms_taxonomy">Topic Taxonomy Editor</span>
             <span class="wp-muted" data-i18n="cms_taxonomy_desc">Visual topic cards &amp; JSON synced bidirectionally for Notes and MCQ filtering</span>
@@ -673,7 +685,7 @@ $classOptions = [
 
       <!-- 3. MCQ Bank & Visual Card Editor -->
       <section class="wp-panel" data-wp-panel="mcqs" hidden>
-        <div class="wp-card wp-selector-bar">
+        <div class="card wp-selector-bar">
           <div class="wp-selector-grid">
             <label class="wp-field">
               <span data-i18n="cms_class">Class</span>
@@ -738,7 +750,7 @@ $classOptions = [
         </div>
 
         <!-- Bulk Selection Action Bar -->
-        <div id="mcqBulkBar" class="wp-card wp-bulk-bar" hidden>
+        <div id="mcqBulkBar" class="card wp-bulk-bar" hidden>
           <label class="wp-check">
             <input type="checkbox" id="mcqSelectPage" />
             <span id="mcqSelectedCount" class="wp-tabular">0 selected</span>
@@ -763,7 +775,7 @@ $classOptions = [
 
       <!-- 3.5. MCQ QA Report (sub-phase 7.4) -->
       <section class="wp-panel" data-wp-panel="mcq-qa-report" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="mcq_qa_title">MCQ QA Report</h2>
@@ -799,7 +811,7 @@ $classOptions = [
       <!-- 4. Media & Ebooks Manager -->
       <section class="wp-panel" data-wp-panel="media" hidden>
         <div class="wp-grid-2">
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="media_upload_title">Upload Media or Diagram</h2>
@@ -859,7 +871,7 @@ $classOptions = [
             <div id="mediaFilesList" class="wp-feed-list"></div>
             <div id="mediaPagination" class="wp-pagination"></div>
           </div>
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <details class="wp-details" id="ebookFormDetails" open>
               <summary class="wp-details-sum">
                 <div>
@@ -904,7 +916,7 @@ $classOptions = [
 
       <!-- 5. Feeds & Notices -->
       <section class="wp-panel" data-wp-panel="feeds" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="feeds_title">Published Notices</h2>
@@ -938,7 +950,7 @@ $classOptions = [
 
       <!-- 6. Teams & Batches -->
       <section class="wp-panel" data-wp-panel="teams" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="teams_title">Active Teams &amp; Batches</h2>
@@ -959,7 +971,7 @@ $classOptions = [
 
       <!-- 7. Users & Custom Role Builder -->
       <section class="wp-panel" data-wp-panel="users" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-users-toolbar">
             <div class="wp-input-icon wp-search-grow">
               <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
@@ -985,7 +997,7 @@ $classOptions = [
           <div id="wpUsersPagination" class="wp-pagination"></div>
         </div>
 
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="users_matrix_title">Roles &amp; Capabilities Matrix</h2>
@@ -1003,7 +1015,7 @@ $classOptions = [
       <section class="wp-panel" data-wp-panel="access-reviews" hidden>
         <div class="wp-grid-2">
           <!-- Least-privilege presets -->
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="access_presets_title">Least-Privilege Role Presets</h2>
@@ -1024,7 +1036,7 @@ $classOptions = [
           </div>
 
           <!-- Role grants & temporary expiry -->
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="access_grants_title">Role Grants &amp; Temporary Expiry</h2>
@@ -1049,7 +1061,7 @@ $classOptions = [
         </div>
 
         <!-- Access review cycles -->
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="access_reviews_title">Periodic Access Reviews</h2>
@@ -1067,7 +1079,7 @@ $classOptions = [
 
       <!-- 7.6 Better Search -->
       <section class="wp-panel" data-wp-panel="search" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="search_title">Search</h2>
@@ -1094,7 +1106,7 @@ $classOptions = [
 
       <!-- 8. Reports & Moderation -->
       <section class="wp-panel" data-wp-panel="reports" hidden>
-        <div class="wp-card wp-selector-actions">
+        <div class="card wp-selector-actions">
           <div class="wp-seg" id="wpReportFilterSeg" role="group" aria-label="Filter reports">
             <button type="button" class="wp-seg-btn is-active" data-report-st="pending" data-i18n="reports_pending">Pending</button>
             <button type="button" class="wp-seg-btn" data-report-st="" data-i18n="users_all_roles">All</button>
@@ -1108,7 +1120,7 @@ $classOptions = [
           </button>
         </div>
         <div id="wpReportsBox" class="wp-stack"></div>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2>Reported Community Doubts</h2>
@@ -1122,7 +1134,7 @@ $classOptions = [
 
       <!-- 8.5. Bilingual Completeness / Missing-Field Report (sub-phase 7.3) -->
       <section class="wp-panel" data-wp-panel="bilingual-report" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="bilingual_title">Bilingual Completeness</h2>
@@ -1135,7 +1147,7 @@ $classOptions = [
 
       <!-- 8.75. Safe Import & Provenance (sub-phase 7.5) -->
       <section class="wp-panel" data-wp-panel="import-provenance" hidden>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="import_title">Safe Import &amp; Provenance</h2>
@@ -1143,7 +1155,7 @@ $classOptions = [
             </div>
           </div>
           <div class="wp-grid-2">
-            <div class="wp-card wp-stack">
+            <div class="card wp-stack">
               <div class="wp-card-head">
                 <div>
                   <h3 data-i18n="import_dryrun_title">Dry-Run / Import</h3>
@@ -1217,7 +1229,7 @@ $classOptions = [
                 <p id="wpImportPreview" class="wp-muted"></p>
               </form>
             </div>
-            <div class="wp-card wp-stack">
+            <div class="card wp-stack">
               <div class="wp-card-head">
                 <div>
                   <h3 data-i18n="import_results_title">Dry-Run Results</h3>
@@ -1234,7 +1246,7 @@ $classOptions = [
             </div>
           </div>
           <div class="wp-divider"></div>
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h3 data-i18n="import_provenance_title">Provenance / Import History</h3>
@@ -1263,7 +1275,7 @@ $classOptions = [
 
       <!-- 9. Appearance & Feature Flags -->
       <section class="wp-panel" data-wp-panel="appearance" hidden>
-        <form id="wpFlagsForm" class="wp-card wp-stack" method="post" action="/api/admin/settings">
+        <form id="wpFlagsForm" class="card wp-stack" method="post" action="/api/admin/settings">
         <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-card-head">
             <div>
@@ -1357,7 +1369,7 @@ $classOptions = [
       <!-- 10. Tools & Backup -->
       <section class="wp-panel" data-wp-panel="tools" hidden>
         <div class="wp-grid-2">
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="tools_backup_title">Database Backup &amp; Export</h2>
@@ -1381,7 +1393,7 @@ $classOptions = [
               </div>
             </div>
           </div>
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="tools_health_title">Data Health Check</h2>
@@ -1391,7 +1403,7 @@ $classOptions = [
             <div id="wpHealthTable" class="wp-feed-list"></div>
           </div>
         </div>
-        <div class="wp-card wp-stack">
+        <div class="card wp-stack">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="tools_audit_title">Audit Logs</h2>
@@ -1404,7 +1416,7 @@ $classOptions = [
 
       <!-- 11. Settings -->
       <section class="wp-panel" data-wp-panel="settings" hidden>
-        <form id="wpSettingsForm" class="wp-card wp-stack wp-form-narrow" method="post" action="/api/admin/settings">
+        <form id="wpSettingsForm" class="card wp-stack wp-form-narrow" method="post" action="/api/admin/settings">
         <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
           <div class="wp-card-head">
             <div>
@@ -1455,7 +1467,7 @@ $classOptions = [
               <span class="wp-switch-slider"></span></label>
           </div>
           <button type="button" id="wpFcmSendBtn" class="wp-btn wp-btn-primary" data-i18n="fcm_send">Send Notification</button>
-          <div id="wpFcmStatus" class="status" role="status" style="margin-top:10px;"></div>
+          <div id="wpFcmStatus" class="status alert alert-secondary" role="status" style="margin-top:10px;"></div>
 
           <!-- AdSense -->
           <div class="wp-card-head">
@@ -1509,7 +1521,7 @@ $classOptions = [
       <section class="wp-panel" data-wp-panel="security" hidden>
         <div class="wp-grid-2">
           <!-- MFA toggle -->
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="security_mfa_title">MFA / Second Factor</h2>
@@ -1532,7 +1544,7 @@ $classOptions = [
           </div>
 
           <!-- Idle timeout -->
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="security_idle_title">Idle Session Timeout</h2>
@@ -1553,7 +1565,7 @@ $classOptions = [
         </div>
 
         <!-- Sessions / devices list -->
-        <section class="wp-card wp-stack" id="secSessionsCard">
+        <section class="card wp-stack" id="secSessionsCard">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="security_sessions_title">Active Sessions &amp; Devices</h2>
@@ -1567,7 +1579,7 @@ $classOptions = [
         </section>
 
         <!-- Login alerts -->
-        <section class="wp-card wp-stack" id="secAlertsCard">
+        <section class="card wp-stack" id="secAlertsCard">
           <div class="wp-card-head">
             <div>
               <h2 data-i18n="security_alerts_title">Login Alerts</h2>
@@ -1581,7 +1593,7 @@ $classOptions = [
       <!-- 12. AI Console (OpenCode BYO / Super Admin Global + Exam Cron Control) -->
       <section class="wp-panel" data-wp-panel="ai" hidden>
         <div class="wp-grid-2">
-          <form id="wpAiSettingsForm" class="wp-card wp-stack" method="post" action="/api/admin/ai/settings">
+          <form id="wpAiSettingsForm" class="card wp-stack" method="post" action="/api/admin/ai/settings">
           <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
             <div class="wp-card-head">
               <div>
@@ -1633,7 +1645,7 @@ $classOptions = [
             </div>
           </form>
 
-          <div class="wp-card wp-stack">
+          <div class="card wp-stack">
             <div class="wp-card-head">
               <div>
                 <h2>AI Runner &amp; News Publisher</h2>

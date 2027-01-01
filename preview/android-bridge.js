@@ -1036,14 +1036,6 @@
         .then(function (d) { resolveCb(cb, JSON.stringify(d)); })
         .catch(function () { resolveCb(cb, JSON.stringify({ ok: false, error: "Broadcast failed" })); });
     },
-    adminFetchChapterNotes: function (subjectId, chapterId, cb) {
-      var cls = String(subjectId || "").indexOf("10") !== -1 ? "class10" : "class12";
-      fetch("/api/admin/content/chapter-full?class=" + encodeURIComponent(cls) + "&subject=" + encodeURIComponent(String(subjectId || "")) + "&chapterId=" + encodeURIComponent(String(chapterId || 1)), {
-        credentials: "same-origin"
-      }).then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
-        .then(function (d) { resolveCb(cb, JSON.stringify(d)); })
-        .catch(function () { resolveCb(cb, JSON.stringify({ ok: false })); });
-    },
     adminSaveChapterNotes: function (payloadJson, cb) {
       var csrf = (state.auth && state.auth.csrfToken) || "";
       var body = typeof payloadJson === "string" ? payloadJson : JSON.stringify(payloadJson || {});

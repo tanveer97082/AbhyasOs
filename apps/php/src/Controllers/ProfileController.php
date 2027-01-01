@@ -147,6 +147,9 @@ final class ProfileController
         );
         $row->execute([':uid' => $userId]);
         $profile = $row->fetch();
+        if (!is_array($profile)) {
+            Http::error('Profile not found.', 404);
+        }
 
         Http::json(['ok' => true, 'profile' => $profile, 'message' => 'Profile saved.']);
     }

@@ -15,6 +15,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import com.abhyasos.prep.theme.NativeThemePalette
 import androidx.cardview.widget.CardView
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.abhyasos.prep.AdminPanelManager
@@ -47,6 +48,7 @@ class BuilderActivity : AppCompatActivity() {
     private var isDirty: Boolean = false
     private val undoStack: MutableList<Pair<() -> Unit, () -> Unit>> = mutableListOf()
     private val redoStack: MutableList<Pair<() -> Unit, () -> Unit>> = mutableListOf()
+    private lateinit var themePal: NativeThemePalette
 
     private val WIDGET_TYPES = listOf(
         "heading" to R.string.widget_heading,
@@ -67,13 +69,13 @@ class BuilderActivity : AppCompatActivity() {
         SystemBarInsets.enableEdgeToEdgeForTheme(this)
         setContentView(R.layout.activity_builder)
         SystemBarInsets.applyContainer(window, findViewById(android.R.id.content), includeIme = true)
-        val pal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
+        themePal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
         SystemBarInsets.applySystemBarColors(
             window = window,
-            statusBarColor = pal.surfaceBg,
-            navigationBarColor = pal.surfaceBg,
-            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(pal.surfaceBg),
-            lightNavigationBars = !pal.isDark
+            statusBarColor = themePal.surfaceBg,
+            navigationBarColor = themePal.surfaceBg,
+            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(themePal.surfaceBg),
+            lightNavigationBars = !themePal.isDark
         )
 
         canvas = findViewById(R.id.builderCanvas)
@@ -244,7 +246,7 @@ class BuilderActivity : AppCompatActivity() {
             "subjectgrid" -> subjectGridView(b)
             "faq" -> faqView(b)
             "cta" -> ctaView(b)
-            else -> TextView(this).apply { text = b.type; setTextColor(android.graphics.Color.BLACK) }
+            else -> TextView(this).apply { text = b.type; setTextColor(themePal.primaryInk) }
         }
         container.addView(preview)
 
@@ -259,7 +261,7 @@ class BuilderActivity : AppCompatActivity() {
 
         container.setOnClickListener { selectBlock(index) }
         if (selectedIndex == index) {
-            container.setBackgroundColor(0xFFE3F2FD.toInt()) // light blue selection highlight
+            container.setBackgroundColor(themePal.accentColor) // themed selection highlight
         } else {
             container.setBackgroundColor(Color.TRANSPARENT)
         }
@@ -271,7 +273,7 @@ class BuilderActivity : AppCompatActivity() {
     private fun headingView(b: BuilderBlock): TextView {
         val tv = TextView(this).apply {
             text = b.props["text"] ?: "New Heading"
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         }
         val level = (b.props["level"] ?: "2").toIntOrNull()?.coerceIn(1, 4) ?: 2
@@ -286,7 +288,7 @@ class BuilderActivity : AppCompatActivity() {
 
     private fun richTextView(b: BuilderBlock): TextView {
         val tv = TextView(this).apply {
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         }
         val html = b.props["html"] ?: b.props["body"] ?: "Write something here..."
@@ -305,12 +307,12 @@ class BuilderActivity : AppCompatActivity() {
             layoutParams = LinearLayout.LayoutParams(120, 120)
             setScaleType(ImageView.ScaleType.CENTER_CROP)
             background = GradientDrawable().apply {
-                setColor(Color.LTGRAY)
+                setColor(themePal.panelBg)
                 setShape(GradientDrawable.RECTANGLE)
                 setCornerRadius(8f)
             }
             setImageResource(android.R.drawable.ic_menu_gallery)
-            setColorFilter(Color.GRAY)
+            setColorFilter(themePal.secondaryInk)
             contentDescription = b.props["alt"] ?: "Image placeholder"
         }
         val src = b.props["src"] ?: ""
@@ -322,7 +324,7 @@ class BuilderActivity : AppCompatActivity() {
         val altTv = TextView(this).apply {
             text = alt
             textSize = 13f
-            setTextColor(Color.DKGRAY)
+            setTextColor(themePal.secondaryInk)
             gravity = Gravity.CENTER
         }
         altTv.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = 6 }
@@ -332,7 +334,7 @@ class BuilderActivity : AppCompatActivity() {
             val capTv = TextView(this).apply {
                 text = cap
                 textSize = 12f
-                setTextColor(Color.GRAY)
+                setTextColor(themePal.secondaryInk)
                 gravity = Gravity.CENTER
             }
             capTv.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = 4 }
@@ -357,7 +359,7 @@ class BuilderActivity : AppCompatActivity() {
     private fun cardView(b: BuilderBlock): CardView {
         val card = CardView(this).apply {
             setRadius(8f)
-            setCardBackgroundColor(Color.WHITE)
+            setCardBackgroundColor(themePal.surfaceBg)
             setUseCompatPadding(true)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         }
@@ -371,7 +373,7 @@ class BuilderActivity : AppCompatActivity() {
                 text = title
                 textSize = 16f
                 setTypeface(null, Typeface.BOLD)
-                setTextColor(Color.BLACK)
+                setTextColor(themePal.primaryInk)
             }
             tv.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             inner.addView(tv)
@@ -381,7 +383,7 @@ class BuilderActivity : AppCompatActivity() {
             val tv = TextView(this).apply {
                 text = body
                 textSize = 14f
-                setTextColor(Color.DKGRAY)
+                setTextColor(themePal.primaryInk)
             }
             tv.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             inner.addView(tv)
@@ -391,7 +393,7 @@ class BuilderActivity : AppCompatActivity() {
             val iv = ImageView(this).apply {
                 layoutParams = LinearLayout.LayoutParams(80, 80)
                 setImageResource(android.R.drawable.ic_menu_gallery)
-                setColorFilter(Color.GRAY)
+                setColorFilter(themePal.secondaryInk)
                 contentDescription = "Card image placeholder"
             }
             inner.addView(iv)
@@ -401,7 +403,7 @@ class BuilderActivity : AppCompatActivity() {
             val tv = TextView(this).apply {
                 text = footer
                 textSize = 12f
-                setTextColor(Color.GRAY)
+                setTextColor(themePal.secondaryInk)
             }
             tv.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             inner.addView(tv)
@@ -434,7 +436,7 @@ class BuilderActivity : AppCompatActivity() {
             val tv = TextView(this).apply {
                 this.text = itemText
                 textSize = 14f
-                setTextColor(Color.BLACK)
+                setTextColor(themePal.primaryInk)
                 layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
             }
             row.addView(ic)
@@ -454,10 +456,26 @@ class BuilderActivity : AppCompatActivity() {
         }
         val kind = b.props["type"] ?: "info"
         val (bg, fg, border) = when (kind) {
-            "warn" -> Triple(Color.parseColor("#fff9c4"), Color.parseColor("#8d6e00"), Color.parseColor("#ffe082"))
-            "danger" -> Triple(Color.parseColor("#ffcdd2"), Color.parseColor("#b71c1c"), Color.parseColor("#ef9a9a"))
-            "success" -> Triple(Color.parseColor("#c8e6c9"), Color.parseColor("#1b5e20"), Color.parseColor("#a5d6a7"))
-            else -> Triple(Color.parseColor("#bbdefb"), Color.parseColor("#0d47a1"), Color.parseColor("#90caf9"))
+            "warn" -> Triple(
+                if (themePal.isDark) Color.parseColor("#3a3410") else Color.parseColor("#fff9c4"),
+                if (themePal.isDark) Color.parseColor("#fbbf24") else Color.parseColor("#8d6e00"),
+                if (themePal.isDark) Color.parseColor("#5b4614") else Color.parseColor("#ffe082")
+            )
+            "danger" -> Triple(
+                if (themePal.isDark) Color.parseColor("#4a1a1a") else Color.parseColor("#ffcdd2"),
+                if (themePal.isDark) Color.parseColor("#ef4444") else Color.parseColor("#b71c1c"),
+                if (themePal.isDark) Color.parseColor("#6b2121") else Color.parseColor("#ef9a9a")
+            )
+            "success" -> Triple(
+                if (themePal.isDark) Color.parseColor("#1a3a1a") else Color.parseColor("#c8e6c9"),
+                if (themePal.isDark) Color.parseColor("#4ade80") else Color.parseColor("#1b5e20"),
+                if (themePal.isDark) Color.parseColor("#166534") else Color.parseColor("#a5d6a7")
+            )
+            else -> Triple(
+                if (themePal.isDark) Color.parseColor("#1a2a4a") else Color.parseColor("#bbdefb"),
+                if (themePal.isDark) Color.parseColor("#60a5fa") else Color.parseColor("#0d47a1"),
+                if (themePal.isDark) Color.parseColor("#1e3a5f") else Color.parseColor("#90caf9")
+            )
         }
         wrap.background = GradientDrawable().apply {
             setColor(bg)
@@ -496,13 +514,13 @@ class BuilderActivity : AppCompatActivity() {
             val chip = TextView(this).apply {
                 text = subj
                 textSize = 13f
-                setTextColor(Color.BLACK)
+                setTextColor(themePal.primaryInk)
                 gravity = Gravity.CENTER
                 setPadding(10, 6, 10, 6)
                 background = GradientDrawable().apply {
-                    setColor(Color.LTGRAY)
+                    setColor(themePal.surfaceBg)
                     setCornerRadius(16f)
-                    setStroke(1, Color.GRAY)
+                    setStroke(1, themePal.borderColor)
                 }
                 layoutParams = chipLp
             }
@@ -527,16 +545,16 @@ class BuilderActivity : AppCompatActivity() {
                 orientation = LinearLayout.VERTICAL
                 layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = 6; bottomMargin = 6 }
                 background = GradientDrawable().apply {
-                    setColor(Color.WHITE)
+                    setColor(themePal.surfaceBg)
                     setCornerRadius(6f)
-                    setStroke(1, Color.GRAY)
+                    setStroke(1, themePal.borderColor)
                 }
             }
             val qTv = TextView(this).apply {
                 text = "Q. $q"
                 textSize = 14f
                 setTypeface(null, Typeface.BOLD)
-                setTextColor(Color.BLACK)
+                setTextColor(themePal.primaryInk)
                 layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
                 setPadding(12, 10, 12, 6)
                 isClickable = true
@@ -544,7 +562,7 @@ class BuilderActivity : AppCompatActivity() {
             val aTv = TextView(this).apply {
                 text = "A. $a"
                 textSize = 13f
-                setTextColor(Color.DKGRAY)
+                setTextColor(themePal.secondaryInk)
                 layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
                 setPadding(12, 0, 12, 10)
                 visibility = View.GONE
@@ -564,9 +582,9 @@ class BuilderActivity : AppCompatActivity() {
             setPadding(14, 14, 14, 14)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             background = GradientDrawable().apply {
-                setColor(Color.parseColor("#e3f2fd"))
+                setColor(themePal.panelBg)
                 setCornerRadius(8f)
-                setStroke(1, Color.parseColor("#1565c0"))
+                setStroke(1, themePal.accentColor)
             }
         }
         val title = b.props["title"] ?: "Get started"
@@ -576,14 +594,14 @@ class BuilderActivity : AppCompatActivity() {
             text = title
             textSize = 18f
             setTypeface(null, Typeface.BOLD)
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
             gravity = Gravity.CENTER
         }
         tvTitle.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         val tvBody = TextView(this).apply {
             text = body
             textSize = 14f
-            setTextColor(Color.DKGRAY)
+            setTextColor(themePal.secondaryInk)
             gravity = Gravity.CENTER
         }
         tvBody.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
@@ -610,7 +628,7 @@ class BuilderActivity : AppCompatActivity() {
             val label = TextView(this).apply {
                 text = "${i + 1}. ${typeLabel(b.type)}"
                 textSize = 13f
-                setTextColor(android.graphics.Color.BLACK)
+                setTextColor(themePal.primaryInk)
             }
             val controls = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
@@ -743,7 +761,7 @@ class BuilderActivity : AppCompatActivity() {
         val title = TextView(this).apply {
             text = getString(R.string.builder_block_settings)
             textSize = 16f
-            setTextColor(android.graphics.Color.BLACK)
+            setTextColor(themePal.primaryInk)
         }
         content.addView(title)
         content.addView(View(this).apply { layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 1) })
@@ -784,7 +802,7 @@ class BuilderActivity : AppCompatActivity() {
             val label = TextView(this).apply {
                 text = getString(labelRes)
                 textSize = 13f
-                setTextColor(android.graphics.Color.DKGRAY)
+                setTextColor(themePal.secondaryInk)
             }
             container.addView(label)
             val input = when (key) {

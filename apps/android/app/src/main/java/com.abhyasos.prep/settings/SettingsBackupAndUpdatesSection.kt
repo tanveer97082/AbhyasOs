@@ -16,10 +16,10 @@ import java.io.File
 import java.util.Locale
 
 @SuppressLint("SetTextI18n")
-internal fun SettingsActivity.setupUpdatesAndAccountSection() {
+internal fun SettingsActivity.setupAppAndUpdatesSection() {
     val installedVersion = getInstalledAppVersion()
     binding.cardUpdates.tvInstalledVersion.text =
-        "App APK: v${installedVersion.name.removePrefix("v").removePrefix("V")} (Build ${installedVersion.code})"
+        "v${installedVersion.name.removePrefix("v").removePrefix("V")} (Build ${installedVersion.code})"
     binding.cardUpdates.tvUpdateStatusBadge.text = "LIVE"
 
     refreshOemStoreUpdateButton()
@@ -29,12 +29,44 @@ internal fun SettingsActivity.setupUpdatesAndAccountSection() {
         runUiSafely("Google sign-in") { runGoogleAuthToggle() }
     }
 
+    binding.cardUpdates.rowInstalledVersion.setOnClickListener {
+        runUiSafely("Show installed version") {
+            Toast.makeText(
+                this,
+                "Installed version: v${installedVersion.name.removePrefix("v").removePrefix("V")} (Build ${installedVersion.code})",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+
     binding.cardUpdates.rowShareApk.setOnClickListener {
         runUiSafely("Share App APK") { shareInstalledApk() }
     }
 
+    binding.cardUpdates.rowDownloadApk.setOnClickListener {
+        runUiSafely("Download APK") { runManualUpdateCheck() }
+    }
+
     binding.cardUpdates.rowCheckUpdates.setOnClickListener {
         runUiSafely("Check for updates") { runManualUpdateCheck() }
+    }
+
+    binding.cardUpdates.rowGitHubRepo.setOnClickListener {
+        runUiSafely("Open GitHub repo") {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tanveer97082/AbhyasOs")).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            startActivity(intent)
+        }
+    }
+
+    binding.cardUpdates.rowReportIssue.setOnClickListener {
+        runUiSafely("Open GitHub issues") {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tanveer97082/AbhyasOs/issues")).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            startActivity(intent)
+        }
     }
 
     // Preserve Master Owner Control Panel entry on long-press of the LIVE status badge.
@@ -53,7 +85,7 @@ internal fun SettingsActivity.setupUpdatesAndAccountSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshGoogleAuthUi() {
-    val isEn = true
+    val isEn = resources.configuration.locale.language == "en"
     val user = GoogleSignInManager.currentUser(this)
     if (user != null) {
         val role = GoogleSignInManager.getResolvedUserRole(this)
@@ -157,7 +189,7 @@ internal fun SettingsActivity.refreshOemStoreUpdateButton() {
         row.setOnClickListener(null)
         return
     }
-    val isEn = true
+    val isEn = resources.configuration.locale.language == "en"
     row.visibility = View.VISIBLE
     div.visibility = View.VISIBLE
     binding.cardUpdates.tvOemTitle.text = if (isEn) "Update via ${target.storeLabel}" else "${target.storeLabel} से अपडेट करें"
@@ -279,7 +311,7 @@ internal fun SettingsActivity.shareInstalledApk() {
 internal fun SettingsActivity.runManualUpdateCheck() {
     val hostActivity = this
     binding.cardUpdates.rowCheckUpdates.isEnabled = false
-    binding.cardUpdates.tvUpdateStatus.text = "Checking github.com/tanveer97082/AbhyasOs..."
+    binding.cardUpdates.tvUpdateStatus.text = getString(R.string.checking_github_repo)
     binding.cardUpdates.layoutReleaseDetails.visibility = View.GONE
 
     lifecycleScope.launch {

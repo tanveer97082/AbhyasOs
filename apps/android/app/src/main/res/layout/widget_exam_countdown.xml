@@ -21,7 +21,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="@string/widget_default_title"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/widget_text_white"
             android:textSize="12.5sp"
             android:textStyle="bold" />
 
@@ -35,7 +35,7 @@
             android:paddingEnd="8dp"
             android:paddingBottom="3dp"
             android:text="@string/default_target_badge"
-            android:textColor="#E2F8F5"
+            android:textColor="@color/widget_text_teal_soft"
             android:textSize="11sp"
             android:textStyle="bold" />
     </LinearLayout>
@@ -64,7 +64,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_placeholder_dash"
-                android:textColor="#FFFFFF"
+                android:textColor="@color/widget_text_white"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -72,7 +72,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_label_days"
-                android:textColor="#B8E7EA"
+                android:textColor="@color/widget_text_teal_light"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -93,7 +93,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_placeholder_dash"
-                android:textColor="#FFFFFF"
+                android:textColor="@color/widget_text_white"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -101,7 +101,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_label_hours"
-                android:textColor="#B8E7EA"
+                android:textColor="@color/widget_text_teal_light"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -121,7 +121,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_placeholder_dash"
-                android:textColor="#FFFFFF"
+                android:textColor="@color/widget_text_white"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -129,7 +129,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/widget_label_mins"
-                android:textColor="#B8E7EA"
+                android:textColor="@color/widget_text_teal_light"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -150,7 +150,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="@string/widget_default_next_exam"
-            android:textColor="#D9F4F7"
+            android:textColor="@color/widget_text_cyan_pale"
             android:textSize="11sp"
             android:textStyle="bold" />
 
@@ -159,7 +159,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/widget_default_goal_progress"
-            android:textColor="#FDE68A"
+            android:textColor="@color/widget_text_amber_pale"
             android:textSize="11sp"
             android:textStyle="bold" />
     </LinearLayout>

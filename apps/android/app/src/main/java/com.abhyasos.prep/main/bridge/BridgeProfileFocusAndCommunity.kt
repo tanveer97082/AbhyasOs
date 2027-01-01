@@ -324,6 +324,7 @@ internal fun MainActivity.bridgeFetchLiveCommunityState(callbackId: String?) {
 }
 
 internal fun MainActivity.bridgePublishSectionLiveTest(payloadJson: String?) {
+    if (!GoogleSignInManager.isAdmin(this)) return
     val host = this
     val raw = payloadJson.orEmpty().trim()
     if (raw.isBlank() || raw.length > 20_000) return
@@ -402,6 +403,16 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
     val host = this
     lifecycleScope.launch {
         GoogleSignInManager.signOut(host)
+        // Clear WebView localStorage/sessionStorage and cache on sign-out so no session data leaks.
+        host.runOnUiThread {
+            listOf(host.dashboardWebView, host.revisionWebView, host.testsWebView, host.portalModalWebView).forEach { wv ->
+                if (wv != null) {
+                    wv.clearCache(true)
+                    wv.clearFormData()
+                    wv.evaluateJavascript("localStorage.clear(); sessionStorage.clear();", null)
+                }
+            }
+        }
         val payload = GoogleSignInManager.authStateJson(host)
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null

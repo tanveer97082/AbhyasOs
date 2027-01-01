@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme surface colors -->
+    <color name="surface_light">#09090B</color>
+    <color name="surface_light_alt">#111318</color>
+    <color name="border_light">#27272A</color>
+
+    <!-- Dark theme text colors (light text on dark background) -->
+    <color name="text_primary_light">#F9FAFB</color>
+    <color name="text_secondary_light">#D1D5DB</color>
+    <color name="text_topbar">#F9FAFB</color>
+
+    <!-- Dark theme pure white (used as surface only, NOT as text) -->
+    <color name="pure_white">#09090B</color>
+
+    <!-- Brand colors stay consistent across themes -->
+    <color name="brand_topbar">#0F4C5C</color>
+    <color name="brand_teal">#0F766E</color>
+    <color name="brand_teal_soft">#103A35</color>
+
+    <color name="surface_pitch_black">#000000</color>
+    <color name="surface_obsidian_dark">#09090B</color>
+    <color name="panel_obsidian_dark">#111318</color>
+
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_danger">#DC2626</color>
+</resources>

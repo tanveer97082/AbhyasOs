@@ -94,44 +94,30 @@ internal fun MainActivity.setupTopBar() {
             binding.bottomNav.selectedItemId = R.id.nav_dashboard
         }
         if (dashboardWebViewReady) {
-            dashboardWebView?.evaluateJavascript(
-                "if (window.openTargetSetupModal) window.openTargetSetupModal();",
-                null
-            )
+            safeEvaluateJavascript(dashboardWebView, dashboardWebViewReady,
+                "if (window.openTargetSetupModal) window.openTargetSetupModal();")
         }
     }
     setSafeClickListener(binding.topAppBar.btnTopBarStreak, "Open Study Streak Breakdown") {
         if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
             binding.bottomNav.selectedItemId = R.id.nav_dashboard
         }
-        if (dashboardWebViewReady) {
-            dashboardWebView?.evaluateJavascript(
-                "if (window.openStreakBreakdownModal) window.openStreakBreakdownModal();",
-                null
-            )
-        }
+        safeEvaluateJavascript(dashboardWebView, dashboardWebViewReady,
+            "if (window.openStreakBreakdownModal) window.openStreakBreakdownModal();")
     }
     setSafeClickListener(binding.topAppBar.btnTopBarXp, "Open Study XP Breakdown") {
         if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
             binding.bottomNav.selectedItemId = R.id.nav_dashboard
         }
-        if (dashboardWebViewReady) {
-            dashboardWebView?.evaluateJavascript(
-                "if (window.openXpBreakdownModal) window.openXpBreakdownModal();",
-                null
-            )
-        }
+        safeEvaluateJavascript(dashboardWebView, dashboardWebViewReady,
+            "if (window.openXpBreakdownModal) window.openXpBreakdownModal();")
     }
     setSafeClickListener(binding.topAppBar.btnTopBarLeaderboard, "Open All-Bihar Leaderboard") {
         if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
             binding.bottomNav.selectedItemId = R.id.nav_dashboard
         }
-        if (dashboardWebViewReady) {
-            dashboardWebView?.evaluateJavascript(
-                "if (window.openLeaderboardModal) window.openLeaderboardModal();",
-                null
-            )
-        }
+        safeEvaluateJavascript(dashboardWebView, dashboardWebViewReady,
+            "if (window.openLeaderboardModal) window.openLeaderboardModal();")
     }
     setSafeClickListener(binding.topAppBar.btnTopBarGoogleAuth, "Google Sign-In") {
         handleGoogleAuthTopBarTap()
@@ -140,6 +126,10 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.topAppBar.btnOpenSettings, "Open Settings") {
         openSettingsScreen()
     }
+    setSafeClickListener(binding.topAppBar.btnTopBarDownloadApk, "Download APK") {
+        openDownloadApkAction()
+    }
+    refreshTopBarActionVisibility()
     refreshTopBarStreakBadge()
     refreshTopBarTargetBadge(0, 3)
     refreshTopBarXpBadge(0)
@@ -169,10 +159,12 @@ private fun MainActivity.showAdminTopCommandPaletteDialog() {
         AdminQuickCommand("👥 Users & Students", "users"),
         AdminQuickCommand("🎭 Create Demo Account", "demo_create") {
             if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
-            dashboardWebView?.evaluateJavascript(
-                "if (window.__AbhyasOpenDemoAccountCreator) window.__AbhyasOpenDemoAccountCreator();",
-                null
-            )
+            if (!isFinishing && !isDestroyed) {
+                dashboardWebView?.evaluateJavascript(
+                    "if (window.__AbhyasOpenDemoAccountCreator) window.__AbhyasOpenDemoAccountCreator();",
+                    null
+                )
+            }
         },
         AdminQuickCommand("🎭 Role Architect", "roles"),
         AdminQuickCommand("📚 Question Bank & Tags", "questions"),
@@ -251,9 +243,11 @@ private fun MainActivity.showAdminTopCommandPaletteDialog() {
         }
         if (needsSwitch) {
             binding.root.postDelayed({
-                if (dashboardWebViewReady) dashboardWebView?.evaluateJavascript(js, null)
+                if (!isFinishing && !isDestroyed && dashboardWebViewReady) {
+                    dashboardWebView?.evaluateJavascript(js, null)
+                }
             }, 120L)
-        } else if (dashboardWebViewReady) {
+        } else if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
             dashboardWebView?.evaluateJavascript(js, null)
         }
     }
@@ -279,7 +273,7 @@ private fun MainActivity.showAdminTopDemoSwitcherDialog() {
                 3 -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('tutor');"
                 else -> "if (window.__AbhyasSetViewAsRole) window.__AbhyasSetViewAsRole('');"
             }
-            if (dashboardWebViewReady) {
+            if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                 dashboardWebView?.evaluateJavascript(js, null)
             } else {
                 openSettingsScreen(forceAdminMode = true)
@@ -363,6 +357,82 @@ internal fun MainActivity.refreshGoogleAuthTopBarChip() {
     }
 }
 
+
+/**
+ * Role-gated top bar action visibility, called once from setupTopBar() and
+ * whenever auth state changes. Keeps admin actions behind a single gate while
+ * exposing essential actions (Google auth, Download APK, Settings) to both
+ * guest and signed-in users.
+ */
+@SuppressLint("SetTextI18n")
+internal fun MainActivity.refreshTopBarActionVisibility() {
+    runOnUiThread {
+        if (isFinishing || isDestroyed) return@runOnUiThread
+        val showBar = binding.topAppBar.root.visibility == View.VISIBLE
+        val isAdmin = GoogleSignInManager.isAdmin(this)
+
+        // Google auth chip: visible to guests (sign in) and signed-in users alike.
+        binding.topAppBar.btnTopBarGoogleAuth.visibility = if (showBar && !isPreLoginGateActive) View.VISIBLE else View.GONE
+        refreshGoogleAuthTopBarChip()
+
+        // Download APK: visible to both guest and signed-in users.
+        binding.topAppBar.btnTopBarDownloadApk.visibility = if (showBar) View.VISIBLE else View.GONE
+
+        // Settings: always reachable from the top bar when the bar is shown.
+        binding.topAppBar.btnOpenSettings.visibility = if (showBar) View.VISIBLE else View.GONE
+
+        // Admin actions remain role-gated (handled centrally in updateTopBarVisibility);
+        // here we just make sure the sign-out chip reflects admin state.
+        if (isAdmin) {
+            binding.topAppBar.btnAdminTopSignOut.contentDescription = resources.getString(R.string.cd_admin_top_sign_out)
+        }
+    }
+}
+
+/**
+ * Opens the APK download/update flow from the top bar. Visible to both guest
+ * and signed-in users.
+ */
+internal fun MainActivity.openDownloadApkAction() {
+    if (isFinishing || isDestroyed) return
+    val ready = GitHubUpdater.getDownloadedReadyApk(this)
+    if (ready != null) {
+        launchReadyApkInstall(ready.first)
+    } else {
+        startBackgroundUpdateCheckFromTopBar()
+    }
+}
+
+/**
+ * Kicks off a background APK update check from the top bar Download APK action,
+ * then shows the ready banner once complete.
+ */
+private fun MainActivity.startBackgroundUpdateCheckFromTopBar() {
+    if (isFinishing || isDestroyed) return
+    val context = this
+    Toast.makeText(context, "Checking for APK updates…", Toast.LENGTH_SHORT).show()
+    lifecycleScope.launch {
+        try {
+            val result = GitHubUpdater.checkLatestRelease(context)
+            if (context.isFinishing || context.isDestroyed) return@launch
+            when (result) {
+                is UpdateCheckResult.UpdateAvailable -> {
+                    val rel = result.release
+                    context.startBackgroundApkDownload(rel)
+                }
+                else -> {
+                    Toast.makeText(
+                        context,
+                        "You're on the latest version.",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+            }
+        } catch (ex: Exception) {
+            showActionError("Could not check for updates right now.")
+        }
+    }
+}
 
 internal fun MainActivity.openAccountAuthFlow() {
     if (isPreLoginGateActive || isFinishing || isDestroyed) return
@@ -456,11 +526,13 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
         } else {
             "$greeting, $firstName"
         }
-        binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = "Dashboard"
-        binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = "Notes & E-Books"
-        binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = "Revision"
-        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = "Tests & Sets"
-        binding.bottomNav.menu.findItem(R.id.nav_community)?.title = "Community"
+        // Bottom nav titles come from strings.xml (respect the user's language/medium);
+        // do not hardcode English here.
+        binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = resources.getString(R.string.nav_dashboard)
+        binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = resources.getString(R.string.nav_notes)
+        binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = resources.getString(R.string.nav_revision)
+        binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = resources.getString(R.string.nav_tests)
+        binding.bottomNav.menu.findItem(R.id.nav_community)?.title = resources.getString(R.string.nav_community)
 
         binding.btnNotesModeA4.text = "📝 A4 Chapter Notes"
         binding.btnNotesModeEbooks.text = "📚 NCERT / BSEB E-Books"

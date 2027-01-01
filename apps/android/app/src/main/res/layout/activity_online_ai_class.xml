@@ -24,12 +24,13 @@
             style="@style/Widget.Material3.Button.TextButton"
             android:layout_width="48dp"
             android:layout_height="48dp"
+            android:contentDescription="@string/cd_go_back"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"
             android:padding="0dp"
             android:text="@string/symbol_back_arrow"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="20sp" />
 
         <LinearLayout
@@ -46,7 +47,7 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:text="AI Online Class"
-                android:textColor="@color/pure_white"
+                android:textColor="@color/text_topbar"
                 android:textSize="15.5sp"
                 android:textStyle="bold" />
 
@@ -57,34 +58,36 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:text="OpenCode AI"
-                android:textColor="@color/pure_white"
+                android:textColor="@color/text_topbar"
                 android:textSize="11sp" />
         </LinearLayout>
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOnlineClassClear"
             style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="44dp"
+            android:layout_width="48dp"
             android:layout_height="48dp"
+            android:contentDescription="@string/cd_clear_chat"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"
             android:padding="0dp"
             android:text="🧹"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="16sp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOnlineClassApiKey"
             style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="44dp"
+            android:layout_width="48dp"
             android:layout_height="48dp"
+            android:contentDescription="@string/cd_add_api_key"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"
             android:padding="0dp"
             android:text="🔑"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="16sp" />
     </LinearLayout>
 
@@ -113,7 +116,7 @@
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSetupBannerAction"
             android:layout_width="wrap_content"
-            android:layout_height="38dp"
+            android:layout_height="48dp"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"
@@ -141,7 +144,7 @@
             android:id="@+id/btnClassPickSubject"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="0dp"
-            android:layout_height="42dp"
+            android:layout_height="48dp"
             android:layout_marginEnd="6dp"
             android:layout_weight="0.9"
             android:ellipsize="end"
@@ -160,7 +163,7 @@
             android:id="@+id/btnClassPickChapter"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="0dp"
-            android:layout_height="42dp"
+            android:layout_height="48dp"
             android:layout_weight="1.3"
             android:ellipsize="end"
             android:insetTop="0dp"
@@ -257,7 +260,8 @@
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOnlineClassSend"
             android:layout_width="48dp"
-            android:layout_height="44dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/cd_send_message"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"

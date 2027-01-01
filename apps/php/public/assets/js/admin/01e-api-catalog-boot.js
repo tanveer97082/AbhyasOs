@@ -86,10 +86,10 @@ async function api(path, opts = {}) {
 }
 
 function applyAdminLang() {
-  const dict = ADMIN_I18N.en;
+  const dict = ADMIN_I18N[uiLang] ?? ADMIN_I18N.en;
   const titles = SECTION_TITLES;
-  document.documentElement.dir = 'ltr';
-  document.documentElement.lang = 'en';
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  document.documentElement.lang = uiLang;
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
 
@@ -120,6 +120,10 @@ function applyAdminLang() {
     const lbl = b.querySelector('.wp-menu-label');
     if (lbl && titles[b.dataset.wpNav]) lbl.textContent = titles[b.dataset.wpNav];
   });
+
+  // Keep the top-bar language selector in sync with the current uiLang.
+  const langSel = document.getElementById('wpAdminLangSelect');
+  if (langSel) langSel.value = uiLang;
 }
 
 // ---- Catalog Cascading Dropdowns (Class -> Subject -> Chapter) ----

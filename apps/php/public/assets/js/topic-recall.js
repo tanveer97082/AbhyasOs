@@ -20,7 +20,8 @@
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function injectStyles() {
@@ -95,6 +96,8 @@
     injectStyles();
     document.getElementById('trRecallModalBg')?.remove();
 
+    const lastFocusedEl = document.activeElement;
+
     const state = {
       board: ctx.board || 'BSEB',
       topicCode: initialTopicCode || '',
@@ -114,7 +117,14 @@
     const bg = document.createElement('div');
     bg.id = 'trRecallModalBg';
     bg.className = 'tr-modal-bg';
-    bg.onclick = (e) => { if (e.target === bg) bg.remove(); };
+    const closeModal = () => {
+      bg.remove();
+      if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+        lastFocusedEl.focus();
+      }
+    };
+    bg.onclick = (e) => { if (e.target === bg) closeModal(); };
+    bg.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
     const modal = document.createElement('div');
     modal.className = 'tr-modal';
@@ -136,17 +146,48 @@
       if (state.pyqOnly) params.set('pyq', '1');
       if (ctx.universalChapterId) params.set('universalChapterId', ctx.universalChapterId);
 
+      const FETCH_TIMEOUT_MS = 15000;
+      const FETCH_RETRY_MAX_ATTEMPTS = 3;
+      const FETCH_RETRY_BASE_MS = 800;
+
+      const fetchWithTimeout = async (url) => {
+        let lastErr = null;
+        for (let attempt = 1; attempt <= FETCH_RETRY_MAX_ATTEMPTS; attempt++) {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+          try {
+            const res = await fetch(url, { signal: controller.signal });
+            const data = await res.json();
+            if (!data.ok) throw new Error(data.error || 'Could not load recall data');
+            return data;
+          } catch (err) {
+            lastErr = err;
+            if (
+              attempt < FETCH_RETRY_MAX_ATTEMPTS
+              && (err.name === 'AbortError' || /Failed to fetch/.test(err.message) || !navigator.onLine)
+            ) {
+              await new Promise((r) => setTimeout(r, FETCH_RETRY_BASE_MS * Math.pow(2, attempt - 1)));
+              continue;
+            }
+            throw err;
+          } finally {
+            clearTimeout(timer);
+          }
+        }
+        throw lastErr;
+      };
+
       try {
-        const res = await fetch(`${API_BASE}?${params.toString()}`);
-        const data = await res.json();
-        if (!data.ok) throw new Error(data.error || 'Could not load recall data');
+        let data = await fetchWithTimeout(`${API_BASE}?${params.toString()}`);
         state.chapterMeta = data;
         state.topics = Array.isArray(data.topics) ? data.topics : [];
         if (!state.topicCode && state.topics.length) {
           state.topicCode = state.topics[0].code;
           state.topicTitle = state.topics[0].titleEn || state.topics[0].title;
-          state.loading = false;
-          return fetchData();
+          params.set('topicCode', state.topicCode);
+          // Refetch once for the auto-selected topic instead of recursively
+          // re-invoking fetchData().
+          data = await fetchWithTimeout(`${API_BASE}?${params.toString()}`);
         }
         state.questions = Array.isArray(data.questions) ? data.questions : [];
       } catch (err) {
@@ -227,7 +268,7 @@
           </div>
           <div style="display:flex;align-items:center;gap:8px;">
             <span class="tr-score">${done ? `${state.correct}/${done} (${acc}%)` : 'Ready'}</span>
-            <button type="button" class="tr-close" id="trModalClose">✕</button>
+            <button type="button" class="tr-close" id="trModalClose" aria-label="Close recall">✕</button>
           </div>
         </div>
         <div class="tr-m-bar">
@@ -244,7 +285,7 @@
         </div>
         <div class="tr-m-body">${bodyHtml}</div>`;
 
-      modal.querySelector('#trModalClose').onclick = () => bg.remove();
+      modal.querySelector('#trModalClose').onclick = closeModal;
       modal.querySelectorAll('[data-tr-board]').forEach((btn) => {
         btn.onclick = () => { state.board = btn.dataset.trBoard; fetchData(); };
       });

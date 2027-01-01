@@ -30,7 +30,7 @@
             android:minWidth="0dp"
             android:padding="0dp"
             android:text="@string/symbol_back_arrow"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="20sp" />
 
         <TextView
@@ -42,7 +42,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="@string/student_profile_title"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="16sp"
             android:textStyle="bold" />
     </LinearLayout>
@@ -190,6 +190,8 @@
 
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/btnProfileAuthAction"
+
+                            android:contentDescription="@string/cd_profile_auth_action"
                             style="@style/Widget.Material3.Button.OutlinedButton"
                             android:layout_width="wrap_content"
                             android:layout_height="48dp"
@@ -366,9 +368,10 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="10dp"
-                        android:text="State *"
+                        android:text="@string/profile_lbl_state"
                         android:textSize="11.5sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:labelFor="@+id/spStudentState" />
 
                     <FrameLayout
                         android:id="@+id/stateSpinnerBox"
@@ -388,7 +391,8 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="10dp"
                         android:textSize="11.5sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:labelFor="@+id/spDistrict" />
 
                     <FrameLayout
                         android:id="@+id/districtSpinnerBox"
@@ -407,7 +411,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="48dp"
                         android:layout_marginTop="4dp"
-                        android:hint="Enter your district or city"
+                        android:hint="@string/profile_hint_city"
                         android:imeOptions="actionDone"
                         android:importantForAutofill="no"
                         android:inputType="textCapWords"
@@ -649,6 +653,8 @@
             <!-- 7. Countdown Widget -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnPinWidget"
+
+                android:contentDescription="@string/cd_pin_widget"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
@@ -684,6 +690,8 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSaveStudentProfile"
+
+                android:contentDescription="@string/cd_save_student_profile"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:insetTop="0dp"

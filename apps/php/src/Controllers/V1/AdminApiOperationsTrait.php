@@ -285,7 +285,8 @@ trait AdminApiOperationsTrait
                     $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
                     $stmt->execute([':k' => 'last_cron_sync_exams_at']);
                     $ts = $stmt->fetchColumn();
-                } catch (\Throwable) {
+                } catch (\Throwable $e) {
+                    \App\Support\RequestLogger::log([], true, 'AdminApiOperationsTrait.checkJobs: ' . $e->getMessage());
                     $ts = null;
                 }
             }
@@ -311,7 +312,8 @@ trait AdminApiOperationsTrait
             $stmt = $pdo->prepare('SELECT COUNT(*) FROM site_settings');
             $stmt->execute();
             $stmt->fetchColumn();
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'AdminApiOperationsTrait.deployVersion: ' . $e->getMessage());
             $ready = false;
         }
 

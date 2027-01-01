@@ -166,8 +166,9 @@ object AdminPanelManager {
                 put("liveTests", JSONArray(liveTests))
                 put("questionOverrides", JSONObject(getLocalQuestionOverridesJson(context)))
                 put("questionBankDocs", JSONArray(questionBankDocs))
-                put("activeLiveEvent", activeLiveEvent ?: JSONObject.NULL)
-                put("broadcastNotice", broadcastNotice ?: JSONObject.NULL)
+                // activeLiveEvent and broadcastNotice are intentionally omitted here:
+                // the portal consumes them via onNativeCommunityStateResult (community-state sync),
+                // not via onNativeAdminData. Keeping them here would be dead payload.
                 put("uninstallRequests", JSONArray(uninstallRequests))
                 put("customRoles", JSONArray(customRoles))
                 put("authSettings", authSettings ?: JSONObject.NULL)

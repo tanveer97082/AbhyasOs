@@ -39,6 +39,10 @@ final class HomeworkController
         if ($title === '' || $classId === '' || $subjectId === '' || $dueDate === '') {
             Http::error('Title, class, subject, and due date are required.', 422);
         }
+        if (DateTime::createFromFormat('Y-m-d H:i:s', $dueDate) === false
+            && DateTime::createFromFormat('Y-m-d', $dueDate) === false) {
+            Http::error('dueDate must be a valid date (Y-m-d or Y-m-d H:i:s).', 422);
+        }
 
         $pdo = Database::pdo();
         $stmt = $pdo->prepare(
@@ -158,6 +162,21 @@ final class HomeworkController
         }
 
         $pdo = Database::pdo();
+        $stmt = $pdo->prepare(
+            'SELECT h.max_marks FROM homework_submissions hs
+             JOIN homework h ON h.id = hs.homework_id
+             WHERE hs.id = :sid LIMIT 1'
+        );
+        $stmt->execute([':sid' => $submissionId]);
+        $row = $stmt->fetch();
+        if (!is_array($row)) {
+            Http::error('Submission not found.', 404);
+        }
+        $maxMarks = (int) ($row['max_marks'] ?? 0);
+        if ($maxMarks > 0 && $marks > $maxMarks) {
+            Http::error("marksObtained cannot exceed max_marks ($maxMarks).", 422);
+        }
+
         $stmt = $pdo->prepare(
             'UPDATE homework_submissions SET marks_obtained = :marks, feedback = :fb,
                     status = \'graded\', graded_at = :now WHERE id = :sid'

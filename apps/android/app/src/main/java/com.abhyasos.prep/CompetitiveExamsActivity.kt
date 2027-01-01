@@ -674,9 +674,21 @@ class CompetitiveExamsActivity : AppCompatActivity() {
     private fun makeTierBadge(tier: String): TextView {
         val norm = tier.lowercase(Locale.US)
         val (bgHex, fgHex, label) = when (norm) {
-            "foundation" -> Triple("#DCFCE7", "#166534", if (isEn) "FOUNDATION" else "फ़ाउंडेशन")
-            "board" -> Triple("#EDE9FE", "#5B21B6", if (isEn) "BOARD" else "बोर्ड")
-            else -> Triple("#DBEAFE", "#1E40AF", if (isEn) "COMPETITIVE" else "प्रतियोगी")
+            "foundation" -> Triple(
+                if (pal.isDark) "#14532d" else "#DCFCE7",
+                if (pal.isDark) "#4ade80" else "#166534",
+                if (isEn) "FOUNDATION" else "फ़ाउंडेशन"
+            )
+            "board" -> Triple(
+                if (pal.isDark) "#312e81" else "#EDE9FE",
+                if (pal.isDark) "#a5b4fc" else "#5B21B6",
+                if (isEn) "BOARD" else "बोर्ड"
+            )
+            else -> Triple(
+                if (pal.isDark) "#1e3a8a" else "#DBEAFE",
+                if (pal.isDark) "#bfdbfe" else "#1E40AF",
+                if (isEn) "COMPETITIVE" else "प्रतियोगी"
+            )
         }
         return TextView(this).apply {
             text = label
@@ -696,18 +708,18 @@ class CompetitiveExamsActivity : AppCompatActivity() {
         val (text, bgHex, fgHex) = when {
             effectiveDays != null && effectiveDays > 0 -> Triple(
                 if (isEn) "${effectiveDays}d left" else "$effectiveDays दिन शेष",
-                if (effectiveDays <= 30) "#FEE2E2" else "#ECFDF5",
-                if (effectiveDays <= 30) "#991B1B" else "#065F46"
+                if (effectiveDays <= 30) (if (pal.isDark) "#450a0a" else "#FEE2E2") else (if (pal.isDark) "#064e3b" else "#ECFDF5"),
+                if (effectiveDays <= 30) (if (pal.isDark) "#fca5a5" else "#991B1B") else (if (pal.isDark) "#34d399" else "#065F46")
             )
             effectiveDays == 0 -> Triple(
                 if (isEn) "Today!" else "आज परीक्षा!",
-                "#FEE2E2",
-                "#991B1B"
+                if (pal.isDark) "#450a0a" else "#FEE2E2",
+                if (pal.isDark) "#fca5a5" else "#991B1B"
             )
             examDate.isNotBlank() -> Triple(
                 examDate,
-                "#F1F5F9",
-                "#334155"
+                if (pal.isDark) "#1e293b" else "#F1F5F9",
+                if (pal.isDark) "#cbd5e1" else "#334155"
             )
             else -> return null
         }

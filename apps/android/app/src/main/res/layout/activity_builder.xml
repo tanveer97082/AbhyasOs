@@ -23,7 +23,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/builder_title"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="18sp"
             android:textStyle="bold" />
 
@@ -35,66 +35,80 @@
 
             <Button
                 android:id="@+id/builderBtnUndo"
+
+                android:contentDescription="@string/cd_builder_undo"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_undo"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnRedo"
+
+                android:contentDescription="@string/cd_builder_redo"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_redo"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnPreview"
+
+                android:contentDescription="@string/cd_builder_preview"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_preview_desktop"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnSave"
+
+                android:contentDescription="@string/cd_builder_save"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:backgroundTint="@color/accent_emerald"
                 android:text="@string/builder_save"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnTemplateSave"
+
+                android:contentDescription="@string/cd_builder_template_save"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_template_save"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnTemplateApply"
+
+                android:contentDescription="@string/cd_builder_template_apply"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_template_apply"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
 
             <Button
                 android:id="@+id/builderBtnTemplateDelete"
+
+                android:contentDescription="@string/cd_builder_template_delete"
                 style="?attr/borderlessButtonStyle"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:minWidth="48dp"
                 android:text="@string/builder_template_delete"
-                android:textColor="@color/pure_white" />
+                android:textColor="@color/text_topbar" />
         </LinearLayout>
     </LinearLayout>
 
@@ -114,7 +128,7 @@
             <LinearLayout
                 android:id="@+id/builderPalette"
                 android:layout_width="240dp"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:background="@color/surface_light"
                 android:orientation="vertical"
                 android:padding="8dp">
@@ -137,14 +151,14 @@
 
             <View
                 android:layout_width="1dp"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:background="@color/border_light" />
 
             <!-- Canvas -->
             <LinearLayout
                 android:id="@+id/builderCanvasWrap"
                 android:layout_width="0dp"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:background="@color/surface_light"
                 android:gravity="top|center_horizontal"
@@ -171,14 +185,14 @@
 
             <View
                 android:layout_width="1dp"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:background="@color/border_light" />
 
             <!-- Outline / layers -->
             <LinearLayout
                 android:id="@+id/builderOutline"
                 android:layout_width="260dp"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:background="@color/surface_light"
                 android:orientation="vertical"
                 android:padding="8dp">

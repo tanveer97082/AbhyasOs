@@ -168,13 +168,19 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
     }
 
     setSafeClickListener(binding.notesReaderStage.btnJumpTheory, "Open theory") {
-        notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('theory');", null)
+        if (!isFinishing && !isDestroyed) {
+            notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('theory');", null)
+        }
     }
     setSafeClickListener(binding.notesReaderStage.btnJumpTables, "Open tables and diagrams") {
-        notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('tables');", null)
+        if (!isFinishing && !isDestroyed) {
+            notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('tables');", null)
+        }
     }
     setSafeClickListener(binding.notesReaderStage.btnJumpPyqs, "Open previous questions") {
-        notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('pyqs');", null)
+        if (!isFinishing && !isDestroyed) {
+            notesWebView?.evaluateJavascript("if (window.jumpToNotesSection) window.jumpToNotesSection('pyqs');", null)
+        }
     }
 
     setSafeClickListener(binding.notesReaderStage.btnToggleChapterSearch, "Search chapter") {
@@ -197,6 +203,8 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
             runInChapterSearch(s?.toString().orEmpty(), 0)
         }
         override fun afterTextChanged(s: Editable?) = Unit
+    }.also { watcher ->
+        (this@MainActivityReaderNavigation as MainActivity).chapterSearchTextWatcher = watcher
     })
 
     setSafeClickListener(binding.notesReaderStage.btnSearchPrev, "Find previous match") {
@@ -217,7 +225,7 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
                 ?: return@runUiSafely
             val nowComplete = AppPreferences.toggleChapterCompleted(this, sub.id, ch.id)
             updateCompleteChapterButtonUi()
-            if (dashboardWebViewReady) {
+            if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                 dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
             val isEn = printState.studyMedium == StudyMedium.ENGLISH
@@ -250,7 +258,7 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
                 chapterTitle = ch.titleHindi
             )
             updateBookmarkButtonUi()
-            if (dashboardWebViewReady) {
+            if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                 dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
             Toast.makeText(
@@ -268,7 +276,9 @@ internal fun MainActivity.closeChapterSearchBar() {
         binding.notesReaderStage.chapterSearchBar.visibility = View.GONE
         binding.notesReaderStage.etChapterSearchInput.setText("")
         binding.notesReaderStage.tvSearchMatchCount.text = ""
-        notesWebView?.evaluateJavascript("if (window.clearNotesSearch) window.clearNotesSearch();", null)
+        if (!isFinishing && !isDestroyed) {
+            notesWebView?.evaluateJavascript("if (window.clearNotesSearch) window.clearNotesSearch();", null)
+        }
         updateBackCallbackState()
     }
 }

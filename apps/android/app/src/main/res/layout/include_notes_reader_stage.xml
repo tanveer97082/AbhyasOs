@@ -39,6 +39,7 @@
                 android:text="@string/symbol_back_chevron"
                 android:textColor="@color/text_primary_light"
                 android:textSize="20sp"
+                android:contentDescription="@string/cd_back_to_units"
                 app:cornerRadius="10dp"
                 app:strokeColor="@color/border_light" />
 
@@ -51,7 +52,9 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:paddingStart="11dp"
-                android:paddingEnd="10dp">
+                android:paddingEnd="10dp"
+                android:contentDescription="@string/cd_select_chapter"
+                android:importantForAccessibility="yes">
 
                 <TextView
                     android:id="@+id/tvChapterPickerChevron"
@@ -91,7 +94,7 @@
                 android:paddingStart="11dp"
                 android:paddingEnd="11dp"
                 android:text="@string/btn_quick_download_pdf"
-                android:textColor="@color/pure_white"
+                android:textColor="@color/text_topbar"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 app:backgroundTint="@color/brand_topbar"
@@ -187,7 +190,7 @@
                     android:paddingStart="10dp"
                     android:paddingEnd="10dp"
                     android:text="@string/btn_open_print_studio"
-                    android:textColor="@color/pure_white"
+                    android:textColor="@color/text_topbar"
                     android:textSize="11sp"
                     android:textStyle="bold"
                     app:backgroundTint="@color/brand_topbar"
@@ -317,6 +320,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickFontMinus"
+
+                    android:contentDescription="@string/cd_quick_font_decrease"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="48dp"
                     android:layout_height="48dp"
@@ -343,6 +348,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickFontPlus"
+
+                    android:contentDescription="@string/cd_quick_font_increase"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="48dp"
                     android:layout_height="48dp"
@@ -359,6 +366,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickFontStyle"
+
+                    android:contentDescription="@string/cd_quick_font_style"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -384,6 +393,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickLineSpacing"
+
+                    android:contentDescription="@string/cd_quick_line_spacing"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -402,6 +413,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickPyqFilter"
+
+                    android:contentDescription="@string/cd_quick_pyq_filter"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -420,6 +433,8 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnQuickSections"
+
+                    android:contentDescription="@string/cd_quick_sections"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -472,7 +487,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="6dp"
                 android:layout_marginEnd="6dp"
-                android:text=""
+                android:text="@string/empty_string"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="11sp" />
 
@@ -486,7 +501,8 @@
                 android:minWidth="0dp"
                 android:padding="0dp"
                 android:text="@string/symbol_chevron_up"
-                android:textSize="11sp" />
+                android:textSize="11sp"
+                android:contentDescription="@string/cd_search_previous" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSearchNext"
@@ -498,7 +514,8 @@
                 android:minWidth="0dp"
                 android:padding="0dp"
                 android:text="@string/symbol_chevron_down_solid"
-                android:textSize="11sp" />
+                android:textSize="11sp"
+                android:contentDescription="@string/cd_search_next" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSearchClose"
@@ -510,7 +527,8 @@
                 android:minWidth="0dp"
                 android:padding="0dp"
                 android:text="@string/symbol_close"
-                android:textSize="12sp" />
+                android:textSize="12sp"
+                android:contentDescription="@string/cd_search_close" />
         </LinearLayout>
     </LinearLayout>
 
@@ -586,10 +604,11 @@
             android:paddingStart="14dp"
             android:paddingEnd="14dp"
             android:text="@string/btn_exit_full_screen"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="12sp"
             android:textStyle="bold"
             android:visibility="gone"
+            android:contentDescription="@string/cd_exit_full_screen"
             app:backgroundTint="@color/brand_topbar"
             app:cornerRadius="20dp"
             app:elevation="6dp" />

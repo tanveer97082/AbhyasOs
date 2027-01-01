@@ -124,6 +124,13 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
 
     binding.topAppBar.root.setBackgroundColor(topBarBg)
     binding.topAppBar.btnOpenNavDrawer.setTextColor(topBarInk)
+
+    // Repaint update-ready banner on theme switch so text/button stay visible in night mode
+    val bannerBtnBg = if (isLightTopBar) Color.WHITE else Color.parseColor("#F9FAFB")
+    val bannerBtnInk = if (isLightTopBar) Color.parseColor("#0F4C5C") else Color.parseColor("#111827")
+    binding.updateReadyBanner.tvUpdateReadyLabel.setTextColor(topBarInk)
+    binding.updateReadyBanner.btnBannerInstallUpdate.setTextColor(bannerBtnInk)
+    binding.updateReadyBanner.btnBannerInstallUpdate.backgroundTintList = ColorStateList.valueOf(bannerBtnBg)
     binding.topAppBar.tvTopBarTitle.setTextColor(topBarInk)
     listOf(
         binding.topAppBar.btnTopBarTarget,
@@ -184,7 +191,7 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.notesUnitsBrowser.tvNotesUnitsSubjectTitle.setTextColor(primaryInk)
     binding.notesUnitsBrowser.btnNotesBackToSubjects.setTextColor(primaryInk)
     binding.notesUnitsBrowser.btnNotesBackToSubjects.strokeColor = ColorStateList.valueOf(borderColor)
-    binding.notesUnitsBrowser.btnOpenMultiChapterPicker.setTextColor(accentColor)
+    binding.notesUnitsBrowser.btnOpenMultiChapterPicker.setTextColor(primaryInk)
     binding.notesUnitsBrowser.btnOpenMultiChapterPicker.strokeColor = ColorStateList.valueOf(accentColor)
     binding.notesUnitsBrowser.btnOpenFullBook.backgroundTintList = ColorStateList.valueOf(brandSolid)
 
@@ -204,7 +211,7 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         setStroke(pickerStroke, borderColor)
     }
     binding.notesReaderStage.tvActiveChapterUnitLabel.setTextColor(primaryInk)
-    binding.notesReaderStage.tvChapterPickerChevron.setTextColor(accentColor)
+    binding.notesReaderStage.tvChapterPickerChevron.setTextColor(primaryInk)
 
     binding.notesReaderStage.notesReadingControlsBar.setBackgroundColor(inputBg)
     binding.notesReaderStage.tvQuickFontVal.setTextColor(primaryInk)
@@ -219,8 +226,8 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         btn.setTextColor(primaryInk)
         btn.strokeColor = ColorStateList.valueOf(borderColor)
     }
-    binding.notesReaderStage.btnToggleReadingControls.setTextColor(accentColor)
-    binding.notesReaderStage.btnToggleReadingControls.strokeColor = ColorStateList.valueOf(accentColor)
+    binding.notesReaderStage.btnToggleReadingControls.setTextColor(primaryInk)
+    binding.notesReaderStage.btnToggleReadingControls.strokeColor = ColorStateList.valueOf(borderColor)
 
     binding.notesReaderStage.chapterSearchBar.setBackgroundColor(inputBg)
     binding.notesReaderStage.etChapterSearchInput.setTextColor(primaryInk)
@@ -242,8 +249,8 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         btn.strokeColor = ColorStateList.valueOf(borderColor)
     }
     binding.notesReaderStage.btnOpenPrintStudio.backgroundTintList = ColorStateList.valueOf(brandSolid)
-    binding.notesReaderStage.btnQuickSharePdf.setTextColor(accentColor)
-    binding.notesReaderStage.btnQuickSharePdf.strokeColor = ColorStateList.valueOf(accentColor)
+    binding.notesReaderStage.btnQuickSharePdf.setTextColor(primaryInk)
+    binding.notesReaderStage.btnQuickSharePdf.strokeColor = ColorStateList.valueOf(borderColor)
     binding.notesReaderStage.btnExitFullScreen.backgroundTintList = ColorStateList.valueOf(brandSolid)
 
     renderNotesSubjectsLanding()
@@ -373,6 +380,8 @@ internal fun MainActivity.updateTopBarVisibility() {
     binding.topAppBar.btnAdminTopSignOut.visibility = adminActionsVis
     binding.topAppBar.btnQuickThemeToggle.visibility = View.GONE
     binding.topAppBar.btnOpenSettings.visibility = View.GONE
+    // Role-gated essential top bar actions (Google auth, Download APK, Settings).
+    refreshTopBarActionVisibility()
     binding.bottomNav.visibility = if (
         preLoginLocked || isExamModeActive || isFullScreenReading ||
             (!studentChrome && activeTabId != R.id.nav_tests)
@@ -452,7 +461,7 @@ internal fun MainActivity.setupBottomNavigation() {
                     dashboardPortalLoaded = false
                     dashboardWebViewReady = false
                     loadDashboardPortal()
-                } else if (dashboardWebViewReady) {
+                } else if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                     dashboardWebView?.evaluateJavascript(
                         "if (window.closeAllPortalModals) window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard();",
                         null
@@ -548,7 +557,7 @@ internal fun MainActivity.setupBackHandler() {
                     activeInAppPdfDialog?.dismiss()
                     updateBackCallbackState()
                 }
-                isExamModeActive -> {
+                isExamModeActive && !isFinishing && !isDestroyed -> {
                     testsWebView?.evaluateJavascript(
                         "if (window.onNativeExamBackPressed) window.onNativeExamBackPressed();",
                         null
@@ -640,7 +649,7 @@ internal fun MainActivity.switchTab(tabId: Int) {
                 loadDashboardPortal()
             } else {
                 loadDashboardPortal()
-                if (dashboardWebViewReady) {
+                if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                     when {
                         pendingOpenAuthModalInDashboard -> {
                             pendingOpenAuthModalInDashboard = false
@@ -681,7 +690,7 @@ internal fun MainActivity.switchTab(tabId: Int) {
                     dashboardWebViewReady = false
                     recordTrustedWebViewUrl(wv, communityUrl)
                     wv.loadUrl(communityUrl)
-                } else if (dashboardWebViewReady) {
+                } else if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                     wv.evaluateJavascript("if (window.communityPageLoaded) window.communityPageLoaded();", null)
                 }
             }
@@ -703,7 +712,7 @@ internal fun MainActivity.switchTab(tabId: Int) {
         }
         R.id.nav_revision -> {
             loadRevisionPortal()
-            if (revisionWebViewReady) {
+            if (revisionWebViewReady && !isFinishing && !isDestroyed) {
                 if (pendingOpenFlashcardsInRevision) {
                     pendingOpenFlashcardsInRevision = false
                     revisionWebView?.evaluateJavascript("if (window.openPortalFlashcards) window.openPortalFlashcards();", null)

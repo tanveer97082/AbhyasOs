@@ -33,7 +33,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="📱"
+                android:text="@string/icon_reading_screen"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -53,7 +53,8 @@
                     android:text="@string/switch_keep_screen_awake"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
-                    android:textStyle="bold" />
+                    android:textStyle="bold"
+                    android:labelFor="@+id/switchKeepScreenAwake" />
 
                 <TextView
                     android:id="@+id/tvKeepAwakeSub"
@@ -62,7 +63,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Stay awake in notes &amp; exams"
+                    android:text="@string/settings_reading_keep_awake_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -100,7 +101,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="📳"
+                android:text="@string/icon_reading_haptic"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -120,7 +121,8 @@
                     android:text="@string/switch_haptic_feedback"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
-                    android:textStyle="bold" />
+                    android:textStyle="bold"
+                    android:labelFor="@+id/switchHapticFeedback" />
 
                 <TextView
                     android:id="@+id/tvHapticSub"
@@ -129,7 +131,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Tactile vibration on MCQ tap"
+                    android:text="@string/settings_reading_haptic_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -152,6 +154,10 @@
         <!-- Row 3: Study Reminders & Quiet Hours -->
         <LinearLayout
             android:id="@+id/rowStudyReminders"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_study_reminders_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -170,7 +176,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🔔"
+                android:text="@string/icon_reading_notifications"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -198,7 +204,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Disabled"
+                    android:text="@string/settings_notifications_status"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -207,7 +213,7 @@
                 android:id="@+id/tvRemindersChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -222,6 +228,10 @@
         <!-- Row 4: Focus Shield & Widget -->
         <LinearLayout
             android:id="@+id/rowFocusShield"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_focus_shield_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -240,7 +250,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🛡️"
+                android:text="@string/icon_reading_focus"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -268,7 +278,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Reels &amp; Shorts blocker · PIN · Widget"
+                    android:text="@string/settings_reading_focus_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -287,7 +297,7 @@
                 android:id="@+id/tvFocusChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>

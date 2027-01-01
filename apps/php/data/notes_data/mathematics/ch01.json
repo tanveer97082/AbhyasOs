@@ -1,0 +1,49 @@
+{
+  "id": 1,
+  "unitId": "math10-u1",
+  "unitLabel": "इकाई I · संख्या पद्धति",
+  "titleHindi": "वास्तविक संख्याएँ",
+  "titleEnglish": "Real Numbers",
+  "bsebMarksRange": "3 अंक",
+  "overview": "यह अध्याय वास्तविक संख्याओं, अभाज्य अभाज्य गुणनखण्ड, यूक्लिड के विभाजन लेम्मा और अपरिमेय संख्याओं का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of real numbers, Euclid's division lemma, the Fundamental Theorem of Arithmetic, and irrational numbers.",
+  "language": "hi",
+  "publishStatus": "published",
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "keyPointGroups": [
+    {
+      "heading": "वास्तविक संख्याएँ — मुख्य अवधारणाएँ",
+      "points": [
+        "अभाज्य गुणनखण्ड: हर संयुक्त संख्या को अभाज्य संख्याओं के गुणनफल के रूप में अद्वितीय रूप से लिखा जा सकता है।",
+        "यूक्लिड का विभाजन लेम्मा: किन्हीं दो धनात्मक पूर्णांकों a और b के लिए, ऐसे विशिष्ट पूर्णांक q और r मौजूद होते हैं कि a = bq + r, जहां 0 ≤ r < b.।",
+        "अपरिमेय संख्या: ऐसी संख्या जिसे दो पूर्णांकों के अनुपात के रूप में व्यक्त नहीं किया जा सकता, जैसे √2 और π.।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Real Numbers — Key Concepts",
+      "points": [
+        "Fundamental Theorem of Arithmetic: Every composite number can be expressed uniquely as a product of prime numbers.",
+        "Euclid's Division Lemma: For any two positive integers a and b, there exist unique whole numbers q and r such that a = bq + r, where 0 ≤ r < b.",
+        "Irrational number: A number that cannot be expressed as a ratio of two integers, such as √2 and π."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "1-def-1",
+      "term": "वास्तविक संख्या",
+      "englishTerm": "Real Number",
+      "definition": "परिमेय और अपरिमेय संख्याओं का समूह वास्तविक संख्याएँ कहलाता है।",
+      "definitionEn": "The set of rational and irrational numbers is called real numbers."
+    },
+    {
+      "id": "1-def-2",
+      "term": "अपरिमेय संख्या",
+      "englishTerm": "Irrational Number",
+      "definition": "ऐसी संख्या जिसे p/q रूप में नहीं लिखा जा सकता, जहाँ p और q पूर्णांक हैं और q ≠ 0.।",
+      "definitionEn": "A number that cannot be written in p/q form where p and q are integers and q ≠ 0."
+    }
+  ]
+}

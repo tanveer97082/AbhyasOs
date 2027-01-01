@@ -23,7 +23,7 @@ $classes = Catalog::all();
         <button id="btnToggleCreateGroup" type="button" class="btn btn-small" data-i18n="commNewGroup" hidden>+ New Group</button>
       </div>
 
-      <form id="createGroupForm" class="mini-form" hidden>
+      <form id="createGroupForm" class="mini-form" hidden method="post" action="/api/v1/community/groups">
       <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <input type="text" name="name" id="newGroupName" required minlength="2" maxlength="120"
                data-i18n-placeholder="commGroupNamePh" placeholder="e.g. Patna Physics Batch" />
@@ -37,10 +37,10 @@ $classes = Catalog::all();
           </select>
           <input type="text" id="newGroupSubject" value="physics" maxlength="64" data-i18n-placeholder="commGroupSubPh" placeholder="Subject (e.g. physics)" />
           <select id="newGroupTier" aria-label="Tier">
-            <option value="board">Board</option>
-            <option value="foundation">Foundation</option>
-            <option value="neet">NEET</option>
-            <option value="jee">JEE</option>
+            <option value="board" data-i18n="commTierBoard">Board</option>
+            <option value="foundation" data-i18n="commTierFoundation">Foundation</option>
+            <option value="neet" data-i18n="commTierNeet">NEET</option>
+            <option value="jee" data-i18n="commTierJee">JEE</option>
           </select>
         </div>
         <button type="submit" class="btn btn-small btn-primary" style="width:100%;" data-i18n="commCreateGroup">Create Group</button>
@@ -72,7 +72,7 @@ $classes = Catalog::all();
       <div id="chatMessages" class="community-messages" hidden></div>
 
       <div id="replyBanner" class="community-reply-banner" hidden>
-        <span id="replyBannerText">Replying to message…</span>
+        <span id="replyBannerText" data-i18n="commReplyingTo">Replying to message…</span>
         <button id="btnCancelReply" type="button" class="btn btn-sm" data-i18n="commCancel">Cancel</button>
       </div>
 

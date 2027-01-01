@@ -1,0 +1,42 @@
+{
+  "id": 1,
+  "unitId": "urd10-u1",
+  "unitLabel": "इकाई I · اردو", 
+  "titleHindi": "अलिफ़ बے पے",
+  "titleEnglish": "Alif Bay Pay",
+  "bsebMarksRange": "3 अंक",
+  "overview": "यह अध्याय उर्दू वर्णमाला के मूल अक्षरों और उच्चारण का परिचय है।",
+  "overviewEn": "This chapter introduces the basic letters and pronunciation of the Urdu alphabet.",
+  "language": "ur",
+  "publishStatus": "published",
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "keyPointGroups": [
+    {
+      "heading": "اردو الفاظ — بنیادی تصورات",
+      "points": [
+        "اردو میں تत्तीس حروف تہجی ہوتے ہیں۔",
+        "ہر حرف کی اپنی ایک مخصوص آواز ہوتی ہے۔",
+        "اردو دائیں سے بائیں طرف لکھی جاتی ہے۔"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Urdu Alphabet — Key Concepts",
+      "points": [
+        "Urdu has thirty-six letters of the alphabet.",
+        "Each letter has its own distinct sound.",
+        "Urdu is written from right to left."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "1-def-1",
+      "term": "الف",
+      "englishTerm": "Alif",
+      "definition": "اردو حروف تہجی کا پہلا حرف ہے۔",
+      "definitionEn": "The first letter of the Urdu alphabet."
+    }
+  ]
+}

@@ -64,8 +64,9 @@ sealed class ApkInstallResult {
  */
 object GitHubUpdater {
 
+    private const val GITHUB_REPO = "tanveer97082/AbhyasOs"
     private const val LATEST_RELEASE_API =
-        "https://api.github.com/repos/tanveer97082/AbhyasOs/releases/latest"
+        "https://api.github.com/repos/$GITHUB_REPO/releases/latest"
     private const val STARTUP_CHECK_INTERVAL_MS = 6L * 60L * 60L * 1000L // 6 hours
     private const val MAX_API_RESPONSE_CHARS = 1_000_000
     private const val MAX_APK_BYTES = 200L * 1024L * 1024L
@@ -174,7 +175,7 @@ object GitHubUpdater {
             val releaseName = json.optString("name").trim().ifEmpty { tagName }
             val releaseNotes = json.optString("body").trim().ifEmpty { "Latest stability improvements and offline Bihar Board content updates." }
             val rawHtmlUrl = json.optString("html_url").trim()
-            val htmlUrl = if (isAllowedGitHubUrl(rawHtmlUrl)) rawHtmlUrl else "https://github.com/tanveer97082/AbhyasOs/releases"
+            val htmlUrl = if (isAllowedGitHubUrl(rawHtmlUrl)) rawHtmlUrl else "https://github.com/$GITHUB_REPO/releases"
             val publishedAt = json.optString("published_at").trim().take(10)
 
             val assets = json.optJSONArray("assets")

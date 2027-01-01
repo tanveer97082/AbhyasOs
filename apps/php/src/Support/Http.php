@@ -125,20 +125,28 @@ final class Http
         $publicDir = dirname(__DIR__, 2) . '/public';
         $srcFull = $publicDir . $clean;
         $srcMtime = is_file($srcFull) ? @filemtime($srcFull) : false;
+        // Prefer built dist/ bundles only in production. In every other
+        // environment always serve the source file so a stale dist/ build can
+        // never shadow fixed source code. Defaults to production behaviour.
+        $preferDist = strtolower(Env::get('APP_ENV', 'production')) === 'production';
 
         if (str_starts_with($clean, '/assets/js/') && !str_starts_with($clean, '/assets/js/dist/')) {
-            $distRel = '/assets/js/dist/' . substr($clean, strlen('/assets/js/'));
-            $distFull = $publicDir . $distRel;
-            $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
-            if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
-                return $distRel . '?v=' . $distMtime;
+            if ($preferDist) {
+                $distRel = '/assets/js/dist/' . substr($clean, strlen('/assets/js/'));
+                $distFull = $publicDir . $distRel;
+                $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
+                if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
+                    return $distRel . '?v=' . $distMtime;
+                }
             }
         } elseif (str_starts_with($clean, '/assets/css/') && !str_starts_with($clean, '/assets/css/dist/')) {
-            $distRel = '/assets/css/dist/' . substr($clean, strlen('/assets/css/'));
-            $distFull = $publicDir . $distRel;
-            $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
-            if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
-                return $distRel . '?v=' . $distMtime;
+            if ($preferDist) {
+                $distRel = '/assets/css/dist/' . substr($clean, strlen('/assets/css/'));
+                $distFull = $publicDir . $distRel;
+                $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
+                if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
+                    return $distRel . '?v=' . $distMtime;
+                }
             }
         }
 

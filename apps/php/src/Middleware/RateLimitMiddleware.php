@@ -8,7 +8,9 @@ use App\Config\Env;
 use App\Support\Http;
 
 /**
- * PDO-backed sliding-window rate limiter keyed by hashed client IP + route bucket.
+ * PDO-backed fixed-window rate limiter keyed by authenticated userId when a
+ * session exists (falls back to client IP), so users behind a shared NAT/CGNAT
+ * do not share one bucket and trigger collateral 429s for each other.
  */
 final class RateLimitMiddleware
 {
@@ -18,7 +20,9 @@ final class RateLimitMiddleware
         $maxHits = max(5, $maxOverride ?? Env::int('RATE_LIMIT_MAX', 120));
         $now = time();
         $windowStart = (int) (floor($now / $windowSec) * $windowSec);
-        $key = hash('sha256', Http::clientIp() . '|' . $bucket);
+        $uid = (int) ($_SESSION['uid'] ?? 0);
+        $identity = $uid > 0 ? 'u|' . $uid : 'ip|' . Http::clientIp();
+        $key = hash('sha256', $identity . '|' . $bucket);
 
         $pdo = Database::pdo();
         $driver = Database::driver();

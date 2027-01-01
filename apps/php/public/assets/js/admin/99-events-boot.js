@@ -73,6 +73,11 @@ document.querySelectorAll('[data-close-modal]').forEach((btn) => {
 document.getElementById('wpConfirmOkBtn')?.addEventListener('click', async () => {
   const fn = confirmCallback;
   confirmCallback = null;
+  if (typeof confirmResolve === 'function' && !confirmDone) {
+    confirmDone = true;
+    confirmResolve(true);
+    confirmResolve = null;
+  }
   closeModal('wpConfirmModal');
   if (typeof fn === 'function') await fn();
 });

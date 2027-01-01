@@ -258,20 +258,20 @@ final class AdminController
             return;
         }
         $dir = dirname($path);
-        if (!is_dir($dir) && !@mkdir($dir, 0777, true)) {
+        if (!is_dir($dir) && !@mkdir($dir, 0750, true)) {
             return;
         }
         $record = ['data' => $payload, 'fetchedAt' => (int) time() * 1000];
         $json = json_encode($record, JSON_UNESCAPED_UNICODE);
         if ($json !== false) {
-            @file_put_contents($path, $json);
+            @file_put_contents($path, $json, LOCK_EX);
         }
     }
 
     private function overviewCachePath(string $role): string
     {
         $dir = Env::baseDir() . '/data/cache';
-        if (!is_dir($dir) && !@mkdir($dir, 0777, true) && !is_dir($dir)) {
+        if (!is_dir($dir) && !@mkdir($dir, 0750, true) && !is_dir($dir)) {
             return '';
         }
         return $dir . '/admin_overview_' . $role . '.json';

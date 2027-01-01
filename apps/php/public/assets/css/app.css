@@ -733,20 +733,20 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
 .toast {
   pointer-events: auto;
   padding: 11px 14px; border-radius: 8px;
-  background: #111318; color: #f8fafc; font-size: 13px; font-weight: 500;
-  border: 1px solid #1e2430; box-shadow: var(--shadow-md);
+  background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 500;
+  border: 1px solid var(--border-strong); box-shadow: var(--shadow-md);
   transform: translateY(-6px); opacity: 0;
   transition: transform 180ms ease, opacity 180ms ease;
 }
 .toast.is-open { transform: translateY(0); opacity: 1; }
-.toast.is-ok { background: #064e3b; border-color: #059669; }
-.toast.is-error { background: #7f1d1d; border-color: #b91c1c; }
+.toast.is-ok { background: var(--ok-soft); color: var(--ok-ink); border-color: var(--ok); }
+.toast.is-error { background: var(--danger-soft); color: var(--danger-ink); border-color: var(--danger); }
 .toast-update {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
 }
 .toast-update-msg { flex: 1; min-width: 0; line-height: 1.35; }
 .toast-update-actions { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
-.toast-update-dismiss { color: #cbd5e1; padding: 0 8px; min-width: 30px; font-size: 16px; }
+.toast-update-dismiss { color: var(--muted); padding: 0 8px; min-width: 30px; font-size: 16px; }
 
 /* Offline Status Bar */
 .offline-status-bar {

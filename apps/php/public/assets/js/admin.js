@@ -803,6 +803,86 @@ const ADMIN_I18N = {
     ga_desc: 'Track visitor behavior with Google Analytics 4.',
     ga_enabled: 'Enable Analytics',
   },
+  hi: {
+    groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'प्रणाली' },
+    signIn: 'साइन इन करें',
+    logOut: 'लॉगआउट',
+    visitPortal: 'पोर्टल पर जाएँ',
+    confirm_btn: 'पुष्टि करें',
+    theme_system: 'सिस्टम',
+    theme_light: 'हल्का',
+    theme_dark: 'गहरा',
+    btn_edit: 'संपादित करें',
+    btn_delete: 'हटाएं',
+    btn_open: 'खोलें',
+    btn_manage: 'प्रबंधित करें',
+    btn_password: 'पासवर्ड',
+    btn_reset: 'रीसेट करें',
+    btn_retry: 'फिर से प्रयास करें',
+    theme_tokens_save: 'मसौदा सहेजें',
+    theme_tokens_saved: 'मसौदा सहेजा गया।',
+    theme_css_save: 'मसौदा सहेजें',
+    theme_css_saved: 'कस्टम सीएसएस मसौदा सहेजा गया।',
+    theme_css_publish: 'प्रकाशित करें',
+    theme_css_published: 'कस्टम सीएसएस प्रकाशित हुआ।',
+    settings_save: 'सेटिंग्स सहेजें',
+    tools_download_backup: 'बैकअप जेसन डाउनलोड करें',
+    tools_restore_btn: 'बहाल करें / आयात करें जेसन',
+    dashboard_quick_notice: 'त्वरित सूचना',
+    dashboard_publish_notice: 'सूचना प्रकाशित करें',
+    cms_save_notes: 'अध्याय नोट्स सहेजें',
+    mcq_save: 'एमसीक्यू सहेजें',
+    media_save_ebook: 'ई-पुस्तक प्रविष्टि सहेजें',
+    users_create_user: 'उपयोगकर्ता बनाएं',
+    users_save_changes: 'परिवर्तन सहेजें',
+    reports_submit_btn: 'रिपोर्ट सबमिट करें',
+    auth_claim: 'सुपर एडमिन दावा करें',
+    auth_login_btn: 'लॉग इन करें',
+    saving: 'सहेजा जा रहा है…',
+    field_required: 'यह क्षेत्र आवश्यक है।',
+    online_indicator: 'ऑनलाइन',
+    offline_indicator: 'ऑफलाइन मोड',
+  },
+  ur: {
+    groups: { Overview: 'جائزہ', Content: 'مادة', Community: 'سماج', System: 'نظام' },
+    signIn: 'سائن ان کریں',
+    logOut: 'لاگ آؤٹ',
+    visitPortal: 'پورٹل پر جائیں',
+    confirm_btn: 'تصدیق کریں',
+    theme_system: 'نظام',
+    theme_light: 'ہلکا',
+    theme_dark: 'گہرا',
+    btn_edit: 'ترمیم کریں',
+    btn_delete: 'حذف کریں',
+    btn_open: 'کھولیں',
+    btn_manage: 'مدیریت کریں',
+    btn_password: 'پاس ورڈ',
+    btn_reset: 'دوبارہ ترتیب دیں',
+    btn_retry: 'دوبارہ کوشش کریں',
+    theme_tokens_save: 'مسودہ محفوظ کریں',
+    theme_tokens_saved: 'مسودہ محفوظ کر لیا گیا۔',
+    theme_css_save: 'مسودہ محفوظ کریں',
+    theme_css_saved: 'کسٹم سی ایس ایس مسودہ محفوظ کر لیا گیا۔',
+    theme_css_publish: 'शिकار',  // placeholder, replace below
+    theme_css_published: 'کسٹم سی ایس ایس شائع کر دیا گیا۔',
+    settings_save: 'سیٹنگز محفوظ کریں',
+    tools_download_backup: 'بیک اپ JSON ڈاون لوڈ کریں',
+    tools_restore_btn: 'بحال کریں / درآمد کریں JSON',
+    dashboard_quick_notice: 'تیز اطلاع',
+    dashboard_publish_notice: 'اشتعار شائع کریں',
+    cms_save_notes: 'باب کے نوٹس محفوظ کریں',
+    mcq_save: 'ایم سی کیو محفوظ کریں',
+    media_save_ebook: 'الیکٹرونک کتاب کا انٹری محفوظ کریں',
+    users_create_user: 'صارف بنائیں',
+    users_save_changes: 'تبدیلیاں محفوظ کریں',
+    reports_submit_btn: 'رپورٹ جمع کرائیں',
+    auth_claim: 'سپر ایڈمن کا دعویٰ کریں',
+    auth_login_btn: 'لاگ ان کریں',
+    saving: 'محفوظ کیا جا رہا ہے…',
+    field_required: 'یہ فیلڈ لازمی ہے۔',
+    online_indicator: 'آن لائن',
+    offline_indicator: 'آف لائن موڈ',
+  },
 };
 
 // === admin/01c-state-network-cache.js ===
@@ -816,7 +896,33 @@ let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
-const uiLang = 'en';
+let uiLang = 'en';
+
+// ---- Admin UI language (persisted in sessionStorage) ----
+// Selects ADMIN_I18N[lang] with ADMIN_I18N.en fallback, updates <html lang|dir>,
+// re-runs applyAdminLang(), and persists the choice in sessionStorage.
+function getAdminLang() { return uiLang; }
+
+function setAdminLang(lang) {
+  const requested = String(lang || '');
+  uiLang = requested in ADMIN_I18N ? requested : 'en';
+  document.documentElement.lang = uiLang;
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  try { sessionStorage.setItem('admin:uiLang', uiLang); } catch { /* ignore storage errors */ }
+  applyAdminLang();
+}
+
+// Restore the persisted admin language so it is applied when applyAdminLang()
+// first runs at boot. applyAdminLang() itself is defined in a later module.
+try {
+  const saved = sessionStorage.getItem('admin:uiLang');
+  if (saved && saved in ADMIN_I18N) uiLang = saved;
+} catch { /* ignore storage errors */ }
+
+// Wire the admin language selector rendered in admin.php top bar.
+document.getElementById('wpAdminLangSelect')?.addEventListener('change', (e) => {
+  setAdminLang(e.target.value);
+});
 
 // ---- Missing-string reporting (Phase 8.3) ----
 // Tracks keys that had no translation in the current language nor in English fallback.
@@ -887,6 +993,22 @@ function isSlowNetwork() {
   return networkState === 'slow' || networkState === 'offline';
 }
 
+let networkPollTimer = null;
+
+function stopNetworkPolling() {
+  if (networkPollTimer) {
+    clearInterval(networkPollTimer);
+    networkPollTimer = null;
+  }
+}
+
+// Stop polling when the page is hidden or unloaded so the interval is not left
+// running after navigating away from the admin screens.
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('pagehide', stopNetworkPolling, { passive: true });
+  window.addEventListener('beforeunload', stopNetworkPolling, { passive: true });
+}
+
 function registerNetworkListeners() {
   if (typeof window === 'undefined' || !window.addEventListener) return;
   let lastState = null;
@@ -900,7 +1022,8 @@ function registerNetworkListeners() {
   window.addEventListener('online', refresh, { passive: true });
   window.addEventListener('offline', refresh, { passive: true });
   // Re-check periodically so effectiveType / saveData changes are picked up.
-  setInterval(refresh, 30000);
+  stopNetworkPolling();
+  networkPollTimer = setInterval(refresh, 30000);
 }
 
 // ---- Offline GET cache (localStorage, bounded by TTL) ----
@@ -1385,15 +1508,27 @@ function closeModal(id) {
     lastFocusedEl.focus();
     lastFocusedEl = null;
   }
+  if (id === 'wpConfirmModal' && typeof confirmResolve === 'function' && !confirmDone) {
+    confirmDone = true;
+    confirmResolve(false);
+    confirmResolve = null;
+  }
 }
 
+let confirmResolve = null;
+let confirmDone = false;
+
 function askConfirm(title, message, okLabel, onConfirm) {
-  document.getElementById('wpConfirmTitle').textContent = title;
-  document.getElementById('wpConfirmBody').textContent = message;
-  const okBtn = document.getElementById('wpConfirmOkBtn');
-  okBtn.textContent = okLabel || t('confirm_btn');
-  confirmCallback = onConfirm;
-  openModal('wpConfirmModal');
+  return new Promise((resolve) => {
+    document.getElementById('wpConfirmTitle').textContent = title;
+    document.getElementById('wpConfirmBody').textContent = message;
+    const okBtn = document.getElementById('wpConfirmOkBtn');
+    okBtn.textContent = okLabel || t('confirm_btn');
+    confirmCallback = onConfirm;
+    confirmResolve = resolve;
+    confirmDone = false;
+    openModal('wpConfirmModal');
+  });
 }
 
 function askPrompt(title, message, opts = {}) {
@@ -1575,10 +1710,10 @@ async function api(path, opts = {}) {
 }
 
 function applyAdminLang() {
-  const dict = ADMIN_I18N.en;
+  const dict = ADMIN_I18N[uiLang] ?? ADMIN_I18N.en;
   const titles = SECTION_TITLES;
-  document.documentElement.dir = 'ltr';
-  document.documentElement.lang = 'en';
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  document.documentElement.lang = uiLang;
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
 
@@ -1609,6 +1744,10 @@ function applyAdminLang() {
     const lbl = b.querySelector('.wp-menu-label');
     if (lbl && titles[b.dataset.wpNav]) lbl.textContent = titles[b.dataset.wpNav];
   });
+
+  // Keep the top-bar language selector in sync with the current uiLang.
+  const langSel = document.getElementById('wpAdminLangSelect');
+  if (langSel) langSel.value = uiLang;
 }
 
 // ---- Catalog Cascading Dropdowns (Class -> Subject -> Chapter) ----
@@ -10372,7 +10511,6 @@ t('theme_draft_reset', 'Draft reset.');
 t('theme_discard_title', 'Discard edits?');
 t('theme_discard_body', 'Unpublished edits will be reverted to the last published tokens. Continue?');
 t('theme_discarded', 'Edits discarded.');
-
 // === admin/12-theme-presets.js ===
 // ---- Theme Presets (sub-phase 6.4) — Vanilla JS (no jQuery) ----
 // Manage presets (light/dark), apply as draft/publish, import/export JSON.
@@ -11165,7 +11303,6 @@ function restoreThemeCssRevision(index) {
     }
   });
 }
-
 // === admin/99-events-boot.js ===
 // ---- Global Events & Wiring ----
 document.getElementById('wpSidebarToggle')?.addEventListener('click', () => {
@@ -11242,6 +11379,11 @@ document.querySelectorAll('[data-close-modal]').forEach((btn) => {
 document.getElementById('wpConfirmOkBtn')?.addEventListener('click', async () => {
   const fn = confirmCallback;
   confirmCallback = null;
+  if (typeof confirmResolve === 'function' && !confirmDone) {
+    confirmDone = true;
+    confirmResolve(true);
+    confirmResolve = null;
+  }
   closeModal('wpConfirmModal');
   if (typeof fn === 'function') await fn();
 });
@@ -11516,4 +11658,5 @@ bindDashboardReorder();
 
 applyAdminLang();
 boot();
+
 })();

@@ -41,6 +41,17 @@ final class TimetableController
             $subjectId === '' || $startTime === '' || $endTime === '') {
             Http::error('Class, day, period, subject, start time, and end time are required.', 422);
         }
+        $validDays = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+        if (!in_array($dayOfWeek, $validDays, true)) {
+            Http::error('dayOfWeek must be a weekday name (Monday..Sunday).', 422);
+        }
+        $timeRe = '/^([01]\d|2[0-3]):[0-5]\d$/';
+        if (preg_match($timeRe, $startTime) !== 1 || preg_match($timeRe, $endTime) !== 1) {
+            Http::error('startTime and endTime must be in HH:MM format.', 422);
+        }
+        if ($startTime >= $endTime) {
+            Http::error('startTime must be before endTime.', 422);
+        }
 
         $pdo = Database::pdo();
         // Check for conflicts (same class, same day, same period)

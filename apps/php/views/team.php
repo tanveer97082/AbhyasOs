@@ -17,7 +17,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
   </div>
 
   <div class="grid-2 team-hub-grid">
-    <form id="teamCreateForm" class="card stack">
+    <form id="teamCreateForm" class="card stack" method="post" action="/api/team/create">
     <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
       <span class="badge">TEAM TEST HUB</span>
       <h2>Create a Team Room</h2>
@@ -65,7 +65,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
       <button type="submit" class="btn btn-primary">Create Team &amp; Get Invite Link</button>
     </form>
 
-    <form id="teamJoinForm" class="card stack">
+    <form id="teamJoinForm" class="card stack" method="post" action="/api/team/join">
     <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
       <span class="badge badge-spark">JOIN BY CODE</span>
       <h2>Join or View Lobby</h2>
@@ -78,7 +78,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
         <button type="submit" class="btn btn-primary">Join Room</button>
         <button type="button" id="teamLookupBtn" class="btn">View Lobby &amp; Leaderboard</button>
       </div>
-      <p id="teamStatus" class="status" role="status"></p>
+      <p id="teamStatus" class="status alert alert-secondary" role="status"></p>
     </form>
   </div>
 
@@ -88,7 +88,7 @@ $ssrClassVal = (string) ($ssrClass ?? 'class12');
         <h2 id="myTeamsHeading" style="margin:0;">My Team Rooms</h2>
         <p class="muted" id="myTeamsSub" style="margin:2px 0 0;">Rooms you created or joined — open a lobby or launch a synced team test in one tap.</p>
       </div>
-      <button type="button" id="myTeamsRefreshBtn" class="btn btn-sm btn-ghost">Refresh</button>
+      <button type="button" id="myTeamsRefreshBtn" class="btn btn-sm btn-outline-secondary">Refresh</button>
     </div>
     <div id="myTeamsList" class="stack"></div>
   </div>

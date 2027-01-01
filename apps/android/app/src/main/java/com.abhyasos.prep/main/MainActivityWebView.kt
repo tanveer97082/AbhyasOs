@@ -276,7 +276,7 @@ private fun MainActivity.setupCommonWebView(
     ws.useWideViewPort = allowZoom
     ws.loadWithOverviewMode = allowZoom
     ws.textZoom = if (isNotesReader) 100 else portalZoom
-    ws.cacheMode = WebSettings.LOAD_NO_CACHE
+    ws.cacheMode = WebSettings.LOAD_DEFAULT
     ws.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
 
     runCatching {
@@ -310,13 +310,14 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
                 val offlineFile = OfflineClassContentManager.offlineFileFor(this, rel)
                 if (offlineFile != null && offlineFile.isFile && offlineFile.length() > 2L) {
                     runCatching {
+                        val bytes = offlineFile.readBytes()
                         return WebResourceResponse(
                             "application/json",
                             "utf-8",
                             200,
                             "OK",
                             mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
-                            FileInputStream(offlineFile)
+                            ByteArrayInputStream(bytes)
                         )
                     }
                 }
@@ -339,13 +340,14 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
             val savedFile = OfflineClassContentManager.resolveSavedContentFile(this, reqPath)
             if (savedFile != null && savedFile.isFile && savedFile.length() > 2L) {
                 runCatching {
+                    val bytes = savedFile.readBytes()
                     return WebResourceResponse(
                         "application/json",
                         "utf-8",
                         200,
                         "OK",
                         mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
-                        FileInputStream(savedFile)
+                        ByteArrayInputStream(bytes)
                     )
                 }
             }
@@ -423,6 +425,7 @@ internal fun MainActivity.ensureDashboardWebView(): WebView? {
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             super.onPageStarted(view, url, favicon)
             recordTrustedWebViewUrl(view, url)
+            if (!isFinishing && !isDestroyed) binding.dashboardLoadingIndicator.visibility = View.VISIBLE
         }
 
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
@@ -437,6 +440,7 @@ internal fun MainActivity.ensureDashboardWebView(): WebView? {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
             recordTrustedWebViewUrl(view, url)
+            binding.dashboardLoadingIndicator.visibility = View.GONE
             dashboardWebViewReady = true
             updateBackCallbackState()
             pushNativeStateToWebView(view)
@@ -696,13 +700,15 @@ internal fun MainActivity.configureWebViews() {
 
 internal fun MainActivity.releaseWebView(wv: WebView?) {
     if (wv == null) return
-    trustedWebViewUrls.remove(System.identityHashCode(wv))
+    trustedWebViewUrls.remove(wv)
     runCatching {
         (wv.parent as? ViewGroup)?.removeView(wv)
         wv.stopLoading()
         wv.loadUrl("about:blank")
         wv.clearHistory()
         wv.removeJavascriptInterface("AndroidBridge")
+        wv.webViewClient = null
+        wv.webChromeClient = null
         wv.destroy()
     }.onFailure { Log.w("MainActivity", "Could not destroy WebView cleanly", it) }
 }
@@ -871,7 +877,7 @@ internal fun MainActivity.loadTestsPortal() {
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: String): Boolean {
     Log.e("MainActivity", "$section WebView renderer exited")
-    if (view != null) trustedWebViewUrls.remove(System.identityHashCode(view))
+    if (view != null) trustedWebViewUrls.remove(view)
     when (section) {
         "Dashboard" -> {
             dashboardWebViewReady = false
@@ -906,7 +912,20 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
 
     if (!isFinishing && !isDestroyed && rendererRecoveryAttempts == 0) {
         rendererRecoveryAttempts = 1
-        recreate()
+        // Do not recreate() the whole Activity — that abandons the user's tab context
+        // (notes being read, test in progress). Show a fallback and let the user reopen
+        // the section, preserving all other WebViews.
+        val fallback = TextView(this).apply {
+            text = "$section content stopped unexpectedly. Reopen this section to try again."
+            setPadding(24, 24, 24, 24)
+            setTextColor(android.graphics.Color.RED)
+            textSize = 14f
+        }
+        parent?.addView(
+            fallback,
+            ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+        )
+        showActionError("$section content stopped. The app is still running.")
     } else if (parent != null) {
         val fallback = TextView(this).apply {
             text = "$section content stopped unexpectedly. Reopen this section to try again."
@@ -925,8 +944,15 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
 internal fun MainActivity.showWebViewError(view: WebView?, section: String) {
     Log.e("MainActivity", "$section page failed to load")
     val safeView = view ?: return
-    trustedWebViewUrls.remove(System.identityHashCode(safeView))
-    val html = "<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:#334155\">$section could not be loaded. Please close and reopen this section.</body>"
+    trustedWebViewUrls.remove(safeView)
+    val html = buildString {
+        append("<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:#334155;text-align:center\">")
+        append("$section could not be loaded.")
+        append("<br><br>")
+        append("<button style=\"padding:10px 18px;font-size:15px;cursor:pointer\" onclick=\"location.reload()\">Retry</button>")
+        append("<br><br><span style=\"font-size:13px;color:#64748b\">Or close this section and reopen it to try again.</span>")
+        append("</body>")
+    }
     runCatching {
         safeView.loadDataWithBaseURL(APP_ASSETS_BASE_URL, html, "text/html", "UTF-8", null)
     }.onFailure { Log.e("MainActivity", "Unable to display WebView fallback", it) }

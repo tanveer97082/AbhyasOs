@@ -150,6 +150,19 @@ internal fun MainActivity.cleanupMainActivityResources() {
             webView.destroy()
         }.onFailure { Log.w("MainActivity", "Could not release temporary print WebView", it) }
     }
+    // Dismiss Print Studio modal if showing, to avoid leaking the dialog/binding
+    // references across activity destruction / config changes.
+    runCatching { activeStudioDialog?.dismiss() }
+    activeStudioBinding = null
+    activeStudioDialog = null
+    // Dismiss sign-out confirmation dialog if showing
+    runCatching { this@cleanupMainActivityResources.signOutDialog?.dismiss() }
+    this@cleanupMainActivityResources.signOutDialog = null
+    // Remove chapter search TextWatcher to avoid duplicate listeners on reader re-open
+    this@cleanupMainActivityResources.chapterSearchTextWatcher?.let { watcher ->
+        binding.notesReaderStage.etChapterSearchInput.removeTextChangedListener(watcher)
+    }
+    this@cleanupMainActivityResources.chapterSearchTextWatcher = null
     if (ebookDownloadReceiverRegistered) {
         runCatching { unregisterReceiver(ebookDownloadReceiver) }
         ebookDownloadReceiverRegistered = false

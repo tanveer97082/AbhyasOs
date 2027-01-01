@@ -17,4 +17,22 @@
     <color name="accent_emerald">#059669</color>
     <color name="accent_danger">#DC2626</color>
     <color name="pure_white">#FFFFFF</color>
+    <color name="text_topbar">#FFFFFF</color>
+
+    <!-- Semi-transparent overlays used on top-bar admin buttons -->
+    <color name="overlay_white_20">#28FFFFFF</color>
+    <color name="overlay_white_40">#40FFFFFF</color>
+    <color name="stroke_white_66">#66FFFFFF</color>
+    <color name="stroke_amber_99">#99FACC15</color>
+
+    <!-- XP / Leaderboard top-bar button tints -->
+    <color name="tint_amber_40">#40F59E0B</color>
+    <color name="tint_amber_3d">#3DFACC15</color>
+
+    <!-- Exam countdown widget text colors -->
+    <color name="widget_text_white">#FFFFFF</color>
+    <color name="widget_text_teal_soft">#E2F8F5</color>
+    <color name="widget_text_teal_light">#B8E7EA</color>
+    <color name="widget_text_cyan_pale">#D9F4F7</color>
+    <color name="widget_text_amber_pale">#FDE68A</color>
 </resources>

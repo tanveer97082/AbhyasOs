@@ -19,6 +19,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
+import com.abhyasos.prep.theme.NativeThemePalette
 
 /**
  * Theme preview screen (Phase 6.2).
@@ -74,6 +75,8 @@ class ThemePreviewActivity : AppCompatActivity() {
     private lateinit var customCssBox: LinearLayout
     private var customCss: String = ""
 
+    private lateinit var themePal: NativeThemePalette
+
     private val DEVICE_WIDTH_DP = mapOf("phone" to 375f, "tablet" to 768f, "desktop" to 1024f)
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -96,7 +99,7 @@ class ThemePreviewActivity : AppCompatActivity() {
             text = getString(R.string.theme_preview_title)
             textSize = 20f
             setTypeface(Typeface.DEFAULT_BOLD)
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 bottomMargin = dp(4).toInt()
             }
@@ -104,7 +107,7 @@ class ThemePreviewActivity : AppCompatActivity() {
         content.addView(TextView(this).apply {
             text = getString(R.string.theme_preview_desc)
             textSize = 14f
-            setTextColor(Color.DKGRAY)
+            setTextColor(themePal.secondaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(4).toInt(); bottomMargin = dp(20).toInt()
             }
@@ -115,7 +118,7 @@ class ThemePreviewActivity : AppCompatActivity() {
             text = getString(R.string.theme_preview_size)
             textSize = 14f
             setTypeface(Typeface.DEFAULT_BOLD)
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(8).toInt(); bottomMargin = dp(8).toInt()
             }
@@ -159,8 +162,8 @@ class ThemePreviewActivity : AppCompatActivity() {
             layoutParams = LinearLayout.LayoutParams(dp(DEVICE_WIDTH_DP[deviceSize] ?: 375f).toInt(), ViewGroup.LayoutParams.WRAP_CONTENT)
         }
         val frameBg = GradientDrawable().apply {
-            setColor(Color.WHITE)
-            setStroke(1, Color.parseColor("#cbd5e1"))
+            setColor(themePal.surfaceBg)
+            setStroke(1, themePal.borderColor)
             setCornerRadius(12f)
         }
         previewFrame.background = frameBg
@@ -201,7 +204,7 @@ class ThemePreviewActivity : AppCompatActivity() {
 
         dirtyHint = TextView(this).apply {
             textSize = 12f
-            setTextColor(Color.parseColor("#b45309"))
+            setTextColor(themePal.accentColor)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(6).toInt()
             }
@@ -210,14 +213,14 @@ class ThemePreviewActivity : AppCompatActivity() {
 
         setContentView(root)
         SystemBarInsets.applyContainer(window, root, includeIme = true)
-        val pal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
-        root.setBackgroundColor(pal.surfaceBg)
+        themePal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
+        root.setBackgroundColor(themePal.surfaceBg)
         SystemBarInsets.applySystemBarColors(
             window = window,
-            statusBarColor = pal.surfaceBg,
-            navigationBarColor = pal.surfaceBg,
-            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(pal.surfaceBg),
-            lightNavigationBars = !pal.isDark
+            statusBarColor = themePal.surfaceBg,
+            navigationBarColor = themePal.surfaceBg,
+            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(themePal.surfaceBg),
+            lightNavigationBars = !themePal.isDark
         )
 
         loadTokens()
@@ -283,8 +286,8 @@ class ThemePreviewActivity : AppCompatActivity() {
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         }
         val cardBg = GradientDrawable().apply {
-            setColor(Color.WHITE)
-            setStroke(1, Color.parseColor("#cbd5e1"))
+            setColor(themePal.surfaceBg)
+            setStroke(1, themePal.borderColor)
             setCornerRadius(12f)
         }
         card.background = cardBg
@@ -294,7 +297,7 @@ class ThemePreviewActivity : AppCompatActivity() {
             text = getString(R.string.theme_css_readonly_title)
             textSize = 14f
             setTypeface(Typeface.DEFAULT_BOLD)
-            setTextColor(Color.BLACK)
+            setTextColor(themePal.primaryInk)
         })
 
         card.addView(TextView(this).apply {
@@ -304,7 +307,7 @@ class ThemePreviewActivity : AppCompatActivity() {
                 customCss + "\n\n" + getString(R.string.theme_css_readonly_size, customCss.toByteArray(Charsets.UTF_8).size)
             }
             textSize = 12f
-            setTextColor(Color.parseColor("#475569"))
+            setTextColor(themePal.secondaryInk)
             setTypeface(Typeface.MONOSPACE)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(6).toInt()
@@ -314,7 +317,7 @@ class ThemePreviewActivity : AppCompatActivity() {
         card.addView(TextView(this).apply {
             text = getString(R.string.theme_css_readonly_note)
             textSize = 11f
-            setTextColor(Color.parseColor("#64748b"))
+            setTextColor(themePal.secondaryInk)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(6).toInt()
             }
@@ -408,7 +411,7 @@ class ThemePreviewActivity : AppCompatActivity() {
         card.addView(TextView(this).apply {
             text = "Start chapter"
             setAllCaps(false)
-            setTextColor(Color.WHITE)
+            setTextColor(themePal.onAccentInk)
             textSize = tokenSp("typography/font-scale-sm", 0.875f)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 topMargin = dp(spacingSm).toInt()
@@ -608,9 +611,9 @@ class ThemePreviewActivity : AppCompatActivity() {
         } else {
             getString(R.string.theme_preview_status_published)
         }
-        statusPill.setTextColor(if (isDraft) Color.parseColor("#b45309") else Color.parseColor("#065f46"))
+        statusPill.setTextColor(if (isDraft) themePal.accentColor else themePal.onAccentInk)
         val pillBg = GradientDrawable().apply {
-            setColor(if (isDraft) Color.parseColor("#fef3c7") else Color.parseColor("#ecfdf5"))
+            setColor(if (isDraft) themePal.panelBg else themePal.inputBg)
             setCornerRadius(12f)
         }
         statusPill.background = pillBg

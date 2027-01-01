@@ -28,6 +28,8 @@
 
         <TextView
             android:id="@+id/btnClosePicker"
+
+            android:contentDescription="@string/cd_close_picker"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:clickable="true"
@@ -157,6 +159,8 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnPickerSelectAll"
+
+            android:contentDescription="@string/cd_picker_select_all"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
@@ -172,6 +176,8 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnPickerApply"
+
+            android:contentDescription="@string/cd_picker_apply"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
             android:insetTop="0dp"
@@ -180,7 +186,7 @@
             android:paddingStart="14dp"
             android:paddingEnd="14dp"
             android:text="@string/btn_picker_open_selected"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="12sp"
             android:textStyle="bold"
             app:backgroundTint="@color/brand_topbar"

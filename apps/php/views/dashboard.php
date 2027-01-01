@@ -9,16 +9,16 @@ $subjectCount = count($subjects);
 ?>
 <section class="hero">
   <div>
-    <h1>Focused Study, Topic-Scoped Practice &amp; Timed CBT Mocks</h1>
-    <p class="lead">
+    <h1 data-i18n="heroTitle">Focused Study, Topic-Scoped Practice &amp; Timed CBT Mocks</h1>
+    <p class="lead" data-i18n="heroLead">
       Browse bilingual Class 6–12 BSEB &amp; CBSE notes, practice only the MCQs tied to your current topic and exam tier,
       and run shared team mock tests with server-side scoring.
     </p>
     <div class="actions no-print">
       <a class="btn btn-primary" href="/notes" data-i18n="heroNotes">Open Notes Reader</a>
       <a class="btn btn-primary" href="/cbt" data-i18n="heroCbt">Start CBT Exam</a>
-      <a class="btn btn-ghost" href="/team" data-i18n="heroTeam">Join Team Hub</a>
-      <a class="btn btn-ghost" href="/ai-class" data-i18n="heroAiClass">AI Online Class</a>
+      <a class="btn btn-outline-secondary" href="/team" data-i18n="heroTeam">Join Team Hub</a>
+      <a class="btn btn-outline-secondary" href="/ai-class" data-i18n="heroAiClass">AI Online Class</a>
     </div>
   </div>
   <div class="kpi-grid">
@@ -190,7 +190,7 @@ $subjectCount = count($subjects);
       </div>
       <div class="pgam-hero-cta">
         <button type="button" class="pgam-btn-checkin" id="btnPgamCheckIn">⚡ Daily Check-In +25 XP</button>
-        <a class="btn btn-ghost btn-sm" href="/leaderboard">🏆 Rankings</a>
+        <a class="btn btn-outline-secondary btn-sm" href="/leaderboard">🏆 Rankings</a>
       </div>
     </div>
     <div class="pgam-progress-wrap">
@@ -219,7 +219,7 @@ $subjectCount = count($subjects);
     <div class="pgam-modal" role="dialog" aria-modal="true" aria-label="Scholar Badges">
       <div class="pgam-modal-head">
         <h3>🏅 Scholar Badges (<span id="pgamBadgesModalCnt">0/10</span>)</h3>
-        <button type="button" class="btn btn-ghost btn-sm" id="btnPgamCloseBadges">✕</button>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="btnPgamCloseBadges">✕</button>
       </div>
       <div class="pgam-modal-body" id="pgamBadgesGrid"></div>
     </div>
@@ -401,7 +401,7 @@ $subjectCount = count($subjects);
 <section class="section" id="dashContinueSection" hidden>
   <div class="section-head">
     <h2 data-i18n="continueLearning">Continue Learning</h2>
-    <a class="btn btn-ghost btn-sm" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
   </div>
   <div class="card stack continue-card" id="dashContinueCard">
     <div id="dashContinueEmpty" class="empty-state muted" data-i18n="continueEmpty">No recent chapter. Start reading from Notes.</div>
@@ -409,7 +409,7 @@ $subjectCount = count($subjects);
       <div class="continue-meta" id="dashContinueMeta"></div>
       <div class="actions no-print" style="margin-top:8px;">
         <a class="btn btn-sm btn-primary" id="dashContinueBtn" data-i18n="resumeChapter">Resume Chapter</a>
-        <a class="btn btn-sm btn-ghost" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
+        <a class="btn btn-sm btn-outline-secondary" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
       </div>
     </div>
   </div>
@@ -431,7 +431,7 @@ $subjectCount = count($subjects);
       <?php endforeach; ?>
     </div>
     <!-- Hidden select kept for JS change listeners -->
-    <select id="dashClassFilter" class="select-sm" aria-label="Filter by class" style="display:none;">
+    <select id="dashClassFilter" class="form-select form-select-sm" aria-label="Filter by class" style="display:none;">
       <?php foreach (Catalog::all() as $cls): ?>
         <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>>
           <?= Http::esc($cls['label']) ?>
@@ -450,8 +450,8 @@ $subjectCount = count($subjects);
     <h2>Quick Revision</h2>
     <div class="actions">
       <span id="dashWelcomeName" class="muted"></span>
-      <a class="btn btn-ghost btn-sm" href="/syllabus" data-i18n="syllabusCalendar">Syllabus &amp; Calendar</a>
-      <a class="btn btn-ghost btn-sm" href="/leaderboard" data-i18n="leaderboardLink">Leaderboard</a>
+      <a class="btn btn-outline-secondary btn-sm" href="/syllabus" data-i18n="syllabusCalendar">Syllabus &amp; Calendar</a>
+      <a class="btn btn-outline-secondary btn-sm" href="/leaderboard" data-i18n="leaderboardLink">Leaderboard</a>
     </div>
   </div>
   <div class="quick-rev-grid">
@@ -486,7 +486,7 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <h2>Recent CBT Attempts</h2>
-    <a class="btn btn-ghost btn-sm" href="/cbt" data-i18n="newTest">New Test</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/cbt" data-i18n="newTest">New Test</a>
   </div>
   <div id="dashHistory" class="card empty-state" data-i18n="dashHistoryGuest">Sign in to view synced mastery, bookmarks, and CBT history.</div>
 </section>
@@ -495,8 +495,8 @@ $subjectCount = count($subjects);
   <div class="section-head">
     <h2 data-i18n="examCountdown">Exam Countdown</h2>
     <div class="actions no-print">
-      <a class="btn btn-ghost btn-sm" href="/syllabus" data-i18n="fullCalendar">Full Calendar</a>
-      <a class="btn btn-ghost btn-sm" href="/leaderboard" data-i18n="topperLeaderboard">Topper Leaderboard</a>
+      <a class="btn btn-outline-secondary btn-sm" href="/syllabus" data-i18n="fullCalendar">Full Calendar</a>
+      <a class="btn btn-outline-secondary btn-sm" href="/leaderboard" data-i18n="topperLeaderboard">Topper Leaderboard</a>
     </div>
   </div>
   <div class="card stack exam-countdown-widget">

@@ -485,6 +485,11 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 if (bodyBuilt) return
                 bodyBuilt = true
                 notesUnitBodyCache[unit.id] = expandedBody
+                // Cap cache size to prevent unbounded View memory growth during navigation.
+                if (notesUnitBodyCache.size > 20) {
+                    val oldestKey = notesUnitBodyCache.keys.first()
+                    notesUnitBodyCache.remove(oldestKey)
+                }
                 notesBrowserDebugViewBuildCount += 2 // fullUnitRow + btnFullUnit
 
             // Right-aligned 📖 Full Unit pill inside unit body

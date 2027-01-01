@@ -193,6 +193,7 @@ object AppPreferences {
     internal const val KEY_OPENCODE_MODEL = "opencode_model_v1"
     internal const val KEY_OPENCODE_PREFER_ONLINE = "opencode_prefer_online_v1"
     internal const val KEY_OFFLINE_CLASS_SYNC_META = "offline_class_sync_meta_v1"
+    internal const val KEY_XP_HUB_FULLSCREEN = "xp_hub_fullscreen_v1"
 
     val INDIAN_STATES: List<String> = listOf(
         "Bihar", "Jharkhand", "Uttar Pradesh", "Delhi", "West Bengal",
@@ -284,6 +285,13 @@ object AppPreferences {
 
     fun setStudyMedium(context: Context, medium: StudyMedium) {
         prefs(context).edit().putString(KEY_STUDY_MEDIUM, medium.prefValue).apply()
+    }
+
+    fun isXpHubFullscreen(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_XP_HUB_FULLSCREEN, false)
+
+    fun setXpHubFullscreen(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean(KEY_XP_HUB_FULLSCREEN, enabled).apply()
     }
 
     fun getActiveLanguageSubject(context: Context): ActiveLanguageSubject =

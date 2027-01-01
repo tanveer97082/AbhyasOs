@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">अभ्यास ओएस</string>
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_notes">नोट्स और ई-बुक्स</string>
+    <string name="nav_revision">रीविज़न</string>
+    <string name="nav_tests">टेस्ट और सेट</string>
+    <string name="nav_community">कम्युनिटी</string>
+    <string name="studio_modal_title">A4 Print Studio</string>
+    <string name="btn_print_pdf">Print / System PDF</string>
+    <string name="btn_save_silent_pdf">📥 Download A4 PDF</string>
+    <string name="btn_share_notes_pdf">📤 Share Notes PDF</string>
+    <string name="banner_install_update_ready">📦 Install Update Ready</string>
+    <string name="preset_pocket">Pocket</string>
+    <string name="preset_exam">Exam Print</string>
+    <string name="preset_large">Large Print</string>
+    <string name="col_one">1-Column</string>
+    <string name="col_two">2-Column</string>
+    <string name="col_three">3-Col (Land.)</string>
+    <string name="orient_portrait">Portrait (A4)</string>
+    <string name="orient_landscape">Landscape (A4)</string>
+    <string name="ink_full">Full Color</string>
+    <string name="ink_eco">Eco-Color</string>
+    <string name="ink_bw">Pure B&amp;W</string>
+    <string name="toggle_hide_answers">Hide Answers (Practice Worksheet Mode)</string>
+    <string name="btn_download_install_apk">डाउनलोड और इंस्टॉल APK</string>
+    <string name="widget_exam_countdown_label">AbhyasOS Exam Countdown</string>
+    <string name="widget_exam_countdown_desc">Live AbhyasOS Science &amp; Entrance countdown, next exam date &amp; today\'s 3-step target.</string>
+    <string name="focus_shield_tile_label">AbhyasOS Focus Shield</string>
+    <string name="focus_shield_service_label">AbhyasOS Focus Shield</string>
+    <string name="focus_shield_accessibility_desc">Blocks distracting Instagram Reels, YouTube Shorts, and non-study YouTube entertainment videos while keeping educational lectures open for AbhyasOS Science &amp; Entrance preparation.</string>
+
+    <!-- Extracted UI & Accessibility Strings -->
+    <string name="cd_official_notices">Official Board Notices</string>
+    <string name="symbol_bell">🔔</string>
+    <string name="symbol_settings_gear">⚙</string>
+    <string name="symbol_menu">☰</string>
+    <string name="symbol_close">✕</string>
+    <string name="symbol_back_chevron">‹</string>
+    <string name="symbol_back_arrow">←</string>
+    <string name="symbol_chevron_down">▾</string>
+    <string name="symbol_chevron_up">▲</string>
+    <string name="symbol_chevron_down_solid">▼</string>
+    <string name="btn_font_decrease">A-</string>
+    <string name="btn_font_increase">A+</string>
+    <string name="sample_subject_biology">Biology</string>
+    <string name="widget_placeholder_dash">--</string>
+    <string name="default_target_badge">🎯 0/3</string>
+    <string name="crash_report_title">Recent Crash Report</string>
+    <string name="btn_copy_crash_log">Copy Crash Log</string>
+    <string name="btn_safe_reset_restart">Safe Reset &amp; Restart App</string>
+    <string name="btn_close">Close</string>
+    <string name="tab_mode_a4_notes">📝 A4 Chapter Notes</string>
+    <string name="tab_mode_ebooks">📚 NCERT / BSEB E-Books</string>
+    <string name="studio_quick_presets">Quick Presets</string>
+    <string name="studio_paper_orientation">Paper Orientation</string>
+    <string name="studio_font_size_default">Font: 11.5px — Ideal Exam Print</string>
+    <string name="studio_page_margins">Page Margins</string>
+    <string name="margin_narrow">Narrow (4mm)</string>
+    <string name="margin_standard">Standard (8mm)</string>
+    <string name="margin_wide">Wide (14mm)</string>
+    <string name="studio_line_spacing">Line Spacing</string>
+    <string name="line_spacing_compact">Compact (1.25)</string>
+    <string name="line_spacing_balanced">Balanced (1.4)</string>
+    <string name="line_spacing_relaxed">Relaxed (1.6)</string>
+    <string name="studio_font_style">Notes Font Style</string>
+    <string name="font_style_clean">Clean Textbook</string>
+    <string name="font_style_kalam">Handwritten (Kalam)</string>
+    <string name="studio_pyq_filter">PYQ Filter (2011–2026)</string>
+    <string name="pyq_filter_all">All PYQs</string>
+    <string name="pyq_filter_repeated">Repeated (≥2)</string>
+    <string name="pyq_filter_unique">Unique (1 Yr)</string>
+    <string name="studio_smart_tools">Subject Smart Tools (Physics / Math)</string>
+    <string name="toggle_include_formulas">Formula &amp; Equation Cheat-Sheet</string>
+    <string name="toggle_include_units_dimensions">SI Units, Dimensions &amp; Constants</string>
+    <string name="toggle_show_theory">Theory &amp; NCERT Key Facts</string>
+    <string name="toggle_show_tables">Comparison &amp; Data Tables</string>
+    <string name="toggle_show_diagrams">Inline SVG Diagrams &amp; Graphs</string>
+    <string name="toggle_show_vvi">VVI Board Alert Callouts</string>
+    <string name="toggle_show_objective_pyqs">1-Mark Objective PYQs (2011–2026)</string>
+    <string name="toggle_show_short_pyqs">2-Mark Short Answer PYQs (2011–2026)</string>
+    <string name="toggle_show_long_pyqs">5-Mark Long Answer PYQs (2011–2026)</string>
+    <string name="toggle_show_expected_2027">🎯 Expected Board Questions</string>
+    <string name="toggle_show_page_header">Chapter Header &amp; Page Numbers</string>
+    <string name="picker_title">Select Subject, Units &amp; Chapters</string>
+    <string name="picker_live_topics_default">0 Topics Selected</string>
+    <string name="picker_search_hint">🔍 Filter units or chapters&#8230;</string>
+    <string name="picker_selection_summary_default">1 chapter selected</string>
+    <string name="btn_picker_full_book">Full Book</string>
+    <string name="btn_picker_open_selected">Open Selected</string>
+    <string name="ebooks_landing_title">NCERT / BSEB E-Books</string>
+    <string name="ebooks_landing_subtitle">Official NCERT + BSEB rationalized chapters saved to Downloads/AbhyasOS/NCERT/.</string>
+    <string name="btn_back_all_subjects">← All Subjects</string>
+    <string name="cd_back_all_subjects">Back to All Subjects</string>
+    <string name="cd_open_nav_drawer">Open Navigation Drawer</string>
+    <string name="default_notice_badge_count">1</string>
+    <string name="default_greeting_title">Good Morning, Student</string>
+    <string name="btn_google_auth_short">G</string>
+    <string name="cd_google_sign_in">Sign in with Google</string>
+    <string name="cd_go_back">Go back</string>
+    <string name="cd_clear_chat">Clear chat</string>
+    <string name="cd_add_api_key">Add API key</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_daily_target">Daily target badge</string>
+    <string name="cd_streak">Streak badge</string>
+    <string name="cd_xp">XP badge</string>
+    <string name="default_streak_badge">🔥 1d</string>
+    <string name="default_xp_badge">⭐ 0 XP</string>
+    <string name="symbol_trophy">🏆</string>
+    <string name="cd_leaderboard">All-Bihar Leaderboard</string>
+    <string name="btn_install_update">Install</string>
+    <string name="sample_chapter_title">Ch 1. Reproduction in Organisms</string>
+    <string name="btn_quick_download_pdf">📥 PDF</string>
+    <string name="btn_quick_share_pdf">📤 Share</string>
+    <string name="btn_chapter_search">🔍 Search</string>
+    <string name="btn_reading_controls">📖 Reading Controls</string>
+    <string name="btn_open_print_studio">🖨️ Print Studio</string>
+    <string name="btn_full_screen">⛶ Full Screen</string>
+    <string name="cd_full_screen_reading">Full Screen Reading Mode</string>
+    <string name="btn_jump_theory">Theory</string>
+    <string name="btn_jump_tables">Tables &amp; SVGs</string>
+    <string name="btn_jump_pyqs">🎯 PYQs</string>
+    <string name="btn_complete_chapter">✓ Done</string>
+    <string name="btn_bookmark_chapter">☆ Bookmark</string>
+    <string name="reader_font_size_default">11.5px</string>
+    <string name="btn_quick_font_style">Textbook</string>
+    <string name="btn_quick_line_spacing">Line 1.4</string>
+    <string name="btn_quick_pyq_filter">PYQ: All</string>
+    <string name="btn_quick_sections">Sections ▾</string>
+    <string name="hint_chapter_search">Search inside chapter&#8230;</string>
+    <string name="btn_exit_full_screen">✕ Exit Full Screen</string>
+    <string name="notes_landing_title">A4 Notes &amp; PDF Studio</string>
+    <string name="notes_landing_subtitle">Select a subject to browse units and chapters.</string>
+    <string name="cd_back_to_subjects">Back to Subjects</string>
+    <string name="btn_custom_study">🎯 Custom Study</string>
+    <string name="btn_pdf_builder">📄 PDF Builder</string>
+    <string name="cd_navigation_menu">Navigation Menu</string>
+    <string name="settings_ai_heading">🧠 Offline AI Tutor &amp; Floating Window</string>
+    <string name="ai_status_not_downloaded">Not Downloaded</string>
+    <string name="switch_floating_ai_bubble">Enable Floating AI Tutor Bubble</string>
+    <string name="settings_ai_desc">Instant NCERT simplifier works offline now (0 MB). Pick Ultra-Fast Lite (~180 MB, recommended) or Standard (~350 MB) for on-device AI.</string>
+    <string name="btn_ai_tier_lite">⚡ Lite (~180 MB)</string>
+    <string name="btn_ai_tier_standard">🧠 Standard (~350 MB)</string>
+    <string name="btn_download_ai_model">⬇️ Download Offline AI Model (~180 MB)</string>
+    <string name="btn_remove_ai_model">🗑 Remove</string>
+    <string name="btn_launch_floating_tutor">🤖 Launch Floating AI Explainer (Aasan Bhasha)</string>
+    <string name="settings_appearance_heading">Appearance &amp; Theme</string>
+    <string name="btn_select_theme_default">Theme: Light ▾</string>
+    <string name="btn_select_accent_default">Accent: Default ▾</string>
+    <string name="settings_text_scale_label">App Text Size &amp; Display Scale</string>
+    <string name="scale_90" formatted="false">90%</string>
+    <string name="scale_100" formatted="false">100%</string>
+    <string name="scale_112" formatted="false">112%</string>
+    <string name="scale_125" formatted="false">125%</string>
+    <string name="settings_backup_heading">Backup &amp; Storage</string>
+    <string name="storage_usage_calculating">Calculating app cache usage&#8230;</string>
+    <string name="btn_export_backup">💾 Export JSON</string>
+    <string name="btn_restore_backup">📂 Restore</string>
+    <string name="btn_clear_cache">🧹 Clear Cache</string>
+
+    <string name="backup_status_heading">DB Backup Status</string>
+    <string name="backup_status_never">No backup yet</string>
+    <string name="backup_status_ok">Backup OK</string>
+    <string name="backup_status_failed">Backup failed</string>
+    <string name="backup_status_running">Backup in progress</string>
+    <string name="backup_btn_trigger">🗄️ Trigger DB Backup</string>
+    <string name="backup_btn_refresh">🔄 Refresh</string>
+    <string name="backup_toast_triggered">DB backup started</string>
+    <string name="backup_toast_failed">DB backup failed</string>
+
+    <string name="btn_reset_stats">🗑 Reset Stats</string>
+    <string name="btn_view_crash_log">🛠 View Crash Diagnostics Log</string>
+    <string name="settings_focus_shield_heading">🛡️ Focus Shield (Reels &amp; Shorts)</string>
+    <string name="focus_shield_status_setup">Ready</string>
+    <string name="settings_focus_shield_desc" formatted="false">Blocks Instagram Reels &amp; YouTube Shorts while keeping regular YouTube study videos 100% accessible. Also toggleable from Android Quick Settings Tile.</string>
+    <string name="switch_focus_shield_master">Enable Focus Shield (Synced with Quick Tile)</string>
+    <string name="switch_block_insta_reels">Block Instagram Reels</string>
+    <string name="switch_block_yt_shorts">Block YouTube Shorts (Keep study videos open)</string>
+    <string name="switch_block_yt_entertainment">Block YouTube Entertainment (Keep lectures open)</string>
+    <string name="switch_focus_shield_auto_timer">Auto-Enable During Focus Timer</string>
+    <string name="btn_enable_focus_shield_accessibility">⚙️ Open Phone Focus / Wellbeing Settings</string>
+    <string name="focus_shield_pin_status_default">Study Unlock PIN: Default (2027)</string>
+    <string name="btn_manage_focus_shield_pin">🔑 Set Study Unlock PIN</string>
+    <string name="uninstall_guard_status_off">Uninstall Guard: Inactive</string>
+    <string name="btn_toggle_uninstall_guard_enable">🛡️ Enable Uninstall Guard</string>
+    <string name="btn_pin_countdown_widget">📌 Add Countdown Widget to Home Screen</string>
+    <string name="settings_reading_heading">Reading &amp; Exam Experience</string>
+    <string name="switch_keep_screen_awake">Keep Screen Awake While Reading or Testing</string>
+    <string name="switch_haptic_feedback">Haptic Feedback on MCQ Selection</string>
+    <string name="settings_notifications_label">Notifications</string>
+    <string name="switch_notifications_enabled">Enable Study Reminders</string>
+    <string name="btn_quiet_hours_start">Quiet From</string>
+    <string name="btn_quiet_hours_end">Quiet To</string>
+    <string name="settings_quiet_hours_desc">No reminders during your do-not-disturb window.</string>
+    <string name="settings_study_heading">Study Medium &amp; Active Subjects</string>
+    <string name="settings_student_name_label">Student Profile Name (Top Header)</string>
+    <string name="btn_edit_student_name_default">Student ✎</string>
+    <string name="settings_study_medium_label">Study Medium</string>
+    <string name="btn_select_medium_default">English Medium ▾</string>
+    <string name="settings_active_subjects_label">Active Subjects</string>
+    <string name="btn_select_subjects_default">6 / 7 Subjects Selected ▾</string>
+    <string name="settings_evaluator_label">2M / 5M Answer Evaluator</string>
+    <string name="btn_select_evaluator_default">NCERT Rubric (0 MB) ▾</string>
+    <string name="settings_updates_heading">App Share &amp; Live Updates</string>
+    <string name="update_status_offline_ready">OFFLINE READY</string>
+    <string name="installed_version_loading">App APK: Loading&#8230;</string>
+    <string name="ota_bundle_default">Notes &amp; UI Bundle: Bundled (Offline)</string>
+    <string name="ota_last_synced_never">Last OTA Sync: Never</string>
+    <string name="btn_share_app_apk">📤 ऑफ़लाइन ऐप (APK) शेयर करें</string>
+    <string name="btn_check_ota_updates">⚡ OTA Sync</string>
+    <string name="btn_check_updates">📦 ऐप अपडेट जाँचें</string>
+    <string name="btn_oem_store_update_default">🏪 Update via Device App Store</string>
+    <string name="btn_google_auth">🔐 Google से साइन इन करें</string>
+    <string name="btn_github_repository">🐙 GitHub पर देखें</string>
+    <string name="widget_default_title">AbhyasOS · Board Exam</string>
+    <string name="widget_label_days">DAYS</string>
+    <string name="widget_label_hours">HOURS</string>
+    <string name="widget_label_mins">MINS</string>
+    <string name="widget_default_next_exam">Next: Biology · Feb</string>
+    <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
+
+    <!-- Page Builder (sub-phase 5.1) -->
+    <string name="builder_title">Page Builder</string>
+    <string name="builder_widgets">Widgets</string>
+    <string name="builder_outline">Outline / Layers</string>
+    <string name="builder_canvas_empty">Empty canvas. Tap a widget to add a block.</string>
+    <string name="builder_undo">Undo</string>
+    <string name="builder_redo">Redo</string>
+    <string name="builder_preview_desktop">Desktop</string>
+    <string name="builder_preview_tablet">Tablet</string>
+    <string name="builder_preview_mobile">Mobile</string>
+    <string name="builder_save">Save</string>
+    <string name="builder_saving">Saving…</string>
+    <string name="builder_saved">Layout saved.</string>
+    <string name="builder_save_failed">Failed to save layout.</string>
+    <string name="builder_block_added">Block added.</string>
+    <string name="builder_block_removed">Block removed.</string>
+    <string name="builder_block_settings">Block settings</string>
+    <string name="builder_no_selection">Select a block to edit.</string>
+    <string name="builder_delete">Delete</string>
+    <string name="builder_template_save">Save as Template</string>
+    <string name="builder_template_apply">Apply Template</string>
+    <string name="builder_template_delete">Delete Template</string>
+    <string name="builder_template_name">Template name</string>
+    <string name="builder_template_category">Category</string>
+    <string name="builder_template_description">Description</string>
+    <string name="builder_template_list">Template Library</string>
+    <string name="builder_template_no_templates">No templates yet.</string>
+    <string name="builder_template_apply_confirm">Apply this template? It will replace the current layout.</string>
+    <string name="builder_template_creating">Creating template…</string>
+    <string name="builder_template_saved">Template saved.</string>
+    <string name="builder_template_deleted">Template deleted.</string>
+    <string name="builder_template_import">Import Template</string>
+    <string name="builder_template_export">Export Template</string>
+    <string name="widget_heading">Heading</string>
+    <string name="widget_richtext">Rich Text</string>
+    <string name="widget_image">Image</string>
+    <string name="widget_button">Button</string>
+    <string name="widget_card">Card</string>
+    <string name="widget_iconlist">Icon List</string>
+    <string name="widget_notice">Notice</string>
+    <string name="widget_subjectgrid">Subject Grid</string>
+    <string name="widget_faq">FAQ</string>
+    <string name="widget_cta">Call to Action</string>
+    <string name="prop_text">Text</string>
+    <string name="prop_title">Title</string>
+    <string name="prop_body">Body</string>
+    <string name="prop_level">Level</string>
+    <string name="prop_align">Align</string>
+    <string name="prop_url">Link URL</string>
+    <string name="prop_alt">Alt Text</string>
+    <string name="prop_width">Width</string>
+    <string name="prop_variant">Variant</string>
+    <string name="prop_kind">Notice type</string>
+    <string name="prop_message">Message</string>
+    <string name="prop_question">Question</string>
+    <string name="prop_answer">Answer</string>
+    <string name="prop_button_text">Button text</string>
+    <string name="prop_class">Class</string>
+    <string name="prop_subject">Subject</string>
+    <string name="prop_items">Items</string>
+
+    <!-- Theme preview (Phase 6.2) -->
+    <string name="theme_preview_title">Theme Preview</string>
+    <string name="theme_preview_desc">Draft edits apply to preview only. Publish to make them live.</string>
+    <string name="theme_preview_size">Device size</string>
+    <string name="theme_preview_phone">Phone</string>
+    <string name="theme_preview_tablet">Tablet</string>
+    <string name="theme_preview_desktop">Desktop</string>
+    <string name="theme_preview_refresh">Refresh</string>
+    <string name="theme_preview_publish">Publish</string>
+    <string name="theme_preview_reset_draft">Reset draft</string>
+    <string name="theme_preview_discard">Discard</string>
+    <string name="theme_preview_publish_confirm_title">Publish theme?</string>
+    <string name="theme_preview_publish_confirm_body">Promote the draft to the published theme? This replaces the published tokens.</string>
+    <string name="theme_preview_source_draft">Draft (unpublished)</string>
+    <string name="theme_preview_status_draft">Draft</string>
+    <string name="theme_preview_status_published">Published</string>
+    <string name="theme_preview_dirty">Unpublished draft — preview shows draft tokens.</string>
+    <string name="theme_preview_dirty_title">Unpublished theme changes</string>
+    <string name="theme_preview_dirty_body">You have an unpublished draft. Leave anyway?</string>
+    <string name="theme_published">Theme published.</string>
+    <string name="theme_publish_failed">Publish failed.</string>
+    <string name="theme_draft_reset">Draft reset.</string>
+    <string name="theme_discarded">Edits discarded.</string>
+    <string name="theme_fetch_failed">Failed to load tokens — showing defaults.</string>
+
+    <!-- Custom CSS (Phase 6.6 — read-only on Android; edited in web admin) -->
+    <string name="theme_css_readonly_title">Custom CSS</string>
+    <string name="theme_css_readonly_empty">No custom CSS stored.</string>
+    <string name="theme_css_readonly_size">%1$d bytes</string>
+    <string name="theme_css_readonly_note">Read-only — edit custom CSS in the web admin (Custom CSS panel).</string>
+
+    <!-- Student Profile screen -->
+    <string name="student_profile_title">छात्र प्रोफ़ाइल</string>
+    <string name="cd_back_student_profile">Back</string>
+    <string name="hint_student_name">Enter your full name</string>
+    <string name="btn_save_profile">✓ प्रोफ़ाइल सेव करें</string>
+    <string name="cd_theme_toggle">Toggle theme</string>
+    <string name="cd_floating_ai_toggle">Toggle floating AI tutor</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_back_to_units">Back to units</string>
+    <string name="cd_select_chapter">Select chapter</string>
+    <string name="cd_search_previous">Search previous match</string>
+    <string name="cd_search_next">Search next match</string>
+    <string name="cd_search_close">Close search</string>
+    <string name="cd_exit_full_screen">Exit full screen</string>
+
+    <!-- Print Studio content descriptions -->
+    <string name="cd_close_print_studio">Close print studio</string>
+    <string name="cd_download_a4_pdf">Download A4 PDF</string>
+    <string name="cd_share_notes_pdf">Share notes PDF</string>
+    <string name="cd_print_pdf">Print PDF</string>
+    <string name="cd_preset_pocket">Pocket preset</string>
+    <string name="cd_preset_exam">Exam print preset</string>
+    <string name="cd_preset_large">Large print preset</string>
+    <string name="cd_orient_portrait">Portrait orientation</string>
+    <string name="cd_orient_landscape">Landscape orientation</string>
+    <string name="cd_col_one">1 column</string>
+    <string name="cd_col_two">2 columns</string>
+    <string name="cd_col_three">3 columns</string>
+    <string name="cd_ink_full">Full color</string>
+    <string name="cd_ink_eco">Eco color</string>
+    <string name="cd_ink_bw">Pure black &amp; white</string>
+    <string name="cd_font_decrease">Decrease font size</string>
+    <string name="cd_font_size">Font size slider</string>
+    <string name="cd_font_increase">Increase font size</string>
+    <string name="cd_margin_narrow">Narrow margin</string>
+    <string name="cd_margin_standard">Standard margin</string>
+    <string name="cd_margin_wide">Wide margin</string>
+    <string name="cd_line_spacing_compact">Compact line spacing</string>
+    <string name="cd_line_spacing_balanced">Balanced line spacing</string>
+    <string name="cd_line_spacing_relaxed">Relaxed line spacing</string>
+    <string name="cd_font_clean">Clean textbook font</string>
+    <string name="cd_font_kalam">Handwritten font</string>
+    <string name="cd_pyq_all">All PYQs</string>
+    <string name="cd_pyq_repeated">Repeated PYQs</string>
+    <string name="cd_pyq_unique">Unique PYQs</string>
+
+    <!-- Searchable Picker content descriptions -->
+    <string name="cd_close_picker">Close picker</string>
+    <string name="cd_picker_select_all">Select all</string>
+    <string name="cd_picker_apply">Apply selection</string>
+
+    <!-- Offline Storage content descriptions -->
+    <string name="cd_start_offline_download">Make class 100% offline</string>
+    <string name="cd_cancel_offline_download">Stop download</string>
+    <string name="cd_clear_temp_cache">Clear cache</string>
+    <string name="cd_delete_offline_class">Delete offline files</string>
+    <string name="cd_delete_offline_ebooks">Delete saved e-book PDFs</string>
+
+    <!-- Offline AI content descriptions -->
+    <string name="cd_ai_tier_lite">Lite AI tier</string>
+    <string name="cd_ai_tier_standard">Standard AI tier</string>
+    <string name="cd_download_ai_model">Download AI model</string>
+    <string name="cd_remove_ai_model">Remove AI model</string>
+
+    <!-- Student Profile content descriptions -->
+    <string name="cd_profile_auth_action">Account action</string>
+    <string name="cd_pin_widget">Pin countdown widget to home screen</string>
+    <string name="cd_save_student_profile">Save profile</string>
+
+    <!-- Page Builder content descriptions -->
+    <string name="cd_builder_undo">Undo</string>
+    <string name="cd_builder_redo">Redo</string>
+    <string name="cd_builder_preview">Preview</string>
+    <string name="cd_builder_save">Save</string>
+    <string name="cd_builder_template_save">Save as template</string>
+    <string name="cd_builder_template_apply">Apply template</string>
+    <string name="cd_builder_template_delete">Delete template</string>
+
+    <!-- Top Bar content descriptions -->
+    <string name="cd_admin_top_search">Admin search &amp; commands</string>
+    <string name="cd_admin_top_notices">Official notices &amp; alerts</string>
+    <string name="cd_admin_top_demo">Demo account &amp; view as student</string>
+    <string name="cd_admin_top_refresh">Sync admin stats &amp; health</string>
+    <string name="cd_admin_top_sign_out">साइन आउट</string>
+
+    <!-- Notes Reader content descriptions -->
+    <string name="cd_quick_font_decrease">Decrease font size</string>
+    <string name="cd_quick_font_increase">Increase font size</string>
+    <string name="cd_quick_font_style">Font style</string>
+    <string name="cd_quick_line_spacing">Line spacing</string>
+    <string name="cd_quick_pyq_filter">PYQ filter</string>
+    <string name="cd_quick_sections">Sections</string>
+
+    <!-- Units Browser content descriptions -->
+    <string name="cd_open_multi_chapter_picker">Custom study</string>
+    <string name="cd_open_full_book">Full book</string>
+
+    <!-- Settings rows content descriptions -->
+    <string name="cd_theme_row">Select app theme</string>
+    <string name="cd_accent_row">Select accent color</string>
+    <string name="cd_text_scale_row">Adjust app text size</string>
+    <string name="cd_class_subjects_row">Class &amp; subjects</string>
+    <string name="cd_study_medium_row">Study medium</string>
+    <string name="cd_evaluator_row">Answer evaluator</string>
+    <string name="cd_offline_class_row">Offline study pack</string>
+    <string name="cd_storage_manager_row">Storage management</string>
+    <string name="cd_study_reminders_row">Study reminders</string>
+    <string name="cd_focus_shield_row">Focus shield</string>
+    <string name="cd_open_code_ai_row">OpenCode online AI setup</string>
+    <string name="cd_online_ai_class_row">AI online class</string>
+    <string name="cd_offline_ai_model_row">Offline AI model</string>
+    <string name="cd_google_auth_row">Google sign-in</string>
+    <string name="cd_share_apk_row">Share offline app APK</string>
+    <string name="cd_check_updates_row">Check for updates</string>
+    <string name="cd_oem_store_row">Update via device app store</string>
+    <string name="cd_admin_master_row">Owner &amp; moderation panel</string>
+    <string name="cd_admin_broadcast_row">Broadcast &amp; leaderboard</string>
+    <string name="cd_admin_feature_flags_row">Feature controls &amp; flags</string>
+    <string name="cd_admin_create_demo_row">Create demo account</string>
+    <string name="cd_admin_open_code_row">OpenCode AI API key</string>
+    <string name="cd_admin_server_backup_row">Server backup &amp; restore</string>
+    <string name="cd_admin_cache_row">Clear local app cache</string>
+    <string name="cd_admin_diagnostics_row">System &amp; build diagnostics</string>
+
+    <!-- Settings category headers -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_cat_profile">प्रोफ़ाइल व खाता</string>
+    <string name="settings_cat_appearance">दिखावट</string>
+    <string name="settings_cat_admin">एडमिन कंट्रोल और सिस्टम</string>
+    <string name="settings_cat_study">अध्ययन और ऑफलाइन लाइब्रेरी</string>
+    <string name="settings_cat_ai_tutor">AI ट्यूटर और ओपनकोड</string>
+    <string name="settings_cat_experience">अनुभव और फोकस</string>
+    <string name="settings_cat_app_updates">ऐप व अपडेट</string>
+    <string name="settings_cat_account">खाता, ऐप और अपडेट</string>
+
+    <!-- Common symbols -->
+    <string name="symbol_chevron_right">›</string>
+
+    <!-- Settings appearance -->
+    <string name="settings_appearance_accent_default">Default</string>
+
+    <!-- Settings study -->
+    <string name="settings_study_class_sub">Class 12 · BSEB</string>
+    <string name="settings_storage_status_sync">SYNC</string>
+
+    <!-- Settings reading -->
+    <string name="settings_reading_keep_awake_sub">Stay awake in notes &amp; exams</string>
+    <string name="settings_reading_haptic_sub">Tactile vibration on MCQ tap</string>
+    <string name="settings_notifications_status">Disabled</string>
+    <string name="settings_reading_focus_sub">Reels &amp; Shorts blocker · PIN · Widget</string>
+
+    <!-- Settings AI tutor -->
+    <string name="settings_opencode_title">OpenCode Online AI (API Key)</string>
+    <string name="settings_opencode_sub">Add your API key for full AI classes</string>
+    <string name="settings_opencode_badge">SETUP</string>
+    <string name="settings_online_ai_class_title">AI Online Class</string>
+    <string name="settings_online_ai_class_sub">Interactive AI lectures, quizzes &amp; chapter doubts</string>
+    <string name="settings_floating_ai_sub">Overlay window over notes &amp; PDFs</string>
+
+    <!-- Settings updates -->
+    <string name="settings_google_auth_sub">निजी क्लाउड वॉल्ट और सिंक</string>
+    <string name="settings_github_repo_sub">सोर्स कोड, रिलीज़ और APKs GitHub पर</string>
+    <string name="settings_update_check_sub">नवीनतम रिलीज़ के लिए टैप करें</string>
+    <string name="settings_update_status_live">लाइव</string>
+
+    <!-- Settings admin -->
+    <string name="settings_admin_master_title">Owner &amp; Moderation Panel</string>
+    <string name="settings_admin_master_sub">Live mega tests, KPI counts, QA &amp; security audit</string>
+    <string name="settings_admin_master_badge">ADMIN</string>
+    <string name="settings_admin_broadcast_title">Broadcast &amp; Leaderboard</string>
+    <string name="settings_admin_broadcast_sub">Push or clear announcements &amp; moderate rankings</string>
+    <string name="settings_admin_flags_title">Feature Controls &amp; Flags</string>
+    <string name="settings_admin_flags_sub">Class restrictions, competition access &amp; modules</string>
+    <string name="settings_admin_demo_title">Create Demo Account</string>
+    <string name="settings_admin_demo_badge">DEMO</string>
+    <string name="settings_admin_demo_sub">Generate ready-to-login Demo Student or Staff test account</string>
+    <string name="settings_admin_opencode_title">OpenCode AI (API Key)</string>
+    <string name="settings_admin_opencode_sub">Configure OpenCode / Gemini / OpenRouter key</string>
+    <string name="settings_admin_backup_title">Server Backup &amp; Restore</string>
+    <string name="settings_admin_backup_sub">Export or import roles, settings &amp; CMS JSON</string>
+    <string name="settings_admin_cache_title">Clear Local App Cache</string>
+    <string name="settings_admin_cache_sub">Clear temp cache &amp; local CMS/API buffers</string>
+    <string name="settings_admin_diagnostics_title">System &amp; Build Diagnostics</string>
+    <string name="settings_admin_diagnostics_sub">APK variant, OTA bundle, role &amp; sync info</string>
+
+    <!-- Offline storage sheet -->
+    <string name="offline_storage_title">Offline Library &amp; Storage</string>
+    <string name="offline_storage_class_label">Selected Class: Class 12 · BSEB</string>
+    <string name="offline_storage_desc">Download all chapter notes, practice banks, model papers, and syllabus files for your selected class so you can study completely offline without internet.</string>
+    <string name="offline_storage_include_all_subjects">Include all subjects of this class (not just active)</string>
+    <string name="offline_storage_include_ebooks">Also download Official NCERT E-Book PDFs</string>
+    <string name="offline_storage_plan_summary">Calculating offline files...</string>
+    <string name="offline_storage_btn_download">⬇️ Make Class 100% Offline</string>
+    <string name="offline_storage_btn_stop">Stop</string>
+    <string name="offline_storage_heading">💾 Storage Management</string>
+    <string name="offline_storage_breakdown">Calculating storage...</string>
+    <string name="offline_storage_btn_clear_cache">🧹 Clear Cache</string>
+    <string name="offline_storage_btn_delete_class">🗑 Delete Offline Files</string>
+    <string name="offline_storage_btn_delete_ebooks">📕 Delete Saved E-Book PDFs</string>
+
+    <!-- Student profile -->
+    <string name="profile_lbl_state">State *</string>
+    <string name="profile_hint_city">Enter your district or city</string>
+
+    <!-- Admin profile -->
+    <string name="admin_stat_placeholder">—</string>
+    <string name="admin_stat_users">Users</string>
+    <string name="admin_stat_pending">Pending</string>
+    <string name="admin_stat_crashes">Crashes</string>
+    <string name="admin_identity_heading">Admin Identity &amp; Desk *</string>
+    <string name="admin_lbl_display_name">Display Name *</string>
+    <string name="admin_hint_display_name">Enter administrator display name</string>
+    <string name="admin_lbl_designation">Designation / Role Title *</string>
+    <string name="admin_hint_designation">e.g., Owner &amp; Content Lead</string>
+    <string name="admin_lbl_department">Department *</string>
+    <string name="admin_lbl_support_contact">Support Desk Email / Phone</string>
+    <string name="admin_hint_support_contact">e.g., admin.abhyasos@gmail.com</string>
+    <string name="admin_perms_heading">Permissions &amp; Console Setup</string>
+    <string name="admin_lbl_default_hub">Default Admin Hub *</string>
+    <string name="admin_lbl_role_scope">Active Role Scope</string>
+    <string name="admin_btn_open_settings">⚙️ Open Admin Settings &amp; Controls</string>
+
+    <!-- Top bar emoji-only button symbols -->
+    <string name="symbol_search">🔍</string>
+    <string name="symbol_demo">🎭</string>
+    <string name="symbol_refresh">🔄</string>
+    <string name="symbol_sign_out">🔒</string>
+    <string name="empty_string"></string>
+    <string name="icon_theme">🎨</string>
+    <string name="icon_accent">🖌️</string>
+    <string name="icon_text_scale">🔤</string>
+    <string name="icon_study_subjects">🎓</string>
+    <string name="icon_study_medium">🗣️</string>
+    <string name="icon_study_evaluator">📝</string>
+    <string name="icon_offline_pack">📥</string>
+    <string name="offline_pack_title">Offline Study Pack (Selected Class)</string>
+    <string name="offline_pack_desc">Save notes, tests &amp; papers for offline study</string>
+    <string name="icon_storage_mgmt">💾</string>
+    <string name="storage_mgmt_title">Storage Management</string>
+    <string name="icon_reading_screen">📱</string>
+    <string name="icon_reading_haptic">📳</string>
+    <string name="icon_reading_notifications">🔔</string>
+    <string name="icon_reading_focus">🛡️</string>
+    <string name="icon_ai_opencode">🌐</string>
+    <string name="icon_ai_online_class">🎓</string>
+    <string name="icon_ai_floating">✦</string>
+    <string name="icon_ai_offline_model">🧠</string>
+    <string name="icon_updates_auth">👤</string>
+    <string name="icon_updates_share">📤</string>
+    <string name="icon_updates_check">📦</string>
+    <string name="icon_updates_oem">🏪</string>
+    <string name="icon_admin_master">👑</string>
+    <string name="icon_admin_broadcast">📢</string>
+    <string name="icon_admin_flags">🎛️</string>
+    <string name="icon_admin_demo">🎭</string>
+    <string name="icon_admin_opencode">🤖</string>
+    <string name="icon_admin_backup">💾</string>
+    <string name="icon_admin_cache">🧹</string>
+    <string name="icon_admin_diagnostics">🩺</string>
+    <string name="checking_github_repo">github.com/tanveer97082/AbhyasOs की जाँच कर रहा है...</string>
+</resources>

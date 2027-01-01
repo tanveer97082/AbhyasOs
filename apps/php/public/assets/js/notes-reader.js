@@ -14,6 +14,7 @@
     const filterSummaryText = document.getElementById('notesFilterSummaryText');
     const filterSummaryAction = document.getElementById('notesFilterSummaryAction');
     const reader = document.getElementById('notesReader');
+    if (!reader) return;
 
     function syncLangBtn() {
       if (!langBtn) return;

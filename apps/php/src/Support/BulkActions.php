@@ -287,19 +287,11 @@ final class BulkActions
 				continue;
 			}
 
-			// Write sidecar meta file
+			// Write sidecar meta file — confinement checked on the (existing) upload dir,
+			// not on realpath() of a not-yet-created sidecar.
 			$metaPath = $realUploadDir . DIRECTORY_SEPARATOR . $filename . '.meta.json';
-			$realMetaPath = realpath($metaPath);
-			if ($realMetaPath === false || str_starts_with($realMetaPath, $realUploadDir . DIRECTORY_SEPARATOR) === false) {
-				$results[] = [
-					'filename' => $filename,
-					'ok' => false,
-					'error' => 'Meta file path escapes upload directory.',
-				];
-				continue;
-			}
 			$metaEncoded = json_encode(['status' => $targetStatus], JSON_UNESCAPED_UNICODE);
-			if (file_put_contents($realMetaPath, $metaEncoded, LOCK_EX) === false) {
+			if (file_put_contents($metaPath, $metaEncoded, LOCK_EX) === false) {
 				$results[] = [
 					'filename' => $filename,
 					'ok' => false,

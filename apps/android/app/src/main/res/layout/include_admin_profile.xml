@@ -48,7 +48,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Users"
+                    android:text="@string/admin_stat_users"
                     android:textSize="11sp" />
             </LinearLayout>
 
@@ -78,7 +78,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Pending"
+                    android:text="@string/admin_stat_pending"
                     android:textSize="11sp" />
             </LinearLayout>
 
@@ -108,7 +108,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Crashes"
+                    android:text="@string/admin_stat_crashes"
                     android:textSize="11sp" />
             </LinearLayout>
         </LinearLayout>
@@ -136,7 +136,7 @@
                 android:id="@+id/tvAdminIdentityHeading"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Admin Identity &amp; Desk *"
+                android:text="@string/admin_identity_heading"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -145,7 +145,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Display Name *"
+                android:text="@string/admin_lbl_display_name"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -154,7 +154,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="4dp"
-                android:hint="Enter administrator display name"
+                android:hint="@string/admin_hint_display_name"
                 android:imeOptions="actionNext"
                 android:importantForAutofill="no"
                 android:inputType="textPersonName|textCapWords"
@@ -169,7 +169,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Designation / Role Title *"
+                android:text="@string/admin_lbl_designation"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -178,7 +178,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="4dp"
-                android:hint="e.g., Owner &amp; Content Lead"
+                android:hint="@string/admin_hint_designation"
                 android:imeOptions="actionNext"
                 android:importantForAutofill="no"
                 android:inputType="textCapWords"
@@ -193,7 +193,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Department *"
+                android:text="@string/admin_lbl_department"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -214,7 +214,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Support Desk Email / Phone"
+                android:text="@string/admin_lbl_support_contact"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -223,7 +223,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="4dp"
-                android:hint="e.g., admin.abhyasos@gmail.com"
+                android:hint="@string/admin_hint_support_contact"
                 android:imeOptions="actionDone"
                 android:importantForAutofill="no"
                 android:inputType="textEmailAddress"
@@ -257,7 +257,7 @@
                 android:id="@+id/tvAdminPermsHeading"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Permissions &amp; Console Setup"
+                android:text="@string/admin_perms_heading"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -266,7 +266,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Default Admin Hub *"
+                android:text="@string/admin_lbl_default_hub"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -282,7 +282,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Active Role Scope"
+                android:text="@string/admin_lbl_role_scope"
                 android:textSize="11.5sp"
                 android:textStyle="bold" />
 
@@ -318,7 +318,7 @@
         android:layout_height="48dp"
         android:insetTop="0dp"
         android:insetBottom="0dp"
-        android:text="⚙️ Open Admin Settings &amp; Controls"
+        android:text="@string/admin_btn_open_settings"
         android:textAllCaps="false"
         android:textSize="12.5sp"
         android:textStyle="bold"

@@ -7,30 +7,30 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <h1>Topper Leaderboard</h1>
-      <p class="muted" id="leaderboardSubtitle">Public aggregate rankings from scored CBT attempts. No personal data is displayed.</p>
+      <h1 data-i18n="lbTitle">Topper Leaderboard</h1>
+      <p class="muted" id="leaderboardSubtitle" data-i18n="lbSubtitle">Public aggregate rankings from scored CBT attempts. No personal data is displayed.</p>
     </div>
   </div>
 
   <div class="card filter-bar" id="leaderboardFilters" style="margin-bottom:14px;">
     <label class="field field-compact">
-      <span id="leaderboardClassLbl">Class / Track</span>
+      <span id="leaderboardClassLbl" data-i18n="lbLblClassTrack">Class / Track</span>
       <select id="leaderboardClass">
-        <option value="">All Classes</option>
+        <option value="" data-i18n="lbAllClasses">All Classes</option>
         <?php foreach (Catalog::all() as $cls): ?>
           <option value="<?= Http::esc($cls['id']) ?>"><?= Http::esc($cls['label']) ?></option>
         <?php endforeach; ?>
       </select>
     </label>
     <label class="field field-wide">
-      <span id="leaderboardSubjectLbl">Subject</span>
+      <span id="leaderboardSubjectLbl" data-i18n="lbLblSubject">Subject</span>
       <select id="leaderboardSubject">
-        <option value="">All Subjects</option>
+        <option value="" data-i18n="lbAllSubjects">All Subjects</option>
       </select>
     </label>
   </div>
 
-  <div id="leaderboardStatus" class="status" role="status"></div>
+  <div id="leaderboardStatus" class="status alert alert-secondary" role="status"></div>
 
   <div class="card stack" id="leaderboardCard">
     <div class="table-wrap">
@@ -49,6 +49,6 @@ use App\Support\Http;
         <tbody id="leaderboardBody"></tbody>
       </table>
     </div>
-    <p id="leaderboardEmpty" class="muted empty-state" hidden>No submitted attempts yet. Take a CBT test to appear on the leaderboard.</p>
+    <p id="leaderboardEmpty" class="muted empty-state" hidden data-i18n="lbEmpty">No submitted attempts yet. Take a CBT test to appear on the leaderboard.</p>
   </div>
 </section>

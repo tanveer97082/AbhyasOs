@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "unitId": "phy12-u2",
+  "unitLabel": "इकाई II · विद्युत धारा",
+  "titleHindi": "विद्युत धारा",
+  "titleEnglish": "Current Electricity",
+  "bsebMarksRange": "5 अंक",
+  "overview": "यह अध्याय विद्युत धारा, ओम के नियम, प्रतिरोधकता, सेल और किर्चॉफ के नियमों का विस्तृत अध्ययन है।",
+  "overviewEn": "This chapter provides a detailed study of electric current, Ohm's law, resistivity, cells, and Kirchhoff's laws.",
+  "language": "hi",
+  "publishStatus": "published",
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "keyPointGroups": [
+    {
+      "heading": "विद्युत धारा — मुख्य अवधारणाएँ",
+      "points": [
+        "ओम का नियम: V = IR, जहां V विभवांतर, I धारा और R प्रतिरोध है।",
+        "प्रतिरोधकता: किसी पदार्थ का वह गुण जो धारा के प्रवाह का विरोध करता है।",
+        "किर्चॉफ का धारा नियम: किसी जंक्शन में आने वाली धाराओं का योग जाने वाली धाराओं के योग के बराबर होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Current Electricity — Key Concepts",
+      "points": [
+        "Ohm's Law: V = IR, where V is potential difference, I is current and R is resistance.",
+        "Resistivity: The property of a material that opposes the flow of current.",
+        "Kirchhoff's Current Law: The sum of currents entering a junction equals the sum of currents leaving it."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "2-def-1",
+      "term": "विद्युत धारा",
+      "englishTerm": "Electric Current",
+      "definition": "प्रवाहित विद्युत आवेश की दर को विद्युत धारा कहते हैं।",
+      "definitionEn": "The rate of flow of electric charge is called electric current."
+    },
+    {
+      "id": "2-def-2",
+      "term": "प्रतिरोध",
+      "englishTerm": "Resistance",
+      "definition": "किसी चालक द्वारा विद्युत धारा के प्रवाह में दिये जाने वाले विरोध को प्रतिरोध कहते हैं।",
+      "definitionEn": "The opposition offered by a conductor to the flow of electric current is called resistance."
+    }
+  ]
+}

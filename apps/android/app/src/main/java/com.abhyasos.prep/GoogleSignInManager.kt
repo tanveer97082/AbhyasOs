@@ -933,20 +933,15 @@ object GoogleSignInManager {
         }
         // Clear auth tokens/profile from both EncryptedSharedPreferences and legacy
         // plaintext prefs (completes migration cleanup on sign-out).
+        // NOTE: Study progress data (bookmarks, completed chapters, analytics, revision,
+        // saved questions) is intentionally NOT cleared here — a user signing out and
+        // back in with another account should not lose their local progress.
         lastRoleSyncUid = ""
         lastRoleSyncMs = 0L
         EncryptedAuthPrefs.clearAuthKeys(context)
         AppPreferences.setPortalGuestModeActive(context, false)
         AppPreferences.prefs(context).edit()
             .remove(PREF_GOOGLE_PHONE)
-            .remove(AppPreferences.KEY_STUDENT_NAME)
-            .remove(AppPreferences.KEY_ANALYTICS_JSON)
-            .remove(AppPreferences.KEY_QUICK_REVISION_JSON)
-            .remove(AppPreferences.KEY_COMPLETED_CHAPTERS_JSON)
-            .remove(AppPreferences.KEY_BOOKMARKS_JSON)
-            .remove(AppPreferences.KEY_SAVED_QUESTIONS_JSON)
-            .remove(AppPreferences.KEY_WIDGET_TARGET_DATE)
-            .remove(AppPreferences.KEY_WIDGET_TARGET_DONE)
             .apply()
     }
 

@@ -99,7 +99,8 @@ final class ContentStatus
         }
         try {
             $dt = new \DateTimeImmutable($raw, new \DateTimeZone('UTC'));
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'ContentStatus.parsePublishAt: ' . $e->getMessage());
             return null;
         }
         return $dt->setTimezone(new \DateTimeZone('UTC'))->format('Y-m-d\TH:i:s\Z');

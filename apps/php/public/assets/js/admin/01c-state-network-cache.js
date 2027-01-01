@@ -8,7 +8,33 @@ let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
-const uiLang = 'en';
+let uiLang = 'en';
+
+// ---- Admin UI language (persisted in sessionStorage) ----
+// Selects ADMIN_I18N[lang] with ADMIN_I18N.en fallback, updates <html lang|dir>,
+// re-runs applyAdminLang(), and persists the choice in sessionStorage.
+function getAdminLang() { return uiLang; }
+
+function setAdminLang(lang) {
+  const requested = String(lang || '');
+  uiLang = requested in ADMIN_I18N ? requested : 'en';
+  document.documentElement.lang = uiLang;
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  try { sessionStorage.setItem('admin:uiLang', uiLang); } catch { /* ignore storage errors */ }
+  applyAdminLang();
+}
+
+// Restore the persisted admin language so it is applied when applyAdminLang()
+// first runs at boot. applyAdminLang() itself is defined in a later module.
+try {
+  const saved = sessionStorage.getItem('admin:uiLang');
+  if (saved && saved in ADMIN_I18N) uiLang = saved;
+} catch { /* ignore storage errors */ }
+
+// Wire the admin language selector rendered in admin.php top bar.
+document.getElementById('wpAdminLangSelect')?.addEventListener('change', (e) => {
+  setAdminLang(e.target.value);
+});
 
 // ---- Missing-string reporting (Phase 8.3) ----
 // Tracks keys that had no translation in the current language nor in English fallback.
@@ -79,6 +105,22 @@ function isSlowNetwork() {
   return networkState === 'slow' || networkState === 'offline';
 }
 
+let networkPollTimer = null;
+
+function stopNetworkPolling() {
+  if (networkPollTimer) {
+    clearInterval(networkPollTimer);
+    networkPollTimer = null;
+  }
+}
+
+// Stop polling when the page is hidden or unloaded so the interval is not left
+// running after navigating away from the admin screens.
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('pagehide', stopNetworkPolling, { passive: true });
+  window.addEventListener('beforeunload', stopNetworkPolling, { passive: true });
+}
+
 function registerNetworkListeners() {
   if (typeof window === 'undefined' || !window.addEventListener) return;
   let lastState = null;
@@ -92,7 +134,8 @@ function registerNetworkListeners() {
   window.addEventListener('online', refresh, { passive: true });
   window.addEventListener('offline', refresh, { passive: true });
   // Re-check periodically so effectiveType / saveData changes are picked up.
-  setInterval(refresh, 30000);
+  stopNetworkPolling();
+  networkPollTimer = setInterval(refresh, 30000);
 }
 
 // ---- Offline GET cache (localStorage, bounded by TTL) ----

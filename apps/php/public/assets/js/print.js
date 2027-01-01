@@ -102,7 +102,11 @@
           }
         }
         ensureUrduFontLoaded?.(subjSel.value);
-      } catch { /* keep existing options */ }
+      } catch (err) {
+        // keep existing options, but surface the failure so it isn't silent
+        console.error('[print] Failed to load subjects:', err);
+        setStatus?.('Subjects could not be loaded — showing previously cached options.', 'error');
+      }
       refreshChapters();
     }
 

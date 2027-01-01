@@ -151,7 +151,8 @@ final class RequestLogger
         $actorId = null;
         try {
             $actorId = \App\Support\SessionService::userId();
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'RequestLogger.log: ' . $e->getMessage());
             // Session may not be started; actor stays null.
         }
 

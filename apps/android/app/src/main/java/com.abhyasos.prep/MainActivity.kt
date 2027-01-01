@@ -20,6 +20,7 @@ import android.webkit.WebView
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
@@ -30,6 +31,7 @@ import com.abhyasos.prep.databinding.DialogPrintStudioBinding
 import com.abhyasos.prep.theme.NativeThemePalette
 import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomsheet.BottomSheetDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.firebase.appcheck.FirebaseAppCheck
 import kotlinx.coroutines.Job
 import org.json.JSONArray
@@ -73,7 +75,7 @@ class MainActivity : AppCompatActivity() {
     internal val selectedNotesTopicIds: MutableSet<String> = linkedSetOf()
     internal var activeFocusedTopicsByChapter: Map<Int, List<String>> = emptyMap()
     internal var cachedTopicTaxonomyJson: JSONObject? = null
-    internal val notesUnitBodyCache: MutableMap<String, LinearLayout> = HashMap()
+    internal val notesUnitBodyCache: MutableMap<String, LinearLayout> = LinkedHashMap()
     internal var notesUnitBodyCacheSubjectId: String? = null
     internal var notesBrowserDebugViewBuildCount: Int = 0
     internal var activeCompletionPopView: View? = null
@@ -160,11 +162,26 @@ class MainActivity : AppCompatActivity() {
     internal var expectedNotesUrl: String? = null
     internal var rendererRecoveryAttempts: Int = 0
     internal var appliedOtaBundleVersion: String = ""
-    internal val trustedWebViewUrls = ConcurrentHashMap<Int, String>()
+    internal val trustedWebViewUrls = ConcurrentHashMap<WebView, String>()
     internal val webViewAssetLoader: WebViewAssetLoader by lazy {
         WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
             .build()
+    }
+
+    /**
+     * Safely evaluates JavaScript on a WebView only when the activity is not finishing/destroyed
+     * and the WebView is ready. Prevents IllegalStateException / NPE crashes during activity
+     * teardown, config changes, or renderer recovery.
+     */
+    internal fun safeEvaluateJavascript(webView: WebView?, readyFlag: Boolean, script: String) {
+        if (isFinishing || isDestroyed) return
+        if (!readyFlag || webView == null) return
+        runCatching {
+            webView.evaluateJavascript(script, null)
+        }.onFailure { e ->
+            Log.w("MainActivity", "evaluateJavascript failed: ${e.message}")
+        }
     }
 
     internal var activeStudioBinding: DialogPrintStudioBinding? = null
@@ -175,6 +192,8 @@ class MainActivity : AppCompatActivity() {
     internal var testsWebView: WebView? = null
     internal var tempPrintWebView: WebView? = null
     internal var portalModalDialog: Dialog? = null
+    internal var signOutDialog: MaterialAlertDialogBuilder? = null
+    internal var chapterSearchTextWatcher: TextWatcher? = null
     internal var portalModalWebView: WebView? = null
     internal var pendingInstallApkFile: File? = null
     internal var pendingOcrPhotoUri: Uri? = null
@@ -199,6 +218,20 @@ class MainActivity : AppCompatActivity() {
     @Volatile
     internal var isPortalGuestMode: Boolean = false
     internal var autoOneTapAttemptedThisSession: Boolean = false
+
+    /**
+     * True once a signed-in user has been observed this session. Used on resume to
+     * distinguish "app opened while signed out" (no prompt) from "the session was
+     * lost while the app was backgrounded" (show the session-expired prompt once).
+     */
+    private var wasSignedIn: Boolean = false
+    /**
+     * Set once the native session-expired / sign-in prompt has been shown this
+     * session; reset when a signed-in state is observed again so a future expiry
+     * can prompt again. Also set after an explicit native sign-out so the "Signed
+     * out" toast isn't followed by a redundant expiry prompt.
+     */
+    private var sessionExpiredPromptedThisSession: Boolean = false
 
     internal fun visibleSubjectSummaries(): List<SubjectSummaryModel> {
         val visible = subjectSummaries.filter { AppPreferences.isSubjectEnabled(this, it.id) }
@@ -244,6 +277,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         rendererRecoveryAttempts = savedInstanceState?.getInt(KEY_RENDERER_RECOVERY_ATTEMPTS) ?: 0
+        activeTabId = savedInstanceState?.getInt(KEY_ACTIVE_TAB_ID) ?: R.id.nav_dashboard
+        notesLevel = NotesLevel.valueOf(savedInstanceState?.getString(KEY_NOTES_LEVEL) ?: NotesLevel.SUBJECTS.name)
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
         SystemBarInsets.enableEdgeToEdgeForTheme(this)
@@ -288,12 +323,12 @@ class MainActivity : AppCompatActivity() {
         }
         isPortalGuestMode = signedInUser == null && AppPreferences.isPortalGuestModeActive(this)
         isPreLoginGateActive = !isPortalGuestMode && GoogleSignInManager.isConfigured() && signedInUser == null
+        wasSignedIn = signedInUser != null
         runUiSafely("Initialize WebView") { configureWebViews() }
         setupTopBar()
         setupNotesNavigationAndUtilities()
         setupBottomNavigation()
         setupBackHandler()
-        registerEbookDownloadReceiver()
         refreshOfficialNoticesBadgeAsync()
 
         showNotesLevel(NotesLevel.SUBJECTS)
@@ -304,11 +339,14 @@ class MainActivity : AppCompatActivity() {
             intent.removeExtra("open_notices_drawer")
             binding.root.post { showOfficialBsebNoticesDrawer() }
         }
+        runUiSafely("Refresh login gate state") { refreshLoginGateState() }
         loadInitialStudyDataAsync(intent)
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
         outState.putInt(KEY_RENDERER_RECOVERY_ATTEMPTS, rendererRecoveryAttempts)
+        outState.putInt(KEY_ACTIVE_TAB_ID, activeTabId)
+        outState.putString(KEY_NOTES_LEVEL, notesLevel.name)
         super.onSaveInstanceState(outState)
     }
 
@@ -346,14 +384,30 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStart() {
         super.onStart()
+        registerEbookDownloadReceiver()
         // Native Phone Focus state may have changed while away — push a live
         // re-check into the WebView (FOCUS_ACTIVE / FOCUS_OFF + paused apps).
         broadcastJsEvent("if (typeof window.refreshPhoneFocusGate === 'function') window.refreshPhoneFocusGate();")
     }
 
+    override fun onStop() {
+        super.onStop()
+        if (ebookDownloadReceiverRegistered) {
+            runCatching { unregisterReceiver(ebookDownloadReceiver) }
+            ebookDownloadReceiverRegistered = false
+        }
+    }
+
     override fun onResume() {
         super.onResume()
         handleMainOnResume()
+        val wasSignedInBefore = wasSignedIn
+        refreshLoginGateState()
+        // Session was lost while the app was backgrounded (e.g. WebView sign-out
+        // or server-side expiry): surface the native session-expired prompt once.
+        if (isPreLoginGateActive && wasSignedInBefore && !sessionExpiredPromptedThisSession) {
+            handleSessionExpired()
+        }
     }
 
     override fun onRequestPermissionsResult(
@@ -379,11 +433,164 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    /**
+     * Recomputes isPortalGuestMode / isPreLoginGateActive from the current
+     * GoogleSignInManager state + preferences, and refreshes the native UI
+     * (top bar chip, action visibility, chrome, WebView auth state) when
+     * something changed. Call this at the end of onCreate, in onResume, and
+     * after any sign-in or sign-out completes.
+     */
+    internal fun refreshLoginGateState() {
+        val signedInUser = GoogleSignInManager.currentUser(this)
+        if (signedInUser != null && AppPreferences.isPortalGuestModeActive(this)) {
+            AppPreferences.setPortalGuestModeActive(this, false)
+        }
+        val nowSignedIn = signedInUser != null
+        val nowGuest = !nowSignedIn && AppPreferences.isPortalGuestModeActive(this)
+        val nowGate = !nowGuest && GoogleSignInManager.isConfigured() && !nowSignedIn
+        val changed = isPortalGuestMode != nowGuest || isPreLoginGateActive != nowGate
+        if (nowSignedIn) {
+            wasSignedIn = true
+            sessionExpiredPromptedThisSession = false
+        } else if (wasSignedIn) {
+            // Signed out outside the native flow (e.g. WebView sign-out): the
+            // next resume will surface the session-expired prompt once.
+            wasSignedIn = false
+        }
+        isPortalGuestMode = nowGuest
+        isPreLoginGateActive = nowGate
+        if (changed && isBindingInitialized() && !isFinishing && !isDestroyed) {
+            runOnUiThread {
+                applyMediumLocalizationToChrome()
+                refreshGoogleAuthTopBarChip()
+                refreshTopBarActionVisibility()
+                pushNativeStateToWebViews()
+            }
+        }
+    }
+
+    /**
+     * Entry point for the account / auth flow from the nav drawer, top bar and
+     * profile screen. Enriched to differentiate signed-in vs guest users:
+     *   - already signed in → "Already signed in" toast + open the student
+     *     profile instead of the login modal
+     *   - not signed in → open the portal account modal on the dashboard
+     *     WebView (existing behaviour), honouring pendingOpenAuthModalInDashboard
+     *
+     * Note: `openAccountAuthFlow()` is also declared as an extension function in
+     * `MainActivityTopBarAndVoice.kt` (owned by subagent 1 — not modified here).
+     * Kotlin member preference makes this member the target of all existing
+     * call sites, so every caller gets the enriched behaviour without touching
+     * that file.
+     */
+    internal fun openAccountAuthFlow() {
+        if (isFinishing || isDestroyed) return
+        val signedInUser = GoogleSignInManager.currentUser(this)
+        if (signedInUser != null && !isPortalGuestMode) {
+            Toast.makeText(this, getString(R.string.already_signed_in), Toast.LENGTH_SHORT).show()
+            showStudentProfileDialog()
+            return
+        }
+        if (isPreLoginGateActive) return
+        openAccountModalOnDashboard()
+    }
+
+    private fun openAccountModalOnDashboard() {
+        val currentUri = dashboardWebView?.url?.let { runCatching { android.net.Uri.parse(it) }.getOrNull() }
+        val onDashboardPortal = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+            currentUri?.path == "/assets/exam_portal.html" &&
+            currentUri?.query?.contains("mode=dashboard") == true
+        if (dashboardWebViewReady && onDashboardPortal) {
+            pendingOpenAuthModalInDashboard = false
+            if (activeTabId != R.id.nav_dashboard) {
+                switchTab(R.id.nav_dashboard)
+            }
+            dashboardWebView?.evaluateJavascript(
+                "if (window.openPortalAccountModal) window.openPortalAccountModal();",
+                null
+            )
+        } else {
+            pendingOpenAuthModalInDashboard = true
+            switchTab(R.id.nav_dashboard)
+        }
+    }
+
+    /**
+     * Native sign-out flow: confirmation dialog → clear Google sign-in state +
+     * guest mode via bridgeRequestGoogleSignOut() → refresh top bar chip +
+     * action visibility → return to dashboard tab + reload dashboard portal →
+     * "Signed out" toast.
+     */
+    internal fun performSignOut() {
+        if (isFinishing || isDestroyed) return
+        signOutDialog = MaterialAlertDialogBuilder(this)
+            .setTitle(getString(R.string.logout_confirm_title))
+            .setMessage(getString(R.string.logout_confirm_message))
+            .setNegativeButton(getString(R.string.logout_confirm_no)) { _, _ -> signOutDialog = null }
+            .setPositiveButton(getString(R.string.logout_confirm_yes)) { _, _ ->
+                signOutDialog = null
+                confirmAndSignOut()
+            }
+            .setCancelable(false)
+            .show()
+    }
+
+    private fun confirmAndSignOut() {
+        runOnUiThread {
+            AppPreferences.setPortalGuestModeActive(this, false)
+            isPortalGuestMode = false
+            wasSignedIn = false
+            sessionExpiredPromptedThisSession = true
+        }
+        // Existing helper: Firebase sign out, clears WebView storage, refreshes
+        // the Google auth chip + top-bar visibility and notifies the portal
+        // (onNativeSignedOut).
+        bridgeRequestGoogleSignOut()
+        runOnUiThread {
+            refreshGoogleAuthTopBarChip()
+            refreshTopBarActionVisibility()
+            if (activeTabId != R.id.nav_dashboard) {
+                switchTab(R.id.nav_dashboard)
+            } else {
+                runUiSafely("Reload dashboard portal after sign-out") { loadDashboardPortal() }
+            }
+            Toast.makeText(this, getString(R.string.toast_signed_out), Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    /**
+     * Native session-expiry prompt. Shown at most once per session:
+     * "Session expired — sign in again?" → "Sign in" opens the account auth
+     * flow, "OK" dismisses. The prompt flag is reset by refreshLoginGateState()
+     * when a signed-in state is observed again.
+     */
+    internal fun handleSessionExpired() {
+        if (isFinishing || isDestroyed || sessionExpiredPromptedThisSession) return
+        sessionExpiredPromptedThisSession = true
+        runOnUiThread {
+            MaterialAlertDialogBuilder(this)
+                .setTitle(getString(R.string.session_expired_title))
+                .setMessage(getString(R.string.session_expired_message))
+                .setNegativeButton(getString(R.string.session_expired_ok)) { _, _ -> }
+                .setPositiveButton(getString(R.string.session_expired_sign_in)) { _, _ ->
+                    sessionExpiredPromptedThisSession = false
+                    openAccountModalOnDashboard()
+                }
+                .setCancelable(false)
+                .show()
+        }
+    }
+
+    /**
+     * Entry point for WebView-reported auth loss (HTTP 401 / session lost).
+     * Kept as a plain method so bridge or evaluateJavascript result handling
+     * can invoke it without changing any @JavascriptInterface signature.
+     */
+    internal fun onSessionExpiredFromWeb() {
+        runOnUiThread { handleSessionExpired() }
+    }
+
     inner class NotesReaderBridge(private val hostWebView: WebView) {
-        @JavascriptInterface
-        fun pickDiagramImage(slotId: String?) = this@MainActivity.bridgePickDiagramImage(hostWebView, slotId)
-        @JavascriptInterface
-        fun pickDiagramPhoto(slotId: String?) = pickDiagramImage(slotId)
         @JavascriptInterface
         fun reportWebError(message: String?, stackTrace: String?) {
             if (isTrustedBridgeWebViewSync(hostWebView)) logRedactedWebError(message, stackTrace)
@@ -399,8 +606,6 @@ class MainActivity : AppCompatActivity() {
         fun isDarkThemeActive(): Boolean = isTrustedBridgeWebViewSync(hostWebView) && AppPreferences.isDarkThemeActive(this@MainActivity)
         @JavascriptInterface
         fun getThemeMode(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "" else AppPreferences.getResolvedThemeKey(this@MainActivity)
-        @JavascriptInterface
-        fun setThemeMode(modeValue: String?): String = this@MainActivity.bridgeSetThemeMode(hostWebView, modeValue)
         @JavascriptInterface
         fun syncAppTheme(themeId: String?, statusBarHex: String?, isLightTheme: Boolean): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "" else bridgeSyncAppTheme(themeId, statusBarHex, isLightTheme)
@@ -502,8 +707,6 @@ class MainActivity : AppCompatActivity() {
         fun getCompletedChaptersJson(): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else AppPreferences.getCompletedChaptersJson(this@MainActivity)
         @JavascriptInterface
-        fun saveCompletedChaptersJson(json: String) = this@MainActivity.bridgeSaveCompletedChaptersJson(hostWebView, json)
-        @JavascriptInterface
         fun getSavedQuestionsJson(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "[]" else AppPreferences.getSavedQuestionsJson(this@MainActivity)
         @JavascriptInterface
         fun saveSavedQuestionsJson(json: String) = this@MainActivity.bridgeSaveSavedQuestionsJson(hostWebView, json)
@@ -511,6 +714,30 @@ class MainActivity : AppCompatActivity() {
         fun openChapterNotes(subjectId: String, chapterId: Int) = this@MainActivity.bridgeOpenChapterNotes(hostWebView, subjectId, chapterId)
         @JavascriptInterface
         fun openRevisionTab(subjectId: String, chapterId: Int) = this@MainActivity.bridgeOpenRevisionTab(hostWebView, subjectId, chapterId)
+        @JavascriptInterface
+        fun openDashboard() = switchTab(R.id.nav_dashboard)
+        @JavascriptInterface
+        fun setLeaderboardPage(enabled: Boolean) {
+            if (enabled) {
+                pendingOpenLeaderboardInDashboard = true
+                switchTab(R.id.nav_dashboard)
+            }
+        }
+        @JavascriptInterface
+        fun setXpHubFullscreen(fullscreen: Boolean) = AppPreferences.setXpHubFullscreen(this@MainActivity, fullscreen)
+        @JavascriptInterface
+        fun openFocusShield() {
+            switchTab(R.id.nav_dashboard)
+            // Focus Shield sheet is shown from SettingsActivity; surface it via the
+            // settings activity if available, otherwise just open dashboard.
+            try {
+                val intent = android.content.Intent(this@MainActivity, Class.forName("com.abhyasos.prep.settings.SettingsActivity"))
+                intent.putExtra("focusShield", true)
+                startActivity(intent)
+            } catch (_: Exception) {
+                // SettingsActivity may not be exported/available in all builds; silent no-op.
+            }
+        }
         @JavascriptInterface
         fun openSettingsFromWeb() = this@MainActivity.bridgeOpenSettingsFromWeb(hostWebView)
         @JavascriptInterface
@@ -526,19 +753,9 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun printActiveWebView(title: String?) = this@MainActivity.bridgeHandlePrintActiveWebView(hostWebView, title)
         @JavascriptInterface
-        fun downloadA4PdfFromWeb() = this@MainActivity.bridgeDownloadA4PdfFromWeb(hostWebView)
-        @JavascriptInterface
-        fun shareA4PdfFromWeb() = this@MainActivity.bridgeConfirmShareA4Pdf(hostWebView)
-        @JavascriptInterface
-        fun saveSilentPdf() = downloadA4PdfFromWeb()
-        @JavascriptInterface
         fun saveSilentPdf(fileName: String) = this@MainActivity.bridgeHandleSaveSilentPdf(hostWebView, fileName)
         @JavascriptInterface
         fun saveSilentPdf(html: String, fileName: String) = this@MainActivity.bridgeHandleSaveCustomSilentPdf(hostWebView, html, fileName)
-        @JavascriptInterface
-        fun sharePdfFile() = shareA4PdfFromWeb()
-        @JavascriptInterface
-        fun sharePdfFile(fileName: String) = this@MainActivity.bridgeConfirmSharePdfFile(hostWebView, fileName)
 
         // ---- OCR, voice, notices, AI, focus & TTS ----
         @JavascriptInterface
@@ -658,17 +875,11 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getStudentAvatar(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "scholar" else AppPreferences.getStudentAvatar(this@MainActivity)
         @JavascriptInterface
-        fun openStudentProfile() = this@MainActivity.bridgeOpenStudentProfile(hostWebView)
-        @JavascriptInterface
-        fun getTargetBoardScore(): Int = if (!isTrustedBridgeWebViewSync(hostWebView)) 90 else AppPreferences.getTargetBoardScore(this@MainActivity)
-        @JavascriptInterface
         fun setFocusTimerActive(active: Boolean) {
             if (isTrustedBridgeWebViewSync(hostWebView)) AppPreferences.setFocusTimerActive(this@MainActivity, active)
         }
         @JavascriptInterface
         fun getUpdateRouterConfigJson(): String = this@MainActivity.bridgeGetUpdateRouterConfigJson(hostWebView)
-        @JavascriptInterface
-        fun getAppVersionInfo(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else bridgeGetAppVersionInfo()
         @JavascriptInterface
         fun getStudentIdentityJson(): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else FirebaseCommunityStore.getStudentIdentityJson(this@MainActivity)
@@ -681,31 +892,23 @@ class MainActivity : AppCompatActivity() {
             if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchLiveCommunityState(callbackId)
         }
         @JavascriptInterface
-        fun fetchCommunityGroups(callbackId: String?) {
-            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchCommunityGroups(callbackId)
-        }
-        @JavascriptInterface
-        fun fetchCommunityMessages(callbackId: String?, groupId: Int, parentId: Int, scope: String?, district: String?) {
-            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchCommunityMessages(callbackId, groupId, parentId, scope, district)
-        }
-        @JavascriptInterface
-        fun sendCommunityMessage(callbackId: String?, groupId: Int, content: String?, parentMessageId: Int, imagePath: String?) {
-            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeSendCommunityMessage(callbackId, groupId, content, parentMessageId, imagePath)
-        }
-        @JavascriptInterface
         fun getGoogleAuthStateJson(): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{\"configured\":false,\"signedIn\":false}" else bridgeGetGoogleAuthState()
-        @JavascriptInterface
-        fun getFirebaseIdToken(): String = this@MainActivity.bridgeGetFirebaseIdToken(hostWebView)
-        @JavascriptInterface
-        fun getFirebaseIdTokenAsync(callbackId: String?) = bridgeGetFirebaseIdTokenAsync(hostWebView, callbackId)
         @JavascriptInterface
         fun getQuestionOverridesJson(): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
         @JavascriptInterface
         fun getFeatureControlsJson(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else AppPreferences.getFeatureControlsJson(this@MainActivity)
         @JavascriptInterface
-        fun setFeatureControlsJson(payloadJson: String?) = this@MainActivity.bridgeSetFeatureControlsJson(hostWebView, payloadJson)
+        fun setFeatureControlsJson(payloadJson: String?) =
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "Change Feature Controls",
+                confirmMessage = "Overwrite feature-control flags?",
+                positiveLabel = "Confirm"
+            ) {
+                bridgeSetFeatureControlsJson(hostWebView, payloadJson)
+            }
 
         // ---- Cloud account + vault commands shared by every portal WebView ----
         // exam_portal.js is one shared bundle loaded by Dashboard, Revision and Tests;
@@ -787,15 +990,11 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getDeviceProtectionStatus(): String = getExamEnvironmentStatus()
         @JavascriptInterface
-        fun openInternetPanel() = openInternetConnectivityPanel()
-        @JavascriptInterface
         fun openInternetConnectivityPanel() = this@MainActivity.bridgeDispatchOpenInternetConnectivityPanel(hostWebView)
         @JavascriptInterface
         fun openAirplaneModeSettings() = this@MainActivity.bridgeOpenAirplaneModeSettings(hostWebView)
         @JavascriptInterface
         fun openDndPermissionSettings() = this@MainActivity.bridgeOpenDndPermissionSettings(hostWebView)
-        @JavascriptInterface
-        fun toggleDndMode() = this@MainActivity.bridgeDispatchToggleDndMode(hostWebView)
         @JavascriptInterface
         fun enableDndNow() = this@MainActivity.bridgeDispatchEnableDndNow(hostWebView)
         @JavascriptInterface
@@ -851,28 +1050,11 @@ class MainActivity : AppCompatActivity() {
         fun renderEbookPdfPage(ebookId: String?, pageIndex: Int, scale: Double, nightMode: Boolean): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else renderActivePdfPageJson(ebookId?.trim().orEmpty(), pageIndex, scale, nightMode)
         @JavascriptInterface
-        fun closeEbookPdfSession(): Boolean = this@MainActivity.bridgeCloseEbookPdfSession(hostWebView)
-        @JavascriptInterface
-        fun getPendingNativeCrashJson(): String =
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) "" else AppPreferences.getPendingNativeCrashJson(this@MainActivity)
-        @JavascriptInterface
-        fun clearPendingNativeCrash(): Boolean = this@MainActivity.bridgeClearPendingNativeCrash(hostWebView)
-        @JavascriptInterface
         fun applyOtaUpdate() = this@MainActivity.bridgeConfirmApplyOtaUpdate(hostWebView)
-        @JavascriptInterface
-        fun setStudentName(name: String?) = this@MainActivity.bridgeSetStudentNameFromWeb(hostWebView, name)
         @JavascriptInterface
         fun setOnboardingDone(done: Boolean) {
             if (isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) AppPreferences.setOnboardingDone(this@MainActivity, done)
         }
-        @JavascriptInterface
-        fun setTargetBoardScore(score: Int) {
-            if (isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) AppPreferences.setTargetBoardScore(this@MainActivity, score.coerceIn(60, 100))
-        }
-        @JavascriptInterface
-        fun pinCountdownWidget(): String = pinExamCountdownWidget()
-        @JavascriptInterface
-        fun pinExamCountdownWidget(): String = this@MainActivity.bridgePinExamCountdownWidget(hostWebView)
         @JavascriptInterface
         fun syncCountdownWidget(payloadJson: String?) = this@MainActivity.bridgeDispatchSyncCountdownWidget(hostWebView, payloadJson)
         @JavascriptInterface
@@ -898,21 +1080,46 @@ class MainActivity : AppCompatActivity() {
             this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminFetchBackupStatus(callbackId) }
         @JavascriptInterface
         fun adminTriggerBackup(callbackId: String?) =
-            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminTriggerBackup(callbackId) }
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "Trigger Backup",
+                confirmMessage = "Run a full data backup now?",
+                positiveLabel = "Backup"
+            ) {
+                bridgeAdminTriggerBackup(callbackId)
+            }
         @JavascriptInterface
         fun adminInspectStudent(uid: String?) =
-            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminInspectStudent(uid) }
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "Inspect Student Vault",
+                confirmMessage = "View this student's private data?",
+                positiveLabel = "Inspect"
+            ) {
+                bridgeAdminInspectStudent(uid)
+            }
         @JavascriptInterface
         fun adminUpdateUserRole(uid: String?, role: String?) =
             this@MainActivity.bridgeConfirmAdminUpdateUserRole(hostWebView, uid, role)
         @JavascriptInterface
         fun adminCreateDemoAccount(payloadJson: String?) =
-            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminCreateDemoAccount(payloadJson) }
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "Create Demo Account",
+                confirmMessage = "Provision a new demo student account?",
+                positiveLabel = "Create"
+            ) {
+                bridgeAdminCreateDemoAccount(payloadJson)
+            }
         @JavascriptInterface
-        fun getFeatureGrantsJson(uid: String?): String = AppPreferences.getFeatureGrantsJson(this@MainActivity, uid.orEmpty())
+        fun getFeatureGrantsJson(uid: String?): String =
+            if (isTrustedBridgeWebViewSync(hostWebView)) AppPreferences.getFeatureGrantsJson(this@MainActivity, uid.orEmpty()) else "{}"
         @JavascriptInterface
-        fun setFeatureGrantJson(uid: String?, featureId: String?, mode: String?) =
-            bridgeSetFeatureGrantJson(hostWebView, uid, featureId, mode)
+        fun setFeatureGrantJson(uid: String?, featureId: String?, mode: String?) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) {
+                bridgeSetFeatureGrantJson(hostWebView, uid, featureId, mode)
+            }
+        }
         @JavascriptInterface
         fun requestOwnDataDeletion(reason: String?) = bridgeRequestOwnDataDeletion(hostWebView, reason)
         @JavascriptInterface
@@ -933,7 +1140,14 @@ class MainActivity : AppCompatActivity() {
             this@MainActivity.bridgeConfirmAdminSaveQuestionOverride(hostWebView, payloadJson)
         @JavascriptInterface
         fun adminListCollection(collectionName: String?, callbackId: String?) =
-            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminListCollection(collectionName, callbackId) }
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "List Collection",
+                confirmMessage = "Read Firestore collection \"$collectionName\"?",
+                positiveLabel = "Read"
+            ) {
+                bridgeAdminListCollection(collectionName, callbackId)
+            }
         @JavascriptInterface
         fun adminUpsertDoc(relDocPath: String?, payloadJson: String?, callbackId: String?) =
             this@MainActivity.bridgeConfirmAdminUpsertDoc(hostWebView, relDocPath, payloadJson, callbackId)
@@ -954,13 +1168,22 @@ class MainActivity : AppCompatActivity() {
             this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminFetchContentStatus(classId, subjectId, chapterId, callbackId) }
         @JavascriptInterface
         fun adminUpdateContentStatus(classId: String?, subjectId: String?, chapterId: Int, newStatus: String?, publishAt: String?, callbackId: String?) =
-            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminUpdateContentStatus(classId, subjectId, chapterId, newStatus, publishAt, callbackId) }
+            this@MainActivity.bridgeRunVerifiedAdminAction(
+                hostWebView = hostWebView,
+                confirmTitle = "Update Content Status",
+                confirmMessage = "Publish/unpublish this chapter for all students?",
+                positiveLabel = "Update"
+            ) {
+                bridgeAdminUpdateContentStatus(classId, subjectId, chapterId, newStatus, publishAt, callbackId)
+            }
     }
 
     companion object {
         const val ACTION_TRIGGER_TUTOR_OCR = "com.abhyasos.prep.action.TRIGGER_TUTOR_OCR"
         const val ACTION_SELECT_SCREEN_AREA = "com.abhyasos.prep.action.SELECT_SCREEN_AREA"
         private const val KEY_RENDERER_RECOVERY_ATTEMPTS = "renderer_recovery_attempts"
+        const val KEY_ACTIVE_TAB_ID = "active_tab_id"
+        const val KEY_NOTES_LEVEL = "notes_level"
         internal const val MAX_DIAGRAM_IMAGE_BYTES = 8 * 1024 * 1024
     }
 }

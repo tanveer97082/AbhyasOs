@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardUpdates"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="6dp"
@@ -18,6 +19,10 @@
         <!-- Row 1: Account / Google Sign-In -->
         <LinearLayout
             android:id="@+id/rowGoogleAuth"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_google_auth_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -36,7 +41,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="👤"
+                android:text="@string/icon_updates_auth"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -64,7 +69,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Personal Cloud Vault &amp; sync"
+                    android:text="@string/settings_google_auth_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -73,7 +78,7 @@
                 android:id="@+id/tvAuthChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -85,9 +90,13 @@
             android:layout_marginStart="56dp"
             android:background="@color/border_light" />
 
-        <!-- Row 2: Share Offline App (APK) -->
+        <!-- Row 2: Installed Version (standalone, real version, not "Loading…") -->
         <LinearLayout
-            android:id="@+id/rowShareApk"
+            android:id="@+id/rowInstalledVersion"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_installed_version_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -102,11 +111,11 @@
             android:paddingBottom="10dp">
 
             <TextView
-                android:id="@+id/tvShareIcon"
+                android:id="@+id/tvInstalledVersionIcon"
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="📤"
+                android:text="@string/icon_updates_check"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -117,12 +126,12 @@
                 android:orientation="vertical">
 
                 <TextView
-                    android:id="@+id/tvShareTitle"
+                    android:id="@+id/tvInstalledVersionTitle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="@string/btn_share_app_apk"
+                    android:text="@string/settings_row_installed_version"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -140,10 +149,10 @@
             </LinearLayout>
 
             <TextView
-                android:id="@+id/tvShareChevron"
+                android:id="@+id/tvInstalledVersionChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -155,9 +164,13 @@
             android:layout_marginStart="56dp"
             android:background="@color/border_light" />
 
-        <!-- Row 3: App APK Updates -->
+        <!-- Row 3: Check for APK Update -->
         <LinearLayout
             android:id="@+id/rowCheckUpdates"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_check_updates_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -176,7 +189,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="📦"
+                android:text="@string/icon_updates_check"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -204,7 +217,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="2"
-                    android:text="Tap to check for latest release"
+                    android:text="@string/settings_update_check_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -218,7 +231,7 @@
                 android:paddingTop="4dp"
                 android:paddingEnd="6dp"
                 android:paddingBottom="4dp"
-                android:text="LIVE"
+                android:text="@string/settings_update_status_live"
                 android:textColor="@color/brand_topbar"
                 android:textSize="10.5sp"
                 android:textStyle="bold" />
@@ -227,7 +240,303 @@
                 android:id="@+id/tvUpdatesChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
+                android:textColor="@color/text_secondary_light"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/divUpdates3"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="56dp"
+            android:background="@color/border_light" />
+
+        <!-- Row 4: Share APK -->
+        <LinearLayout
+            android:id="@+id/rowShareApk"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_share_apk_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="58dp"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tvShareIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:text="@string/icon_updates_share"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvShareTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_row_share_apk"
+                    android:textColor="@color/text_primary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvShareSub"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_share_apk_sub"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvShareChevron"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/symbol_chevron_right"
+                android:textColor="@color/text_secondary_light"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/divUpdates4"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="56dp"
+            android:background="@color/border_light" />
+
+        <!-- Row 5: Download APK (new standalone row) -->
+        <LinearLayout
+            android:id="@+id/rowDownloadApk"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_download_apk_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="58dp"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tvDownloadIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:text="@string/icon_updates_download"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDownloadTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_row_download_apk"
+                    android:textColor="@color/text_primary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDownloadSub"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_download_apk_sub"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvDownloadChevron"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/symbol_chevron_right"
+                android:textColor="@color/text_secondary_light"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/divDownloads5"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="56dp"
+            android:background="@color/border_light" />
+
+        <!-- Row 6: View on GitHub Repository -->
+        <LinearLayout
+            android:id="@+id/rowGitHubRepo"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_github_repo_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="58dp"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tvGitHubIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:text="@string/icon_updates_github"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvGitHubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_row_github_repo"
+                    android:textColor="@color/text_primary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvGitHubSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_github_repo_sub"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvGitHubChevron"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/symbol_chevron_right"
+                android:textColor="@color/text_secondary_light"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/divUpdates6"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="56dp"
+            android:background="@color/border_light" />
+
+        <!-- Row 7: Report Issue -->
+        <LinearLayout
+            android:id="@+id/rowReportIssue"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_report_issue_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="58dp"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tvReportIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:text="@string/icon_updates_report"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvReportTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_row_report_issue"
+                    android:textColor="@color/text_primary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvReportSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/settings_report_issue_sub"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvReportChevron"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -240,9 +549,13 @@
             android:background="@color/border_light"
             android:visibility="gone" />
 
-        <!-- Row 4: Optional OEM App Store Update -->
+        <!-- Row 8: Optional OEM App Store Update -->
         <LinearLayout
             android:id="@+id/rowOemStoreUpdate"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_oem_store_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -262,7 +575,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🏪"
+                android:text="@string/icon_updates_oem"
                 android:textSize="17sp" />
 
             <TextView
@@ -273,7 +586,7 @@
                 android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="@string/btn_oem_store_update_default"
+                android:text="@string/settings_row_oem_store"
                 android:textColor="@color/text_primary_light"
                 android:textSize="14sp"
                 android:textStyle="bold" />
@@ -282,7 +595,7 @@
                 android:id="@+id/tvOemChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -361,7 +674,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     android:text="@string/btn_download_install_apk"
-                    android:textColor="@color/pure_white"
+                    android:textColor="@color/text_topbar"
                     android:textSize="12.5sp"
                     android:textStyle="bold"
                     app:backgroundTint="@color/accent_emerald"

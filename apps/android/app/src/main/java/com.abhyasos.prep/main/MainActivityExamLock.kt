@@ -156,6 +156,7 @@ internal fun MainActivity.applyExamModeUi(active: Boolean) {
         liveExamStatusBarOverride = null
         liveExamLightBarsOverride = null
         window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         stopNativeVoiceDictation(notifyJs = false)
         if (isExamLockActive) {
             exitNativeExamLockMode()

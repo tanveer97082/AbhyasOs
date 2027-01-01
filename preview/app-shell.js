@@ -2975,6 +2975,353 @@
     });
   }
 
+  /* ==================== PRE-LOGIN GATE & SESSION (before sign-in / after sign-in / logout) ==================== */
+
+  function applyGateLang() {
+    var isHi = state.studyMedium !== "en";
+    var title = $("gateTopBarTitle");
+    if (title) title.textContent = isHi ? "AbhyasOS — साइन इन करें" : "AbhyasOS — Sign in";
+    var lead = $("gateLead");
+    if (lead) lead.textContent = isHi ? "कक्षा 6–12 · बोर्ड और प्रतियोगी परीक्षा · ऑफलाइन नोट्स" : "Class 6–12 · Board &amp; Entrance Prep · Offline notes";
+    var labels = {
+      gateBtnGoogleLabel: isHi ? "Google से जारी रखें" : "Continue with Google",
+      gateDividerLabel: isHi ? "या ईमेल से जारी रखें" : "Or continue with email",
+      gateBtnSubmit: isHi ? "साइन इन करें" : "Sign in",
+      gateBtnCreate: isHi ? "खाता बनाएँ" : "Create account",
+      gateBtnForgot: isHi ? "पासवर्ड भूल गए?" : "Forgot password?",
+      gateOtpLabel: isHi ? "WhatsApp OTP से जारी रखें" : "Continue with WhatsApp OTP",
+      gateBtnSendOtp: isHi ? "OTP भेजें" : "Send OTP",
+      gateBtnVerifyOtp: isHi ? "सत्यापित करें" : "Verify",
+      gateBtnGuest: isHi ? "📖 गेस्ट के रूप में देखें (बिना साइन-इन)" : "📖 Browse as guest (no sign-in)",
+      gateConsentLabel: isHi ? "क्लाउड सिंक और रैंक सूची के लिए सहमति दें (18+ या अभिभावक की अनुमति)" : "Consent to cloud sync and rank list (18+ or guardian's permission)",
+      gateNamePlaceholder: isHi ? "आपका पूरा नाम" : "Your full name",
+      gateEmailPlaceholder: isHi ? "you@example.com" : "you@example.com",
+      gatePasswordPlaceholder: isHi ? "कम से कम 6 अक्षर" : "At least 6 characters",
+      gateModeSignin: isHi ? "साइन इन" : "Sign in",
+      gateModeSignup: isHi ? "खाता बनाएँ" : "Create account"
+    };
+    Object.keys(labels).forEach(function (id) {
+      var el = $(id);
+      if (!el) return;
+      el.textContent = labels[id];
+    });
+    var pwEye = $("gatePwEye");
+    if (pwEye) pwEye.textContent = ($("gatePassword") && $("gatePassword").type === "password") ? (isHi ? "दिखाएँ" : "Show") : (isHi ? "छिपाएँ" : "Hide");
+    var pwInput = $("gatePassword");
+    if (pwInput) pwInput.placeholder = isHi ? "कम से कम 6 अक्षर" : "At least 6 characters";
+    var emailInput = $("gateEmail");
+    if (emailInput) emailInput.placeholder = isHi ? "you@example.com" : "you@example.com";
+    var nameInput = $("gateName");
+    if (nameInput) nameInput.placeholder = isHi ? "आपका पूरा नाम" : "Your full name";
+    var s1 = $("gateModeSignin"); var s2 = $("gateModeSignup");
+    if (s1) s1.setAttribute("aria-selected", modeGate === "signin" ? "true" : "false");
+    if (s2) s2.setAttribute("aria-selected", modeGate === "signup" ? "true" : "false");
+  }
+  var modeGate = "signin";
+
+  function showPreLoginGate() {
+    runtime.preLoginGate = true;
+    var el = $("screenPreLogin");
+    if (el) el.hidden = false;
+    var tabVp = $("tabViewport");
+    if (tabVp) tabVp.style.display = "none";
+    var bottomNav = $("bottomNav");
+    if (bottomNav) bottomNav.style.display = "none";
+    var topBar = $("topAppBar");
+    if (topBar) topBar.style.display = "none";
+    var aiFab = $("aiTutorFab");
+    if (aiFab) aiFab.style.display = "none";
+    var qf = $("globalQuickFabs");
+    if (qf) qf.style.display = "none";
+    document.documentElement.setAttribute("data-prelogin-gate", "1");
+    applyGateLang();
+    bindGateEvents();
+  }
+  function hidePreLoginGate() {
+    runtime.preLoginGate = false;
+    var el = $("screenPreLogin");
+    if (el) el.hidden = true;
+    var tabVp = $("tabViewport");
+    if (tabVp) tabVp.style.display = "flex";
+    var bottomNav = $("bottomNav");
+    if (bottomNav) bottomNav.style.display = "";
+    var topBar = $("topAppBar");
+    if (topBar) topBar.style.display = "";
+    var aiFab = $("aiTutorFab");
+    if (aiFab) aiFab.style.display = state.floatingAiBubble === true ? "" : "none";
+    var qf = $("globalQuickFabs");
+    if (qf) qf.style.display = "";
+    document.documentElement.removeAttribute("data-prelogin-gate");
+    syncShellChromeVisibility();
+    updateChrome();
+  }
+
+  function bindGateEvents() {
+    if ($("screenPreLogin")._gateBound) return;
+    $("screenPreLogin")._gateBound = true;
+
+    var form = $("gateAuthForm");
+    var nameWrap = $("gateNameWrap");
+    var nameInput = $("gateName");
+    var emailInput = $("gateEmail");
+    var pwInput = $("gatePassword");
+    var pwEye = $("gatePwEye");
+    var errEl = $("gateErr");
+    var submitBtn = $("gateBtnSubmit");
+    var consent = $("gateConsent");
+    var googleBtn = $("gateBtnGoogle");
+    var status = $("gateStatus");
+
+    function setPending(el, p) { if (el) { el.disabled = p; el.classList.toggle("pending", p); } }
+    function setStatus(msg, isError) {
+      if (!status) return;
+      status.textContent = msg || "";
+      status.className = "status" + (msg ? (isError ? " is-error" : " is-ok") : "");
+    }
+    function consentEnabled() { return !!consent && consent.checked; }
+    function togglePending() {
+      var ok = consentEnabled();
+      [googleBtn, submitBtn, $("gateBtnCreate"), $("gateBtnSendOtp"), $("gateBtnVerifyOtp")].forEach(function (b) { if (b) b.disabled = !ok; });
+    }
+    if (consent) consent.addEventListener("change", function () { togglePending(); applyGateLang(); });
+    togglePending();
+
+    $("gateModeSignin").addEventListener("click", function () {
+      modeGate = "signin";
+      if (nameWrap) nameWrap.hidden = true;
+      if (pwInput) pwInput.setAttribute("autocomplete", "current-password");
+      applyGateLang();
+    });
+    $("gateModeSignup").addEventListener("click", function () {
+      modeGate = "signup";
+      if (nameWrap) nameWrap.hidden = false;
+      if (nameInput) nameInput.required = true;
+      if (pwInput) pwInput.setAttribute("autocomplete", "new-password");
+      applyGateLang();
+    });
+    if (pwEye && pwInput) {
+      pwEye.addEventListener("click", function () {
+        var show = pwInput.type === "password";
+        pwInput.type = show ? "text" : "password";
+        pwEye.textContent = show ? (state.studyMedium !== "en" ? "छिपाएँ" : "Hide") : (state.studyMedium !== "en" ? "दिखाएँ" : "Show");
+        pwEye.setAttribute("aria-label", show ? (state.studyMedium !== "en" ? "पासवर्ड छिपाएँ" : "Hide password") : (state.studyMedium !== "en" ? "पासवर्ड दिखाएँ" : "Show password"));
+      });
+    }
+    [emailInput, pwInput, nameInput].forEach(function (inp) {
+      if (!inp) return;
+      inp.addEventListener("input", function () { if (errEl) errEl.hidden = true; });
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!consentEnabled()) { setStatus("सहमति बॉक्स टिक करें — क्लाउड सिंक के लिए ज़रूरी है। / Please tick the consent box first.", true); if (consent) consent.focus(); return; }
+      var em = emailInput.value.trim();
+      var pw = pwInput.value;
+      var nm = (nameInput && nameInput.value.trim()) || state.studentName || "Student";
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setStatus("मान्य ईमेल पता डालें। / Enter a valid email address.", true); emailInput.focus(); return; }
+      if (pw.length < 6) { setStatus("पासवर्ड कम से कम 6 अक्षर का हो। / Password must be at least 6 characters.", true); pwInput.focus(); return; }
+      setPending(submitBtn, true);
+      setStatus("साइन इन किया जा रहा है… / Signing in…", false);
+      var endpoint = modeGate === "signup" ? "/api/auth/register" : "/api/auth/login";
+      var payload = modeGate === "signup"
+        ? { name: nm, email: em, password: pw, class: (state.classLevel || "10th").replace(/\D/g, ""), board: String(state.board || "bseb").toLowerCase(), medium: state.studyMedium || "hi" }
+        : { email: em, password: pw };
+      fetch(endpoint, {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "X-Requested-With": "XMLHttpRequest" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+        .then(function (res) {
+          if (!res.ok || !res.data || !res.data.user) {
+            throw new Error((res.data && res.data.error) || "Sign in failed. Please try again.");
+          }
+          var u = res.data.user;
+          state.studentName = u.name || nm;
+          state.auth = {
+            configured: true,
+            signedIn: true,
+            consentAccepted: true,
+            isAdmin: ["super_admin", "content_admin", "moderator", "teacher"].indexOf(String(u.role || "").toLowerCase()) !== -1,
+            role: u.role || "student",
+            guestMode: false,
+            uid: String(u.id || ""),
+            email: u.email || em,
+            displayName: u.name || nm,
+            provider: "password",
+            phoneNumber: "",
+            recentEmail: u.email || em,
+            recentName: u.name || nm,
+            recentProvider: "password",
+            csrfToken: res.data.csrfToken || ""
+          };
+          saveState(true);
+          broadcastToPortals({ type: "authResult" });
+          updateChrome();
+          setStatus("साइन इन सफल — ऐप खुल रहा है… / Signed in — opening app…", false);
+          setTimeout(function () { hidePreLoginGate(); toast("Signed in as " + state.studentName); syncProgressWithPhp("pull", true); }, 700);
+        })
+        .catch(function (err) {
+          setPending(submitBtn, false);
+          setStatus(err.message || "Unable to sign in.", true);
+        })
+        .finally(function () { setPending(submitBtn, false); });
+    });
+
+    if (googleBtn) googleBtn.addEventListener("click", function () {
+      if (!consentEnabled()) return;
+      setStatus("डेमो: Google साइन-इन यहां खुलेगा (Firebase पॉपअप)। / Demo: Google sign-in opens here (Firebase popup).", false);
+    });
+    $("gateBtnCreate").addEventListener("click", function () {
+      $("gateModeSignup").click();
+      form.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    $("gateBtnForgot").addEventListener("click", function () {
+      var em = emailInput.value.trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setStatus("पहले ईमेल पता डालें। / Type your email first.", true); return; }
+      setStatus("डेमो: पासवर्ड-रीसेट ईमेल भेजा गया " + em + " पर। / Demo: password-reset email sent to " + em + ".", false);
+    });
+
+    /* WhatsApp OTP */
+    var otpOpen = false;
+    var otpTimer = null;
+    $("gateOtpToggle").addEventListener("click", function () {
+      otpOpen = !otpOpen;
+      $("gateWaPanel").hidden = !otpOpen;
+      $("gateOtpToggle").setAttribute("aria-expanded", String(otpOpen));
+    });
+    if ($("gatePhone")) $("gatePhone").addEventListener("input", function () {
+      $("gateBtnSendOtp").disabled = !consentEnabled() || $("gatePhone").value.replace(/\D/g, "").length !== 10;
+    });
+    if ($("gateOtpCode")) $("gateOtpCode").addEventListener("input", function () {
+      $("gateBtnVerifyOtp").disabled = !consentEnabled() || $("gateOtpCode").value.trim().length !== 6;
+    });
+    $("gateBtnSendOtp").addEventListener("click", function () {
+      var ph = $("gatePhone").value.replace(/\D/g, "");
+      if (ph.length !== 10) { setStatus("10-अंकों का मोबाइल नंबर डालें। / Enter a 10-digit mobile number.", true); return; }
+      setStatus("डेमो OTP भेजा गया +91 " + ph + " — कोड 123456 डालें। / Demo OTP sent — use code 123456.", false);
+      var btn = $("gateBtnSendOtp"), left = 30;
+      btn.disabled = true;
+      clearInterval(otpTimer);
+      otpTimer = setInterval(function () {
+        left--;
+        if (left <= 0) { clearInterval(otpTimer); btn.disabled = !consentEnabled(); btn.textContent = state.studyMedium !== "en" ? "OTP भेजें" : "Send OTP"; } else btn.textContent = left + "s";
+      }, 1000);
+    });
+    $("gateBtnVerifyOtp").addEventListener("click", function () {
+      if ($("gateOtpCode").value.trim() !== "123456") { setStatus("OTP मेल नहीं खाता (डेमो कोड 123456)। / OTP does not match (demo code 123456).", true); return; }
+      setStatus("WhatsApp सत्यापित हुआ (डेमो)। / WhatsApp verified (demo).", false);
+      state.studentName = state.studentName || "Student";
+      state.auth = Object.assign(defaultState().auth, { configured: true, signedIn: true, consentAccepted: true, guestMode: false, displayName: state.studentName, provider: "whatsapp", recentName: state.studentName });
+      saveState(true);
+      broadcastToPortals({ type: "authResult" });
+      updateChrome();
+      setTimeout(function () { hidePreLoginGate(); toast("Signed in via WhatsApp OTP"); }, 600);
+    });
+
+    /* Guest browse */
+    $("gateBtnGuest").addEventListener("click", function () {
+      state.auth = Object.assign(defaultState().auth, { configured: true, signedIn: false, guestMode: true, provider: "", displayName: "Guest Student" });
+      saveState(true);
+      broadcastToPortals({ type: "authResult" });
+      updateChrome();
+      hidePreLoginGate();
+      toast("Browsing as guest — sign in anytime from Settings.");
+    });
+
+    /* Theme / Lang on gate */
+    $("gateBtnTheme").addEventListener("click", function () {
+      var cur = String(state.themeMode || "abhyas-dark").toLowerCase();
+      var isLight = cur.indexOf("light") !== -1 || cur === "sepia" || cur === "editorial";
+      state.themeMode = isLight ? "abhyas-dark" : "abhyas-light";
+      applyThemeAndScale();
+      saveState(false);
+      broadcastToPortals({ type: "applyTheme", themeMode: state.themeMode });
+      applyGateLang();
+    });
+    $("gateBtnLang").addEventListener("click", function () {
+      state.studyMedium = state.studyMedium === "en" ? "hi" : "en";
+      saveState(false);
+      applyGateLang();
+      broadcastToPortals({ type: "syncFromNative", studyMedium: state.studyMedium });
+      if (window.AndroidBridge && typeof window.AndroidBridge.setStudyMedium === "function") {
+        try { window.AndroidBridge.setStudyMedium(state.studyMedium); } catch (_e) {}
+      }
+    });
+
+    /* Download APK + GitHub links from gate */
+    $("gateBtnDownloadApk").addEventListener("click", function () {
+      openModal("Download Android App (APK)",
+        '<div style="display:flex;flex-direction:column;gap:12px;">' +
+        '<div class="msg-card"><div style="font-weight:700;margin-bottom:6px;">Latest release via GitHub</div>' +
+        '<div style="font-size:12.5px;color:var(--muted);margin-bottom:8px;">AbhyasOS APK is published on GitHub Releases (tanveer97082/AbhyasOs).</div>' +
+        '<a class="btn btn-primary" href="https://github.com/tanveer97082/AbhyasOs/releases/latest" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;width:100%;">⬇ Download Latest APK</a>' +
+        '<div class="page-sub" style="font-size:12px;margin-top:6px;">In the Android app, open Settings → Account &amp; App → "Check for App Updates" to check and install updates in-app.</div></div>' +
+        '<a class="btn btn-sm" href="https://github.com/tanveer97082/AbhyasOs" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;">GitHub Repository ↗</a>' +
+        '</div>');
+    });
+  }
+
+  /* ==================== SESSION / LOGOUT SCREEN ==================== */
+  function renderSessionScreen() {
+    var cont = $("sessionContainer");
+    if (!cont) return;
+    var signedIn = !!(state.auth && state.auth.signedIn);
+    var html = '';
+    if (!signedIn) {
+      html = '<div class="empty-state">No active session. Sign in from the gate or Settings → Account.</div>' +
+        '<button type="button" class="btn btn-primary" id="sessionBtnSignIn" style="width:100%;margin-top:14px;">Sign In</button>';
+      cont.innerHTML = html;
+      var si = cont.querySelector("#sessionBtnSignIn");
+      if (si) si.addEventListener("click", function () { $("screenSession").hidden = true; openAuthModal(); });
+      return;
+    }
+    html += '<div class="msg-card"><div style="font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;margin-bottom:10px;">Active Session</div>' +
+      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">' +
+      '<div class="avatar" style="width:40px;height:40px;font-size:15px;">' + esc((state.auth.displayName || state.studentName || "S").charAt(0).toUpperCase()) + '</div>' +
+      '<div><div style="font-weight:700;">' + esc(state.auth.displayName || state.studentName || "Student") + '</div>' +
+      '<div style="font-size:12px;color:var(--muted);">' + esc(state.auth.email || "session") + ' · ' + esc(state.auth.provider || "password") + '</div></div></div>' +
+      '<div style="font-size:12.5px;color:var(--ink);margin-bottom:8px;">Role: <strong>' + esc(state.auth.role || "student") + '</strong>' + (state.auth.isAdmin ? ' (admin)' : '') + '</div>' +
+      '<div style="font-size:12.5px;color:var(--ink);">UID: <strong>' + esc(state.auth.uid || "—") + '</strong></div>' +
+      '<div style="font-size:12.5px;color:var(--ink);margin-top:6px;">Guest mode: <strong>' + (state.auth.guestMode ? "Yes" : "No") + '</strong></div>' +
+      '</div>';
+    html += '<div class="settings-card"><div class="settings-cat">SESSION ACTIONS</div>' +
+      '<button type="button" class="setting-row" id="sessionBtnSync"><div class="drawer-row-main"><div class="drawer-row-title">Sync Progress with Cloud</div><div class="drawer-row-sub">Bookmarks, completed chapters &amp; test history</div></div><span class="chevron">›</span></button>' +
+      '<button type="button" class="setting-row" id="sessionBtnExport"><div class="drawer-row-main"><div class="drawer-row-title">Export My Vault (JSON)</div><div class="drawer-row-sub">Download profile &amp; progress backup</div></div><span class="chevron">›</span></button>' +
+      '<button type="button" class="setting-row" id="sessionBtnSignOut" style="color:var(--danger);"><div class="drawer-row-main"><div class="drawer-row-title">Sign Out</div><div class="drawer-row-sub">End session and return to sign-in gate</div></div><span class="chevron">›</span></button>' +
+      '</div>';
+    cont.innerHTML = html;
+    cont.querySelector("#sessionBtnSync").addEventListener("click", function () {
+      syncProgressWithPhp("both", false);
+      $("screenSession").hidden = true;
+    });
+    cont.querySelector("#sessionBtnExport").addEventListener("click", function () {
+      var blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url; a.download = "abhyasos-session-vault.json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      toast("Session vault exported");
+    });
+    cont.querySelector("#sessionBtnSignOut").addEventListener("click", function () {
+      if (!confirm("साइन आउट करना चाहते हैं? आपकी लोकल प्रगति सुरक्षित रहेगी, साइन-इन गेट पर लौटेंगे। / Sign out? Your local progress stays saved; return to the sign-in gate.")) return;
+      var csrf = (state.auth && state.auth.csrfToken) || "";
+      var hdrs = { "X-Requested-With": "XMLHttpRequest" };
+      if (csrf) hdrs["X-CSRF-Token"] = csrf;
+      fetch("/api/auth/logout", { method: "POST", credentials: "same-origin", headers: hdrs }).catch(function () {});
+      state.auth = defaultState().auth;
+      state.auth.guestMode = true;
+      saveState(true);
+      broadcastToPortals({ type: "authResult" });
+      updateChrome();
+      $("screenSession").hidden = true;
+      showPreLoginGate();
+      toast("Signed out");
+    });
+  }
+
   /* Settings Screen (All 5 Android Categories) */
   function calcStorageKb() {
     var bytes = 0;
@@ -5063,6 +5410,16 @@
     syncAuthFromPhp();
   }
 
+  function ensureAuthGate() {
+    var signedIn = !!(state.auth && state.auth.signedIn);
+    var guest = !!(state.auth && state.auth.guestMode);
+    if (signedIn || guest) {
+      hidePreLoginGate();
+    } else {
+      showPreLoginGate();
+    }
+  }
+
   function syncAuthFromPhp() {
     fetch("/api/auth/me", { credentials: "same-origin" })
       .then(function (r) {
@@ -5074,12 +5431,16 @@
             broadcastToPortals({ type: "authResult" });
             updateChrome();
           }
+          ensureAuthGate();
           return null;
         }
         return r.ok ? r.json() : null;
       })
       .then(function (d) {
-        if (!d || !d.user) return;
+        if (!d || !d.user) {
+          ensureAuthGate();
+          return;
+        }
         var u = d.user;
         state.studentName = u.name || state.studentName;
         state.auth = {
@@ -5103,9 +5464,12 @@
         runtime.preLoginGate = false;
         broadcastToPortals({ type: "authResult" });
         updateChrome();
+        ensureAuthGate();
         syncProgressWithPhp("pull", true);
       })
-      .catch(function () {});
+      .catch(function () {
+        ensureAuthGate();
+      });
   }
 
   // Automatic background progress sync every minute

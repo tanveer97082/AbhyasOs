@@ -18,6 +18,10 @@
         <!-- Row 1: OpenCode Online AI (BYO API Key) -->
         <LinearLayout
             android:id="@+id/rowOpenCodeAi"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_open_code_ai_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -36,7 +40,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🌐"
+                android:text="@string/icon_ai_opencode"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -52,7 +56,7 @@
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="OpenCode Online AI (API Key)"
+                    android:text="@string/settings_opencode_title"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -64,7 +68,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Add your API key for full AI classes"
+                    android:text="@string/settings_opencode_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -74,7 +78,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="6dp"
-                android:text="SETUP"
+                android:text="@string/settings_opencode_badge"
                 android:textColor="@color/brand_topbar"
                 android:textSize="10.5sp"
                 android:textStyle="bold" />
@@ -83,7 +87,7 @@
                 android:id="@+id/tvOpenCodeChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -98,6 +102,10 @@
         <!-- Row 2: Launch AI Online Class -->
         <LinearLayout
             android:id="@+id/rowOnlineAiClass"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_online_ai_class_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -116,7 +124,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🎓"
+                android:text="@string/icon_ai_online_class"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -132,7 +140,7 @@
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="AI Online Class"
+                    android:text="@string/settings_online_ai_class_title"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -144,7 +152,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Interactive AI lectures, quizzes &amp; chapter doubts"
+                    android:text="@string/settings_online_ai_class_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -153,7 +161,7 @@
                 android:id="@+id/tvOnlineClassChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -183,7 +191,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="✦"
+                android:text="@string/icon_ai_floating"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -203,7 +211,8 @@
                     android:text="@string/switch_floating_ai_bubble"
                     android:textColor="@color/text_primary_light"
                     android:textSize="14sp"
-                    android:textStyle="bold" />
+                    android:textStyle="bold"
+                    android:labelFor="@+id/switchFloatingAiBubble" />
 
                 <TextView
                     android:id="@+id/tvFloatingSub"
@@ -212,7 +221,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Overlay window over notes &amp; PDFs"
+                    android:text="@string/settings_floating_ai_sub"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -235,6 +244,10 @@
         <!-- Row 4: Offline AI Model (On-Device) -->
         <LinearLayout
             android:id="@+id/rowOfflineAiModel"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_offline_ai_model_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -253,7 +266,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🧠"
+                android:text="@string/icon_ai_offline_model"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -300,7 +313,7 @@
                 android:id="@+id/tvOfflineAiChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>

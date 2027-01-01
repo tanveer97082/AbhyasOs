@@ -90,7 +90,7 @@ class SettingsActivity : AppCompatActivity() {
                     is ApkInstallResult.NeedsUnknownSourcesPermission -> {
                         Toast.makeText(
                             this,
-                            "Please allow 'Install unknown apps' for AbhyasOS to complete the update.",
+                            getString(R.string.perm_install_unknown_apps),
                             Toast.LENGTH_LONG
                         ).show()
                     }
@@ -221,12 +221,13 @@ class SettingsActivity : AppCompatActivity() {
 
         binding.btnSettingsBack.setOnClickListener { runUiSafely("Return to dashboard") { finish() } }
 
+        setupProfileAndAccountSection()
         setupAppearanceSection()
-        setupAdminControlsSection()
         setupStudyAndOfflineSection()
         setupAiAndOpenCodeSection()
         setupExperienceAndFocusSection()
-        setupUpdatesAndAccountSection()
+        setupAppAndUpdatesSection()
+        setupAdminControlsSection()
 
         runUiSafely("Apply settings localization") { applyMediumLocalization() }
         runUiSafely("Apply settings theme") { applyCurrentThemePalette() }

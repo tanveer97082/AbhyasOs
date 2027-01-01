@@ -99,7 +99,7 @@
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:text="@string/btn_enable_focus_shield_accessibility"
-            android:textColor="@color/pure_white"
+            android:textColor="@color/text_topbar"
             android:textSize="12sp"
             android:textStyle="bold"
             app:backgroundTint="@color/brand_topbar"

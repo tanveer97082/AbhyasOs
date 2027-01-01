@@ -44,9 +44,10 @@ internal fun MainActivity.bridgeSetThemeMode(hostWebView: WebView, modeValue: St
     runOnUiThread {
         if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
         if (AppPreferences.getThemeMode(this) != chosen) {
+            // setDefaultNightMode() auto-recreates the Activity, so onCreate() will
+            // re-apply the theme. Do not apply here on the soon-to-be-destroyed instance.
             AppPreferences.setThemeMode(this, chosen)
         }
-        applyLiveThemeToUi(pushToWebViews = true)
     }
     return chosen.prefValue
 }
@@ -384,10 +385,15 @@ internal fun MainActivity.bridgeGetFirebaseIdToken(hostWebView: WebView): String
     if (cached.isNotBlank() && expiryMs > System.currentTimeMillis() + 60_000L) {
         return cached
     }
-    lifecycleScope.launch(Dispatchers.IO) {
-        runCatching { GoogleSignInManager.ensureFreshIdToken(this@bridgeGetFirebaseIdToken) }
+    // Token is stale or missing — refresh synchronously with a bounded timeout so
+    // callers never receive an expired token.
+    return runBlocking(Dispatchers.IO + CoroutineName("bridgeGetFirebaseIdToken")) {
+        runCatching {
+            withTimeoutOrNull(5_000L) {
+                GoogleSignInManager.ensureFreshIdToken(this@bridgeGetFirebaseIdToken)
+            }
+        }.getOrDefault(cached).ifBlank { cached }
     }
-    return cached
 }
 
 internal fun MainActivity.bridgeSetFeatureControlsJson(hostWebView: WebView, payloadJson: String?) {

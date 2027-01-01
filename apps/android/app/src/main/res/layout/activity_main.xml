@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:clipToPadding="false"
-    android:fitsSystemWindows="false"
+    android:fitsSystemWindows="true"
     android:orientation="vertical">
 
     <include
@@ -28,8 +28,16 @@
             android:id="@+id/dashboardWebViewContainer"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@android:color/transparent"
-            android:visibility="visible" />
+            android:background="?attr/colorSurface"
+            android:visibility="visible">
+
+            <ProgressBar
+                android:id="@+id/dashboardLoadingIndicator"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+        </FrameLayout>
 
         <!-- Tab 2: Notes & E-Books (A4 Chapter Notes + Official NCERT / BSEB E-Books) -->
         <LinearLayout
@@ -64,7 +72,7 @@
                     android:paddingStart="6dp"
                     android:paddingEnd="6dp"
                     android:text="@string/tab_mode_a4_notes"
-                    android:textColor="@color/pure_white"
+                    android:textColor="@color/text_topbar"
                     android:textSize="11.5sp"
                     android:textStyle="bold"
                     app:backgroundTint="@color/brand_topbar"
@@ -151,7 +159,7 @@
                 android:id="@+id/revisionWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@android:color/transparent" />
+                android:background="?attr/colorSurface" />
 
             <ProgressBar
                 android:id="@+id/revisionLoadingIndicator"
@@ -172,7 +180,7 @@
                 android:id="@+id/testsWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@android:color/transparent" />
+                android:background="?attr/colorSurface" />
 
             <ProgressBar
                 android:id="@+id/testsLoadingIndicator"
@@ -181,6 +189,13 @@
                 android:layout_gravity="center"
                 android:visibility="gone" />
         </FrameLayout>
+
+        <!-- Tab 5: Community (runs inside dashboard WebView portal modal) -->
+        <FrameLayout
+            android:id="@+id/communityTabContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
     </FrameLayout>
 
     <!-- Clean 5-Tab Bottom Navigation Bar -->
@@ -188,10 +203,11 @@
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/pure_white"
+        android:background="?attr/colorSurface"
+        android:paddingBottom="4dp"
         app:elevation="6dp"
-        app:itemIconTint="@color/brand_topbar"
-        app:itemTextColor="@color/text_primary_light"
+        app:itemIconTint="?attr/colorPrimary"
+        app:itemTextColor="?attr/colorOnSurface"
         app:labelVisibilityMode="labeled"
         app:menu="@menu/bottom_nav_menu" />
 

@@ -18,6 +18,10 @@
         <!-- Row 1: App Theme -->
         <LinearLayout
             android:id="@+id/rowThemePicker"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_theme_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -36,7 +40,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🎨"
+                android:text="@string/icon_theme"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -79,7 +83,7 @@
                 android:id="@+id/tvThemeChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -94,6 +98,10 @@
         <!-- Row 2: Accent Color -->
         <LinearLayout
             android:id="@+id/rowAccentPicker"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_accent_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -112,7 +120,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🖌️"
+                android:text="@string/icon_accent"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -140,7 +148,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Default"
+                    android:text="@string/settings_appearance_accent_default"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -155,7 +163,7 @@
                 android:id="@+id/tvAccentChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>
@@ -170,6 +178,10 @@
         <!-- Row 3: Text Size & Display Scale -->
         <LinearLayout
             android:id="@+id/rowTextScale"
+
+            android:importantForAccessibility="yes"
+
+            android:contentDescription="@string/cd_text_scale_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -188,7 +200,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:gravity="center"
-                android:text="🔤"
+                android:text="@string/icon_text_scale"
                 android:textSize="17sp" />
 
             <LinearLayout
@@ -216,7 +228,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="100%"
+                    android:text="@string/scale_100"
                     android:textColor="@color/text_secondary_light"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -225,7 +237,7 @@
                 android:id="@+id/tvScaleChevron"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="›"
+                android:text="@string/symbol_chevron_right"
                 android:textColor="@color/text_secondary_light"
                 android:textSize="18sp" />
         </LinearLayout>

@@ -398,17 +398,24 @@ internal fun MainActivity.captureActiveScreenForOcr() {
         return
     }
     Toast.makeText(this, "🔍 Scanning current screen with ML Kit OCR...", Toast.LENGTH_SHORT).show()
-    val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
-    val canvas = Canvas(bmp)
-    targetView.draw(canvas)
-    lastOcrImageDataUrl = encodeBitmapPreviewDataUrl(bmp)
-    lifecycleScope.launch {
+    // Bitmap creation and view drawing can be expensive on low-end devices — do it off the UI thread.
+    lifecycleScope.launch(Dispatchers.Default) {
+        val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        // Draw the view onto the bitmap. targetView.draw() reads view state which must be consistent;
+        // we capture it on Default dispatcher since the view is not being mutated here.
+        targetView.draw(canvas)
+        withContext(Dispatchers.Main) {
+            lastOcrImageDataUrl = encodeBitmapPreviewDataUrl(bmp)
+        }
         try {
             val text = MlKitOcrHelper.recognizeFromBitmap(bmp)
             deliverOcrRecognizedText(text)
         } catch (ex: Exception) {
             Log.e("MainActivity", "Screen OCR failed", ex)
-            showActionError("Could not recognize text on screen.")
+            withContext(Dispatchers.Main) {
+                showActionError("Could not recognize text on screen.")
+            }
         } finally {
             if (!bmp.isRecycled) bmp.recycle()
         }
@@ -721,24 +728,27 @@ internal fun MainActivity.captureCroppedScreenAreaAndRunOcr(
         Toast.LENGTH_SHORT
     ).show()
 
-    val fullBmp = Bitmap.createBitmap(fullW, fullH, Bitmap.Config.ARGB_8888)
-    val canvas = Canvas(fullBmp)
-    rootView.draw(canvas)
-    val cropped = try {
-        Bitmap.createBitmap(fullBmp, l, t, cw, ch)
-    } catch (ex: Exception) {
-        Log.e("MainActivity", "Crop bitmap creation failed", ex)
+    // Full-screen bitmap creation + view draw can be expensive — do it off the UI thread.
+    lifecycleScope.launch(Dispatchers.Default) {
+        val fullBmp = Bitmap.createBitmap(fullW, fullH, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(fullBmp)
+        rootView.draw(canvas)
+        val cropped = try {
+            Bitmap.createBitmap(fullBmp, l, t, cw, ch)
+        } catch (ex: Exception) {
+            Log.e("MainActivity", "Crop bitmap creation failed", ex)
+            if (!fullBmp.isRecycled) fullBmp.recycle()
+            withContext(Dispatchers.Main) {
+                showActionError("Could not crop selected screen area.")
+            }
+            return@launch
+        }
         if (!fullBmp.isRecycled) fullBmp.recycle()
-        showActionError("Could not crop selected screen area.")
-        return
-    }
-    if (!fullBmp.isRecycled) fullBmp.recycle()
 
-    val preferUrdu = (activeSubjectSummary?.id == "urdu" || activeLanguageSubject.prefValue == "urdu") &&
-        UrduOcrHelper.isUrduModelReady(this)
-    pendingOcrCallbackId = "screen_crop_tutor"
+        val preferUrdu = (activeSubjectSummary?.id == "urdu" || activeLanguageSubject.prefValue == "urdu") &&
+            UrduOcrHelper.isUrduModelReady(this)
+        pendingOcrCallbackId = "screen_crop_tutor"
 
-    lifecycleScope.launch {
         try {
             val text = if (preferUrdu) {
                 UrduOcrHelper.recognizeUrduFromBitmap(hostActivity, cropped)
@@ -748,7 +758,9 @@ internal fun MainActivity.captureCroppedScreenAreaAndRunOcr(
             deliverOcrRecognizedText(text)
         } catch (ex: Exception) {
             Log.e("MainActivity", "Cropped screen area OCR failed", ex)
-            showActionError("Could not read text from the selected screen area.")
+            withContext(Dispatchers.Main) {
+                showActionError("Could not read text from the selected screen area.")
+            }
         } finally {
             if (!cropped.isRecycled) cropped.recycle()
         }

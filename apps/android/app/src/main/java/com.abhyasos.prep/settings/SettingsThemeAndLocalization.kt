@@ -23,12 +23,13 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.tvSettingsTopTitle.text = if (isEn) "Settings" else "सेटिंग्स"
 
     // Section headers
+    binding.tvCatProfile.text = if (isEn) "PROFILE & ACCOUNT" else "प्रोफ़ाइल व खाता"
     binding.tvCatAppearance.text = if (isEn) "APPEARANCE" else "थीम और दिखावट"
     binding.tvCatAdmin.text = "ADMIN CONTROLS & SYSTEM"
     binding.tvCatStudy.text = if (isEn) "STUDY & OFFLINE LIBRARY" else "अध्ययन और ऑफ़लाइन लाइब्रेरी"
     binding.tvCatAi.text = if (isEn) "AI TUTOR & OPENCODE" else "AI ट्यूटर व OpenCode"
     binding.tvCatExperience.text = if (isEn) "EXPERIENCE & FOCUS" else "पठन, रिमाइंडर और फ़ोकस"
-    binding.tvCatUpdates.text = if (isEn) "ACCOUNT & APP" else "खाता व ऐप अपडेट"
+    binding.tvCatUpdates.text = if (isEn) "APP & UPDATES" else "ऐप व अपडेट"
 
     // Appearance rows
     binding.cardAppearance.tvThemeTitle.text = if (isEn) "App Theme" else "ऐप थीम"
@@ -111,6 +112,7 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.cardUpdates.tvUpdatesTitle.text = if (isEn) "Check APK Update" else "APK अपडेट जाँचें"
     refreshGoogleAuthUi()
     refreshOemStoreUpdateButton()
+    refreshProfileUi()
     applyAdminRoleVisibility()
     refreshAdminControlsUi()
 }
@@ -164,6 +166,7 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
 
     // Section headers
     listOf(
+        binding.tvCatProfile,
         binding.tvCatAppearance,
         binding.tvCatAdmin,
         binding.tvCatStudy,
@@ -174,6 +177,7 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
 
     // Cards
     listOf(
+        binding.cardProfile.root,
         binding.cardAppearance.root,
         binding.cardAdminControls.root,
         binding.cardStudyPrefs.root,
@@ -243,7 +247,11 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardUpdates.tvShareTitle,
         binding.cardUpdates.tvUpdatesTitle,
         binding.cardUpdates.tvOemTitle,
-        binding.cardUpdates.tvReleaseTitle
+        binding.cardUpdates.tvReleaseTitle,
+        binding.cardProfile.tvProfileTitle,
+        binding.cardProfile.tvClassBoardTitle,
+        binding.cardProfile.tvGoogleAccountTitle,
+        binding.cardProfile.tvSignOutTitle
     ).forEach { tv ->
         tv.setTextColor(textPrimary)
         if (tv !== binding.cardUpdates.tvReleaseTitle) {
@@ -281,7 +289,11 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardUpdates.tvInstalledVersion,
         binding.cardUpdates.tvUpdateStatus,
         binding.cardUpdates.tvReleaseNotes,
-        binding.cardUpdates.tvDownloadProgress
+        binding.cardUpdates.tvDownloadProgress,
+        binding.cardProfile.tvProfileSub,
+        binding.cardProfile.tvClassBoardSub,
+        binding.cardProfile.tvGoogleAccountStatus,
+        binding.cardProfile.tvSignOutSub
     ).forEach { tv ->
         tv.setTextColor(textSecondary)
         if (tv !== binding.cardUpdates.tvReleaseNotes && tv !== binding.cardUpdates.tvDownloadProgress) {
@@ -314,7 +326,11 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardUpdates.tvAuthChevron,
         binding.cardUpdates.tvShareChevron,
         binding.cardUpdates.tvUpdatesChevron,
-        binding.cardUpdates.tvOemChevron
+        binding.cardUpdates.tvOemChevron,
+        binding.cardProfile.tvProfileChevron,
+        binding.cardProfile.tvClassBoardChevron,
+        binding.cardProfile.tvGoogleAccountChevron,
+        binding.cardProfile.tvSignOutChevron
     ).forEach { it.setTextColor(textSecondary) }
 
     // Badges

@@ -7,20 +7,20 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <h1>Notes Reader &amp; Scoped Practice</h1>
+      <h1 data-i18n="notesTitle">Notes Reader &amp; Scoped Practice</h1>
     </div>
     <div class="toolbar">
-      <button type="button" id="notesModeToggleBtn" class="btn btn-sm" aria-pressed="true">Topic-by-Topic</button>
-      <button type="button" id="langToggleBtn" class="btn btn-ghost btn-sm">Medium: Hindi / English</button>
-      <button type="button" id="bookmarkChapterBtn" class="btn btn-sm">Bookmark Chapter</button>
-      <button type="button" id="notesPrintBtn" class="btn btn-sm btn-ghost no-print">Print</button>
-      <a href="/print" id="notesPrintStudioBtn" class="btn btn-sm btn-ghost no-print">PDF Studio</a>
+      <button type="button" id="notesModeToggleBtn" class="btn btn-sm" aria-pressed="true" data-i18n="notesModeTopic">Topic-by-Topic</button>
+      <button type="button" id="langToggleBtn" class="btn btn-outline-secondary btn-sm" data-i18n="notesMedium">Medium: Hindi / English</button>
+      <button type="button" id="bookmarkChapterBtn" class="btn btn-sm" data-i18n="notesBookmark">Bookmark Chapter</button>
+      <button type="button" id="notesPrintBtn" class="btn btn-sm btn-ghost no-print" data-i18n="notesPrint">Print</button>
+      <a href="/print" id="notesPrintStudioBtn" class="btn btn-sm btn-ghost no-print" data-i18n="notesPdfStudio">PDF Studio</a>
     </div>
   </div>
 
   <div id="notesFilterSummary" class="notes-filter-summary no-print" hidden>
     <button type="button" id="notesFilterToggleBtn" class="btn btn-sm notes-filter-pill" aria-expanded="false" aria-controls="notesFilterBar">
-      <span id="notesFilterSummaryText" class="notes-filter-summary-text">Filters</span>
+      <span id="notesFilterSummaryText" class="notes-filter-summary-text" data-i18n="notesFilters">Filters</span>
       <span id="notesFilterSummaryAction" class="badge">Change</span>
     </button>
   </div>
@@ -65,15 +65,15 @@ use App\Support\Http;
         <option value="jee">JEE</option>
       </select>
     </label>
-    <button type="button" id="loadChapterBtn" class="btn btn-primary">Load Notes</button>
+    <button type="button" id="loadChapterBtn" class="btn btn-primary" data-i18n="notesLoad">Load Notes</button>
   </div>
 
-  <p id="notesStatus" class="status" role="status"></p>
+  <p id="notesStatus" class="status alert alert-secondary" role="status"></p>
 
   <div id="trInlinePanel" hidden></div>
 
   <article id="notesReader" class="stack">
-    <div class="card empty-state">Select class, subject, and chapter to read bilingual notes with topic-by-topic navigation and inline tier recall.</div>
+    <div class="card empty-state" data-i18n="notesSelect">Select class, subject, and chapter to read bilingual notes with topic-by-topic navigation and inline tier recall.</div>
   </article>
 </section>
 <script src="/assets/js/topic-recall.js" defer></script>

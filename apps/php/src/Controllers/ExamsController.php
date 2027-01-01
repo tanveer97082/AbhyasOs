@@ -816,7 +816,8 @@ final class ExamsController
                 'daysRemaining' => $diffDays,
                 'isUpcoming' => $diffDays >= 0,
             ];
-        } catch (\Throwable) {
+        } catch (\Throwable $e) {
+            \App\Support\RequestLogger::log([], true, 'ExamsController.computeCountdownStats: ' . $e->getMessage());
             return ['daysRemaining' => null, 'isUpcoming' => false];
         }
     }

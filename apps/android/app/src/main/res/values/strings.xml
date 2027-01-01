@@ -6,6 +6,12 @@
     <string name="nav_revision">Revision</string>
     <string name="nav_tests">Tests &amp; Sets</string>
     <string name="nav_community">Community</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_download_apk">Download APK</string>
+    <string name="nav_sign_out">Sign Out</string>
+    <string name="nav_github">GitHub</string>
+    <string name="nav_more">More</string>
     <string name="settings_title">Settings</string>
     <string name="studio_modal_title">A4 Print Studio</string>
     <string name="btn_print_pdf">Print / System PDF</string>
@@ -98,6 +104,13 @@
     <string name="default_greeting_title">Good Morning, Student</string>
     <string name="btn_google_auth_short">G</string>
     <string name="cd_google_sign_in">Sign in with Google</string>
+    <string name="cd_go_back">Go back</string>
+    <string name="cd_clear_chat">Clear chat</string>
+    <string name="cd_add_api_key">Add API key</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_daily_target">Daily target badge</string>
+    <string name="cd_streak">Streak badge</string>
+    <string name="cd_xp">XP badge</string>
     <string name="default_streak_badge">🔥 1d</string>
     <string name="default_xp_badge">⭐ 0 XP</string>
     <string name="symbol_trophy">🏆</string>
@@ -309,4 +322,354 @@
     <string name="cd_back_student_profile">Back</string>
     <string name="hint_student_name">Enter your full name</string>
     <string name="btn_save_profile">✓ Save Profile</string>
+    <string name="cd_theme_toggle">Toggle theme</string>
+    <string name="cd_floating_ai_toggle">Toggle floating AI tutor</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_back_to_units">Back to units</string>
+    <string name="cd_select_chapter">Select chapter</string>
+    <string name="cd_search_previous">Search previous match</string>
+    <string name="cd_search_next">Search next match</string>
+    <string name="cd_search_close">Close search</string>
+    <string name="cd_exit_full_screen">Exit full screen</string>
+
+    <!-- Print Studio content descriptions -->
+    <string name="cd_close_print_studio">Close print studio</string>
+    <string name="cd_download_a4_pdf">Download A4 PDF</string>
+    <string name="cd_share_notes_pdf">Share notes PDF</string>
+    <string name="cd_print_pdf">Print PDF</string>
+    <string name="cd_preset_pocket">Pocket preset</string>
+    <string name="cd_preset_exam">Exam print preset</string>
+    <string name="cd_preset_large">Large print preset</string>
+    <string name="cd_orient_portrait">Portrait orientation</string>
+    <string name="cd_orient_landscape">Landscape orientation</string>
+    <string name="cd_col_one">1 column</string>
+    <string name="cd_col_two">2 columns</string>
+    <string name="cd_col_three">3 columns</string>
+    <string name="cd_ink_full">Full color</string>
+    <string name="cd_ink_eco">Eco color</string>
+    <string name="cd_ink_bw">Pure black &amp; white</string>
+    <string name="cd_font_decrease">Decrease font size</string>
+    <string name="cd_font_size">Font size slider</string>
+    <string name="cd_font_increase">Increase font size</string>
+    <string name="cd_margin_narrow">Narrow margin</string>
+    <string name="cd_margin_standard">Standard margin</string>
+    <string name="cd_margin_wide">Wide margin</string>
+    <string name="cd_line_spacing_compact">Compact line spacing</string>
+    <string name="cd_line_spacing_balanced">Balanced line spacing</string>
+    <string name="cd_line_spacing_relaxed">Relaxed line spacing</string>
+    <string name="cd_font_clean">Clean textbook font</string>
+    <string name="cd_font_kalam">Handwritten font</string>
+    <string name="cd_pyq_all">All PYQs</string>
+    <string name="cd_pyq_repeated">Repeated PYQs</string>
+    <string name="cd_pyq_unique">Unique PYQs</string>
+
+    <!-- Searchable Picker content descriptions -->
+    <string name="cd_close_picker">Close picker</string>
+    <string name="cd_picker_select_all">Select all</string>
+    <string name="cd_picker_apply">Apply selection</string>
+
+    <!-- Offline Storage content descriptions -->
+    <string name="cd_start_offline_download">Make class 100% offline</string>
+    <string name="cd_cancel_offline_download">Stop download</string>
+    <string name="cd_clear_temp_cache">Clear cache</string>
+    <string name="cd_delete_offline_class">Delete offline files</string>
+    <string name="cd_delete_offline_ebooks">Delete saved e-book PDFs</string>
+
+    <!-- Offline AI content descriptions -->
+    <string name="cd_ai_tier_lite">Lite AI tier</string>
+    <string name="cd_ai_tier_standard">Standard AI tier</string>
+    <string name="cd_download_ai_model">Download AI model</string>
+    <string name="cd_remove_ai_model">Remove AI model</string>
+
+    <!-- Student Profile content descriptions -->
+    <string name="cd_profile_auth_action">Account action</string>
+    <string name="cd_pin_widget">Pin countdown widget to home screen</string>
+    <string name="cd_save_student_profile">Save profile</string>
+
+    <!-- Page Builder content descriptions -->
+    <string name="cd_builder_undo">Undo</string>
+    <string name="cd_builder_redo">Redo</string>
+    <string name="cd_builder_preview">Preview</string>
+    <string name="cd_builder_save">Save</string>
+    <string name="cd_builder_template_save">Save as template</string>
+    <string name="cd_builder_template_apply">Apply template</string>
+    <string name="cd_builder_template_delete">Delete template</string>
+
+    <!-- Top Bar content descriptions -->
+    <string name="cd_top_bar_download_apk">Download APK</string>
+    <string name="cd_top_bar_github">View on GitHub</string>
+    <string name="cd_top_bar_settings">Open Settings</string>
+    <string name="cd_admin_top_search">Admin search &amp; commands</string>
+    <string name="cd_admin_top_notices">Official notices &amp; alerts</string>
+    <string name="cd_admin_top_demo">Demo account &amp; view as student</string>
+    <string name="cd_admin_top_refresh">Sync admin stats &amp; health</string>
+    <string name="cd_admin_top_sign_out">Sign out</string>
+
+    <!-- Notes Reader content descriptions -->
+    <string name="cd_quick_font_decrease">Decrease font size</string>
+    <string name="cd_quick_font_increase">Increase font size</string>
+    <string name="cd_quick_font_style">Font style</string>
+    <string name="cd_quick_line_spacing">Line spacing</string>
+    <string name="cd_quick_pyq_filter">PYQ filter</string>
+    <string name="cd_quick_sections">Sections</string>
+
+    <!-- Units Browser content descriptions -->
+    <string name="cd_open_multi_chapter_picker">Custom study</string>
+    <string name="cd_open_full_book">Full book</string>
+
+    <!-- Settings rows content descriptions -->
+    <string name="cd_theme_row">Select app theme</string>
+    <string name="cd_accent_row">Select accent color</string>
+    <string name="cd_text_scale_row">Adjust app text size</string>
+    <string name="cd_class_subjects_row">Class &amp; subjects</string>
+    <string name="cd_study_medium_row">Study medium</string>
+    <string name="cd_evaluator_row">Answer evaluator</string>
+    <string name="cd_offline_class_row">Offline study pack</string>
+    <string name="cd_storage_manager_row">Storage management</string>
+    <string name="cd_study_reminders_row">Study reminders</string>
+    <string name="cd_focus_shield_row">Focus shield</string>
+    <string name="cd_open_code_ai_row">OpenCode online AI setup</string>
+    <string name="cd_online_ai_class_row">AI online class</string>
+    <string name="cd_offline_ai_model_row">Offline AI model</string>
+    <string name="cd_google_auth_row">Google sign-in</string>
+    <string name="cd_share_apk_row">Share offline app APK</string>
+    <string name="cd_check_updates_row">Check for updates</string>
+    <string name="cd_oem_store_row">Update via device app store</string>
+    <string name="cd_github_repo_row">View GitHub repository</string>
+    <string name="cd_profile_row">Student profile &amp; account</string>
+    <string name="cd_class_board_row">Class &amp; board</string>
+    <string name="cd_google_account_row">Google account status</string>
+    <string name="cd_sign_out_row">Sign out of account</string>
+    <string name="cd_installed_version_row">Installed app version</string>
+    <string name="cd_download_apk_row">Download APK</string>
+    <string name="cd_report_issue_row">Report issue on GitHub</string>
+    <string name="icon_updates_github">🐙</string>
+    <string name="btn_github_repository">🐙 View on GitHub</string>
+    <string name="settings_github_repo_sub">Source code, releases &amp; APKs on GitHub</string>
+    <string name="cd_admin_master_row">Owner &amp; moderation panel</string>
+    <string name="cd_admin_broadcast_row">Broadcast &amp; leaderboard</string>
+    <string name="cd_admin_feature_flags_row">Feature controls &amp; flags</string>
+    <string name="cd_admin_create_demo_row">Create demo account</string>
+    <string name="cd_admin_open_code_row">OpenCode AI API key</string>
+    <string name="cd_admin_server_backup_row">Server backup &amp; restore</string>
+    <string name="cd_admin_cache_row">Clear local app cache</string>
+    <string name="cd_admin_diagnostics_row">System &amp; build diagnostics</string>
+
+    <!-- Nav drawer section headers -->
+    <string name="drawer_section_study">STUDY</string>
+    <string name="drawer_section_community_tools">COMMUNITY &amp; TOOLS</string>
+    <string name="drawer_section_app">APP</string>
+    <string name="drawer_section_admin">ADMIN</string>
+    <string name="drawer_section_quick_tools">QUICK TOOLS</string>
+
+    <!-- Settings category headers -->
+    <string name="settings_cat_profile">PROFILE &amp; ACCOUNT</string>
+    <string name="settings_cat_appearance">APPEARANCE</string>
+    <string name="settings_cat_admin">ADMIN CONTROLS &amp; SYSTEM</string>
+    <string name="settings_cat_study">STUDY &amp; OFFLINE LIBRARY</string>
+    <string name="settings_cat_ai_tutor">AI TUTOR &amp; OPENCODE</string>
+    <string name="settings_cat_experience">EXPERIENCE &amp; FOCUS</string>
+    <string name="settings_cat_app_updates">APP &amp; UPDATES</string>
+    <string name="settings_cat_account">ACCOUNT &amp; APP</string>
+
+    <!-- Common symbols -->
+    <string name="symbol_chevron_right">›</string>
+
+    <!-- Settings appearance -->
+    <string name="settings_appearance_accent_default">Default</string>
+
+    <!-- Settings study -->
+    <string name="settings_study_class_sub">Class 12 · BSEB</string>
+    <string name="settings_storage_status_sync">SYNC</string>
+
+    <!-- Settings reading -->
+    <string name="settings_reading_keep_awake_sub">Stay awake in notes &amp; exams</string>
+    <string name="settings_reading_haptic_sub">Tactile vibration on MCQ tap</string>
+    <string name="settings_notifications_status">Disabled</string>
+    <string name="settings_reading_focus_sub">Reels &amp; Shorts blocker · PIN · Widget</string>
+
+    <!-- Settings AI tutor -->
+    <string name="settings_opencode_title">OpenCode Online AI (API Key)</string>
+    <string name="settings_opencode_sub">Add your API key for full AI classes</string>
+    <string name="settings_opencode_badge">SETUP</string>
+    <string name="settings_online_ai_class_title">AI Online Class</string>
+    <string name="settings_online_ai_class_sub">Interactive AI lectures, quizzes &amp; chapter doubts</string>
+    <string name="settings_floating_ai_sub">Overlay window over notes &amp; PDFs</string>
+
+    <!-- Settings updates -->
+    <string name="settings_google_auth_sub">Personal Cloud Vault &amp; sync</string>
+    <string name="settings_update_check_sub">Tap to check for latest release</string>
+    <string name="settings_update_status_live">LIVE</string>
+
+    <!-- Settings profile & account -->
+    <string name="settings_profile_title">Student Profile &amp; Account</string>
+    <string name="settings_profile_sub">Name, Class &amp; Board, Google Sign-In</string>
+    <string name="settings_row_student_name">Student Name</string>
+    <string name="settings_row_class_board">Class &amp; Board</string>
+    <string name="settings_row_google_account">Google Account</string>
+    <string name="settings_row_sign_out">Sign Out</string>
+    <string name="settings_sign_out_title">Sign Out?</string>
+    <string name="settings_sign_out_message">Sign out of your AbhyasOS account on this device?</string>
+    <string name="settings_signed_out">Signed out</string>
+
+    <!-- Native sign-out / session-expired flow (MainActivity.kt) -->
+    <string name="logout_confirm_title">Sign out?</string>
+    <string name="logout_confirm_message">Sign out of your AbhyasOS account on this device?</string>
+    <string name="logout_confirm_yes">Sign out</string>
+    <string name="logout_confirm_no">Cancel</string>
+    <string name="toast_signed_out">Signed out.</string>
+    <string name="session_expired_title">Session expired</string>
+    <string name="session_expired_message">Your session has expired. Please sign in again.</string>
+    <string name="session_expired_sign_in">Sign in</string>
+    <string name="session_expired_ok">OK</string>
+    <string name="already_signed_in">Already signed in</string>
+
+    <!-- Settings app & updates rows -->
+    <string name="settings_section_app">App &amp; Updates</string>
+    <string name="settings_row_installed_version">Installed Version</string>
+    <string name="settings_row_check_updates">Check for APK Update</string>
+    <string name="settings_row_share_apk">📤 Share APK</string>
+    <string name="settings_share_apk_sub">Send the installed APK to friends</string>
+    <string name="settings_row_download_apk">⬇️ Download APK</string>
+    <string name="settings_download_apk_sub">Get the latest APK from GitHub Releases</string>
+    <string name="settings_row_github_repo">🐙 View on GitHub</string>
+    <string name="settings_row_report_issue">⚠️ Report Issue</string>
+    <string name="settings_report_issue_sub">Bugs, feature requests &amp; support</string>
+    <string name="settings_row_oem_store">🏪 Update via Device App Store</string>
+
+    <!-- Nav drawer app items -->
+    <string name="drawer_item_download_apk_sub">Get the latest AbhyasOS APK from GitHub</string>
+    <string name="drawer_item_github_sub">Source code, releases &amp; APKs on GitHub</string>
+    <string name="drawer_item_sign_out_sub">Sign out of your account on this device</string>
+    <string name="drawer_item_settings_sub">Theme, Focus Shield, APK updates &amp; backup</string>
+    <string name="drawer_item_profile_sub">Manage your student profile &amp; account</string>
+    <string name="checking_github_repo">Checking github.com/tanveer97082/AbhyasOs...</string>
+    <string name="perm_install_unknown_apps">Please allow Install unknown apps for AbhyasOS to complete the update.</string>
+
+    <!-- APK Download Page (dedicated download destination) -->
+    <string name="apk_section_version">Version</string>
+    <string name="apk_download_title">Download APK</string>
+    <string name="apk_download_sub">Get the latest AbhyasOS Android app</string>
+    <string name="apk_installed_version">Installed version</string>
+    <string name="apk_latest_version">Latest version</string>
+    <string name="apk_size">Size</string>
+    <string name="apk_sha256">SHA-256 checksum</string>
+    <string name="apk_sha256_none">Not provided</string>
+    <string name="apk_btn_download">Download APK</string>
+    <string name="apk_btn_install">Install APK</string>
+    <string name="apk_btn_view_github">View on GitHub</string>
+    <string name="apk_btn_report_issue">Report Issue</string>
+    <string name="apk_btn_all_releases">All releases</string>
+    <string name="apk_release_notes">Release notes</string>
+    <string name="apk_up_to_date">You&#8217;re on the latest version</string>
+    <string name="apk_update_available">Update available</string>
+    <string name="apk_checking">Checking for updates&#8230;</string>
+    <string name="apk_downloading">Downloading&#8230; %1$d%%</string>
+    <string name="apk_download_done">Download complete</string>
+    <string name="apk_download_failed">Download failed</string>
+    <string name="apk_unknown_sources">Allow install from unknown sources</string>
+    <string name="apk_no_apk_in_release">No APK asset in the latest release</string>
+    <string name="cd_apk_download_page">Download APK page</string>
+
+    <!-- Settings admin -->
+    <string name="settings_admin_master_title">Owner &amp; Moderation Panel</string>
+    <string name="settings_admin_master_sub">Live mega tests, KPI counts, QA &amp; security audit</string>
+    <string name="settings_admin_master_badge">ADMIN</string>
+    <string name="settings_admin_broadcast_title">Broadcast &amp; Leaderboard</string>
+    <string name="settings_admin_broadcast_sub">Push or clear announcements &amp; moderate rankings</string>
+    <string name="settings_admin_flags_title">Feature Controls &amp; Flags</string>
+    <string name="settings_admin_flags_sub">Class restrictions, competition access &amp; modules</string>
+    <string name="settings_admin_demo_title">Create Demo Account</string>
+    <string name="settings_admin_demo_badge">DEMO</string>
+    <string name="settings_admin_demo_sub">Generate ready-to-login Demo Student or Staff test account</string>
+    <string name="settings_admin_opencode_title">OpenCode AI (API Key)</string>
+    <string name="settings_admin_opencode_sub">Configure OpenCode / Gemini / OpenRouter key</string>
+    <string name="settings_admin_backup_title">Server Backup &amp; Restore</string>
+    <string name="settings_admin_backup_sub">Export or import roles, settings &amp; CMS JSON</string>
+    <string name="settings_admin_cache_title">Clear Local App Cache</string>
+    <string name="settings_admin_cache_sub">Clear temp cache &amp; local CMS/API buffers</string>
+    <string name="settings_admin_diagnostics_title">System &amp; Build Diagnostics</string>
+    <string name="settings_admin_diagnostics_sub">APK variant, OTA bundle, role &amp; sync info</string>
+
+    <!-- Offline storage sheet -->
+    <string name="offline_storage_title">Offline Library &amp; Storage</string>
+    <string name="offline_storage_class_label">Selected Class: Class 12 · BSEB</string>
+    <string name="offline_storage_desc">Download all chapter notes, practice banks, model papers, and syllabus files for your selected class so you can study completely offline without internet.</string>
+    <string name="offline_storage_include_all_subjects">Include all subjects of this class (not just active)</string>
+    <string name="offline_storage_include_ebooks">Also download Official NCERT E-Book PDFs</string>
+    <string name="offline_storage_plan_summary">Calculating offline files...</string>
+    <string name="offline_storage_btn_download">⬇️ Make Class 100% Offline</string>
+    <string name="offline_storage_btn_stop">Stop</string>
+    <string name="offline_storage_heading">💾 Storage Management</string>
+    <string name="offline_storage_breakdown">Calculating storage...</string>
+    <string name="offline_storage_btn_clear_cache">🧹 Clear Cache</string>
+    <string name="offline_storage_btn_delete_class">🗑 Delete Offline Files</string>
+    <string name="offline_storage_btn_delete_ebooks">📕 Delete Saved E-Book PDFs</string>
+
+    <!-- Student profile -->
+    <string name="profile_lbl_state">State *</string>
+    <string name="profile_hint_city">Enter your district or city</string>
+
+    <!-- Admin profile -->
+    <string name="admin_stat_placeholder">—</string>
+    <string name="admin_stat_users">Users</string>
+    <string name="admin_stat_pending">Pending</string>
+    <string name="admin_stat_crashes">Crashes</string>
+    <string name="admin_identity_heading">Admin Identity &amp; Desk *</string>
+    <string name="admin_lbl_display_name">Display Name *</string>
+    <string name="admin_hint_display_name">Enter administrator display name</string>
+    <string name="admin_lbl_designation">Designation / Role Title *</string>
+    <string name="admin_hint_designation">e.g., Owner &amp; Content Lead</string>
+    <string name="admin_lbl_department">Department *</string>
+    <string name="admin_lbl_support_contact">Support Desk Email / Phone</string>
+    <string name="admin_hint_support_contact">e.g., admin.abhyasos@gmail.com</string>
+    <string name="admin_perms_heading">Permissions &amp; Console Setup</string>
+    <string name="admin_lbl_default_hub">Default Admin Hub *</string>
+    <string name="admin_lbl_role_scope">Active Role Scope</string>
+    <string name="admin_btn_open_settings">⚙️ Open Admin Settings &amp; Controls</string>
+
+    <!-- Top bar emoji-only button symbols -->
+    <string name="symbol_search">🔍</string>
+    <string name="symbol_demo">🎭</string>
+    <string name="symbol_refresh">🔄</string>
+    <string name="symbol_sign_out">🔒</string>
+    <string name="symbol_download">⬇️</string>
+    <string name="empty_string"></string>
+    <string name="icon_theme">🎨</string>
+    <string name="icon_accent">🖌️</string>
+    <string name="icon_text_scale">🔤</string>
+    <string name="icon_study_subjects">🎓</string>
+    <string name="icon_study_medium">🗣️</string>
+    <string name="icon_study_evaluator">📝</string>
+    <string name="icon_offline_pack">📥</string>
+    <string name="offline_pack_title">Offline Study Pack (Selected Class)</string>
+    <string name="offline_pack_desc">Save notes, tests &amp; papers for offline study</string>
+    <string name="icon_storage_mgmt">💾</string>
+    <string name="storage_mgmt_title">Storage Management</string>
+    <string name="icon_reading_screen">📱</string>
+    <string name="icon_reading_haptic">📳</string>
+    <string name="icon_reading_notifications">🔔</string>
+    <string name="icon_reading_focus">🛡️</string>
+    <string name="icon_ai_opencode">🌐</string>
+    <string name="icon_ai_online_class">🎓</string>
+    <string name="icon_ai_floating">✦</string>
+    <string name="icon_ai_offline_model">🧠</string>
+    <string name="icon_updates_auth">👤</string>
+    <string name="icon_updates_share">📤</string>
+    <string name="icon_updates_check">📦</string>
+    <string name="icon_updates_oem">🏪</string>
+    <string name="icon_updates_download">⬇️</string>
+    <string name="icon_updates_report">⚠️</string>
+    <string name="icon_profile">👨‍🎓</string>
+    <string name="icon_class_board">🏫</string>
+    <string name="icon_google_account">🔐</string>
+    <string name="icon_sign_out">🚪</string>
+    <string name="icon_admin_master">👑</string>
+    <string name="icon_admin_broadcast">📢</string>
+    <string name="icon_admin_flags">🎛️</string>
+    <string name="icon_admin_demo">🎭</string>
+    <string name="icon_admin_opencode">🤖</string>
+    <string name="icon_admin_backup">💾</string>
+    <string name="icon_admin_cache">🧹</string>
+    <string name="icon_admin_diagnostics">🩺</string>
 </resources>

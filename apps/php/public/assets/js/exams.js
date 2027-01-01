@@ -98,6 +98,8 @@
     tabRev: document.getElementById('examTabRev'),
   };
 
+  let searchTimer = null;
+
   function isHi() {
     return false;
   }
@@ -164,13 +166,37 @@
     if (dom.tabRev) dom.tabRev.textContent = hi ? 'रिवीजन' : 'Revision';
   }
 
+  const FETCH_TIMEOUT_MS = 15000;
+  const FETCH_RETRY_MAX_ATTEMPTS = 3;
+  const FETCH_RETRY_BASE_MS = 800;
+
   async function fetchJson(url) {
-    const res = await fetch(url, { headers: { Accept: 'application/json' } });
-    const data = await res.json().catch(() => null);
-    if (!res.ok || !data || data.ok === false) {
-      throw new Error((data && data.error) || `HTTP ${res.status}`);
+    let lastErr = null;
+    for (let attempt = 1; attempt <= FETCH_RETRY_MAX_ATTEMPTS; attempt++) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+      try {
+        const res = await fetch(url, { headers: { Accept: 'application/json' }, signal: controller.signal });
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data || data.ok === false) {
+          throw new Error((data && data.error) || `HTTP ${res.status}`);
+        }
+        return data;
+      } catch (err) {
+        lastErr = err;
+        if (
+          attempt < FETCH_RETRY_MAX_ATTEMPTS
+          && (err.name === 'AbortError' || /Failed to fetch/.test(err.message) || !navigator.onLine)
+        ) {
+          await new Promise((r) => setTimeout(r, FETCH_RETRY_BASE_MS * Math.pow(2, attempt - 1)));
+          continue;
+        }
+        throw err;
+      } finally {
+        clearTimeout(timer);
+      }
     }
-    return data;
+    throw lastErr;
   }
 
   function renderCategoryTabs() {
@@ -258,7 +284,7 @@
       const card = el('button', {
         type: 'button',
         class: 'card subject-card exams-card',
-        onclick: () => openExamDrawer(exam.examId),
+        onclick: (e) => openExamDrawer(exam.examId, e.currentTarget),
       },
         el('div', { class: 'exams-card-head' },
           el('span', { class: 'exams-tier-badge', text: tierLabel(exam.tier) }),
@@ -367,16 +393,41 @@
     return state.activeSummaries.find((s) => s.subjectId === state.activeSubjectId) || null;
   }
 
-  async function openExamDrawer(examId) {
+  async function openExamDrawer(examId, triggerEl) {
     state.activeExamId = examId;
     state.activeSection = 'notes';
     setDrawerTabActive('notes');
+
+    // Save the triggering element so focus can be restored on close (a11y).
+    state._drawerTrigger = triggerEl || document.activeElement;
+    if (state._drawerTrigger) {
+      state._drawerTrigger.setAttribute('aria-expanded', 'true');
+    }
 
     if (dom.backdrop) {
       dom.backdrop.hidden = false;
       dom.backdrop.setAttribute('aria-hidden', 'false');
     }
     document.body.style.overflow = 'hidden';
+
+    // Focus trap: keep Tab cycling inside the drawer while open.
+    const focusables = dom.backdrop ? dom.backdrop.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])') : [];
+    if (focusables.length) {
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      const trap = (ev) => {
+        if (ev.key !== 'Tab') return;
+        if (ev.shiftKey) {
+          if (document.activeElement === first || document.activeElement === dom.backdrop) { ev.preventDefault(); last.focus(); }
+        } else if (document.activeElement === last) {
+          ev.preventDefault(); first.focus();
+        }
+      };
+      dom.backdrop.addEventListener('keydown', trap, true);
+      state._drawerTrap = trap;
+    }
+    const firstFocus = dom.backdrop ? (dom.backdrop.querySelector('button:not([disabled]), [href], input, select, textarea') || dom.closeBtn) : null;
+    if (firstFocus) setTimeout(() => firstFocus.focus(), 20);
 
     if (dom.drawerTitle) dom.drawerTitle.textContent = isHi() ? 'लोड हो रहा है…' : 'Loading…';
     if (dom.drawerDesc) dom.drawerDesc.textContent = '';
@@ -419,10 +470,20 @@
 
   function closeExamDrawer() {
     if (!dom.backdrop) return;
+    if (state._drawerTrap) {
+      dom.backdrop.removeEventListener('keydown', state._drawerTrap, true);
+      state._drawerTrap = null;
+    }
     dom.backdrop.hidden = true;
     dom.backdrop.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     state.activeExamId = null;
+    // Restore focus to the trigger element (a11y).
+    if (state._drawerTrigger) {
+      state._drawerTrigger.setAttribute('aria-expanded', 'false');
+      setTimeout(() => { if (typeof state._drawerTrigger.focus === 'function') state._drawerTrigger.focus(); }, 20);
+      state._drawerTrigger = null;
+    }
   }
 
   async function loadActiveSection() {
@@ -729,7 +790,10 @@
     if (dom.searchInput) {
       dom.searchInput.addEventListener('input', () => {
         state.search = dom.searchInput.value;
-        renderExamGrid();
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          renderExamGrid();
+        }, 180);
       });
     }
     if (dom.classFilter) {

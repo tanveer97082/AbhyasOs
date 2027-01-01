@@ -352,6 +352,9 @@ final class AiController
             return [null, "AI endpoint returned HTTP {$code}."];
         }
         $data = json_decode($raw, true);
+        if (!is_array($data)) {
+            return [null, 'Invalid AI response format.'];
+        }
         $content = $data['choices'][0]['message']['content'] ?? null;
         if (!is_string($content) || trim($content) === '') {
             return [null, 'Empty response from AI provider.'];
@@ -390,6 +393,9 @@ final class AiController
             return [null, "Gemini endpoint returned HTTP {$code}."];
         }
         $data = json_decode($raw, true);
+        if (!is_array($data)) {
+            return [null, 'Invalid AI response format.'];
+        }
         $text = $data['candidates'][0]['content']['parts'][0]['text'] ?? null;
         if (!is_string($text) || trim($text) === '') {
             return [null, 'Empty response from Gemini.'];

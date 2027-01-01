@@ -282,15 +282,27 @@ function closeModal(id) {
     lastFocusedEl.focus();
     lastFocusedEl = null;
   }
+  if (id === 'wpConfirmModal' && typeof confirmResolve === 'function' && !confirmDone) {
+    confirmDone = true;
+    confirmResolve(false);
+    confirmResolve = null;
+  }
 }
 
+let confirmResolve = null;
+let confirmDone = false;
+
 function askConfirm(title, message, okLabel, onConfirm) {
-  document.getElementById('wpConfirmTitle').textContent = title;
-  document.getElementById('wpConfirmBody').textContent = message;
-  const okBtn = document.getElementById('wpConfirmOkBtn');
-  okBtn.textContent = okLabel || t('confirm_btn');
-  confirmCallback = onConfirm;
-  openModal('wpConfirmModal');
+  return new Promise((resolve) => {
+    document.getElementById('wpConfirmTitle').textContent = title;
+    document.getElementById('wpConfirmBody').textContent = message;
+    const okBtn = document.getElementById('wpConfirmOkBtn');
+    okBtn.textContent = okLabel || t('confirm_btn');
+    confirmCallback = onConfirm;
+    confirmResolve = resolve;
+    confirmDone = false;
+    openModal('wpConfirmModal');
+  });
 }
 
 function askPrompt(title, message, opts = {}) {

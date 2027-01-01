@@ -21,8 +21,11 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.core.view.WindowCompat
+import androidx.lifecycle.lifecycleScope
 import com.abhyasos.prep.theme.NativeThemePaletteResolver
+import kotlinx.coroutines.launch
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.switchmaterial.SwitchMaterial
 import org.json.JSONArray
@@ -55,14 +58,14 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
         else -> hasStaffConsoleAccess && effectiveRole !in setOf("student", "topper")
     }
 
-    if (!isAdminDrawerActive && dashboardWebViewReady) {
+    if (!isAdminDrawerActive && dashboardWebViewReady && !isFinishing && !isDestroyed) {
         dashboardWebView?.evaluateJavascript(
             "if (window.closeAllPortalModals) { window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard(); }",
             null
         )
     }
 
-    val isEn = true
+    val isEn = resources.configuration.locale.language == "en"
     val pal = resolveNoticeDrawerPalette()
     val panelBg = pal[0]
     val cardBg = pal[1]
@@ -487,6 +490,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             "if (window.__AbhyasOpenAdminTab) window.__AbhyasOpenAdminTab('$tab');"
         }
         val dispatch = Runnable {
+            if (isFinishing || isDestroyed) return@Runnable
             if (dashboardWebViewReady) dashboardWebView?.evaluateJavascript(jsCall, null)
         }
         if (needsSwitch) binding.root.postDelayed(dispatch, 120L) else dispatch.run()
@@ -558,331 +562,372 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             }
         )
     } else {
-    if (hasStaffConsoleAccess) {
-        val btnAdminMenu = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-            text = "🛡️ Switch to Admin Navigation"
-            isAllCaps = false
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
-            setTextColor(accentInk)
-            strokeColor = ColorStateList.valueOf(accentInk)
-            minHeight = (44 * dp).roundToInt()
+        if (hasStaffConsoleAccess) {
+            val btnAdminMenu = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+                text = "🛡️ Switch to Admin Navigation"
+                isAllCaps = false
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+                setTextColor(accentInk)
+                strokeColor = ColorStateList.valueOf(accentInk)
+                minHeight = (44 * dp).roundToInt()
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { bottomMargin = (8 * dp).roundToInt() }
+                setOnClickListener {
+                    dialog.dismiss()
+                    binding.root.post { showNavigationDrawerDialog(forceMode = "admin") }
+                }
+            }
+            list.addView(btnAdminMenu)
+        }
+
+        // ---- STUDY section ----
+        list.addView(makeSectionHeader(resources.getString(R.string.drawer_section_study)))
+        list.addView(
+            makeItemCard(
+                icon = "📊",
+                title = if (isEn) "Test History" else "टेस्ट इतिहास",
+                subtitle = if (isEn) "Scores & AI review" else "स्कोर व एआई समीक्षा"
+            ) {
+                dialog.dismiss()
+                pendingOpenTestHistoryHub = true
+                switchTab(R.id.nav_tests)
+                if (testsWebViewReady) {
+                    pendingOpenTestHistoryHub = false
+                    testsWebView?.evaluateJavascript(
+                        "if (typeof window.openTestHistoryHub === 'function') window.openTestHistoryHub();",
+                        null
+                    )
+                }
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "📅",
+                title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
+                subtitle = if (isEn) "Syllabus & exam dates" else "सिलेबस व परीक्षा तिथियां"
+            ) {
+                dialog.dismiss()
+                if (isDashboardPortalLoadedNow()) {
+                    pendingOpenSyllabusInDashboard = false
+                    if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
+                    dashboardWebView?.evaluateJavascript(
+                        "if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();",
+                        null
+                    )
+                } else {
+                    pendingOpenSyllabusInDashboard = true
+                    switchTab(R.id.nav_dashboard)
+                }
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "📰",
+                title = if (isEn) "Official Feeds" else "आधिकारिक फ़ीड्स",
+                subtitle = if (isEn) "Board updates & circulars" else "बोर्ड अपडेट व परिपत्र",
+                badgeText = if (unreadNotices > 0) (if (unreadNotices > 9) "9+" else unreadNotices.toString()) else null
+            ) {
+                dialog.dismiss()
+                showOfficialBsebNoticesDrawer()
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "🏆",
+                title = if (isEn) "Leaderboard" else "लीडरबोर्ड",
+                subtitle = if (isEn) "Top scorers & rankings" else "शीर्ष स्कोरर व रैंकिंग"
+            ) {
+                dialog.dismiss()
+                if (isDashboardPortalLoadedNow()) {
+                    pendingOpenLeaderboardInDashboard = false
+                    if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
+                    dashboardWebView?.evaluateJavascript(
+                        "if (window.openLeaderboardModal) window.openLeaderboardModal();",
+                        null
+                    )
+                } else {
+                    pendingOpenLeaderboardInDashboard = true
+                    switchTab(R.id.nav_dashboard)
+                }
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "💬",
+                title = if (isEn) "Community Chat" else "कम्युनिटी चैट",
+                subtitle = if (isEn) "Student discussions" else "छात्र चर्चा कक्ष"
+            ) {
+                dialog.dismiss()
+                switchTab(R.id.nav_community)
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "👥",
+                title = if (isEn) "Team Hub" else "टीम हब",
+                subtitle = if (isEn) "Study groups" else "अध्ययन समूह"
+            ) {
+                dialog.dismiss()
+                openPortalWebModal("/team", if (isEn) "Team Study Hub" else "टीम स्टडी हब")
+            }
+        )
+
+        // ---- APP section ----
+        list.addView(makeSectionHeader(resources.getString(R.string.drawer_section_app)))
+        list.addView(
+            makeItemCard(
+                icon = "⚙️",
+                title = resources.getString(R.string.nav_settings),
+                subtitle = resources.getString(R.string.drawer_item_settings_sub)
+            ) {
+                dialog.dismiss()
+                openSettingsScreen()
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = resources.getString(R.string.symbol_download),
+                title = resources.getString(R.string.nav_download_apk),
+                subtitle = resources.getString(R.string.drawer_item_download_apk_sub)
+            ) {
+                dialog.dismiss()
+                openDownloadApkAction()
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = resources.getString(R.string.icon_updates_github),
+                title = resources.getString(R.string.nav_github),
+                subtitle = resources.getString(R.string.drawer_item_github_sub)
+            ) {
+                dialog.dismiss()
+                val url = "https://github.com/tanveer97082/AbhyasOs"
+                val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url)).apply {
+                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                }
+                runCatching { startActivity(intent) }.onFailure {
+                    Toast.makeText(hostActivity, "Could not open GitHub.", Toast.LENGTH_SHORT).show()
+                }
+            }
+        )
+        if (googleUser != null) {
+            list.addView(
+                makeItemCard(
+                    icon = resources.getString(R.string.symbol_sign_out),
+                    title = resources.getString(R.string.nav_sign_out),
+                    subtitle = resources.getString(R.string.drawer_item_sign_out_sub)
+                ) {
+                    dialog.dismiss()
+                    hostActivity.lifecycleScope.launch { GoogleSignInManager.signOut(hostActivity) }
+                    Toast.makeText(hostActivity, "Signed out / साइन आउट हो गया", Toast.LENGTH_SHORT).show()
+                }
+            )
+        }
+
+        // ---- QUICK TOOLS section ----
+        list.addView(makeSectionHeader(resources.getString(R.string.drawer_section_quick_tools)))
+
+        // Floating AI Tutor Switch + Open Tutor
+        val aiCard = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding((12 * dp).roundToInt(), (10 * dp).roundToInt(), (12 * dp).roundToInt(), (10 * dp).roundToInt())
+            background = GradientDrawable().apply {
+                cornerRadius = 11 * dp
+                setColor(cardBg)
+                setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
+            }
             layoutParams = LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT,
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply { bottomMargin = (8 * dp).roundToInt() }
-            setOnClickListener {
-                dialog.dismiss()
-                binding.root.post { showNavigationDrawerDialog(forceMode = "admin") }
-            }
         }
-        list.addView(btnAdminMenu)
-    }
-    list.addView(makeSectionHeader(if (isEn) "QUICK TOOLS" else "त्वरित टूल्स"))
-
-    // 1. Floating AI Tutor Switch + Open Tutor
-    val aiCard = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        setPadding((12 * dp).roundToInt(), (10 * dp).roundToInt(), (12 * dp).roundToInt(), (10 * dp).roundToInt())
-        background = GradientDrawable().apply {
-            cornerRadius = 11 * dp
-            setColor(cardBg)
-            setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
+        val aiToggleRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
         }
-        layoutParams = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT,
-            LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply { bottomMargin = (8 * dp).roundToInt() }
-    }
-    val aiToggleRow = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-    }
-    val aiLabelCol = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-    }
-    aiLabelCol.addView(TextView(this).apply {
-        text = if (isEn) "✦ AI Tutor Bubble" else "✦ AI ट्यूटर बबल"
-        setTextColor(primaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
-    aiLabelCol.addView(TextView(this).apply {
-        text = if (isEn) "Screen crop & quick explain" else "स्क्रीन क्रॉप व आसान व्याख्या"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
-    })
-    val swAi = SwitchMaterial(this).apply {
-        isChecked = AppPreferences.isFloatingAiBubbleEnabled(hostActivity) || FloatingAiTutorService.isRunning
-        thumbTintList = ColorStateList.valueOf(accentInk)
-        trackTintList = ColorStateList.valueOf(Color.argb(72, Color.red(accentInk), Color.green(accentInk), Color.blue(accentInk)))
-        setOnCheckedChangeListener { _, checked ->
-            if (checked) {
-                if (!Settings.canDrawOverlays(hostActivity)) {
-                    pendingFloatingTutorText = ""
-                    val intent = Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))
-                    overlayPermissionLauncher.launch(intent)
-                    dialog.dismiss()
+        val aiLabelCol = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+        }
+        aiLabelCol.addView(TextView(this).apply {
+            text = if (isEn) "✦ AI Tutor Bubble" else "✦ AI ट्यूटर बबल"
+            setTextColor(primaryInk)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f)
+            setTypeface(null, Typeface.BOLD)
+        })
+        aiLabelCol.addView(TextView(this).apply {
+            text = if (isEn) "Screen crop & quick explain" else "स्क्रीन क्रॉप व आसान व्याख्या"
+            setTextColor(secondaryInk)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
+        })
+        val swAi = SwitchMaterial(this).apply {
+            isChecked = AppPreferences.isFloatingAiBubbleEnabled(hostActivity) || FloatingAiTutorService.isRunning
+            thumbTintList = ColorStateList.valueOf(accentInk)
+            trackTintList = ColorStateList.valueOf(Color.argb(72, Color.red(accentInk), Color.green(accentInk), Color.blue(accentInk)))
+            setOnCheckedChangeListener { _, checked ->
+                if (checked) {
+                    if (!Settings.canDrawOverlays(hostActivity)) {
+                        pendingFloatingTutorText = ""
+                        val intent = Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))
+                        overlayPermissionLauncher.launch(intent)
+                        dialog.dismiss()
+                    } else {
+                        AppPreferences.setFloatingAiBubbleEnabled(hostActivity, true)
+                        FloatingAiTutorService.start(hostActivity, "")
+                        pushNativeStateToWebViews()
+                    }
                 } else {
-                    AppPreferences.setFloatingAiBubbleEnabled(hostActivity, true)
-                    FloatingAiTutorService.start(hostActivity, "")
+                    AppPreferences.setFloatingAiBubbleEnabled(hostActivity, false)
+                    FloatingAiTutorService.stop(hostActivity)
                     pushNativeStateToWebViews()
                 }
-            } else {
-                AppPreferences.setFloatingAiBubbleEnabled(hostActivity, false)
-                FloatingAiTutorService.stop(hostActivity)
-                pushNativeStateToWebViews()
             }
         }
-    }
-    aiToggleRow.addView(aiLabelCol)
-    aiToggleRow.addView(swAi)
-    aiCard.addView(aiToggleRow)
+        aiToggleRow.addView(aiLabelCol)
+        aiToggleRow.addView(swAi)
+        aiCard.addView(aiToggleRow)
 
-    val aiActionRow = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        layoutParams = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT,
-            LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply { topMargin = (8 * dp).roundToInt() }
-    }
-    val btnCropFromDrawer = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-        text = if (isEn) "✂️ Select Area" else "✂️ एरिया चुनें"
-        isAllCaps = false
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTextColor(accentInk)
-        strokeColor = ColorStateList.valueOf(accentInk)
-        insetTop = (4 * dp).roundToInt()
-        insetBottom = (4 * dp).roundToInt()
-        minHeight = (48 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-            .apply { marginEnd = (6 * dp).roundToInt() }
-        setOnClickListener {
-            dialog.dismiss()
-            binding.root.postDelayed({ showScreenAreaCropOverlay() }, 120L)
+        val aiActionRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { topMargin = (8 * dp).roundToInt() }
         }
-    }
-    val btnOpenAiTutor = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-        text = if (isEn) "💬 Tutor" else "💬 ट्यूटर"
-        isAllCaps = false
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTextColor(primaryInk)
-        strokeColor = ColorStateList.valueOf(borderCol)
-        insetTop = (4 * dp).roundToInt()
-        insetBottom = (4 * dp).roundToInt()
-        minHeight = (48 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-            .apply { marginEnd = (6 * dp).roundToInt() }
-        setOnClickListener {
-            dialog.dismiss()
-            handleToggleFloatingAiTutor("")
-        }
-    }
-    val btnOpenOnlineAiClass = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-        text = if (isEn) "🎓 AI Class" else "🎓 AI क्लास"
-        isAllCaps = false
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTextColor(accentInk)
-        strokeColor = ColorStateList.valueOf(accentInk)
-        insetTop = (4 * dp).roundToInt()
-        insetBottom = (4 * dp).roundToInt()
-        minHeight = (48 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-        setOnClickListener {
-            dialog.dismiss()
-            startActivity(Intent(hostActivity, OnlineAiClassActivity::class.java))
-        }
-    }
-    aiActionRow.addView(btnCropFromDrawer)
-    aiActionRow.addView(btnOpenAiTutor)
-    aiActionRow.addView(btnOpenOnlineAiClass)
-    aiCard.addView(aiActionRow)
-    list.addView(aiCard)
-
-    // 2. Test History & Performance Analytics
-    val testsBadgeText = if (cachedCompletedTestsCount == 1) {
-        if (isEn) "1 Test" else "1 टेस्ट"
-    } else {
-        if (isEn) "$cachedCompletedTestsCount Tests" else "$cachedCompletedTestsCount टेस्ट"
-    }
-    list.addView(
-        makeItemCard(
-            icon = "📊",
-            title = if (isEn) "Test History" else "टेस्ट इतिहास",
-            subtitle = if (isEn) "Scores & AI review · $testsBadgeText" else "स्कोर व विश्लेषण · $testsBadgeText"
-        ) {
-            dialog.dismiss()
-            pendingOpenTestHistoryHub = true
-            switchTab(R.id.nav_tests)
-            if (testsWebViewReady) {
-                pendingOpenTestHistoryHub = false
-                testsWebView?.evaluateJavascript(
-                    "if (typeof window.openTestHistoryHub === 'function') window.openTestHistoryHub();",
-                    null
-                )
+        val btnCropFromDrawer = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = if (isEn) "✂️ Select Area" else "✂️ एरिया चुनें"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            setTextColor(accentInk)
+            strokeColor = ColorStateList.valueOf(accentInk)
+            insetTop = (4 * dp).roundToInt()
+            insetBottom = (4 * dp).roundToInt()
+            minHeight = (48 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                .apply { marginEnd = (6 * dp).roundToInt() }
+            setOnClickListener {
+                dialog.dismiss()
+                binding.root.postDelayed({ showScreenAreaCropOverlay() }, 120L)
             }
         }
-    )
+        val btnOpenAiTutor = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = if (isEn) "💬 Tutor" else "💬 ट्यूटर"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            setTextColor(primaryInk)
+            strokeColor = ColorStateList.valueOf(borderCol)
+            insetTop = (4 * dp).roundToInt()
+            insetBottom = (4 * dp).roundToInt()
+            minHeight = (48 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                .apply { marginEnd = (6 * dp).roundToInt() }
+            setOnClickListener {
+                dialog.dismiss()
+                handleToggleFloatingAiTutor("")
+            }
+        }
+        val btnOpenOnlineAiClass = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = if (isEn) "🎓 AI Class" else "🎓 AI क्लास"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            setTextColor(accentInk)
+            strokeColor = ColorStateList.valueOf(accentInk)
+            insetTop = (4 * dp).roundToInt()
+            insetBottom = (4 * dp).roundToInt()
+            minHeight = (48 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+            setOnClickListener {
+                dialog.dismiss()
+                startActivity(Intent(hostActivity, OnlineAiClassActivity::class.java))
+            }
+        }
+        aiActionRow.addView(btnCropFromDrawer)
+        aiActionRow.addView(btnOpenAiTutor)
+        aiActionRow.addView(btnOpenOnlineAiClass)
+        aiCard.addView(aiActionRow)
+        list.addView(aiCard)
 
-    // 3. Saved Bookmarks (Expandable quick-jump list)
-    val bookmarksArr = runCatching { JSONArray(AppPreferences.getBookmarksJson(this)) }.getOrElse { JSONArray() }
-    val bmBox = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        visibility = View.GONE
-        setPadding((10 * dp).roundToInt(), (4 * dp).roundToInt(), (10 * dp).roundToInt(), (8 * dp).roundToInt())
-        layoutParams = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT,
-            LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply { bottomMargin = (8 * dp).roundToInt() }
-    }
-    if (bookmarksArr.length() == 0) {
-        bmBox.addView(TextView(this).apply {
-            text = if (isEn) "No bookmarks yet. Tap ★ in any chapter." else "अभी कोई बुकमार्क नहीं है। अध्याय में ★ दबाएँ।"
-            setTextColor(secondaryInk)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-            setPadding((4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt())
-        })
-    } else {
-        val maxItems = bookmarksArr.length().coerceAtMost(15)
-        for (i in 0 until maxItems) {
-            val obj = bookmarksArr.optJSONObject(i) ?: continue
-            val subId = obj.optString("subjectId").ifBlank { obj.optString("subject").ifBlank { "biology" } }
-            val chId = obj.optInt("chapterId", obj.optInt("id", 1))
-            val title = obj.optString("title").ifBlank { "$subId · Ch $chId" }
+        // Saved Bookmarks (Expandable quick-jump list)
+        val bookmarksArr = runCatching { JSONArray(AppPreferences.getBookmarksJson(this)) }.getOrElse { JSONArray() }
+        val bmBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = View.GONE
+            setPadding((10 * dp).roundToInt(), (4 * dp).roundToInt(), (10 * dp).roundToInt(), (8 * dp).roundToInt())
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { bottomMargin = (8 * dp).roundToInt() }
+        }
+        if (bookmarksArr.length() == 0) {
             bmBox.addView(TextView(this).apply {
-                text = "★  $title"
-                setTextColor(primaryInk)
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.2f)
-                setPadding((10 * dp).roundToInt(), (8 * dp).roundToInt(), (10 * dp).roundToInt(), (8 * dp).roundToInt())
-                background = GradientDrawable().apply {
-                    cornerRadius = 8 * dp
-                    setColor(cardBg)
-                    setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
-                }
-                layoutParams = LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.MATCH_PARENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT
-                ).apply { bottomMargin = (5 * dp).roundToInt() }
-                setOnClickListener {
-                    dialog.dismiss()
-                    activeScope = ExportScope.SINGLE
-                    loadSubject(subId, initialChapterId = chId, switchToNotes = true)
-                }
+                text = if (isEn) "No bookmarks yet. Tap ★ in any chapter." else "अभी कोई बुकमार्क नहीं है। अध्याय में ★ दबाएँ।"
+                setTextColor(secondaryInk)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
+                setPadding((4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt())
             })
-        }
-    }
-    list.addView(
-        makeItemCard(
-            icon = "🔖",
-            title = if (isEn) "Bookmarks (${bookmarksArr.length()})" else "बुकमार्क (${bookmarksArr.length()})",
-            subtitle = if (isEn) "Saved chapters" else "सहेजे गए अध्याय",
-            showChevron = false
-        ) {
-            bmBox.visibility = if (bmBox.visibility == View.VISIBLE) View.GONE else View.VISIBLE
-        }
-    )
-    list.addView(bmBox)
-
-    // 4. Settings (Theme, Focus Shield, Offline AI & Backup)
-    list.addView(
-        makeItemCard(
-            icon = "⚙️",
-            title = if (isEn) "Settings" else "सेटिंग्स",
-            subtitle = if (isEn) "Theme, Focus Shield & backup" else "थीम, फोकस शील्ड व बैकअप"
-        ) {
-            dialog.dismiss()
-            openSettingsScreen()
-        }
-    )
-
-    // Study workspace links
-    list.addView(makeSectionHeader(if (isEn) "STUDY" else "अध्ययन"))
-    list.addView(
-        makeItemCard(
-            icon = "📅",
-            title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
-            subtitle = if (isEn) "Syllabus & exam dates" else "सिलेबस व परीक्षा तिथियां"
-        ) {
-            dialog.dismiss()
-            if (isDashboardPortalLoadedNow()) {
-                pendingOpenSyllabusInDashboard = false
-                if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
-                dashboardWebView?.evaluateJavascript(
-                    "if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();",
-                    null
-                )
-            } else {
-                pendingOpenSyllabusInDashboard = true
-                switchTab(R.id.nav_dashboard)
+        } else {
+            val maxItems = bookmarksArr.length().coerceAtMost(15)
+            for (i in 0 until maxItems) {
+                val obj = bookmarksArr.optJSONObject(i) ?: continue
+                val subId = obj.optString("subjectId").ifBlank { obj.optString("subject").ifBlank { "biology" } }
+                val chId = obj.optInt("chapterId", obj.optInt("id", 1))
+                val title = obj.optString("title").ifBlank { "$subId · Ch $chId" }
+                bmBox.addView(TextView(this).apply {
+                    text = "★  $title"
+                    setTextColor(primaryInk)
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.2f)
+                    setPadding((10 * dp).roundToInt(), (8 * dp).roundToInt(), (10 * dp).roundToInt(), (8 * dp).roundToInt())
+                    background = GradientDrawable().apply {
+                        cornerRadius = 8 * dp
+                        setColor(cardBg)
+                        setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
+                    }
+                    layoutParams = LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    ).apply { bottomMargin = (5 * dp).roundToInt() }
+                    setOnClickListener {
+                        dialog.dismiss()
+                        activeScope = ExportScope.SINGLE
+                        loadSubject(subId, initialChapterId = chId, switchToNotes = true)
+                    }
+                })
             }
         }
-    )
-    list.addView(
-        makeItemCard(
-            icon = "📰",
-            title = if (isEn) "Official Feeds" else "आधिकारिक फ़ीड्स",
-            subtitle = if (isEn) "Board updates & circulars" else "बोर्ड अपडेट व परिपत्र",
-            badgeText = if (unreadNotices > 0) (if (unreadNotices > 9) "9+" else unreadNotices.toString()) else null
-        ) {
-            dialog.dismiss()
-            showOfficialBsebNoticesDrawer()
-        }
-    )
-    list.addView(
-        makeItemCard(
-            icon = "🏆",
-            title = if (isEn) "Leaderboard" else "लीडरबोर्ड",
-            subtitle = if (isEn) "Top scorers & rankings" else "शीर्ष स्कोरर व रैंकिंग"
-        ) {
-            dialog.dismiss()
-            if (isDashboardPortalLoadedNow()) {
-                pendingOpenLeaderboardInDashboard = false
-                if (activeTabId != R.id.nav_dashboard) switchTab(R.id.nav_dashboard)
-                dashboardWebView?.evaluateJavascript(
-                    "if (window.openLeaderboardModal) window.openLeaderboardModal();",
-                    null
-                )
-            } else {
-                pendingOpenLeaderboardInDashboard = true
-                switchTab(R.id.nav_dashboard)
-            }
-        }
-    )
-
-    // Community & Portal Tools
-    list.addView(makeSectionHeader(if (isEn) "COMMUNITY & TOOLS" else "समुदाय व टूल्स"))
-    list.addView(
-        makeItemCard(
-            icon = "💬",
-            title = if (isEn) "Community Chat" else "कम्युनिटी चैट",
-            subtitle = if (isEn) "Student discussions" else "छात्र चर्चा कक्ष"
-        ) {
-            dialog.dismiss()
-            switchTab(R.id.nav_community)
-        }
-    )
-    list.addView(
-        makeItemCard(
-            icon = "👥",
-            title = if (isEn) "Team Hub" else "टीम हब",
-            subtitle = if (isEn) "Study groups" else "अध्ययन समूह"
-        ) {
-            dialog.dismiss()
-            openPortalWebModal("/team", if (isEn) "Team Study Hub" else "टीम स्टडी हब")
-        }
-    )
-    if (hasStaffConsoleAccess) {
         list.addView(
             makeItemCard(
-                icon = "🛡️",
-                title = "Admin Navigation",
-                subtitle = "Open staff controls & tools"
+                icon = "🔖",
+                title = if (isEn) "Bookmarks (${bookmarksArr.length()})" else "बुकमार्क (${bookmarksArr.length()})",
+                subtitle = if (isEn) "Saved chapters" else "सहेजे गए अध्याय",
+                showChevron = false
             ) {
-                dialog.dismiss()
-                binding.root.post { showNavigationDrawerDialog(forceMode = "admin") }
+                bmBox.visibility = if (bmBox.visibility == View.VISIBLE) View.GONE else View.VISIBLE
             }
         )
-    }
+        list.addView(bmBox)
+
+        list.addView(
+            makeItemCard(
+                icon = "🈷️",
+                title = if (isEn) "Language / माध्यम" else "भाषा / माध्यम",
+                subtitle = "अध्ययन भाषा हिंदी/अंग्रेज़ी"
+            ) {
+                dialog.dismiss()
+                Toast.makeText(this, "Language switcher opens Settings → Study Medium", Toast.LENGTH_SHORT).show()
+            }
+        )
+        list.addView(
+            makeItemCard(
+                icon = "🧙‍♂️",
+                title = if (isEn) "Relaunch Setup Wizard" else "सेटअप विज़ार्ड दोबारा चलाएँ",
+                subtitle = "प्रारंभिक सेटअप दोबारा चलाएँ"
+            ) {
+                dialog.dismiss()
+                Toast.makeText(this, "Setup wizard — open Settings to reset profile", Toast.LENGTH_SHORT).show()
+            }
+        )
     }
 
     scroll.addView(list)
@@ -915,6 +960,32 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             ellipsize = TextUtils.TruncateAt.END
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         })
+        if (googleUser != null) {
+            val btnLogout = MaterialButton(hostActivity, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+                text = resources.getString(R.string.nav_sign_out)
+                isAllCaps = false
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+                setTypeface(null, Typeface.BOLD)
+                cornerRadius = (10 * dp).roundToInt()
+                strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
+                strokeColor = ColorStateList.valueOf(Color.parseColor("#DC2626"))
+                backgroundTintList = ColorStateList.valueOf(Color.TRANSPARENT)
+                setTextColor(Color.parseColor("#DC2626"))
+                insetTop = (4 * dp).roundToInt()
+                insetBottom = (4 * dp).roundToInt()
+                minHeight = (44 * dp).roundToInt()
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { marginStart = (8 * dp).roundToInt() }
+                setOnClickListener {
+                    dialog.dismiss()
+                    hostActivity.lifecycleScope.launch { GoogleSignInManager.signOut(hostActivity) }
+                    Toast.makeText(hostActivity, "Signed out / साइन आउट हो गया", Toast.LENGTH_SHORT).show()
+                }
+            }
+            addView(btnLogout)
+        }
     }
     drawerPanel.addView(footerDivider)
     drawerPanel.addView(footer)

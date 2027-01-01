@@ -25,7 +25,77 @@
     const CURATED_DIAGRAMS_PORTAL = _SHARED_CURATED_NCERT_DIAGRAMS.slice();
     function setPortalAppHtml(nextHtml) {
       const root = document.getElementById("app");
-      if (root) root.innerHTML = nextHtml;
+      if (!root) return;
+      const skipScroll = Boolean(window.__portalSkipScrollRestoreOnce);
+      window.__portalSkipScrollRestoreOnce = false;
+      const winX = window.scrollX || window.pageXOffset || 0;
+      const winY = window.scrollY || document.documentElement.scrollTop || window.pageYOffset || 0;
+      const savedScrolls = [];
+      if (!skipScroll) {
+        try {
+          root.querySelectorAll("*").forEach(function(el, idx) {
+            if (!el || (el.scrollTop === 0 && el.scrollLeft === 0)) return;
+            const key = el.id ? "#" + el.id : el.getAttribute("data-scroll-key") ? "[data-scroll-key='" + el.getAttribute("data-scroll-key") + "']" : "";
+            if (key) {
+              savedScrolls.push({ key: key, top: el.scrollTop, left: el.scrollLeft });
+            } else if (el.className && typeof el.className === "string") {
+              savedScrolls.push({ cls: el.className, idx: idx, top: el.scrollTop, left: el.scrollLeft });
+            }
+          });
+        } catch (_e) {
+        }
+      }
+      let focusState = null;
+      try {
+        const ae = document.activeElement;
+        if (ae && root.contains(ae) && ae.id && (ae.tagName === "INPUT" || ae.tagName === "TEXTAREA")) {
+          focusState = {
+            id: ae.id,
+            start: typeof ae.selectionStart === "number" ? ae.selectionStart : null,
+            end: typeof ae.selectionEnd === "number" ? ae.selectionEnd : null
+          };
+        }
+      } catch (_e) {
+      }
+      root.innerHTML = nextHtml;
+      if (!skipScroll) {
+        const restoreScrolls = function() {
+          try {
+            if (winY > 0 || winX > 0) window.scrollTo(winX, winY);
+            savedScrolls.forEach(function(s) {
+              let target = null;
+              if (s.key) {
+                target = root.querySelector(s.key);
+              } else if (s.cls) {
+                const all = root.querySelectorAll("*");
+                const cand = all[s.idx];
+                if (cand && cand.className === s.cls) target = cand;
+              }
+              if (target) {
+                target.scrollTop = s.top;
+                target.scrollLeft = s.left;
+              }
+            });
+          } catch (_e) {
+          }
+        };
+        restoreScrolls();
+        if (typeof window.requestAnimationFrame === "function") {
+          window.requestAnimationFrame(restoreScrolls);
+        }
+      }
+      if (focusState && focusState.id) {
+        try {
+          const nextEl = document.getElementById(focusState.id);
+          if (nextEl && document.activeElement !== nextEl) {
+            nextEl.focus({ preventScroll: true });
+            if (focusState.start != null && typeof nextEl.setSelectionRange === "function") {
+              nextEl.setSelectionRange(focusState.start, focusState.end != null ? focusState.end : focusState.start);
+            }
+          }
+        } catch (_e) {
+        }
+      }
     }
     const pendingBridgePromises = /* @__PURE__ */ new Map();
     let bridgePromiseSeq = 0;

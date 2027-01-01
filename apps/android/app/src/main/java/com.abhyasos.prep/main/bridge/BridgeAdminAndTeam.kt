@@ -205,6 +205,36 @@ internal fun MainActivity.bridgeAdminUpdateUserRole(uid: String?, role: String?)
     }
 }
 
+internal fun MainActivity.bridgeAdminCreateDemoAccount(payloadJson: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val obj = runCatching { JSONObject(payloadJson.orEmpty()) }.getOrDefault(JSONObject())
+        val result = AdminPanelManager.createDemoAccount(
+            context = host,
+            name = obj.optString("name", "Demo Student"),
+            email = obj.optString("email", ""),
+            password = obj.optString("password", ""),
+            role = obj.optString("role", "student"),
+            classLevel = obj.optString("classLevel", "12"),
+            board = obj.optString("board", "BSEB"),
+            medium = obj.optString("medium", "en")
+        )
+        val replyJson = result.getOrElse { err ->
+            JSONObject()
+                .put("ok", false)
+                .put("error", AdminPanelManager.formatFirestoreErrorForUi(err, err.message ?: "Failed to create demo account"))
+        }.toString()
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminDemoAccountResult) window.onNativeAdminDemoAccountResult(${JSONObject.quote(replyJson)});"
+            )
+            if (result.isSuccess) {
+                bridgeAdminFetchDashboard()
+            }
+        }
+    }
+}
+
 internal fun MainActivity.bridgeAdminUpdateCrashStatus(reportId: String?, status: String?) {
     val host = this
     lifecycleScope.launch {

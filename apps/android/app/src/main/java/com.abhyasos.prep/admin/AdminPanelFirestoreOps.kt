@@ -609,3 +609,163 @@ private fun AdminPanelManager.cachedAppConfigFallback(context: Context, docId: S
         else -> null
     }
 }
+
+/**
+ * Creates a real loginable Demo Account via Firebase Auth REST `accounts:signUp`
+ * without altering the signed-in Admin's session, then provisions `users/{uid}`
+ * (and best-effort mirrors to PHP `/api/admin/users`).
+ */
+suspend fun AdminPanelManager.createDemoAccount(
+    context: Context,
+    name: String,
+    email: String,
+    password: String,
+    role: String = "student",
+    classLevel: String = "12",
+    board: String = "BSEB",
+    medium: String = "en"
+): Result<JSONObject> = withContext(Dispatchers.IO) {
+    try {
+        AdminPanelFirestoreHelpers.requireAdminToken(context)
+        val cleanName = name.trim().ifBlank { "Demo Student" }.take(64)
+        val cleanEmail = email.trim().lowercase()
+        if (!cleanEmail.contains("@") || !cleanEmail.contains(".") || cleanEmail.length > 140) {
+            throw IllegalArgumentException("Valid email address required (max 140 chars).")
+        }
+        if (password.length < 6 || password.length > 128) {
+            throw IllegalArgumentException("Password must be 6–128 characters.")
+        }
+        val cleanRole = role.trim().lowercase().let {
+            if (it in setOf("student", "topper", "tutor", "mentor", "tester", "admin")) it else "student"
+        }
+        val cleanClass = classLevel.trim().removeSuffix("th").let {
+            if (it in setOf("6", "7", "8", "9", "10", "11", "12")) it else "12"
+        }
+        val cleanBoard = board.trim().uppercase().let {
+            when (it) {
+                "CBSE", "NCERT" -> "CBSE"
+                "ICSE" -> "ICSE"
+                "STATE", "STATE BOARD" -> "State Board"
+                else -> "BSEB"
+            }
+        }
+        val cleanMedium = if (medium.trim().lowercase() == "hi") "hi" else "en"
+
+        val apiKey = BuildConfig.FIREBASE_API_KEY.trim()
+        val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
+        if (apiKey.isBlank() || projectId.isBlank()) {
+            throw IllegalStateException("Firebase Auth is not configured in this build.")
+        }
+
+        val signupEndpoint = "https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=$apiKey"
+        val signupBody = JSONObject().apply {
+            put("email", cleanEmail)
+            put("password", password)
+            put("displayName", cleanName)
+            put("returnSecureToken", true)
+        }.toString()
+        val signupRes = GoogleSignInRestHelpers.postJson(signupEndpoint, signupBody)
+        val newUid = signupRes.optString("localId").trim()
+        val newIdToken = signupRes.optString("idToken").trim()
+        if (newUid.isBlank() || newIdToken.isBlank()) {
+            throw IllegalStateException("Account creation failed — missing UID/token.")
+        }
+
+        // Provision users/{uid} using the new account's token so Firestore create rules pass.
+        val docName = "projects/$projectId/databases/(default)/documents/users/$newUid"
+        val topperStatsFields = JSONObject().apply {
+            put("avgScore", JSONObject().put("integerValue", "0"))
+            put("streakDays", JSONObject().put("integerValue", "1"))
+            put("badgeUnlocked", JSONObject().put("booleanValue", false))
+        }
+        val fields = JSONObject().apply {
+            put("uid", JSONObject().put("stringValue", newUid))
+            put("email", JSONObject().put("stringValue", cleanEmail))
+            put("name", JSONObject().put("stringValue", cleanName))
+            put("district", JSONObject().put("stringValue", "Patna"))
+            put("state", JSONObject().put("stringValue", "Bihar"))
+            put("role", JSONObject().put("stringValue", "student"))
+            put("medium", JSONObject().put("stringValue", cleanMedium))
+            put("board", JSONObject().put("stringValue", cleanBoard))
+            put("class", JSONObject().put("stringValue", cleanClass))
+            put("storageMode", JSONObject().put("stringValue", "local_fallback"))
+            put("topperStats", JSONObject().put("mapValue", JSONObject().put("fields", topperStatsFields)))
+        }
+        val maskPaths = JSONArray().apply {
+            listOf(
+                "uid", "email", "name", "district", "state", "role",
+                "medium", "board", "class", "storageMode", "topperStats"
+            ).forEach { put(it) }
+        }
+        val transforms = JSONArray().apply {
+            put(JSONObject().put("fieldPath", "createdAt").put("setToServerValue", "REQUEST_TIME"))
+            put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))
+        }
+        val writeObj = JSONObject()
+            .put("update", JSONObject().put("name", docName).put("fields", fields))
+            .put("updateMask", JSONObject().put("fieldPaths", maskPaths))
+            .put("updateTransforms", transforms)
+        val commitBody = JSONObject().put("writes", JSONArray().put(writeObj)).toString()
+        val commitUrl = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents:commit"
+        val conn = (URL(commitUrl).openConnection() as HttpURLConnection).apply {
+            requestMethod = "POST"
+            setRequestProperty("Authorization", "Bearer $newIdToken")
+            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+            connectTimeout = 10000
+            readTimeout = 15000
+            doOutput = true
+        }
+        try {
+            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(commitBody) }
+            val code = conn.responseCode
+            if (code !in 200..299) {
+                val errBody = conn.errorStream?.bufferedReader()?.use { it.readText() }.orEmpty().take(300)
+                throw IllegalStateException("Firestore user provisioning failed ($code): $errBody")
+            }
+        } finally {
+            conn.disconnect()
+        }
+
+        if (cleanRole != "student") {
+            updateUserRole(context, newUid, cleanRole)
+        }
+
+        // Best-effort mirror to PHP admin users table when backend is reachable.
+        if (password.length >= 8) {
+            runCatching {
+                val phpToken = AdminPanelFirestoreHelpers.requireAdminToken(context).second
+                val phpBoard = when (cleanBoard) {
+                    "CBSE" -> "cbse"
+                    else -> "bseb"
+                }
+                val phpBody = JSONObject().apply {
+                    put("name", cleanName)
+                    put("email", cleanEmail)
+                    put("password", password)
+                    put("role", cleanRole)
+                    put("studentClass", "class$cleanClass")
+                    put("board", phpBoard)
+                    put("medium", cleanMedium)
+                    put("isDemo", true)
+                }.toString()
+                phpV1Request(phpToken, "/api/admin/users", method = "POST", jsonBody = phpBody)
+            }
+        }
+
+        val out = JSONObject().apply {
+            put("ok", true)
+            put("uid", newUid)
+            put("name", cleanName)
+            put("email", cleanEmail)
+            put("password", password)
+            put("role", cleanRole)
+            put("classLevel", cleanClass)
+            put("board", cleanBoard)
+            put("medium", cleanMedium)
+        }
+        Result.success(out)
+    } catch (ex: Exception) {
+        Log.e(TAG, "createDemoAccount failed", ex)
+        Result.failure(ex)
+    }
+}

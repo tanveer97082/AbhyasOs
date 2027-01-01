@@ -966,6 +966,9 @@ $classOptions = [
             <button type="button" id="wpUserFilterBtn" class="wp-btn" data-i18n="reports_refresh">
               <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Refresh</span>
             </button>
+            <button type="button" id="wpOpenDemoUserBtn" class="wp-btn">
+              <span>🎭 Demo Account</span>
+            </button>
             <button type="button" id="wpOpenCreateUserBtn" class="wp-btn wp-btn-primary" data-i18n="users_add_user">
               <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>Add User</span>
             </button>
@@ -1915,6 +1918,7 @@ $classOptions = [
           </label>
         </div>
         <div class="wp-modal-foot">
+          <button type="button" class="wp-btn" id="wpAutoFillDemoBtn">🎭 Fill Demo Credentials</button>
           <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpCreateUserModal" data-i18n="users_cancel">Cancel</button>
           <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_create_user">Create User</button>
         </div>

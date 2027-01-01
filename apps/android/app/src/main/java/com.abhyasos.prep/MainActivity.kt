@@ -906,6 +906,9 @@ class MainActivity : AppCompatActivity() {
         fun adminUpdateUserRole(uid: String?, role: String?) =
             this@MainActivity.bridgeConfirmAdminUpdateUserRole(hostWebView, uid, role)
         @JavascriptInterface
+        fun adminCreateDemoAccount(payloadJson: String?) =
+            this@MainActivity.bridgeDispatchDashboardAdminCall(hostWebView) { bridgeAdminCreateDemoAccount(payloadJson) }
+        @JavascriptInterface
         fun getFeatureGrantsJson(uid: String?): String = AppPreferences.getFeatureGrantsJson(this@MainActivity, uid.orEmpty())
         @JavascriptInterface
         fun setFeatureGrantJson(uid: String?, featureId: String?, mode: String?) =

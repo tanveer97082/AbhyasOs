@@ -4770,7 +4770,21 @@ function bindMediaAndUsersEvents() {
     } catch (err) { toast(err.message, 'error'); }
   });
 
-  // Create User Modal
+  // Create User & Demo Account Modal
+  function populateCreateUserDemoPreset(form) {
+    if (!form) return;
+    const rnd = String(Math.floor(1000 + Math.random() * 9000));
+    const setVal = (name, val) => {
+      const inp = form.elements.namedItem(name);
+      if (inp) inp.value = val;
+    };
+    setVal('name', `Demo Student ${rnd}`);
+    setVal('email', `demo.student.${rnd}@abhyasos.in`);
+    setVal('password', 'Demo@1234');
+    setVal('role', 'student');
+    setVal('studentClass', 'class12');
+    setVal('board', 'bseb');
+  }
   document.getElementById('wpOpenCreateUserBtn')?.addEventListener('click', () => {
     const form = document.getElementById('wpCreateUserForm');
     if (form) form.reset();
@@ -4780,23 +4794,45 @@ function bindMediaAndUsersEvents() {
     }
     openModal('wpCreateUserModal');
   });
+  document.getElementById('wpOpenDemoUserBtn')?.addEventListener('click', () => {
+    const form = document.getElementById('wpCreateUserForm');
+    if (form) form.reset();
+    const sel = document.getElementById('wpCreateUserRole');
+    if (sel && !sel.options.length) {
+      sel.appendChild(el('option', { value: 'student', text: 'Student' }));
+    }
+    populateCreateUserDemoPreset(form);
+    openModal('wpCreateUserModal');
+  });
+  document.getElementById('wpAutoFillDemoBtn')?.addEventListener('click', () => {
+    populateCreateUserDemoPreset(document.getElementById('wpCreateUserForm'));
+  });
   document.getElementById('wpCreateUserForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
+    const emailVal = String(fd.get('email') || '').trim();
+    const passVal = String(fd.get('password') || '');
+    const isDemo = emailVal.toLowerCase().includes('demo');
     try {
       await api('/api/admin/users', {
         method: 'POST',
         body: {
           name: String(fd.get('name') || ''),
-          email: String(fd.get('email') || ''),
-          password: String(fd.get('password') || ''),
+          email: emailVal,
+          password: passVal,
           role: String(fd.get('role') || 'student'),
           studentClass: String(fd.get('studentClass') || 'class12'),
           board: String(fd.get('board') || 'bseb'),
+          isDemo,
         },
       });
       closeModal('wpCreateUserModal');
-      toast('User created.', 'ok');
+      if (isDemo && navigator.clipboard) {
+        navigator.clipboard.writeText(`${emailVal}\n${passVal}`).catch(() => {});
+        toast(`Demo account created (${emailVal} / ${passVal}) — copied!`, 'ok');
+      } else {
+        toast('User created.', 'ok');
+      }
       loadUsers();
     } catch (err) { toast(err.message, 'error'); }
   });

@@ -65,6 +65,9 @@ internal fun SettingsActivity.setupAdminControlsSection() {
     binding.cardAdminControls.rowAdminFeatureFlags.setOnClickListener {
         runUiSafely("Feature Controls") { showNativeFeatureControlsDialog() }
     }
+    binding.cardAdminControls.rowAdminCreateDemo.setOnClickListener {
+        runUiSafely("Create Demo Account") { showCreateDemoAccountDialog() }
+    }
     binding.cardAdminControls.rowAdminOpenCodeKey.setOnClickListener {
         runUiSafely("OpenCode AI Settings") {
             showOpenCodeConfigSheet(this) {
@@ -299,5 +302,137 @@ private fun SettingsActivity.showSystemDiagnosticsDialog() {
             Toast.makeText(this, "Diagnostics copied to clipboard.", Toast.LENGTH_SHORT).show()
         }
         .setPositiveButton("Done", null)
+        .show()
+}
+
+@SuppressLint("SetTextI18n")
+private fun SettingsActivity.showCreateDemoAccountDialog() {
+    val dp = resources.displayMetrics.density
+    val pad = (16 * dp).toInt()
+    val scroll = android.widget.ScrollView(this)
+    val root = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setPadding(pad, (10 * dp).toInt(), pad, 0)
+    }
+    scroll.addView(root)
+
+    val randCode = (1000..9999).random()
+    val etName = EditText(this).apply {
+        hint = "Full Name *"
+        setText("Demo Student $randCode")
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+        setMinHeight((48 * dp).toInt())
+    }
+    val etEmail = EditText(this).apply {
+        hint = "Demo Email *"
+        setText("demo.student.$randCode@abhyasos.in")
+        inputType = android.text.InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+        setMinHeight((48 * dp).toInt())
+    }
+    val etPass = EditText(this).apply {
+        hint = "Password (min 8 chars) *"
+        setText("Demo@1234")
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+        setMinHeight((48 * dp).toInt())
+    }
+
+    val roles = listOf("student", "topper", "tutor", "mentor", "tester")
+    val spRole = android.widget.Spinner(this).apply {
+        adapter = android.widget.ArrayAdapter(this@showCreateDemoAccountDialog, android.R.layout.simple_spinner_dropdown_item, roles)
+    }
+    val classes = listOf("12", "11", "10", "9", "8", "7", "6")
+    val spClass = android.widget.Spinner(this).apply {
+        adapter = android.widget.ArrayAdapter(this@showCreateDemoAccountDialog, android.R.layout.simple_spinner_dropdown_item, classes.map { "Class $it" })
+    }
+    val boards = listOf("BSEB", "CBSE", "ICSE", "State Board")
+    val spBoard = android.widget.Spinner(this).apply {
+        adapter = android.widget.ArrayAdapter(this@showCreateDemoAccountDialog, android.R.layout.simple_spinner_dropdown_item, boards)
+    }
+    val mediums = listOf("English (en)" to "en", "Hindi (hi)" to "hi")
+    val spMedium = android.widget.Spinner(this).apply {
+        adapter = android.widget.ArrayAdapter(this@showCreateDemoAccountDialog, android.R.layout.simple_spinner_dropdown_item, mediums.map { it.first })
+    }
+
+    fun lbl(text: String) = android.widget.TextView(this).apply {
+        this.text = text
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+        setPadding(0, (8 * dp).toInt(), 0, (2 * dp).toInt())
+    }
+
+    root.addView(lbl("Display Name *"))
+    root.addView(etName)
+    root.addView(lbl("Email *"))
+    root.addView(etEmail)
+    root.addView(lbl("Password (6–128 chars) *"))
+    root.addView(etPass)
+    root.addView(lbl("Account Role"))
+    root.addView(spRole)
+    root.addView(lbl("Class"))
+    root.addView(spClass)
+    root.addView(lbl("Board"))
+    root.addView(spBoard)
+    root.addView(lbl("Study Medium"))
+    root.addView(spMedium)
+
+    MaterialAlertDialogBuilder(this)
+        .setTitle("🎭 Create Demo Account")
+        .setView(scroll)
+        .setNegativeButton("Cancel", null)
+        .setPositiveButton("Create Account") { _, _ ->
+            val name = etName.text?.toString()?.trim().orEmpty()
+            val email = etEmail.text?.toString()?.trim().orEmpty()
+            val pass = etPass.text?.toString().orEmpty()
+            val role = roles.getOrElse(spRole.selectedItemPosition) { "student" }
+            val cls = classes.getOrElse(spClass.selectedItemPosition) { "12" }
+            val brd = boards.getOrElse(spBoard.selectedItemPosition) { "BSEB" }
+            val med = mediums.getOrElse(spMedium.selectedItemPosition) { mediums.first() }.second
+
+            Toast.makeText(this, "Creating demo account…", Toast.LENGTH_SHORT).show()
+            lifecycleScope.launch {
+                val res = AdminPanelManager.createDemoAccount(
+                    context = this@showCreateDemoAccountDialog,
+                    name = name,
+                    email = email,
+                    password = pass,
+                    role = role,
+                    classLevel = cls,
+                    board = brd,
+                    medium = med
+                )
+                if (res.isSuccess) {
+                    val out = res.getOrNull() ?: return@launch
+                    val creds = buildString {
+                        appendLine("Demo Account Created!")
+                        appendLine("Name: ${out.optString("name")}")
+                        appendLine("Email: ${out.optString("email")}")
+                        appendLine("Password: ${out.optString("password")}")
+                        appendLine("Role: ${out.optString("role")} · Class ${out.optString("classLevel")} (${out.optString("board")})")
+                        append("UID: ${out.optString("uid")}")
+                    }
+                    MaterialAlertDialogBuilder(this@showCreateDemoAccountDialog)
+                        .setTitle("✓ Demo Account Ready")
+                        .setMessage(creds)
+                        .setNeutralButton("Copy Login") { _, _ ->
+                            val cb = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+                            cb?.setPrimaryClip(
+                                ClipData.newPlainText(
+                                    "AbhyasOS Demo Credentials",
+                                    "${out.optString("email")}\n${out.optString("password")}"
+                                )
+                            )
+                            Toast.makeText(this@showCreateDemoAccountDialog, "Credentials copied!", Toast.LENGTH_SHORT).show()
+                        }
+                        .setPositiveButton("Done", null)
+                        .show()
+                } else {
+                    Toast.makeText(
+                        this@showCreateDemoAccountDialog,
+                        "Failed: ${res.exceptionOrNull()?.message ?: "unknown error"}",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
         .show()
 }

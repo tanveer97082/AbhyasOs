@@ -97,9 +97,11 @@ internal fun MainActivity.bridgeSaveAnalyticsJson(hostWebView: WebView, json: St
     if (!isTrustedBridgeWebViewSync(hostWebView)) return
     if (!isValidBridgeJsonStructure(json, 2_000_000, expectArray = false)) return
     AppPreferences.saveAnalyticsJson(this, json)
-    runOnUiThread {
-        if (!isFinishing && !isDestroyed && dashboardWebViewReady) {
-            dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+    if (hostWebView !== dashboardWebView) {
+        runOnUiThread {
+            if (!isFinishing && !isDestroyed && dashboardWebViewReady) {
+                dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+            }
         }
     }
 }
@@ -116,7 +118,7 @@ internal fun MainActivity.bridgeRemoveBookmark(
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
         updateBookmarkButtonUi()
-        if (dashboardWebViewReady) {
+        if (dashboardWebViewReady && hostWebView !== dashboardWebView) {
             dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
         }
     }
@@ -131,7 +133,7 @@ internal fun MainActivity.bridgeSaveCompletedChaptersJson(hostWebView: WebView, 
         updateCompleteChapterButtonUi()
         if (notesLevel == NotesLevel.SUBJECTS) renderNotesSubjectsLanding()
         if (notesLevel == NotesLevel.UNITS) renderNotesUnitsBrowser()
-        if (dashboardWebViewReady) {
+        if (dashboardWebViewReady && hostWebView !== dashboardWebView) {
             dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
         }
     }

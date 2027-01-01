@@ -253,7 +253,11 @@ trait AdminUsersTrait
             }
         }
 
-        AuditLogger::record($actor, 'user.create', 'user', (string) $userId, ['email' => $email, 'role' => $role]);
+        AuditLogger::record($actor, 'user.create', 'user', (string) $userId, [
+            'email' => $email,
+            'role' => $role,
+            'is_demo' => !empty($body['isDemo']),
+        ]);
         Http::json([
             'ok' => true,
             'user' => [
@@ -262,6 +266,7 @@ trait AdminUsersTrait
                 'email' => $email,
                 'role' => $role,
                 'is_banned' => false,
+                'is_demo' => !empty($body['isDemo']),
                 'student_class' => $studentClass,
                 'board' => $board,
                 'medium' => $medium,

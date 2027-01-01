@@ -913,10 +913,6 @@
     }
     function bootPortalRuntimeLifecycle() {
       document.addEventListener("click", function(ev) {
-        if (state.portalViewAsMenuOpen && !(ev.target && ev.target.closest && ev.target.closest("#portalViewAsPillWrap"))) {
-          state.portalViewAsMenuOpen = false;
-          fn.renderPortalGlobalOverlays();
-        }
         const target = ev.target && ev.target.closest ? ev.target.closest('button, a[href="#"]') : null;
         if (!target) return;
         if (target.tagName === "BUTTON") {

@@ -39,7 +39,36 @@ function createAdminModalsAndCommunityUi(tt){const _sn=(f,n)=>{try{Object.define
             <button type="button" class="adm-qclass-pill" data-au-role-filter="student">${e.t("Students","छात्र")}</button>
             <button type="button" class="adm-qclass-pill" data-au-role-filter="staff">${e.t("Admin / Staff","स्टाफ़")}</button>
             <button type="button" class="adm-qclass-pill" data-au-role-filter="topper">${e.t("Toppers","टॉपर्स")}</button>
+            <button type="button" class="adm-qclass-pill ${t.portalCreateDemoOpen?"is-active":""}" id="btnAuToggleCreateDemo">🎭 ${e.t("+ Demo Account","+ डेमो अकाउंट")}</button>
           </div>
+          ${t.portalCreateDemoOpen?(()=>{const _rnd=String(Math.floor(1000+Math.random()*9000)),_cd=t.portalCreatedDemoAccount;return`<div class="au-vault-card" style="margin-bottom:10px;">
+            <div class="adm-sys-head-row">
+              <div class="adm-lt-sec-head">🎭 ${e.t("Create Loginable Demo Account","डेमो अकाउंट बनाएँ")}</div>
+              <button type="button" class="btn btn-sm adm-sys-btn-sm" id="btnAuCloseCreateDemo">✕</button>
+            </div>
+            <div class="admin-subgrid" style="margin-top:6px;">
+              <input type="text" id="inpAuDemoName" value="Demo Student ${_rnd}" placeholder="Display Name *" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="email" id="inpAuDemoEmail" value="demo.student.${_rnd}@abhyasos.in" placeholder="Email *" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpAuDemoPass" value="Demo@1234" placeholder="Password (min 6 chars) *" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <select id="selAuDemoRole" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
+                <option value="student">Student</option><option value="topper">Topper</option><option value="tutor">Tutor</option><option value="mentor">Mentor</option><option value="tester">QA Tester</option>
+              </select>
+              <select id="selAuDemoClass" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
+                ${["12","11","10","9","8","7","6"].map(c=>`<option value="${c}">Class ${c}</option>`).join("")}
+              </select>
+              <select id="selAuDemoBoard" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
+                <option value="BSEB">BSEB</option><option value="CBSE">CBSE</option><option value="ICSE">ICSE</option>
+              </select>
+            </div>
+            ${t.portalCreateDemoError?`<div style="color:#dc2626;font-size:11.5px;margin-top:6px;">⚠ ${e.esc(t.portalCreateDemoError)}</div>`:""}
+            ${_cd?`<div style="margin-top:8px;padding:8px 10px;border-radius:8px;border:1px solid var(--ok, #10b981);background:rgba(16,185,129,0.08);font-size:11.8px;">
+              <strong>✓ Created:</strong> ${e.esc(_cd.email||"")} · <code>${e.esc(_cd.password||"")}</code> (${e.esc(_cd.role||"student")})
+              <button type="button" class="btn btn-sm" id="btnAuCopyDemoCreds" style="margin-left:6px;">📋 Copy Login</button>
+            </div>`:""}
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btnAuSubmitCreateDemo" ${t.portalCreateDemoBusy?"disabled":""}>${t.portalCreateDemoBusy?"⏳ Creating…":"🚀 Create Demo Account"}</button>
+            </div>
+          </div>`;})():""}
           ${r}
           ${(()=>{t._admExpData.users=x;const _uPg=_pgSlice(x,"users",25),_uRows=_uPg.items,_uSel=t.portalAdminUSelected||{},_uSelIds=Object.keys(_uSel).filter(id=>_uSel[id]),_uAllSel=_uRows.length>0&&_uRows.every(s=>!!_uSel[s._docId||s.uid||""]);return`${_pgBar("users",_uPg)}<div class="adm-selall-strip">
             <label class="adm-selall-lbl"><input type="checkbox" class="adm-chk" id="chkAuSelectAll" ${_uAllSel?"checked":""} /><span>${e.t("Select all on page","पेज के सभी चुनें")} (${_uRows.length})</span></label>

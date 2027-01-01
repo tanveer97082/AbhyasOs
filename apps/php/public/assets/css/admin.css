@@ -1515,8 +1515,8 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
 [dir="rtl"] .wp-table th.wp-num-col { text-align: left; }
 
 /* Sidebar & nav mirroring */
-[dir="rtl"] #wpSidebar { left: auto; right: 0; transform: translatex(100%); }
-[dir="rtl"] #wpSidebar.is-open { transform: translatex(0); }
+[dir="rtl"] #wpSidebar { left: auto; right: 0; transform: translateX(100%); }
+[dir="rtl"] #wpSidebar.is-open { transform: translateX(0); }
 [dir="rtl"] .wp-sidebar-backdrop { left: auto; right: 0; }
 
 /* Ensure scrollbars and overlays respect RTL */

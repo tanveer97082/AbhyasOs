@@ -194,7 +194,7 @@ $faviconHref = trim((string) ($siteSettings['site_favicon'] ?? '/favicon.svg')) 
 $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 ?>
 <!DOCTYPE html>
-<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
+<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>" dir="<?= Http::esc($defaultLang === 'ur' ? 'rtl' : 'ltr') ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
 <head>
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https:; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com; base-uri 'self'; form-action 'self';">
@@ -325,6 +325,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>" data-ssr-class="<?= Http::esc($activeSsrClass) ?>"<?= $ssrUserJson !== '' ? ' data-ssr-user="' . Http::esc($ssrUserJson) . '"' : '' ?>>
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-brand-row">
@@ -334,7 +335,10 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <a class="brand" href="/dashboard">
           <span class="brand-emblem">
             <?php if ($siteLogoUrl !== ''): ?>
-              <img src="<?= Http::esc($siteLogoUrl) ?>" alt="" class="abhyas-logo-svg" style="object-fit:contain;border-radius:6px;" />
+              <picture>
+                <source srcset="<?= Http::esc($siteLogoUrl . '.webp') ?>" type="image/webp">
+                <img src="<?= Http::esc($siteLogoUrl) ?>" alt="AbhyasOS logo" class="abhyas-logo-svg" style="object-fit:contain;border-radius:6px;" loading="lazy">
+              </picture>
             <?php else: ?>
               <?= portalSvg('brand', 'abhyas-logo-svg') ?>
             <?php endif; ?>
@@ -490,7 +494,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
     </div>
   <?php endif; ?>
 
-  <main class="container main-content">
+  <main id="main-content" class="container main-content">
     <?php if (!empty($maintenanceMode)): ?>
       <div class="card empty-state">
         <h2>Maintenance</h2>
@@ -551,7 +555,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <button type="button" class="tab is-active" data-auth-tab="login" data-i18n="signIn" role="tab" aria-selected="true" tabindex="0">Sign In</button>
         <button type="button" class="tab" data-auth-tab="register" data-i18n="authCreateAccount" role="tab" aria-selected="false" tabindex="-1">Create Account</button>
       </div>
-      <form id="authForm" class="stack">
+      <form id="authForm" class="stack" method="post" action="/api/auth/login">
       <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="field social-signin">
           <button type="button" id="authGoogleBtn" class="btn btn-social btn-block" style="width:100%; margin-bottom:10px;">
@@ -626,7 +630,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         </button>
       </div>
       <p id="setupWizardDesc" class="muted" data-i18n="setupDesc">Tell us your name and class to personalize notes, flashcards, and tests. Switch anytime from the top bar.</p>
-      <form id="setupWizardForm" class="stack">
+      <form id="setupWizardForm" class="stack" method="post" action="/api/auth/register">
       <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <label class="field">
           <span data-i18n="setupNameLabel">Your Name</span>
@@ -652,6 +656,13 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 
   <script nomodule defer src="<?= Http::esc(assetUrl('/assets/js/legacy-banner.js')) ?>"></script>
   <script src="<?= Http::esc(assetUrl('/assets/js/core.js')) ?>" defer></script>
+  <script defer>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js', { scope: '/' })
+        .then(function(reg) { console.log('SW registered:', reg.scope); })
+        .catch(function(err) { console.log('SW registration failed:', err); });
+    }
+  </script>
   <?php
   $routeScripts = match ($activePage) {
       'notes' => ['/assets/js/notes-reader.js'],

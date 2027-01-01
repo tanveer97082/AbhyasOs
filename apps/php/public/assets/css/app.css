@@ -28,6 +28,26 @@ a:active { opacity: 0.8; }
 .muted { color: var(--muted); }
 .eyebrow { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; color: var(--brand); letter-spacing: 0.02em; }
 
+/* Skip to content link */
+.skip-to-content {
+  position: absolute;
+  top: -48px;
+  left: 0;
+  background: var(--brand);
+  color: var(--brand-ink);
+  padding: 8px 16px;
+  z-index: 100;
+  transition: top 0.3s;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 0 0 8px 0;
+}
+.skip-to-content:focus {
+  top: 0;
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
 /* Header */
 .topbar {
   position: sticky; top: 0; z-index: 60;
@@ -64,15 +84,15 @@ a:active { opacity: 0.8; }
 
 .topbar-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; min-width: 0; }
 
-/* Synced Mobile Chrome: keep top header bar on Dashboard/Home only; clean notch-safe view on other tabs */
+/* Synced Mobile Chrome: keep top header bar on all pages; clean notch-safe view on other tabs */
 @media (max-width: 768px) {
-  body:not([data-page="dashboard"]):not([data-page="home"]) .topbar {
-    display: none;
-  }
   body:not([data-page="dashboard"]):not([data-page="home"]) .main-content {
     padding-top: max(12px, env(safe-area-inset-top, 0px));
   }
 }
+
+/* Ensure content images never overflow narrow screens */
+img { max-width: 100%; height: auto; display: block; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
   width: 36px; height: 36px; border-radius: 8px;
@@ -271,7 +291,7 @@ input, select, textarea {
   font: inherit; font-size: 13.5px;
 }
 input[type="checkbox"], input[type="radio"] {
-  width: 18px; height: 18px; min-height: 0; padding: 0; flex-shrink: 0;
+  width: 44px; height: 44px; min-height: 44px; padding: 0; flex-shrink: 0;
   accent-color: var(--brand); cursor: pointer;
 }
 .pdf-check-card {
@@ -804,13 +824,6 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
 }
 @media (max-width: 640px) {
   #themeToggle { display: none; }
-  #globalLangToggle {
-    min-width: 44px; padding: 0 9px; border-radius: 999px;
-    border: 1px solid var(--border); background: var(--elev); color: var(--ink);
-    font-size: 12px;
-  }
-  #globalLangToggle .lang-toggle-icon,
-  #globalLangToggle .ui-svg { display: none; }
   .class-switcher { min-width: 0; max-width: 98px; flex: 0 1 98px; padding-inline: 6px; }
 }
 @media (max-width: 599px) {
@@ -873,7 +886,6 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   .topbar-brand-row { gap: 4px; }
   .abhyas-logo-svg { width: 26px; height: 26px; }
   .class-switcher { min-width: 56px; max-width: 78px; flex: 1 1 64px; padding-inline: 4px; }
-  #globalLangToggle { padding: 0 6px; font-size: 11.5px; }
   #authBtn { padding: 0 8px; }
 }
 @media (max-width: 360px) {
@@ -1292,8 +1304,8 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 36px;
-  padding: 6px 12px;
+  min-height: 44px;
+  padding: 8px 14px;
   border: 1px solid var(--border);
   border-radius: 999px;
   font-size: 12px;
@@ -1344,7 +1356,7 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
 }
 .rev-mode-btn {
   display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
-  min-height: 36px; padding: 5px 10px; border: 1px solid var(--border);
+  min-height: 44px; padding: 8px 14px; border: 1px solid var(--border);
   border-radius: 999px; font-size: 12.5px; font-weight: 700; color: var(--muted);
   background: var(--card); white-space: nowrap; cursor: pointer;
   transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
@@ -1449,7 +1461,7 @@ tr.is-clickable:hover td { background: var(--elev); }
 /* Autoplay controls */
 .rev-autoplay-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 0 10px; }
 .seg-group { display: inline-flex; gap: 4px; border: 1px solid var(--border); border-radius: 999px; padding: 2px; background: var(--elev); }
-.seg-btn { min-height: 28px; padding: 4px 10px; border-radius: 999px; border: 1px solid transparent; background: transparent; color: var(--muted); font-size: 11.5px; font-weight: 700; cursor: pointer; }
+.seg-btn { min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid transparent; background: transparent; color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer; }
 .seg-btn.active { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
 
 /* Match board */
@@ -1463,7 +1475,7 @@ tr.is-clickable:hover td { background: var(--elev); }
 .rev-fc-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
 .rev-fc-search { flex: 1 1 180px; min-height: 36px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--elev); color: var(--ink); font: inherit; font-size: 13px; }
 .rev-fc-filters { display: flex; flex-wrap: wrap; gap: 4px; }
-.rev-fc-filter-btn { min-height: 32px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--elev); color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.rev-fc-filter-btn { min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--elev); color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
 .rev-fc-filter-btn.is-active { border-color: var(--brand); background: var(--brand); color: var(--brand-ink); }
 
 /* Timer (revision studio focus timer) — reuses .timer base from core */
@@ -1514,7 +1526,7 @@ tr.is-clickable:hover td { background: var(--elev); }
 
 /* Fill-in-the-blank & diagram quiz text inputs */
 .rev-fb-input {
-  width: 100%; max-width: 440px; min-height: 40px; padding: 8px 12px;
+  width: 100%; max-width: 440px; min-height: 44px; padding: 8px 12px;
   margin: 6px 0 8px; border-radius: 8px;
   border: 1px solid var(--border-strong); background: var(--elev); color: var(--ink);
   font: inherit; font-size: 14px;
@@ -1524,7 +1536,7 @@ tr.is-clickable:hover td { background: var(--elev); }
 
 /* Responsive */
 @media (max-width: 768px) {
-  .rev-mode-btn { min-height: 34px; padding: 5px 9px; font-size: 11.5px; }
+  .rev-mode-btn { min-height: 44px; padding: 8px 12px; font-size: 12px; }
   .rev-q-options { grid-template-columns: 1fr; }
   .rev-match-board { grid-template-columns: 1fr; }
 }

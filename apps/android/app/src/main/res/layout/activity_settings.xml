@@ -80,6 +80,24 @@
                 layout="@layout/include_settings_appearance" />
 
             <TextView
+                android:id="@+id/tvCatAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:letterSpacing="0.06"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="ADMIN CONTROLS &amp; SYSTEM"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <include
+                android:id="@+id/cardAdminControls"
+                layout="@layout/include_settings_admin"
+                android:visibility="gone" />
+
+            <TextView
                 android:id="@+id/tvCatStudy"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

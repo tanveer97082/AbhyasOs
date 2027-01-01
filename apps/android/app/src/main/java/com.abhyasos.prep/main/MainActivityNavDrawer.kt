@@ -137,6 +137,26 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
     }
 
     if (googleUser != null) {
+        val displayTitle = if (isAdminDrawerActive) {
+            googleUser.displayName.trim()
+                .ifBlank { userName.takeIf { !it.equals("Student", true) && it != "छात्र" }.orEmpty() }
+                .ifBlank { roleLabel }
+        } else {
+            userName
+        }
+        val headerSubtitle = if (isAdminDrawerActive) {
+            googleUser.email.trim().ifBlank { "$roleLabel Console" }
+        } else {
+            classBoardLabel
+        }
+        val headerActionLabel = if (isAdminDrawerActive) {
+            "Admin Settings ›"
+        } else if (isEn) {
+            "Profile & Account ›"
+        } else {
+            "प्रोफ़ाइल व खाता ›"
+        }
+
         val headerRow = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
@@ -144,11 +164,15 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             isFocusable = true
             setOnClickListener {
                 dialog.dismiss()
-                openStudentProfileScreen()
+                if (isAdminDrawerActive) {
+                    openSettingsScreen(forceAdminMode = true)
+                } else {
+                    openStudentProfileScreen()
+                }
             }
         }
         val avatar = TextView(this).apply {
-            text = userName.firstOrNull()?.uppercaseChar()?.toString() ?: "S"
+            text = displayTitle.firstOrNull()?.uppercaseChar()?.toString() ?: if (isAdminDrawerActive) "A" else "S"
             setTextColor(accentBtnInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
             setTypeface(null, Typeface.BOLD)
@@ -171,7 +195,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
         }
         val maxNameWidth = (drawerWidth - (176 * dp).roundToInt()).coerceAtLeast((92 * dp).roundToInt())
         nameRow.addView(TextView(this).apply {
-            text = userName
+            text = displayTitle
             setTextColor(primaryInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
             setTypeface(null, Typeface.BOLD)
@@ -199,7 +223,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
         })
         titleCol.addView(nameRow)
         titleCol.addView(TextView(this).apply {
-            text = classBoardLabel
+            text = headerSubtitle
             setTextColor(secondaryInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
             maxLines = 1
@@ -210,7 +234,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             ).apply { topMargin = (2 * dp).roundToInt() }
         })
         titleCol.addView(TextView(this).apply {
-            text = if (isEn) "Profile & Account ›" else "प्रोफ़ाइल व खाता ›"
+            text = headerActionLabel
             setTextColor(accentInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
             setTypeface(null, Typeface.BOLD)
@@ -468,44 +492,6 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
     }
 
     if (isAdminDrawerActive) {
-        val modeRow = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            layoutParams = LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT,
-                LinearLayout.LayoutParams.WRAP_CONTENT
-            ).apply { bottomMargin = (10 * dp).roundToInt() }
-        }
-        val btnStudentMenu = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-            text = "🎓 Student Menu"
-            isAllCaps = false
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-            setTextColor(accentInk)
-            strokeColor = ColorStateList.valueOf(accentInk)
-            minHeight = (44 * dp).roundToInt()
-            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-                .apply { marginEnd = (6 * dp).roundToInt() }
-            setOnClickListener {
-                dialog.dismiss()
-                binding.root.post { showNavigationDrawerDialog(forceMode = "student") }
-            }
-        }
-        val btnWebAdmin = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-            text = "🌐 Web Admin"
-            isAllCaps = false
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-            setTextColor(primaryInk)
-            strokeColor = ColorStateList.valueOf(borderCol)
-            minHeight = (44 * dp).roundToInt()
-            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-            setOnClickListener {
-                dialog.dismiss()
-                openPortalWebModal("/admin", "Admin Console")
-            }
-        }
-        modeRow.addView(btnStudentMenu)
-        modeRow.addView(btnWebAdmin)
-        list.addView(modeRow)
-
         val adminSections = listOf(
             "ADMIN OVERVIEW" to listOf(
                 DrawerAdminNavItem("🏠", "Admin Home", "Command center & alerts", "home", isHomeHub = true),
@@ -554,10 +540,10 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             makeItemCard(
                 icon = "⚙️",
                 title = "Settings",
-                subtitle = "Theme, Focus Shield & backup"
+                subtitle = "Theme, admin controls & APK updates"
             ) {
                 dialog.dismiss()
-                openSettingsScreen()
+                openSettingsScreen(forceAdminMode = true)
             }
         )
     } else {

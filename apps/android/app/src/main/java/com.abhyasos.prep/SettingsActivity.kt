@@ -31,6 +31,10 @@ import java.io.File
  */
 class SettingsActivity : AppCompatActivity() {
 
+    companion object {
+        const val EXTRA_ADMIN_MODE = "extra_admin_mode"
+    }
+
     internal lateinit var binding: ActivitySettingsBinding
     internal var latestRelease: GitHubReleaseInfo? = null
     internal var pendingInstallApkFile: File? = null
@@ -218,6 +222,7 @@ class SettingsActivity : AppCompatActivity() {
         binding.btnSettingsBack.setOnClickListener { runUiSafely("Return to dashboard") { finish() } }
 
         setupAppearanceSection()
+        setupAdminControlsSection()
         setupStudyAndOfflineSection()
         setupAiAndOpenCodeSection()
         setupExperienceAndFocusSection()

@@ -19,9 +19,20 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 
-internal fun MainActivity.openSettingsScreen() {
+internal fun MainActivity.openSettingsScreen(forceAdminMode: Boolean? = null) {
     if (isPreLoginGateActive) return
-    startActivity(Intent(this, SettingsActivity::class.java))
+    val isAdminUser = GoogleSignInManager.isAdmin(this)
+    val resolvedRole = GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.ENGLISH)
+    val hasStaff = isAdminUser || resolvedRole in setOf(
+        "super_admin", "admin", "tutor", "mentor", "tester", "owner"
+    )
+    val effectiveRole = portalEffectiveRole.ifBlank { resolvedRole }
+    val isAdminMode = forceAdminMode ?: (hasStaff && effectiveRole !in setOf("student", "topper"))
+    startActivity(
+        Intent(this, SettingsActivity::class.java).apply {
+            putExtra(SettingsActivity.EXTRA_ADMIN_MODE, isAdminMode)
+        }
+    )
 }
 
 

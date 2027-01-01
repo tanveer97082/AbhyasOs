@@ -24,6 +24,7 @@ internal fun SettingsActivity.applyMediumLocalization() {
 
     // Section headers
     binding.tvCatAppearance.text = if (isEn) "APPEARANCE" else "थीम और दिखावट"
+    binding.tvCatAdmin.text = "ADMIN CONTROLS & SYSTEM"
     binding.tvCatStudy.text = if (isEn) "STUDY & OFFLINE LIBRARY" else "अध्ययन और ऑफ़लाइन लाइब्रेरी"
     binding.tvCatAi.text = if (isEn) "AI TUTOR & OPENCODE" else "AI ट्यूटर व OpenCode"
     binding.tvCatExperience.text = if (isEn) "EXPERIENCE & FOCUS" else "पठन, रिमाइंडर और फ़ोकस"
@@ -101,10 +102,17 @@ internal fun SettingsActivity.applyMediumLocalization() {
     refreshFocusShieldUi()
 
     // Updates & Account rows
-    binding.cardUpdates.tvShareTitle.text = if (isEn) "Share Offline App (APK)" else "ऑफ़लाइन ऐप शेयर करें (APK)"
+    val adminMode = isAdminSettingsMode()
+    binding.cardUpdates.tvShareTitle.text = when {
+        adminMode -> "Share App (APK)"
+        isEn -> "Share Offline App (APK)"
+        else -> "ऑफ़लाइन ऐप शेयर करें (APK)"
+    }
     binding.cardUpdates.tvUpdatesTitle.text = if (isEn) "Check APK Update" else "APK अपडेट जाँचें"
     refreshGoogleAuthUi()
     refreshOemStoreUpdateButton()
+    applyAdminRoleVisibility()
+    refreshAdminControlsUi()
 }
 
 internal fun SettingsActivity.styleSegmentedGroup(
@@ -157,6 +165,7 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
     // Section headers
     listOf(
         binding.tvCatAppearance,
+        binding.tvCatAdmin,
         binding.tvCatStudy,
         binding.tvCatAi,
         binding.tvCatExperience,
@@ -166,6 +175,7 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
     // Cards
     listOf(
         binding.cardAppearance.root,
+        binding.cardAdminControls.root,
         binding.cardStudyPrefs.root,
         binding.cardOfflineAiModel.root,
         binding.cardReadingPrefs.root,
@@ -179,6 +189,12 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
     listOf(
         binding.cardAppearance.divAppearance1,
         binding.cardAppearance.divAppearance2,
+        binding.cardAdminControls.divAdmin1,
+        binding.cardAdminControls.divAdmin2,
+        binding.cardAdminControls.divAdmin3,
+        binding.cardAdminControls.divAdmin4,
+        binding.cardAdminControls.divAdmin5,
+        binding.cardAdminControls.divAdmin6,
         binding.cardStudyPrefs.divStudy1,
         binding.cardStudyPrefs.divStudy2,
         binding.cardStudyPrefs.divStudy3,
@@ -201,6 +217,13 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardAppearance.tvThemeTitle,
         binding.cardAppearance.tvAccentTitle,
         binding.cardAppearance.tvScaleTitle,
+        binding.cardAdminControls.tvAdminMasterTitle,
+        binding.cardAdminControls.tvAdminBroadcastTitle,
+        binding.cardAdminControls.tvAdminFlagsTitle,
+        binding.cardAdminControls.tvAdminOpenCodeTitle,
+        binding.cardAdminControls.tvAdminBackupTitle,
+        binding.cardAdminControls.tvAdminCacheTitle,
+        binding.cardAdminControls.tvAdminDiagTitle,
         binding.cardStudyPrefs.tvClassTitle,
         binding.cardStudyPrefs.tvMediumTitle,
         binding.cardStudyPrefs.tvEvaluatorTitle,
@@ -231,6 +254,13 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardAppearance.tvThemeSub,
         binding.cardAppearance.tvAccentSub,
         binding.cardAppearance.tvScaleSub,
+        binding.cardAdminControls.tvAdminMasterSub,
+        binding.cardAdminControls.tvAdminBroadcastSub,
+        binding.cardAdminControls.tvAdminFlagsSub,
+        binding.cardAdminControls.tvAdminOpenCodeSub,
+        binding.cardAdminControls.tvAdminBackupSub,
+        binding.cardAdminControls.tvAdminCacheSub,
+        binding.cardAdminControls.tvAdminDiagSub,
         binding.cardStudyPrefs.tvClassSub,
         binding.cardStudyPrefs.tvMediumSub,
         binding.cardStudyPrefs.tvEvaluatorSub,
@@ -260,6 +290,13 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardAppearance.tvThemeChevron,
         binding.cardAppearance.tvAccentChevron,
         binding.cardAppearance.tvScaleChevron,
+        binding.cardAdminControls.tvAdminMasterChevron,
+        binding.cardAdminControls.tvAdminBroadcastChevron,
+        binding.cardAdminControls.tvAdminFlagsChevron,
+        binding.cardAdminControls.tvAdminOpenCodeChevron,
+        binding.cardAdminControls.tvAdminBackupChevron,
+        binding.cardAdminControls.tvAdminCacheChevron,
+        binding.cardAdminControls.tvAdminDiagChevron,
         binding.cardStudyPrefs.tvClassChevron,
         binding.cardStudyPrefs.tvMediumChevron,
         binding.cardStudyPrefs.tvEvaluatorChevron,
@@ -278,6 +315,8 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
 
     // Badges
     listOf(
+        binding.cardAdminControls.tvAdminMasterBadge,
+        binding.cardAdminControls.tvAdminOpenCodeBadge,
         binding.cardStudyPrefs.tvOfflineStatusBadge,
         binding.cardOfflineAiModel.tvOpenCodeBadge,
         binding.cardOfflineAiModel.tvAiModelStatusBadge,

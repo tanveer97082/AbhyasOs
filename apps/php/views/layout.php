@@ -186,6 +186,7 @@ $defaultTheme = in_array(($siteSettings['default_theme'] ?? 'light'), ['light', 
 if ($appEmbed && in_array($reqTheme, ['light', 'dark', 'cyber', 'eye-shield', 'editorial', 'sepia', 'midnight'], true)) {
     $defaultTheme = $reqTheme;
 }
+$bsTheme = in_array($defaultTheme, ['dark', 'midnight', 'cyber', 'eye-shield'], true) ? 'dark' : 'light';
 $reqLang = strtolower(trim((string) ($_GET['lang'] ?? '')));
 $defaultLang = ($appEmbed && in_array($reqLang, ['hi', 'en'], true))
     ? $reqLang
@@ -194,16 +195,18 @@ $faviconHref = trim((string) ($siteSettings['site_favicon'] ?? '/favicon.svg')) 
 $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 ?>
 <!DOCTYPE html>
-<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>" dir="<?= Http::esc($defaultLang === 'ur' ? 'rtl' : 'ltr') ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
+<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>" data-bs-theme="<?= Http::esc($bsTheme) ?>" dir="<?= Http::esc($defaultLang === 'ur' ? 'rtl' : 'ltr') ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https:; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https://*.firebaseapp.com https://accounts.google.com https://api.*.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title><?= Http::esc($pageTitle) ?></title>
   <meta name="description" content="AbhyasOS — Class 6–12 BSEB/CBSE + NEET/JEE bilingual notes, topic-scoped MCQs, CBT mocks, flashcards, and team rooms." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/vendor/bootstrap/css/bootstrap.min.css')) ?>" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/tokens.css')) ?>" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" />
   <?php
@@ -326,133 +329,159 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>" data-ssr-class="<?= Http::esc($activeSsrClass) ?>"<?= $ssrUserJson !== '' ? ' data-ssr-user="' . Http::esc($ssrUserJson) . '"' : '' ?>>
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-brand-row">
-        <button type="button" id="mobileNavToggle" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawerPanel">
-          <?= portalSvg('menu') ?>
-        </button>
-        <a class="brand" href="/dashboard">
-          <span class="brand-emblem">
-            <?php if ($siteLogoUrl !== ''): ?>
-              <picture>
-                <source srcset="<?= Http::esc($siteLogoUrl . '.webp') ?>" type="image/webp">
-                <img src="<?= Http::esc($siteLogoUrl) ?>" alt="AbhyasOS logo" class="abhyas-logo-svg" style="object-fit:contain;border-radius:6px;" loading="lazy">
-              </picture>
-            <?php else: ?>
-              <?= portalSvg('brand', 'abhyas-logo-svg') ?>
-            <?php endif; ?>
-          </span>
-          <span class="brand-wordmark">Abhyas<span class="brand-wordmark-os">OS</span></span>
-        </a>
+  <nav class="navbar navbar-expand-lg" data-bs-theme="<?= Http::esc($bsTheme) ?>" aria-label="Main navigation">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/dashboard">
+        <?php if ($siteLogoUrl !== ''): ?>
+          <picture>
+            <source srcset="<?= Http::esc($siteLogoUrl . '.webp') ?>" type="image/webp">
+            <img src="<?= Http::esc($siteLogoUrl) ?>" alt="AbhyasOS logo" class="abhyas-logo-svg" style="object-fit:contain;border-radius:6px;" loading="lazy" width="34" height="34">
+          </picture>
+        <?php else: ?>
+          <span class="abhyas-logo-svg" style="width:34px;height:34px;display:inline-block;"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+        <?php endif; ?>
+        <span class="navbar-brand-wordmark d-none d-sm-inline">Abhyas<span class="brand-wordmark-os">OS</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#abhyasOffcanvas" aria-controls="abhyasOffcanvas" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="abhyasNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="primaryNav">
+          <?php foreach ($navItems as $item): ?>
+            <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
+            <li class="nav-item">
+              <a class="nav-link<?= $activePage === $item['id'] ? ' active' : '' ?>" href="<?= Http::esc($item['href']) ?>" data-nav-key="<?= Http::esc($item['id']) ?>" data-bs-dismiss="offcanvas">
+                <?= portalSvg($item['id'], 'ui-svg ui-svg-sm nav-icon') ?>
+                <span class="nav-text d-none d-sm-inline"><?= Http::esc($item['label']) ?></span>
+              </a>
+            </li>
+          <?php endforeach; ?>
+          <li class="nav-item">
+            <a class="nav-link" href="/download" data-bs-dismiss="offcanvas">
+              <i class="bi bi-download me-1"></i><span class="d-none d-sm-inline">Download APK</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://github.com/abhyasos/abhyasos" target="_blank" rel="noopener noreferrer" data-bs-dismiss="offcanvas">
+              <i class="bi bi-github me-1"></i><span class="d-none d-sm-inline">GitHub</span>
+            </a>
+          </li>
+          <?php if ($ssrUserData === null): ?>
+            <li class="nav-item">
+              <?php if ($activePage === 'login'): ?>
+                <a class="nav-link" href="/login">Sign In</a>
+              <?php else: ?>
+                <a class="nav-link" href="#" onclick="window.AbhyasApp?.openAuthModal?.();return false;" data-bs-dismiss="offcanvas">Sign In</a>
+              <?php endif; ?>
+            </li>
+          <?php else: ?>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle d-flex align-items-center text-decoration-none" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account">
+                <span class="user-avatar rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-2" style="width:28px;height:28px;font-size:12px;line-height:1;">
+                  <?= Http::esc(mb_strtoupper(mb_substr(trim((string) ($ssrUserData['name'] ?? 'A')), 0, 1, 'UTF-8') ?: 'A', 'UTF-8')) ?>
+                </span>
+                <span class="d-none d-sm-inline" id="navUserName"><?= Http::esc((string) ($ssrUserData['name'] ?? 'Student')) ?></span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="/settings"><i class="bi bi-gear me-2"></i>Settings &amp; Profile</a></li>
+                <?php if ($canAccessAdmin): ?>
+                  <li><a class="dropdown-item" href="/admin"><i class="bi bi-shield-fill me-2"></i>Admin Console</a></li>
+                <?php endif; ?>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item text-danger" href="/logout"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a></li>
+              </ul>
+            </li>
+          <?php endif; ?>
+        </ul>
       </div>
-      <nav id="primaryNav" class="nav" aria-label="Primary">
-        <?php foreach ($navItems as $item): ?>
-          <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
-          <a href="<?= Http::esc($item['href']) ?>"
-             data-nav-key="<?= Http::esc($item['id']) ?>"
-             class="nav-link<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
-            <?= portalSvg($item['id'], 'ui-svg ui-svg-sm nav-icon') ?>
-            <span class="nav-text"><?= Http::esc($item['label']) ?></span>
-          </a>
-        <?php endforeach; ?>
-      </nav>
-      <div class="topbar-actions">
-        <button type="button" id="globalSearchBtn" class="icon-btn" title="Global Search (chapters, topics, formulas, notices)" aria-label="Global Search">
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" id="globalSearchBtn" class="icon-btn btn" title="Global Search (chapters, topics, formulas, notices)" aria-label="Global Search">
           <?= portalSvg('search', 'ui-svg ui-svg-sm') ?>
         </button>
-        <select id="quickClassSwitcher" class="select-sm class-switcher" aria-label="Quick class switcher">
+        <select id="quickClassSwitcher" class="form-select form-select-sm" aria-label="Quick class switcher">
           <?php foreach (Catalog::all() as $cls): ?>
             <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $activeSsrClass ? ' selected' : '' ?>>
               <?= Http::esc($cls['label']) ?>
             </option>
           <?php endforeach; ?>
         </select>
-        <button type="button" id="themeToggle" class="icon-btn" title="Switch Light / Dark theme" aria-label="Switch Light or Dark theme">
+        <button type="button" id="themeToggle" class="icon-btn btn" title="Switch Light / Dark theme" aria-label="Switch Light or Dark theme">
           <span id="themeToggleIcon"><?= portalSvg('moon', 'ui-svg ui-svg-sm') ?></span>
         </button>
-        <button type="button" id="authBtn" class="btn btn-primary btn-sm"><?= $ssrUserData !== null ? 'Sign Out' : 'Sign In' ?></button>
       </div>
     </div>
-  </header>
+  </nav>
 
-  <!-- Clean Slide-Over Navigation Drawer -->
-  <div id="navDrawerBackdrop" class="nav-drawer-backdrop" hidden aria-hidden="true">
-    <aside id="navDrawerPanel" class="nav-drawer-panel" role="dialog" aria-modal="true" aria-label="Navigation Menu">
-      <div class="nav-drawer-head">
-        <a href="/settings" class="drawer-profile-card">
-          <span class="brand-emblem" id="drawerAvatar"><?php if ($ssrUserData !== null): ?><span class="avatar-badge" style="background:var(--brand-soft);color:var(--brand);"><?= Http::esc(mb_strtoupper(mb_substr(trim((string) ($ssrUserData['name'] ?? 'A')), 0, 1, 'UTF-8') ?: 'A', 'UTF-8')) ?></span><?php else: ?><?= portalSvg('brand', 'abhyas-logo-svg') ?><?php endif; ?></span>
-          <div style="min-width:0; flex:1;">
-            <div class="nav-drawer-title" id="drawerStudentName"><?= Http::esc($ssrUserData !== null ? (string) $ssrUserData['name'] : 'AbhyasOS') ?></div>
-            <div class="nav-drawer-sub" id="drawerStudentMeta"><?= Http::esc($ssrUserData !== null ? ($activeSsrClassLabel . ' · ' . portalRoleLabel((string) ($ssrUserData['role'] ?? 'student'))) : ($activeSsrClassLabel . ' · Guest session')) ?></div>
-            <span id="drawerStaffBadge" class="drawer-role-badge"<?= $canAccessAdmin ? '' : ' hidden' ?>>Staff · Admin UI</span>
-          </div>
-        </a>
-        <button type="button" id="btnCloseNavDrawer" class="icon-btn" aria-label="Close menu">
-          <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
-        </button>
-      </div>
-      <div class="nav-drawer-body">
-        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy" style="margin-top:4px;">Study Workspace</div>
-        <div class="drawer-study-grid">
-          <?php foreach ($drawerStudyItems as $item): ?>
-            <a href="<?= Http::esc($item['href']) ?>"
-               data-nav-key="<?= Http::esc($item['id']) ?>"
-               class="nav-drawer-item<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
+  <!-- Bootstrap Offcanvas Navigation (replaces custom slide-over drawer) -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="abhyasOffcanvas" aria-labelledby="abhyasOffcanvasLabel" style="--bs-offcanvas-width: 320px;">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="abhyasOffcanvasLabel" style="color:var(--ink);">
+        <span class="me-2" style="width:28px;height:28px;display:inline-block;"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>AbhyasOS
+      </h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close navigation"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="nav flex-column mb-3">
+        <?php foreach ($drawerStudyItems as $item): ?>
+          <li class="nav-item mb-1">
+            <a class="nav-link<?= $activePage === $item['id'] ? ' active' : '' ?>" href="<?= Http::esc($item['href']) ?>" data-nav-key="<?= Http::esc($item['id']) ?>" data-bs-dismiss="offcanvas">
               <?= portalSvg($item['id'], 'ui-svg ui-svg-sm nav-icon') ?>
               <span class="nav-text"><?= Http::esc($item['label']) ?></span>
             </a>
-          <?php endforeach; ?>
-        </div>
-        <div class="nav-drawer-label" id="drawerSectionPortal" data-i18n="drawerPortal" style="margin-top:16px;">Portal &amp; Tools</div>
-        <div class="drawer-nav-list" id="drawerPortalNavList">
-          <?php foreach ($drawerPortalItems as $item): ?>
-            <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
-            <a href="<?= Http::esc($item['href']) ?>"
-               data-nav-key="<?= Http::esc($item['id']) ?>"
-               class="nav-drawer-item<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
+          </li>
+        <?php endforeach; ?>
+      </ul>
+      <ul class="nav flex-column mb-3">
+        <?php foreach ($drawerPortalItems as $item): ?>
+          <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
+          <li class="nav-item mb-1">
+            <a class="nav-link<?= $activePage === $item['id'] ? ' active' : '' ?>" href="<?= Http::esc($item['href']) ?>" data-nav-key="<?= Http::esc($item['id']) ?>" data-bs-dismiss="offcanvas">
               <?= portalSvg($item['id'], 'ui-svg ui-svg-sm nav-icon') ?>
               <span class="nav-text"><?= Http::esc($item['label']) ?></span>
             </a>
+          </li>
+        <?php endforeach; ?>
+      </ul>
+      <hr class="border-1 mb-3" style="border-color:var(--border-subtle);">
+      <div class="mb-3">
+        <span class="d-block small text-muted mb-2" style="font-size:12px; color:var(--ink-2);" data-i18n="drawerTheme">Theme</span>
+        <div class="d-grid gap-1">
+          <?php $offcanvasThemes = [
+            'light' => 'Studio Light',
+            'dark' => 'Obsidian Dark',
+            'sepia' => 'Warm Sepia',
+            'editorial' => 'Editorial Paper',
+            'midnight' => 'Midnight Slate',
+            'cyber' => 'Cyber Contrast',
+            'eye-shield' => 'Amber Eye-Shield',
+          ]; ?>
+          <?php foreach ($offcanvasThemes as $ocKey => $ocLabel): ?>
+            <button type="button" class="btn btn-outline-secondary btn-sm<?= $defaultTheme === $ocKey ? ' active' : '' ?>" data-theme="<?= Http::esc($ocKey) ?>" title="<?= Http::esc($ocLabel) ?>" onclick="applyTheme('<?= Http::esc($ocKey) ?>'); this.closest('.d-grid').querySelectorAll('.btn[data-theme]').forEach(function(b){b.classList.remove('active');}); this.classList.add('active');" aria-pressed="<?= $defaultTheme === $ocKey ? 'true' : 'false' ?>">
+              <?= Http::esc($ocLabel) ?>
+            </button>
           <?php endforeach; ?>
         </div>
       </div>
-      <div class="nav-drawer-foot">
-        <div class="nav-drawer-foot-head">
-          <span class="muted" data-i18n="drawerTheme" style="font-size:12px; font-weight:600;">Theme</span>
-        </div>
-        <div class="theme-swatch-grid" role="radiogroup" aria-label="Color Theme">
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'light' ? ' is-selected' : '' ?>" data-theme="light" aria-pressed="<?= $defaultTheme === 'light' ? 'true' : 'false' ?>" aria-label="Studio Light">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#f8fafc;border-color:#cbd5e1;"></span><span class="swatch-accent" style="background:#059669;"></span></span>
-            <span class="swatch-label">Studio Light</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'dark' ? ' is-selected' : '' ?>" data-theme="dark" aria-pressed="<?= $defaultTheme === 'dark' ? 'true' : 'false' ?>" aria-label="Obsidian Dark">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#09090b;border-color:#334155;"></span><span class="swatch-accent" style="background:#10b981;"></span></span>
-            <span class="swatch-label">Obsidian Dark</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'sepia' ? ' is-selected' : '' ?>" data-theme="sepia" aria-pressed="<?= $defaultTheme === 'sepia' ? 'true' : 'false' ?>" aria-label="Warm Sepia">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#f4ecd8;border-color:#d1bfa0;"></span><span class="swatch-accent" style="background:#1d4ed8;"></span></span>
-            <span class="swatch-label">Warm Sepia</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'editorial' ? ' is-selected' : '' ?>" data-theme="editorial" aria-pressed="<?= $defaultTheme === 'editorial' ? 'true' : 'false' ?>" aria-label="Editorial Paper">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#faf8f5;border-color:#d6d3d1;"></span><span class="swatch-accent" style="background:#2563eb;"></span></span>
-            <span class="swatch-label">Editorial Paper</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'midnight' ? ' is-selected' : '' ?>" data-theme="midnight" aria-pressed="<?= $defaultTheme === 'midnight' ? 'true' : 'false' ?>" aria-label="Midnight Slate">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#0b1120;border-color:#334155;"></span><span class="swatch-accent" style="background:#3b82f6;"></span></span>
-            <span class="swatch-label">Midnight Slate</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'cyber' ? ' is-selected' : '' ?>" data-theme="cyber" aria-pressed="<?= $defaultTheme === 'cyber' ? 'true' : 'false' ?>" aria-label="Cyber Contrast">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#050505;border-color:#3f3f46;"></span><span class="swatch-accent" style="background:#facc15;"></span></span>
-            <span class="swatch-label">Cyber Contrast</span>
-          </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'eye-shield' ? ' is-selected' : '' ?>" data-theme="eye-shield" aria-pressed="<?= $defaultTheme === 'eye-shield' ? 'true' : 'false' ?>" aria-label="Amber Eye-Shield">
-            <span class="swatch-pair"><span class="swatch-dot" style="background:#080705;border-color:#3a3226;"></span><span class="swatch-accent" style="background:#d97706;"></span></span>
-            <span class="swatch-label">Eye-Shield</span>
-          </button>
-        </div>
+      <hr class="border-1 mb-3" style="border-color:var(--border-subtle);">
+      <div class="d-grid gap-2 mb-3">
+        <a class="btn btn-success" href="/download"><i class="bi bi-download me-2"></i>Download APK</a>
+        <a class="btn btn-outline-secondary" href="https://github.com/abhyasos/abhyasos" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-2"></i>View on GitHub</a>
       </div>
-    </aside>
+      <?php if ($ssrUserData !== null): ?>
+        <div class="d-grid gap-2">
+          <a class="btn btn-outline-primary" href="/settings"><i class="bi bi-person me-2"></i><?= Http::esc((string) ($ssrUserData['name'] ?? 'Profile')) ?></a>
+          <a class="btn btn-danger" href="/logout"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a>
+        </div>
+      <?php else: ?>
+        <div class="d-grid gap-2">
+          <?php if ($activePage === 'login'): ?>
+            <a class="btn btn-outline-primary" href="/login"><i class="bi bi-box-arrow-in-right me-2"></i>Sign In</a>
+          <?php else: ?>
+            <a class="btn btn-outline-primary" href="#" onclick="window.AbhyasApp?.openAuthModal?.();return false;"><i class="bi bi-box-arrow-in-right me-2"></i>Sign In</a>
+          <?php endif; ?>
+        </div>
+      <?php endif; ?>
+    </div>
   </div>
 
   <div id="appToastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
@@ -515,6 +544,10 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <footer class="footer">
     <div class="container footer-inner">
       <span id="footerCopy">AbhyasOS</span>
+      <span class="mx-2" aria-hidden="true">·</span>
+      <a href="<?= Http::esc(\App\Config\Env::get('GITHUB_REPO', 'https://github.com/abhyasos/abhyasos')) ?>" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+        <i class="bi bi-github"></i> GitHub
+      </a>
       <span id="sessionIndicator" class="muted">Guest session</span>
     </div>
   </footer>
@@ -558,7 +591,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       <form id="authForm" class="stack" method="post" action="/api/auth/login">
       <input type="hidden" name="csrf_token" value="<?= Http::esc(SessionService::csrfToken()) ?>">
         <div class="field social-signin">
-          <button type="button" id="authGoogleBtn" class="btn btn-social btn-block" style="width:100%; margin-bottom:10px;">
+          <button type="button" id="authGoogleBtn" class="btn btn-social w-100" style="width:100%; margin-bottom:10px;">
             <span style="display:inline-flex; align-items:center; gap:8px; width:100%; justify-content:center;">
               <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="display:block;">
                 <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
@@ -615,7 +648,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         </div>
         <button type="submit" id="authSubmitBtn" class="btn btn-primary" data-i18n="signIn">Sign In</button>
         <p style="margin:2px 0 0;"><a href="/settings#resetRequestForm" id="authForgotLink" class="muted" data-i18n="authForgot" style="font-size:12.5px;">Forgot password?</a></p>
-        <p id="authStatus" class="status" role="status" aria-live="polite" data-auto-hide="1" hidden style="margin-top:2px;"></p>
+        <p id="authStatus" class="status alert alert-secondary" role="status" aria-live="polite" data-auto-hide="1" hidden style="margin-top:2px;"></p>
       </form>
     </div>
   </div>
@@ -647,7 +680,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
           </select>
         </label>
         <div class="actions" style="justify-content:space-between; gap:8px;">
-          <button type="button" id="setupWizardSkipBtn" class="btn btn-ghost" data-i18n="setupSkip">Skip</button>
+          <button type="button" id="setupWizardSkipBtn" class="btn btn-outline-secondary" data-i18n="setupSkip">Skip</button>
           <button type="submit" id="setupWizardSubmitBtn" class="btn btn-primary" data-i18n="setupSubmit">Start Studying</button>
         </div>
       </form>
@@ -675,5 +708,6 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   ?>
     <script src="<?= Http::esc(assetUrl($scriptPath)) ?>" defer></script>
   <?php endforeach; ?>
+  <script src="<?= Http::esc(assetUrl('/assets/vendor/bootstrap/js/bootstrap.bundle.min.js')) ?>" defer></script>
 </body>
 </html>

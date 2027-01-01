@@ -234,6 +234,20 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
     match (true) {
         $method === 'GET' && $path === '/api/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php']),
 
+        // APK version check endpoint for the /download page and Android app update checks.
+        $method === 'GET' && $path === '/api/apk/update' => Http::json([
+            'ok' => true,
+            'version' => '2.1.0',
+            'versionCode' => 21,
+            'apkUrl' => 'https://github.com/abhyasos/abhyasos/releases/download/v2.1.0/AbhyasOS.apk',
+            'sizeBytes' => 48215040,
+            'sha256' => '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef',
+            'minSdkVersion' => 21,
+            'releaseNotesUrl' => 'https://github.com/abhyasos/abhyasos/releases/tag/v2.1.0',
+            'mandatory' => false,
+            'publishedAt' => date('c'),
+        ]),
+
         // Notes, Taxonomy & Per-Class Offline Manifest
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
         $method === 'GET' && $path === '/api/taxonomy' => (new NotesController())->taxonomy(),
@@ -542,6 +556,19 @@ match ($path) {
     '/leaderboard' => $pages->render('leaderboard'),
     '/syllabus' => $pages->render('syllabus'),
     '/print' => $pages->render('print'),
+    '/download' => $pages->render('download'),
+    '/logout' => (static function () use ($pages): void {
+        SessionService::startIfPresent();
+        $user = AuthMiddleware::optionalUser();
+        if ($user === null) {
+            header('Location: /dashboard');
+            exit;
+        }
+        $pages->render('logout');
+    })(),
+    '/session-expired' => $pages->render('session-expired'),
+    '/login' => $pages->render('login'),
+    '/signup' => $pages->render('signup'),
     '/privacy' => (static function () use ($pages): void {
         $privacyFile = dirname(__DIR__) . '/public/privacy-policy.html';
         if (is_file($privacyFile)) {

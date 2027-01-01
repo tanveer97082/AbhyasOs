@@ -21,7 +21,7 @@ final class PageController
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'community', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'exams', 'print', 'ai-class', 'admin'];
+        $allowed = ['dashboard', 'community', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'exams', 'print', 'ai-class', 'admin', 'download', 'logout', 'session-expired', 'login', 'signup'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $siteSettings = $this->loadSiteSettings();
@@ -57,7 +57,8 @@ final class PageController
                         'medium' => (string) ($row['medium'] ?? 'hi'),
                     ];
                 }
-            } catch (\Throwable) {
+            } catch (\Throwable $e) {
+                \App\Support\RequestLogger::log([], true, 'page.userFetch: ' . $e->getMessage());
                 $userRole = RoleMiddleware::normalizeRole((string) ($_SESSION['role'] ?? 'student'));
             }
         }
@@ -103,6 +104,11 @@ final class PageController
             'exams' => 'Competitive & Entrance Exams — ' . $siteTitle,
             'print' => 'Print Studio — ' . $siteTitle,
             'admin' => 'Admin Console — ' . $siteTitle,
+            'download' => 'Download AbhyasOS APK — ' . $siteTitle,
+            'logout' => 'Sign out — ' . $siteTitle,
+            'session-expired' => 'Session expired — ' . $siteTitle,
+            'login' => 'Sign in — ' . $siteTitle,
+            'signup' => 'Create account — ' . $siteTitle,
             default => $siteTitle . ' — Dashboard',
         };
 

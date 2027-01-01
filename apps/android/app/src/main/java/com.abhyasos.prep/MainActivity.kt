@@ -195,6 +195,8 @@ class MainActivity : AppCompatActivity() {
     @Volatile
     internal var isPreLoginGateActive: Boolean = false
     @Volatile
+    internal var isOnboardingWizardOpen: Boolean = false
+    @Volatile
     internal var isPortalGuestMode: Boolean = false
     internal var autoOneTapAttemptedThisSession: Boolean = false
 
@@ -630,6 +632,17 @@ class MainActivity : AppCompatActivity() {
         fun getStudentName(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "" else AppPreferences.getStudentName(this@MainActivity)
         @JavascriptInterface
         fun isOnboardingDone(): Boolean = isTrustedBridgeWebViewSync(hostWebView) && AppPreferences.isOnboardingDone(this@MainActivity)
+        @JavascriptInterface
+        fun setOnboardingWizardOpen(open: Boolean) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            runOnUiThread {
+                if (isTrustedBridgeWebViewSync(hostWebView) && isOnboardingWizardOpen != open) {
+                    isOnboardingWizardOpen = open
+                    updateTopBarVisibility()
+                    updateBackCallbackState()
+                }
+            }
+        }
         @JavascriptInterface
         fun getDailyTargetGoal(): Int = if (!isTrustedBridgeWebViewSync(hostWebView)) 25 else AppPreferences.getDailyTargetGoal(this@MainActivity)
         @JavascriptInterface

@@ -331,7 +331,7 @@ internal fun MainActivity.isStudentChromeVisible(): Boolean {
 
 
 internal fun MainActivity.updateTopBarVisibility() {
-    val preLoginLocked = isPreLoginGateActive && portalStudentChromeOverride == null
+    val preLoginLocked = (isPreLoginGateActive && portalStudentChromeOverride == null) || isOnboardingWizardOpen
     val studentChrome = isStudentChromeVisible()
     // Keep the top bar (hamburger/back) on the Tests & Exam Sets hub too, not just
     // Dashboard, so students/staff are never trapped on that screen. The live

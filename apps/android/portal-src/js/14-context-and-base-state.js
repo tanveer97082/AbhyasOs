@@ -80,6 +80,21 @@
         const bridgeDone = !!(window.AndroidBridge && window.AndroidBridge.isOnboardingDone && window.AndroidBridge.isOnboardingDone());
         const localDone = localStorage.getItem("bseb_onboarding_done") === "1";
         if (bridgeDone || localDone) return false;
+        try {
+          if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === "function") {
+            const auth = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || "{}") || {};
+            const r = String(auth.role || "").trim().toLowerCase();
+            if (auth.signedIn && (auth.isAdmin === true || auth.isOwner === true || ["admin", "owner", "super_admin", "tutor", "mentor", "tester"].includes(r))) {
+              try {
+                localStorage.setItem("bseb_onboarding_done", "1");
+                if (window.AndroidBridge.setOnboardingDone) window.AndroidBridge.setOnboardingDone(true);
+              } catch (_e4) {
+              }
+              return false;
+            }
+          }
+        } catch (_eAuth) {
+        }
         let isExistingStudent = !!localStorage.getItem("bseb_onboarding_profile_v1");
         if (!isExistingStudent && window.AndroidBridge && window.AndroidBridge.getStudentName) {
           const savedName = String(window.AndroidBridge.getStudentName() || "").trim();

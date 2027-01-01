@@ -22,6 +22,13 @@
       if (MODE !== "dashboard") return;
       const bridge = window.AndroidBridge;
       const gateLocked = isPortalAuthGateRequired();
+      const onboardingLocked = Boolean(state.portalOnboardingOpen) && !gateLocked;
+      if (bridge && typeof bridge.setOnboardingWizardOpen === "function") {
+        try {
+          bridge.setOnboardingWizardOpen(onboardingLocked);
+        } catch (_e) {
+        }
+      }
       if (gateLocked) {
         state.portalAuthModalOpen = true;
         state.portalAuthGateAutoOpened = true;

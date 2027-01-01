@@ -183,6 +183,8 @@ class MainActivity : AppCompatActivity() {
     internal var lastExamFocusLostMs: Long = 0L
     internal var pendingFloatingTutorText: String = ""
     internal var portalStudentChromeOverride: Boolean? = null
+    internal var portalAdminHomeTab: String = "home"
+    internal var portalEffectiveRole: String = ""
     internal var inAppTutorDialog: BottomSheetDialog? = null
     internal var inAppTutorInput: EditText? = null
     internal var inAppTutorOutput: TextView? = null
@@ -612,6 +614,17 @@ class MainActivity : AppCompatActivity() {
         fun saveCustomFlashcardsJson(json: String?) = this@MainActivity.bridgeSaveCustomFlashcardsJson(hostWebView, json)
         @JavascriptInterface
         fun openNavigationDrawer() = this@MainActivity.bridgeOpenNavigationDrawer(hostWebView)
+        @JavascriptInterface
+        fun setAdminHomeTab(tab: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            val clean = tab?.trim()?.lowercase(Locale.ENGLISH).orEmpty()
+            portalAdminHomeTab = if (clean in setOf("home", "users", "content", "system")) clean else "home"
+        }
+        @JavascriptInterface
+        fun setEffectiveRole(role: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            portalEffectiveRole = role?.trim()?.lowercase(Locale.ENGLISH).orEmpty()
+        }
         @JavascriptInterface
         fun getStudentName(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "" else AppPreferences.getStudentName(this@MainActivity)
         @JavascriptInterface

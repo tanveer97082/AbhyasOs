@@ -30,12 +30,32 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 
+private data class DrawerAdminNavItem(
+    val icon: String,
+    val title: String,
+    val subtitle: String,
+    val tab: String,
+    val isHomeHub: Boolean = false
+)
+
 @SuppressLint("SetTextI18n")
-internal fun MainActivity.showNavigationDrawerDialog() {
+internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) {
     val hostActivity = this
     if (isPreLoginGateActive || isFinishing || isDestroyed) return
     navDrawerDialog?.takeIf { it.isShowing }?.dismiss()
-    if (dashboardWebViewReady) {
+
+    val isAdminUser = GoogleSignInManager.isAdmin(hostActivity)
+    val resolvedRole = GoogleSignInManager.getResolvedUserRole(hostActivity).trim().lowercase(Locale.ENGLISH)
+    val staffRoles = setOf("super_admin", "admin", "tutor", "mentor", "tester", "topper", "owner")
+    val hasStaffConsoleAccess = isAdminUser || resolvedRole in staffRoles
+    val effectiveRole = portalEffectiveRole.ifBlank { resolvedRole }
+    val isAdminDrawerActive = when (forceMode) {
+        "admin" -> hasStaffConsoleAccess
+        "student" -> false
+        else -> hasStaffConsoleAccess && effectiveRole !in setOf("student", "topper")
+    }
+
+    if (!isAdminDrawerActive && dashboardWebViewReady) {
         dashboardWebView?.evaluateJavascript(
             "if (window.closeAllPortalModals) { window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard(); }",
             null
@@ -91,14 +111,10 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         elevation = 18 * dp
     }
 
-    val isAdminUser = GoogleSignInManager.isAdmin(hostActivity)
-    val resolvedRole = GoogleSignInManager.getResolvedUserRole(hostActivity).trim().lowercase(Locale.ENGLISH)
-    val staffRoles = setOf("super_admin", "admin", "tutor", "mentor", "tester", "topper", "owner")
-    val hasStaffConsoleAccess = isAdminUser || resolvedRole in staffRoles
     val roleLabel = when {
-        resolvedRole == "super_admin" -> if (isEn) "Super Admin" else "सुपर एडमिन"
-        isAdminUser || resolvedRole == "admin" -> if (isEn) "Admin" else "एडमिन"
-        resolvedRole == "student" || resolvedRole.isBlank() -> if (isEn) "Student" else "छात्र"
+        resolvedRole == "super_admin" -> "Super Admin"
+        isAdminUser || resolvedRole == "admin" -> "Admin"
+        resolvedRole == "student" || resolvedRole.isBlank() -> "Student"
         else -> resolvedRole.replaceFirstChar { if (it.isLowerCase()) it.titlecase(Locale.ENGLISH) else it.toString() }
     }
 
@@ -436,6 +452,134 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             currentUri.query?.contains("mode=dashboard") == true
     }
 
+    fun openAdminDrawerDestination(tab: String, isHomeHub: Boolean) {
+        dialog.dismiss()
+        val needsSwitch = activeTabId != R.id.nav_dashboard
+        if (needsSwitch) switchTab(R.id.nav_dashboard)
+        val jsCall = if (isHomeHub) {
+            "if (window.__AbhyasOpenAdminHome) window.__AbhyasOpenAdminHome('$tab');"
+        } else {
+            "if (window.__AbhyasOpenAdminTab) window.__AbhyasOpenAdminTab('$tab');"
+        }
+        val dispatch = Runnable {
+            if (dashboardWebViewReady) dashboardWebView?.evaluateJavascript(jsCall, null)
+        }
+        if (needsSwitch) binding.root.postDelayed(dispatch, 120L) else dispatch.run()
+    }
+
+    if (isAdminDrawerActive) {
+        val modeRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { bottomMargin = (10 * dp).roundToInt() }
+        }
+        val btnStudentMenu = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = "🎓 Student Menu"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
+            setTextColor(accentInk)
+            strokeColor = ColorStateList.valueOf(accentInk)
+            minHeight = (44 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                .apply { marginEnd = (6 * dp).roundToInt() }
+            setOnClickListener {
+                dialog.dismiss()
+                binding.root.post { showNavigationDrawerDialog(forceMode = "student") }
+            }
+        }
+        val btnWebAdmin = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = "🌐 Web Admin"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
+            setTextColor(primaryInk)
+            strokeColor = ColorStateList.valueOf(borderCol)
+            minHeight = (44 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+            setOnClickListener {
+                dialog.dismiss()
+                openPortalWebModal("/admin", "Admin Console")
+            }
+        }
+        modeRow.addView(btnStudentMenu)
+        modeRow.addView(btnWebAdmin)
+        list.addView(modeRow)
+
+        val adminSections = listOf(
+            "ADMIN OVERVIEW" to listOf(
+                DrawerAdminNavItem("🏠", "Admin Home", "Command center & alerts", "home", isHomeHub = true),
+                DrawerAdminNavItem("👥", "Users Hub", "Accounts, roles & preview", "users", isHomeHub = true),
+                DrawerAdminNavItem("📚", "Content Hub", "Questions, notes & tests", "content", isHomeHub = true),
+                DrawerAdminNavItem("⚙️", "System Hub", "Flags, logs & diagnostics", "system", isHomeHub = true)
+            ),
+            "USERS & ACCESS" to listOf(
+                DrawerAdminNavItem("👥", "Users & Students", "Manage accounts & vaults", "users"),
+                DrawerAdminNavItem("🎭", "Role Architect", "Custom staff permissions", "roles"),
+                DrawerAdminNavItem("🔒", "Uninstall Queue", "Approve or deny lock requests", "uninstall"),
+                DrawerAdminNavItem("🗑️", "Deletion Requests", "Account removal queue", "deletions")
+            ),
+            "CONTENT & EXAMS" to listOf(
+                DrawerAdminNavItem("📚", "Question Bank", "MCQs, PYQs & tags", "questions"),
+                DrawerAdminNavItem("📝", "Notes & CMS", "Chapter notes editor", "notes"),
+                DrawerAdminNavItem("🔴", "Live Tests", "Schedule & manage mocks", "tests"),
+                DrawerAdminNavItem("🏆", "Leaderboard Rules", "Rankings & display rules", "leaderboard")
+            ),
+            "SYSTEM & CONTROLS" to listOf(
+                DrawerAdminNavItem("🧩", "Feature Flags", "Modules, themes & limits", "features"),
+                DrawerAdminNavItem("🔐", "Auth & OTP", "Google, Email & WhatsApp", "auth"),
+                DrawerAdminNavItem("🏪", "Update Router", "APK & store rollout", "updates"),
+                DrawerAdminNavItem("🔥", "Firebase Studio", "Collections & security rules", "studio"),
+                DrawerAdminNavItem("🐞", "Crash Reports", "Open errors & triage", "crashes"),
+                DrawerAdminNavItem("📜", "Audit Log", "Recent admin activity", "audit")
+            )
+        )
+        adminSections.forEach { (sectionTitle, items) ->
+            list.addView(makeSectionHeader(sectionTitle))
+            items.forEach { item ->
+                list.addView(
+                    makeItemCard(
+                        icon = item.icon,
+                        title = item.title,
+                        subtitle = item.subtitle
+                    ) {
+                        openAdminDrawerDestination(item.tab, item.isHomeHub)
+                    }
+                )
+            }
+        }
+
+        list.addView(makeSectionHeader("APP"))
+        list.addView(
+            makeItemCard(
+                icon = "⚙️",
+                title = "Settings",
+                subtitle = "Theme, Focus Shield & backup"
+            ) {
+                dialog.dismiss()
+                openSettingsScreen()
+            }
+        )
+    } else {
+    if (hasStaffConsoleAccess) {
+        val btnAdminMenu = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = "🛡️ Switch to Admin Navigation"
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+            setTextColor(accentInk)
+            strokeColor = ColorStateList.valueOf(accentInk)
+            minHeight = (44 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { bottomMargin = (8 * dp).roundToInt() }
+            setOnClickListener {
+                dialog.dismiss()
+                binding.root.post { showNavigationDrawerDialog(forceMode = "admin") }
+            }
+        }
+        list.addView(btnAdminMenu)
+    }
     list.addView(makeSectionHeader(if (isEn) "QUICK TOOLS" else "त्वरित टूल्स"))
 
     // 1. Floating AI Tutor Switch + Open Tutor
@@ -658,16 +802,6 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     list.addView(makeSectionHeader(if (isEn) "STUDY" else "अध्ययन"))
     list.addView(
         makeItemCard(
-            icon = "🎯",
-            title = if (isEn) "All Exams & Entrances" else "सभी परीक्षाएँ और प्रवेश",
-            subtitle = if (isEn) "Sainik, RMS, JNVST, Madarsa, ICSE, AMU, JMI" else "सैनिक, RMS, JNVST, मदरसा, ICSE, AMU, JMI"
-        ) {
-            dialog.dismiss()
-            startActivity(Intent(hostActivity, CompetitiveExamsActivity::class.java))
-        }
-    )
-    list.addView(
-        makeItemCard(
             icon = "📅",
             title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
             subtitle = if (isEn) "Syllabus & exam dates" else "सिलेबस व परीक्षा तिथियां"
@@ -744,13 +878,14 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         list.addView(
             makeItemCard(
                 icon = "🛡️",
-                title = if (isEn) "Admin Console" else "एडमिन कंसोल",
-                subtitle = if (isEn) "Staff panel" else "स्टाफ पैनल"
+                title = "Admin Navigation",
+                subtitle = "Open staff controls & tools"
             ) {
                 dialog.dismiss()
-                openPortalWebModal("/admin", if (isEn) "Admin Console" else "एडमिन कंसोल")
+                binding.root.post { showNavigationDrawerDialog(forceMode = "admin") }
             }
         )
+    }
     }
 
     scroll.addView(list)

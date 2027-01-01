@@ -125,7 +125,15 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.topAppBar.root.setBackgroundColor(topBarBg)
     binding.topAppBar.btnOpenNavDrawer.setTextColor(topBarInk)
     binding.topAppBar.tvTopBarTitle.setTextColor(topBarInk)
-    listOf(binding.topAppBar.btnTopBarTarget, binding.topAppBar.btnTopBarStreak, binding.topAppBar.btnTopBarGoogleAuth).forEach { chip ->
+    listOf(
+        binding.topAppBar.btnTopBarTarget,
+        binding.topAppBar.btnTopBarStreak,
+        binding.topAppBar.btnTopBarGoogleAuth,
+        binding.topAppBar.btnAdminTopRefresh,
+        binding.topAppBar.btnQuickThemeToggle,
+        binding.topAppBar.btnAdminTopProfile,
+        binding.topAppBar.btnOpenSettings
+    ).forEach { chip ->
         chip.backgroundTintList = ColorStateList.valueOf(chipBg)
         chip.setTextColor(topBarInk)
         chip.strokeColor = ColorStateList.valueOf(chipBorder)
@@ -352,10 +360,16 @@ internal fun MainActivity.updateTopBarVisibility() {
         !isFullScreenReading && !isExamModeActive
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
     val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
+    val adminActionsVis = if (showTopBar && !studentChrome) View.VISIBLE else View.GONE
+    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
     binding.topAppBar.btnTopBarTarget.visibility = View.GONE
     binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
+    binding.topAppBar.btnAdminTopRefresh.visibility = adminActionsVis
+    binding.topAppBar.btnQuickThemeToggle.visibility = if (adminActionsVis == View.VISIBLE && themeAllowed) View.VISIBLE else View.GONE
+    binding.topAppBar.btnAdminTopProfile.visibility = adminActionsVis
+    binding.topAppBar.btnOpenSettings.visibility = adminActionsVis
     binding.bottomNav.visibility = if (
         preLoginLocked || isExamModeActive || isFullScreenReading ||
             (!studentChrome && activeTabId != R.id.nav_tests)

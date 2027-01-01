@@ -32,8 +32,15 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official Board Notices") {
         showOfficialBsebNoticesDrawer()
     }
-    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
-    binding.topAppBar.btnQuickThemeToggle.visibility = if (themeAllowed) View.VISIBLE else View.GONE
+    setSafeClickListener(binding.topAppBar.btnAdminTopRefresh, "Sync Admin Dashboard") {
+        bridgeAdminFetchDashboard()
+        bridgeAdminFetchSystemHealth("topbar_health")
+        bridgeAdminFetchJobStatus("topbar_jobs")
+        Toast.makeText(this, "Syncing admin dashboard…", Toast.LENGTH_SHORT).show()
+    }
+    setSafeClickListener(binding.topAppBar.btnAdminTopProfile, "Open Admin Profile") {
+        openAdminProfileScreen()
+    }
     setSafeClickListener(binding.topAppBar.btnQuickThemeToggle, "Switch Reading Theme") {
         if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setSafeClickListener
         val allowedCycle = AppPreferences.getAllowedThemesCached(this).filter { it != AppThemeMode.SYSTEM }

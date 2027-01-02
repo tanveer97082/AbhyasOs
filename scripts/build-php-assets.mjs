@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -81,6 +81,24 @@ assembleEntry('admin-theme-presets.js', ['12-theme-presets.js'], { wrapIife: fal
 assembleEntry('admin-theme-css.js', ['14-theme-css.js'], { wrapIife: false });
 assembleModules('features', 'features.js', { wrapIife: true });
 
+function runEsbuild(args) {
+  // On Linux, node_modules/.bin/esbuild symlinks to a native ELF binary; on
+  // Termux/some containers it is a JS wrapper whose #!/usr/bin/env shebang may fail.
+  const header = Buffer.alloc(4);
+  const fd = openSync(esbuildBin, 'r');
+  try {
+    readSync(fd, header, 0, 4, 0);
+  } finally {
+    closeSync(fd);
+  }
+  const isElf = header[0] === 0x7f && header[1] === 0x45 && header[2] === 0x4c && header[3] === 0x46;
+  if (isElf) {
+    execFileSync(esbuildBin, args, { stdio: 'inherit' });
+  } else {
+    execFileSync(process.execPath, [esbuildBin, ...args], { stdio: 'inherit' });
+  }
+}
+
 const jsFiles = readdirSync(jsDir).filter((f) => f.endsWith('.js')).sort();
 for (const file of jsFiles) {
   const src = join(jsDir, file);
@@ -88,9 +106,7 @@ for (const file of jsFiles) {
   const targetFlag = file === 'legacy-banner.js'
     ? '--target=es5'
     : '--target=es2018';
-  // The .bin/esbuild shim's `#!/usr/bin/env` shebang does not resolve in some
-  // containers; invoke it explicitly through node.
-  execFileSync(process.execPath, [esbuildBin, src, targetFlag, '--minify', `--outfile=${out}`], { stdio: 'inherit' });
+  runEsbuild([src, targetFlag, '--minify', `--outfile=${out}`]);
   const inSz = statSync(src).size;
   const outSz = statSync(out).size;
   console.log(`JS  ${file}: ${inSz} B -> ${outSz} B (${targetFlag})`);
@@ -100,11 +116,7 @@ const cssFiles = readdirSync(cssDir).filter((f) => f.endsWith('.css')).sort();
 for (const file of cssFiles) {
   const src = join(cssDir, file);
   const out = join(cssDistDir, file);
-  execFileSync(
-    process.execPath,
-    [esbuildBin, src, '--target=chrome67,ios12,firefox68', '--minify', `--outfile=${out}`],
-    { stdio: 'inherit' }
-  );
+  runEsbuild([src, '--target=chrome67,ios12,firefox68', '--minify', `--outfile=${out}`]);
   const inSz = statSync(src).size;
   const outSz = statSync(out).size;
   console.log(`CSS ${file}: ${inSz} B -> ${outSz} B`);

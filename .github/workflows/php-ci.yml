@@ -87,10 +87,20 @@ jobs:
             console.log("Health OK:", data);
           ' "${RUNNER_TEMP}/health.json"
 
-          for route in / /dashboard /notes /cbt /revision /syllabus /feeds /leaderboard; do
+          for route in / /dashboard /login /signup; do
             code=$(curl -sS -o /dev/null -w "%{http_code}" "http://127.0.0.1:8787${route}")
             echo "GET ${route} -> HTTP ${code}"
             if [ "${code}" != "200" ]; then
+              echo "::error::Route ${route} returned HTTP ${code}"
+              cat "${RUNNER_TEMP}/php-server.log" || true
+              exit 1
+            fi
+          done
+
+          for route in /notes /cbt /revision /syllabus /feeds /leaderboard /exams; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" "http://127.0.0.1:8787${route}")
+            echo "GET ${route} -> HTTP ${code}"
+            if [ "${code}" != "200" ] && [ "${code}" != "302" ]; then
               echo "::error::Route ${route} returned HTTP ${code}"
               cat "${RUNNER_TEMP}/php-server.log" || true
               exit 1

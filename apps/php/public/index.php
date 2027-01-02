@@ -548,7 +548,7 @@ if (isset($_GET['team']) && $_GET['team'] !== '' && $path === '/') {
 }
 
 // Auth-required page routes — redirect unauthenticated users to login.
-$requireAuth = function () use ($pages): void {
+$requireAuth = function () use ($pages, $path): void {
     SessionService::startIfPresent();
     $user = AuthMiddleware::optionalUser();
     if ($user === null) {

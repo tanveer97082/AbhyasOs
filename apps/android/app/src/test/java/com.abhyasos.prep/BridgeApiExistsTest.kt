@@ -53,7 +53,7 @@ class BridgeApiExistsTest {
         // Names verified against the actual bridge classes in MainActivity.kt.
         val expectedCore = listOf(
             "launchTestFromDashboard",
-            "setThemeMode",
+            "getThemeMode",
             "syncAppTheme",
             "setStudyMedium",
             "getStudentName",

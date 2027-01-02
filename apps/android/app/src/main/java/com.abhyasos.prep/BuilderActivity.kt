@@ -16,6 +16,7 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.abhyasos.prep.theme.NativeThemePalette
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import androidx.cardview.widget.CardView
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.abhyasos.prep.AdminPanelManager
@@ -86,6 +87,9 @@ class BuilderActivity : AppCompatActivity() {
             val chip = Button(this).apply {
                 text = getString(labelRes)
                 setAllCaps(false)
+                // Theme-aware label color so palette chips stay ≥4.6:1 on both
+                // light and dark surfaces (default button text would fail on light).
+                setTextColor(if (themePal.isDark) Color.WHITE else Color.BLACK)
                 setOnClickListener { addWidget(typeId) }
             }
             paletteChips.addView(chip)
@@ -94,7 +98,11 @@ class BuilderActivity : AppCompatActivity() {
         findViewById<Button>(R.id.builderBtnUndo).setOnClickListener { undo() }
         findViewById<Button>(R.id.builderBtnRedo).setOnClickListener { redo() }
         findViewById<Button>(R.id.builderBtnPreview).setOnClickListener { cyclePreview() }
-        findViewById<Button>(R.id.builderBtnSave).setOnClickListener { saveLayout() }
+        val builderBtnSave = findViewById<Button>(R.id.builderBtnSave)
+        builderBtnSave.setOnClickListener { saveLayout() }
+        // White text on the accent tint fails 4.6:1 AA on light themes; switch to
+        // ink based on surface brightness.
+        builderBtnSave.setTextColor(if (NativeThemePaletteResolver.isLightColorInt(themePal.surfaceBg)) Color.BLACK else Color.WHITE)
         findViewById<Button>(R.id.builderBtnTemplateSave).setOnClickListener { showTemplateSaveDialog() }
         findViewById<Button>(R.id.builderBtnTemplateApply).setOnClickListener { showTemplateApplyDialog() }
         findViewById<Button>(R.id.builderBtnTemplateDelete).setOnClickListener { showTemplateDeleteDialog() }
@@ -194,7 +202,7 @@ class BuilderActivity : AppCompatActivity() {
         u()
         redoStack.add(Pair(r, u))
         updateActionBar()
-        toast(getString(R.string.builder_block_added)) // generic feedback
+        toast(getString(R.string.builder_change_undone))
     }
 
     private fun redo() {
@@ -203,7 +211,7 @@ class BuilderActivity : AppCompatActivity() {
         r()
         undoStack.add(Pair(u, r))
         updateActionBar()
-        toast(getString(R.string.builder_block_added))
+        toast(getString(R.string.builder_change_redone))
     }
 
     // ---- UI ----
@@ -650,7 +658,10 @@ class BuilderActivity : AppCompatActivity() {
             item.addView(label)
             item.addView(controls)
             item.setOnClickListener { selectBlock(i) }
-            if (selectedIndex == i) item.setBackgroundColor(0xFFE3F2FD.toInt())
+            if (selectedIndex == i) {
+                // Theme-aware selection highlight (light blue washes out on dark).
+                item.setBackgroundColor(if (themePal.isDark) Color.parseColor("#1F2937") else Color.parseColor("#E3F2FD"))
+            }
             outlineList.addView(item)
         }
     }

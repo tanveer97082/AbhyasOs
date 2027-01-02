@@ -2,6 +2,7 @@ package com.abhyasos.prep
 
 import android.annotation.SuppressLint
 import android.content.Context
+import java.util.Calendar
 import org.json.JSONObject
 
 fun AppPreferences.getDailyTargetGoal(context: Context): Int {
@@ -416,3 +417,70 @@ fun AppPreferences.getNotificationQuietEnd(context: Context): String {
 fun AppPreferences.setNotificationQuietEnd(context: Context, time: String) {
     prefs(context).edit().putString(KEY_NOTIFICATION_QUIET_END, time.trim().take(8)).apply()
 }
+
+// ---- Quiet-hours days (Mon..Sun stored as a 7-char "1/0" string) ----
+fun AppPreferences.getNotificationQuietDays(context: Context): Set<Int> {
+    val raw = prefs(context).getString(KEY_NOTIFICATION_QUIET_DAYS, "1111111").orEmpty()
+    val days = mutableSetOf<Int>()
+    for (i in raw.indices.take(7)) {
+        if (raw[i] == '1') days.add(dayOfWeekIndex(i)) // index 0=Mon ... 6=Sun -> Calendar.MONDAY..SUNDAY
+    }
+    return days.takeIf { it.isNotEmpty() } ?: allDays()
+}
+
+fun AppPreferences.setNotificationQuietDays(context: Context, days: Set<Int>) {
+    val chars = CharArray(7) { '0' }
+    days.forEach { d ->
+        val idx = when (d) {
+            Calendar.MONDAY -> 0; Calendar.TUESDAY -> 1; Calendar.WEDNESDAY -> 2; Calendar.THURSDAY -> 3
+            Calendar.FRIDAY -> 4; Calendar.SATURDAY -> 5; Calendar.SUNDAY -> 6; else -> -1
+        }
+        if (idx in 0..6) chars[idx] = '1'
+    }
+    prefs(context).edit().putString(KEY_NOTIFICATION_QUIET_DAYS, String(chars)).apply()
+}
+
+/**
+ * True when "now" falls inside the user's quiet window on a selected quiet day.
+ * Handles overnight windows (e.g. 22:00 -> 06:00). Returns false when notifications
+ * are disabled or the start/end times are malformed.
+ */
+fun AppPreferences.isNowInNotificationQuietHours(context: Context): Boolean {
+    if (!isNotificationsEnabled(context)) return false
+    val start = getNotificationQuietStart(context).ifBlank { "22:00" }
+    val end = getNotificationQuietEnd(context).ifBlank { "06:00" }
+    val startMinutes = parseHhMm(start) ?: return false
+    val endMinutes = parseHhMm(end) ?: return false
+    if (startMinutes == endMinutes) return false
+    val now = Calendar.getInstance()
+    val nowMinutes = now.get(Calendar.HOUR_OF_DAY) * 60 + now.get(Calendar.MINUTE)
+    val today = now.get(Calendar.DAY_OF_WEEK)
+    val days = getNotificationQuietDays(context)
+    if (!days.contains(today)) return false
+    return if (startMinutes < endMinutes) {
+        nowMinutes in startMinutes until endMinutes
+    } else {
+        // Overnight window (e.g. 22:00 -> 06:00)
+        nowMinutes >= startMinutes || nowMinutes < endMinutes
+    }
+}
+
+private fun parseHhMm(value: String): Int? {
+    val parts = value.split(":")
+    if (parts.size != 2) return null
+    val h = parts[0].toIntOrNull() ?: return null
+    val m = parts[1].toIntOrNull() ?: return null
+    if (h !in 0..23 || m !in 0..59) return null
+    return h * 60 + m
+}
+
+/** Maps 0=Mon ... 6=Sun index to Calendar day-of-week constants. */
+private fun dayOfWeekIndex(index: Int): Int = when (index) {
+    0 -> Calendar.MONDAY; 1 -> Calendar.TUESDAY; 2 -> Calendar.WEDNESDAY; 3 -> Calendar.THURSDAY
+    4 -> Calendar.FRIDAY; 5 -> Calendar.SATURDAY; 6 -> Calendar.SUNDAY; else -> Calendar.MONDAY
+}
+
+private fun allDays(): Set<Int> = setOf(
+    Calendar.MONDAY, Calendar.TUESDAY, Calendar.WEDNESDAY, Calendar.THURSDAY,
+    Calendar.FRIDAY, Calendar.SATURDAY, Calendar.SUNDAY
+)

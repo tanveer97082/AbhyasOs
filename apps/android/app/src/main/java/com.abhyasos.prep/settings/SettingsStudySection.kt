@@ -38,7 +38,9 @@ internal fun SettingsActivity.setupStudyAndOfflineSection() {
 }
 
 internal fun SettingsActivity.showEvaluatorPickerDialog() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val modelActive = OfflineAiTutorEngine.getStatus(this).state == AiModelState.SMALL_MODEL_ACTIVE
     val openCfg = OpenCodeAiClient.getConfig(this)
     val aiLabel = when {
@@ -50,28 +52,34 @@ internal fun SettingsActivity.showEvaluatorPickerDialog() {
             if (isEn) "AI Evaluator (Setup OpenCode or Small AI)" else "AI मूल्यांकन (OpenCode या ऑफ़लाइन AI सेट करें)"
     }
     val items = arrayOf(
-        if (isEn) "NCERT Rubric (0 MB · Instant Offline)" else "NCERT रुब्रिक (0 MB · तुरंत ऑफ़लाइन)",
+        when {
+            isUr -> "NCERT Rubric (0 MB · فوری آफलائن)"
+            isEn -> "NCERT Rubric (0 MB · Instant Offline)"
+            else -> "NCERT रुब्रिक (0 MB · तुरंत ऑफ़लाइन)"
+        },
         aiLabel
     )
     val currentIdx = if (AppPreferences.getSubjectiveEvaluator(this) == "small_ai") 1 else 0
     MaterialAlertDialogBuilder(this)
-        .setTitle(if (isEn) "2M / 5M Answer Evaluator" else "2M / 5M उत्तर मूल्यांकन चुनें")
+        .setTitle(if (isUr) "جواب کا جائزہ (2M / 5M) منتخب کریں" else if (isEn) "2M / 5M Answer Evaluator" else "2M / 5M उत्तर मूल्यांकन चुनें")
         .setSingleChoiceItems(items, currentIdx) { dialog, which ->
             val nextMode = if (which == 1) "small_ai" else "rubric"
             AppPreferences.setSubjectiveEvaluator(this, nextMode)
             applyMediumLocalization()
             dialog.dismiss()
         }
-        .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
+        .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
         .show()
 }
 
 internal fun SettingsActivity.showStudyMediumPickerDialog() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val items = arrayOf("हिंदी माध्यम (Hindi Medium)", "English Medium")
     val currentIdx = if (isEn) 1 else 0
     MaterialAlertDialogBuilder(this)
-        .setTitle(if (isEn) "Select Study Medium" else "अध्ययन माध्यम चुनें")
+        .setTitle(if (isUr) "مطالعہ کا میڈیم منتخب کریں" else if (isEn) "Select Study Medium" else "अध्ययन माध्यम चुनें")
         .setSingleChoiceItems(items, currentIdx) { dialog, which ->
             val nextMedium = if (which == 1) StudyMedium.ENGLISH else StudyMedium.HINDI
             AppPreferences.setStudyMedium(this, nextMedium)
@@ -79,36 +87,42 @@ internal fun SettingsActivity.showStudyMediumPickerDialog() {
             applyCurrentThemePalette()
             dialog.dismiss()
         }
-        .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
+        .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
         .show()
 }
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshOfflineAndStorageSummaryUi() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val syncSummary = OfflineClassContentManager.getLastSyncSummary(this)
     val plan = OfflineClassContentManager.buildDownloadPlan(this, includeAllClassSubjects = false, includeEbooks = false)
 
     if (syncSummary.savedJsonCount > 0) {
         val sizeStr = OfflineClassContentManager.formatBytes(syncSummary.savedBytes)
         val ready = syncSummary.savedJsonCount >= plan.totalJsonCount && plan.totalJsonCount > 0
-        binding.cardStudyPrefs.tvOfflineSub.text = if (isEn) {
+        binding.cardStudyPrefs.tvOfflineSub.text = if (isUr) {
+            "${syncSummary.savedJsonCount}/${plan.totalJsonCount} فائلیں محفوظ · $sizeStr"
+        } else if (isEn) {
             "${syncSummary.savedJsonCount}/${plan.totalJsonCount} files saved · $sizeStr"
         } else {
             "${syncSummary.savedJsonCount}/${plan.totalJsonCount} फ़ाइलें सेव · $sizeStr"
         }
         binding.cardStudyPrefs.tvOfflineStatusBadge.text = if (ready) {
-            if (isEn) "OFFLINE" else "तैयार"
+            if (isUr) "آफलائن" else if (isEn) "OFFLINE" else "तैयार"
         } else {
-            if (isEn) "PARTIAL" else "अधूरा"
+            if (isUr) "ناقص" else if (isEn) "PARTIAL" else "अधूरा"
         }
     } else {
-        binding.cardStudyPrefs.tvOfflineSub.text = if (isEn) {
+        binding.cardStudyPrefs.tvOfflineSub.text = if (isUr) {
+            "صفر انٹرنیٹ مطالعے کے لیے ${plan.totalJsonCount} فائلیں محفوظ کریں"
+        } else if (isEn) {
             "Save ${plan.totalJsonCount} study files for zero-internet reading"
         } else {
             "बिना इंटरनेट पढ़ने के लिए ${plan.totalJsonCount} फ़ाइलें सेव करें"
         }
-        binding.cardStudyPrefs.tvOfflineStatusBadge.text = if (isEn) "SAVE" else "सेव करें"
+        binding.cardStudyPrefs.tvOfflineStatusBadge.text = if (isUr) "محفوظ کریں" else if (isEn) "SAVE" else "सेव करें"
     }
 
     lifecycleScope.launch {
@@ -116,7 +130,9 @@ internal fun SettingsActivity.refreshOfflineAndStorageSummaryUi() {
         if (!isFinishing && !isDestroyed) {
             val totalStr = OfflineClassContentManager.formatBytes(br.totalBytes)
             val cacheStr = OfflineClassContentManager.formatBytes(br.tempCacheBytes)
-            binding.cardStudyPrefs.tvStorageSub.text = if (isEn) {
+            binding.cardStudyPrefs.tvStorageSub.text = if (isUr) {
+                "$totalStr استعمال · کیش: $cacheStr"
+            } else if (isEn) {
                 "$totalStr used · Cache: $cacheStr"
             } else {
                 "$totalStr उपयोग · कैश: $cacheStr"
@@ -128,7 +144,9 @@ internal fun SettingsActivity.refreshOfflineAndStorageSummaryUi() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
     val host = this
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheetBinding = SheetSettingsOfflineStorageBinding.inflate(layoutInflater)
     activeOfflineStorageBinding = sheetBinding
@@ -168,31 +186,45 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
     listOf(sheetBinding.btnDeleteOfflineClass, sheetBinding.btnDeleteOfflineEbooks).forEach { btn ->
         btn.backgroundTintList = ColorStateList.valueOf(pal.inputBg)
     }
+    val dangerText = if (pal.isDark) Color.parseColor("#F87171") else Color.parseColor("#B91C1C")
+    listOf(sheetBinding.btnDeleteOfflineClass, sheetBinding.btnDeleteOfflineEbooks).forEach { btn ->
+        btn.setTextColor(dangerText)
+        btn.strokeColor = ColorStateList.valueOf(dangerText)
+    }
+
 
     // Localize labels
-    sheetBinding.tvOfflineSheetTitle.text = if (isEn) "Offline Study & Storage" else "ऑफ़लाइन स्टडी व स्टोरेज"
-    sheetBinding.tvOfflineSheetDesc.text = if (isEn) {
+    sheetBinding.tvOfflineSheetTitle.text = if (isUr) "آفلائن سٹوریج اور سٹوریج" else if (isEn) "Offline Study & Storage" else "ऑफ़लाइन स्टडी व स्टोरेज"
+    sheetBinding.tvOfflineSheetDesc.text = if (isUr) {
+        "آپ کے منتخب کلاس کےباب کے نوٹس، ایم سی کیوز، پریکٹس بینک، ماڈل پیپرز اور سلیبس محفوظ کرتا ہے تاکہ ہر ٹیب 100% آفلائن کام کرے۔"
+    } else if (isEn) {
         "Saves all chapter notes, MCQs, practice banks, model papers, and syllabus for your selected class so every tab works 100% offline."
     } else {
         "आपकी चुनी गई कक्षा के सभी नोट्स, MCQ, प्रैक्टिस बैंक, मॉडल पेपर और सिलेबस सेव करता है ताकि बिना इंटरनेट के भी सब कुछ चले।"
     }
-    sheetBinding.switchOfflineAllClassSubjects.text = if (isEn) {
+    sheetBinding.switchOfflineAllClassSubjects.text = if (isUr) {
+        "اس کلاس کے تمام مضامین شامل کریں"
+    } else if (isEn) {
         "Include all subjects in this class"
     } else {
         "इस कक्षा के सभी विषय शामिल करें"
     }
-    sheetBinding.switchOfflineIncludeEbooks.text = if (isEn) {
+    sheetBinding.switchOfflineIncludeEbooks.text = if (isUr) {
+        "سرکاری این سی این ٹی ای بک پی ڈی ایف بھی ڈاؤن لوڈ کریں"
+    } else if (isEn) {
         "Also download Official NCERT E-Book PDFs"
     } else {
         "आधिकारिक NCERT ई-बुक PDF भी डाउनलोड करें"
     }
-    sheetBinding.tvStorageMgmtHeading.text = if (isEn) "💾 Storage Management" else "💾 स्टोरेज प्रबंधन"
-    sheetBinding.btnClearTempCache.text = if (isEn) "🧹 Clear Cache" else "🧹 कैश साफ़ करें"
-    sheetBinding.btnDeleteOfflineClass.text = if (isEn) "🗑 Remove Offline Class" else "🗑 ऑफ़लाइन डेटा हटाएँ"
-    sheetBinding.btnDeleteOfflineEbooks.text = if (isEn) "📕 Delete Saved E-Book PDFs" else "📕 सेव ई-बुक PDF हटाएँ"
+    sheetBinding.tvStorageMgmtHeading.text = if (isUr) "💾 سٹوریج انتظام" else if (isEn) "💾 Storage Management" else "💾 स्टोरेज प्रबंधन"
+    sheetBinding.btnClearTempCache.text = if (isUr) "🧹 کیش صاف کریں" else if (isEn) "🧹 Clear Cache" else "🧹 कैश साफ़ करें"
+    sheetBinding.btnDeleteOfflineClass.text = if (isUr) "🗑 آفلائن کلاس ہٹائیں" else if (isEn) "🗑 Remove Offline Class" else "🗑 ऑफ़लाइन डेटा हटाएँ"
+    sheetBinding.btnDeleteOfflineEbooks.text = if (isUr) "📕 محفوظ ای بک پی ڈی ایف ہٹائیں" else if (isEn) "📕 Delete Saved E-Book PDFs" else "📕 सेव ई-बुक PDF हटाएँ"
 
     val scope = OfflineClassContentManager.resolveSelectedClassScope(this)
-    sheetBinding.tvOfflineSheetClassLabel.text = if (isEn) {
+    sheetBinding.tvOfflineSheetClassLabel.text = if (isUr) {
+        "منتخب کلاس: ${scope.displayLabelEn} (${scope.activeSubjects.size}/${scope.allClassSubjects.size} مضامین)"
+    } else if (isEn) {
         "Selected Class: ${scope.displayLabelEn} (${scope.activeSubjects.size}/${scope.allClassSubjects.size} subjects)"
     } else {
         "चुनी गई कक्षा: ${scope.displayLabelHi} (${scope.activeSubjects.size}/${scope.allClassSubjects.size} विषय)"
@@ -207,20 +239,25 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
             includeEbooks = sheetBinding.switchOfflineIncludeEbooks.isChecked
         )
         val ebookLine = if (currentPlan.includeEbooks) {
-            if (isEn) " + ${currentPlan.totalEbookCount} E-Book PDFs (${currentPlan.alreadySavedEbookCount} saved)"
+            if (isUr) " + ${currentPlan.totalEbookCount} E-Book PDFs (${currentPlan.alreadySavedEbookCount} محفوظ)"
+            else if (isEn) " + ${currentPlan.totalEbookCount} E-Book PDFs (${currentPlan.alreadySavedEbookCount} saved)"
             else " + ${currentPlan.totalEbookCount} ई-बुक PDF (${currentPlan.alreadySavedEbookCount} सेव)"
         } else ""
-        sheetBinding.tvOfflinePlanSummary.text = if (isEn) {
+        sheetBinding.tvOfflinePlanSummary.text = if (isUr) {
+            "پلان: ${currentPlan.totalJsonCount} سٹڈی فائلیں (${currentPlan.alreadySavedJsonCount} محفوظ)$ebookLine"
+        } else if (isEn) {
             "Plan: ${currentPlan.totalJsonCount} study files (${currentPlan.alreadySavedJsonCount} saved)$ebookLine"
         } else {
             "प्लान: ${currentPlan.totalJsonCount} स्टडी फ़ाइलें (${currentPlan.alreadySavedJsonCount} सेव)$ebookLine"
         }
         val allSaved = currentPlan.alreadySavedTotalCount >= currentPlan.totalFilesCount && currentPlan.totalFilesCount > 0
         sheetBinding.btnStartOfflineDownload.text = if (allSaved) {
-            if (isEn) "🔄 Refresh Offline Class (${currentPlan.totalFilesCount} files)"
+            if (isUr) "🔄 آفلائن کلاس اپ ڈیٹ کریں (${currentPlan.totalFilesCount} فائلیں)"
+            else if (isEn) "🔄 Refresh Offline Class (${currentPlan.totalFilesCount} files)"
             else "🔄 ऑफ़लाइन क्लास अपडेट करें (${currentPlan.totalFilesCount} फ़ाइलें)"
         } else {
-            if (isEn) "⬇️ Make ${scope.displayLabelEn} 100% Offline"
+            if (isUr) "⬇️ ${scope.displayLabelEn} کو 100% آفلائن بنائیں"
+            else if (isEn) "⬇️ Make ${scope.displayLabelEn} 100% Offline"
             else "⬇️ ${scope.displayLabelHi} को 100% ऑफ़लाइन करें"
         }
     }
@@ -229,7 +266,15 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
         lifecycleScope.launch {
             val br = OfflineClassContentManager.computeStorageBreakdown(host)
             if (isFinishing || isDestroyed) return@launch
-            sheetBinding.tvStorageBreakdown.text = if (isEn) {
+            sheetBinding.tvStorageBreakdown.text = if (isUr) {
+                buildString {
+                    append("• آفلائن کلاس فائلیں (${br.offlineClassFilesCount}): ${OfflineClassContentManager.formatBytes(br.offlineClassBytes)}\n")
+                    append("• محفوظ E-Book PDFs (${br.ebookPdfCount}): ${OfflineClassContentManager.formatBytes(br.ebookPdfBytes)}\n")
+                    append("• آفلائن AI ماڈل: ${OfflineClassContentManager.formatBytes(br.aiModelBytes)}\n")
+                    append("• عارضی کیش: ${OfflineClassContentManager.formatBytes(br.tempCacheBytes)}\n")
+                    append("• کل ایپ ڈیٹا: ${OfflineClassContentManager.formatBytes(br.totalBytes)}")
+                }
+            } else if (isEn) {
                 buildString {
                     append("• Offline Class Files (${br.offlineClassFilesCount}): ${OfflineClassContentManager.formatBytes(br.offlineClassBytes)}\n")
                     append("• Saved E-Book PDFs (${br.ebookPdfCount}): ${OfflineClassContentManager.formatBytes(br.ebookPdfBytes)}\n")
@@ -260,7 +305,7 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
         if (!OpenCodeAiClient.isOnlineAvailable(host)) {
             Toast.makeText(
                 host,
-                if (isEn) "Connect to the internet to download your class files." else "क्लास की फ़ाइलें डाउनलोड करने के लिए इंटरनेट चालू करें।",
+                if (isUr) "کلاس فائلیں ڈاؤن لوڈ کرنے کے لیے انٹرنیٹ چالو کریں۔" else if (isEn) "Connect to the internet to download your class files." else "क्लास की फ़ाइलें डाउनलोड करने के लिए इंटरनेट चालू करें।",
                 Toast.LENGTH_LONG
             ).show()
             return@setOnClickListener
@@ -272,7 +317,7 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
         sheetBinding.progressOfflineDownload.visibility = View.VISIBLE
         sheetBinding.progressOfflineDownload.progress = 0
         sheetBinding.tvOfflineDownloadProgress.visibility = View.VISIBLE
-        sheetBinding.tvOfflineDownloadProgress.text = if (isEn) "Starting download..." else "डाउनलोड शुरू हो रहा है..."
+        sheetBinding.tvOfflineDownloadProgress.text = if (isUr) "ڈاؤن لوڈ شروع ہو رہا ہے..." else if (isEn) "Starting download..." else "डाउनलोड शुरू हो रहा है..."
 
         val forceRefresh = currentPlan.alreadySavedTotalCount >= currentPlan.totalFilesCount
         lifecycleScope.launch {
@@ -292,14 +337,16 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
                 sheetBinding.btnCancelOfflineDownload.visibility = View.GONE
                 res.onSuccess { sum ->
                     sheetBinding.progressOfflineDownload.progress = 100
-                    sheetBinding.tvOfflineDownloadProgress.text = if (isEn) {
+                    sheetBinding.tvOfflineDownloadProgress.text = if (isUr) {
+                        "✓ آفلائن تیار: ${sum.savedJsonCount} فائلیں (${OfflineClassContentManager.formatBytes(sum.savedBytes)})"
+                    } else if (isEn) {
                         "✓ Ready Offline: ${sum.savedJsonCount} files (${OfflineClassContentManager.formatBytes(sum.savedBytes)})"
                     } else {
                         "✓ ऑफ़लाइन तैयार: ${sum.savedJsonCount} फ़ाइलें (${OfflineClassContentManager.formatBytes(sum.savedBytes)})"
                     }
                     Toast.makeText(
                         host,
-                        if (isEn) "✓ ${sum.classLabel} is now 100% offline!" else "✓ ${sum.classLabel} अब 100% ऑफ़लाइन तैयार है!",
+                        if (isUr) "✓ ${sum.classLabel} اب 100% آफलائن تیار ہے!" else if (isEn) "✓ ${sum.classLabel} is now 100% offline!" else "✓ ${sum.classLabel} अब 100% ऑफ़लाइन तैयार है!",
                         Toast.LENGTH_LONG
                     ).show()
                 }.onFailure { err ->
@@ -321,7 +368,8 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
             val freed = OfflineClassContentManager.clearTemporaryCacheOnly(host)
             Toast.makeText(
                 host,
-                if (isEn) "Cache cleared (${OfflineClassContentManager.formatBytes(freed)}). Offline class files kept."
+                if (isUr) "کیش صاف کر دیا گیا (${OfflineClassContentManager.formatBytes(freed)}). آفلائن کلاس فائلیں محفوظ ہیں۔"
+                else if (isEn) "Cache cleared (${OfflineClassContentManager.formatBytes(freed)}). Offline class files kept."
                 else "कैश साफ़ किया गया (${OfflineClassContentManager.formatBytes(freed)})। ऑफ़लाइन फ़ाइलें सुरक्षित हैं।",
                 Toast.LENGTH_LONG
             ).show()
@@ -331,18 +379,20 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
 
     sheetBinding.btnDeleteOfflineClass.setOnClickListener {
         MaterialAlertDialogBuilder(host)
-            .setTitle(if (isEn) "Remove Offline Class Files?" else "ऑफ़लाइन क्लास फ़ाइलें हटाएँ?")
+            .setTitle(if (isUr) "آفلائن کلاس فائلیں ہٹائیں؟" else if (isEn) "Remove Offline Class Files?" else "ऑफ़लाइन क्लास फ़ाइलें हटाएँ?")
             .setMessage(
-                if (isEn) "This deletes saved offline chapter notes & banks to free storage. Your progress, bookmarks, and test history stay intact."
+                if (isUr) "یہ محفوظ آفلائن باب کے نوٹس اور بینک ہٹا دے گا تاکہ اسٹورेज خالی ہو۔ آپ کی پیشرفت، بک مارک اور ٹیسٹ تاریخ محفوظ رہے گی۔"
+                else if (isEn) "This deletes saved offline chapter notes & banks to free storage. Your progress, bookmarks, and test history stay intact."
                 else "यह स्टोरेज खाली करने के लिए सेव ऑफ़लाइन नोट्स व प्रश्न बैंक हटा देगा। आपकी प्रगति व टेस्ट इतिहास सुरक्षित रहेंगे।"
             )
-            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-            .setPositiveButton(if (isEn) "Delete" else "हटाएँ") { _, _ ->
+            .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
+            .setPositiveButton(if (isUr) "ہٹائیں" else if (isEn) "Delete" else "हटाएँ") { _, _ ->
                 lifecycleScope.launch {
                     val freed = OfflineClassContentManager.clearOfflineClassContent(host)
                     Toast.makeText(
                         host,
-                        if (isEn) "Freed ${OfflineClassContentManager.formatBytes(freed)}."
+                        if (isUr) "${OfflineClassContentManager.formatBytes(freed)} خالی کیا گیا۔"
+                        else if (isEn) "Freed ${OfflineClassContentManager.formatBytes(freed)}."
                         else "${OfflineClassContentManager.formatBytes(freed)} स्पेस खाली किया गया।",
                         Toast.LENGTH_SHORT
                     ).show()
@@ -355,18 +405,20 @@ internal fun SettingsActivity.showOfflineClassAndStorageSheet() {
 
     sheetBinding.btnDeleteOfflineEbooks.setOnClickListener {
         MaterialAlertDialogBuilder(host)
-            .setTitle(if (isEn) "Delete Saved E-Book PDFs?" else "सेव ई-बुक PDF हटाएँ?")
+            .setTitle(if (isUr) "محفوظ E-Book PDFs ہٹائیں؟" else if (isEn) "Delete Saved E-Book PDFs?" else "सेव ई-बुक PDF हटाएँ?")
             .setMessage(
-                if (isEn) "Deletes downloaded NCERT PDFs from internal app storage."
+                if (isUr) "ڈاؤن لوڈ شدہ این سی این ٹی پی ڈی ایف اندرونی ایپ سٹوریج سے مٹا دیے جائیں گے۔"
+                else if (isEn) "Deletes downloaded NCERT PDFs from internal app storage."
                 else "ऐप के अंदर सेव NCERT PDF हटा दिए जाएँगे।"
             )
-            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-            .setPositiveButton(if (isEn) "Delete" else "हटाएँ") { _, _ ->
+            .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
+            .setPositiveButton(if (isUr) "ہٹائیں" else if (isEn) "Delete" else "हटाएँ") { _, _ ->
                 lifecycleScope.launch {
                     val freed = OfflineClassContentManager.clearOfflineEbookPdfs(host)
                     Toast.makeText(
                         host,
-                        if (isEn) "Freed ${OfflineClassContentManager.formatBytes(freed)}."
+                        if (isUr) "${OfflineClassContentManager.formatBytes(freed)} خالی کیا گیا۔"
+                        else if (isEn) "Freed ${OfflineClassContentManager.formatBytes(freed)}."
                         else "${OfflineClassContentManager.formatBytes(freed)} स्पेस खाली किया गया।",
                         Toast.LENGTH_SHORT
                     ).show()

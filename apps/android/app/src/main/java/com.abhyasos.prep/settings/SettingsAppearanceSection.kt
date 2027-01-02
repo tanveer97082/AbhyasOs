@@ -4,9 +4,9 @@ import android.annotation.SuppressLint
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.text.InputType
-import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
+import android.util.TypedValue
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ScrollView
@@ -17,21 +17,21 @@ import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlin.math.roundToInt
 
-internal fun SettingsActivity.themeLabel(mode: AppThemeMode, isEn: Boolean): String {
+internal fun SettingsActivity.themeLabel(mode: AppThemeMode, isEn: Boolean, isUr: Boolean): String {
     return when (mode) {
-        AppThemeMode.EDITORIAL -> if (isEn) "Editorial Paper" else "एडिटोरियल पेपर"
-        AppThemeMode.LIGHT -> if (isEn) "Studio Light" else "स्टूडियो लाइट"
-        AppThemeMode.SEPIA -> if (isEn) "Warm Sepia" else "वॉर्म सेपिया"
-        AppThemeMode.MIDNIGHT -> if (isEn) "Midnight Slate" else "मिडनाइट स्लेट"
-        AppThemeMode.AMOLED_DARK -> if (isEn) "Pitch-Black AMOLED" else "पिच-ब्लैक AMOLED"
-        AppThemeMode.CYBER -> if (isEn) "Cyber High-Contrast" else "साइबर हाई-कंट्रास्ट"
-        AppThemeMode.EYE_SHIELD -> if (isEn) "Amber Eye-Shield" else "एम्बर आई-शील्ड"
-        AppThemeMode.SYSTEM -> if (isEn) "System Auto" else "सिस्टम ऑटो"
+        AppThemeMode.EDITORIAL -> if (isUr) "ایڈیٹوریل پیپر" else if (isEn) "Editorial Paper" else "एडिटोरियल पेपर"
+        AppThemeMode.LIGHT -> if (isUr) "اسٹوڈیو لائٹ" else if (isEn) "Studio Light" else "स्टूडियो लाइट"
+        AppThemeMode.SEPIA -> if (isUr) "وارم سپیا" else if (isEn) "Warm Sepia" else "वॉर्म सेपिया"
+        AppThemeMode.MIDNIGHT -> if (isUr) "مڈنائیٹ سلیٹ" else if (isEn) "Midnight Slate" else "मिडनाइट स्लेट"
+        AppThemeMode.AMOLED_DARK -> if (isUr) "پچ بلیک AMOLED" else if (isEn) "Pitch-Black AMOLED" else "पिच-ब्लैक AMOLED"
+        AppThemeMode.CYBER -> if (isUr) "سائبر ہائی کنٹراسٹ" else if (isEn) "Cyber High-Contrast" else "साइबर हाई-कंट्रास्ट"
+        AppThemeMode.EYE_SHIELD -> if (isUr) "ایمبر آئ شیلڈ" else if (isEn) "Amber Eye-Shield" else "एम्बर आई-शील्ड"
+        AppThemeMode.SYSTEM -> if (isUr) "سیٹم آٹو" else if (isEn) "System Auto" else "सिस्टम ऑटो"
     }
 }
 
-internal fun SettingsActivity.accentLabel(hex: String, isEn: Boolean): String {
-    if (hex.isBlank()) return if (isEn) "Theme Default" else "थीम डिफ़ॉल्ट"
+internal fun SettingsActivity.accentLabel(hex: String, isEn: Boolean, isUr: Boolean): String {
+    if (hex.isBlank()) return if (isUr) "تھیم ڈیفالٹ" else if (isEn) "Theme Default" else "थीम डिफ़ॉल्ट"
     val match = accentPresets.firstOrNull { it.first.equals(hex, ignoreCase = true) }
     return match?.second?.substringBefore(" (") ?: hex.uppercase()
 }
@@ -54,11 +54,16 @@ internal fun SettingsActivity.setupAppearanceSection() {
     binding.cardAppearance.rowTextScale.setOnClickListener {
         runUiSafely("Choose text scale") { showTextScaleDialog() }
     }
+    binding.cardAppearance.rowLanguagePicker.setOnClickListener {
+        runUiSafely("Choose language") { showLanguagePickerDialog() }
+    }
 }
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showThemeGallerySheet() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val allowed = AppPreferences.getAllowedThemesCached(this)
     if (allowed.isEmpty()) return
     val descriptors = NativeThemePaletteResolver.allThemeDescriptors().filter { it.mode in allowed }
@@ -78,13 +83,15 @@ internal fun SettingsActivity.showThemeGallerySheet() {
     scroll.addView(root)
 
     root.addView(TextView(this).apply {
-        text = if (isEn) "🎨 Choose App Theme" else "🎨 ऐप थीम चुनें"
+        text = if (isUr) "🎨 ایپ تھیم منتخب کریں" else if (isEn) "🎨 Choose App Theme" else "🎨 ऐप थीम चुनें"
         setTextColor(pal.primaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
         setTypeface(null, Typeface.BOLD)
     })
     root.addView(TextView(this).apply {
-        text = if (isEn) {
+        text = if (isUr) {
+            "ڈیش بورڈ، نوٹس ریڈر، AI ٹیوٹر اور تمام اسکرین پر لاگو ہوتا ہے۔"
+        } else if (isEn) {
             "Applies across dashboard, reader, AI tutor, and native screens."
         } else {
             "डैशबोर्ड, नोट्स रीडर, AI ट्यूटर और सभी स्क्रीन पर तुरंत लागू होता है।"
@@ -99,6 +106,16 @@ internal fun SettingsActivity.showThemeGallerySheet() {
 
     for (desc in descriptors) {
         val selected = desc.mode == currentMode
+        val rowLabel = when {
+            isUr -> themeUrduLabel(desc.mode)
+            isEn -> desc.labelEn
+            else -> desc.labelHi
+        }
+        val rowDesc = when {
+            isUr -> themeUrduDesc(desc.mode)
+            isEn -> desc.descEn
+            else -> desc.descHi
+        }
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
@@ -148,16 +165,23 @@ internal fun SettingsActivity.showThemeGallerySheet() {
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
         col.addView(TextView(this).apply {
-            text = if (isEn) desc.labelEn else desc.labelHi
+            text = rowLabel
             setTextColor(pal.primaryInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
             setTypeface(null, Typeface.BOLD)
         })
         col.addView(TextView(this).apply {
-            text = if (isEn) desc.descEn else desc.descHi
+            text = rowDesc
             setTextColor(pal.secondaryInk)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
         })
+
+        row.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_YES)
+        row.contentDescription = when {
+            isUr -> "$rowLabel۔ $rowDesc" + (if (selected) "، منتخب ہے" else "")
+            isEn -> "$rowLabel. $rowDesc" + (if (selected) ", selected" else "")
+            else -> "$rowLabel. $rowDesc" + (if (selected) ", चयनित है" else "")
+        }
 
         row.addView(swatch)
         row.addView(col)
@@ -178,7 +202,9 @@ internal fun SettingsActivity.showThemeGallerySheet() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showAccentPickerSheet() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val currentHex = AppPreferences.getCustomAccentHex(this)
     val pal = NativeThemePaletteResolver.resolve(this)
     val dp = resources.displayMetrics.density
@@ -192,7 +218,7 @@ internal fun SettingsActivity.showAccentPickerSheet() {
     }
 
     root.addView(TextView(this).apply {
-        text = if (isEn) "🖌️ Custom Accent Color" else "🖌️ कस्टम एक्सेंट रंग"
+        text = if (isUr) "🖌️ کسٹم ایکسینٹ رنگ" else if (isEn) "🖌️ Custom Accent Color" else "🖌️ कस्टम एक्सेंट रंग"
         setTextColor(pal.primaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
         setTypeface(null, Typeface.BOLD)
@@ -265,6 +291,12 @@ internal fun SettingsActivity.showAccentPickerSheet() {
                 setTypeface(null, Typeface.BOLD)
             })
         }
+        row.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_YES)
+        row.contentDescription = when {
+            isUr -> "$label ایکسینٹ" + (if (selected) "، منتخب ہے" else "")
+            isEn -> "$label accent" + (if (selected) ", selected" else "")
+            else -> "$label एक्सेंट" + (if (selected) ", चयनित है" else "")
+        }
         root.addView(row)
     }
 
@@ -273,12 +305,14 @@ internal fun SettingsActivity.showAccentPickerSheet() {
 }
 
 internal fun SettingsActivity.showTextScaleDialog() {
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val scales = listOf(0.9f to "90% (Compact)", 1.0f to "100% (Default)", 1.12f to "112% (Large)", 1.25f to "125% (Extra Large)")
     val curScale = AppPreferences.getUiScale(this)
     val curIdx = scales.indexOfFirst { kotlin.math.abs(it.first - curScale) < 0.04f }.coerceAtLeast(1)
     MaterialAlertDialogBuilder(this)
-        .setTitle(if (isEn) "Text Size & Display Scale" else "टेक्स्ट साइज व स्क्रीन स्केल")
+        .setTitle(if (isUr) "تحریر کا سائز اور ڈسپلے سکیل" else if (isEn) "Text Size & Display Scale" else "टेक्स्ट साइज व स्क्रीन स्केल")
         .setSingleChoiceItems(scales.map { it.second }.toTypedArray(), curIdx) { dialog, which ->
             val picked = scales[which].first
             AppPreferences.setUiScale(this, picked)
@@ -287,13 +321,15 @@ internal fun SettingsActivity.showTextScaleDialog() {
             Toast.makeText(this, "Display scale set to ${(picked * 100).roundToInt()}%", Toast.LENGTH_SHORT).show()
             dialog.dismiss()
         }
-        .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
+        .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
         .show()
 }
 
 internal fun SettingsActivity.showCustomHexInputDialog() {
     val hostActivity = this
-    val isEn = true
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     val input = EditText(this).apply {
         inputType = InputType.TYPE_CLASS_TEXT
         hint = "#0F4C5C"
@@ -301,10 +337,10 @@ internal fun SettingsActivity.showCustomHexInputDialog() {
         setPadding(40, 28, 40, 24)
     }
     MaterialAlertDialogBuilder(this)
-        .setTitle(if (isEn) "Enter Hex Color (#RRGGBB)" else "हेक्स रंग दर्ज करें (#RRGGBB)")
+        .setTitle(if (isUr) "رنگ کا کوڈ (#RRGGBB) لکھیں" else if (isEn) "Enter Hex Color (#RRGGBB)" else "हेक्स रंग दर्ज करें (#RRGGBB)")
         .setView(input)
-        .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-        .setPositiveButton(if (isEn) "Apply" else "लागू करें") { _, _ ->
+        .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
+        .setPositiveButton(if (isUr) "لاگو کریں" else if (isEn) "Apply" else "लागू करें") { _, _ ->
             val raw = input.text?.toString().orEmpty().trim()
             val normalized = if (raw.startsWith("#")) raw else "#$raw"
             if (Regex("^#[0-9A-Fa-f]{6}$").matches(normalized)) {
@@ -316,4 +352,51 @@ internal fun SettingsActivity.showCustomHexInputDialog() {
             }
         }
         .show()
+}
+
+internal fun SettingsActivity.showLanguagePickerDialog() {
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
+    val items = arrayOf("English", "हिन्दी", "اردو")
+    val curIdx = when (lang) { "ur" -> 2; "hi" -> 1; else -> 0 }
+    MaterialAlertDialogBuilder(this)
+        .setTitle(if (isUr) "زبان منتخب کریں" else if (isEn) "Choose App Language" else "ऐप भाषा चुनें")
+        .setSingleChoiceItems(items, curIdx) { dialog, which ->
+            val next = when (which) { 1 -> "hi"; 2 -> "ur"; else -> "en" }
+            if (next != lang) {
+                AppPreferences.setAppLanguage(this, next)
+                applyAppLocale(this)
+                applyMediumLocalization()
+                applyCurrentThemePalette()
+                recreate()
+            }
+            dialog.dismiss()
+        }
+        .setNegativeButton(if (isUr) "منسوخ کریں" else if (isEn) "Cancel" else "रद्द करें", null)
+        .show()
+}
+
+/** Urdu theme labels for the gallery sheet (Nastaliq script). */
+internal fun SettingsActivity.themeUrduLabel(mode: AppThemeMode): String = when (mode) {
+    AppThemeMode.EDITORIAL -> "ایڈیٹوریل پیپر"
+    AppThemeMode.LIGHT -> "اسٹوڈیو لائٹ"
+    AppThemeMode.SEPIA -> "وارم سپیا"
+    AppThemeMode.MIDNIGHT -> "مڈنائیٹ سلیٹ"
+    AppThemeMode.AMOLED_DARK -> "پچ بلیک AMOLED"
+    AppThemeMode.CYBER -> "سائبر ہائی کنٹراسٹ"
+    AppThemeMode.EYE_SHIELD -> "ایمبر آئ شیلڈ"
+    AppThemeMode.SYSTEM -> "سیٹم آٹو"
+}
+
+/** Urdu theme descriptions for the gallery sheet. */
+internal fun SettingsActivity.themeUrduDesc(mode: AppThemeMode): String = when (mode) {
+    AppThemeMode.EDITORIAL -> "کتاب جیسا ہلکا برآمدہ پیپر"
+    AppThemeMode.LIGHT -> "روشن دن کا موڈ"
+    AppThemeMode.SEPIA -> "لمبی مطالعے کے لیے کریم رنگ کا پیپر"
+    AppThemeMode.MIDNIGHT -> "رات کے مطالعے کے لیے گہرا نیلا موڈ"
+    AppThemeMode.AMOLED_DARK -> "گہرا سیاہ موڈ، کم بیٹری خرچ"
+    AppThemeMode.CYBER -> "ہائی کنٹراسٹ سیاہ اور سنہری"
+    AppThemeMode.EYE_SHIELD -> "کم نیلی روشنی، آرام دہ"
+    AppThemeMode.SYSTEM -> "فون کی سیٹنگ کے مطابق"
 }

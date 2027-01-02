@@ -72,7 +72,7 @@ internal fun MainActivity.reloadAllPortalsAfterOtaUpdate(updatedBundleVersion: S
 internal fun MainActivity.refreshUpdateReadyBanner() {
     val ready = GitHubUpdater.getDownloadedReadyApk(this)
     if (ready != null) {
-        val isEn = true
+        val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
         binding.updateReadyBanner.tvUpdateReadyLabel.text = if (isEn) {
             "📦 Install Update Ready (${ready.second})"
         } else {

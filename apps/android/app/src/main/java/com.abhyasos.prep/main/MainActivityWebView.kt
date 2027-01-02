@@ -159,12 +159,11 @@ private fun MainActivity.isAllowedPortalWebModalUrl(rawUrl: String): Boolean {
 
 internal fun MainActivity.recordTrustedWebViewUrl(webView: WebView?, rawUrl: String?) {
     if (webView == null) return
-    val key = System.identityHashCode(webView)
     val url = rawUrl?.trim().orEmpty()
     if (url.isNotEmpty() && url != "about:blank" && isAllowedLocalWebViewUrl(url)) {
-        trustedWebViewUrls[key] = url
+        trustedWebViewUrls[webView] = url
     } else {
-        trustedWebViewUrls.remove(key)
+        trustedWebViewUrls.remove(webView)
     }
 }
 
@@ -175,12 +174,11 @@ internal fun MainActivity.isTrustedBridgeWebViewSync(
 ): Boolean {
     if (isFinishing || isDestroyed) return false
     if (requiredTabId != null && activeTabId != requiredTabId) return false
-    val key = System.identityHashCode(webView)
-    val trackedUrl = trustedWebViewUrls[key]?.trim().orEmpty()
+    val trackedUrl = trustedWebViewUrls[webView]?.trim().orEmpty()
     val candidateUrl = if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
         val liveUrl = webView.url?.trim().orEmpty()
         if (liveUrl.isNotEmpty() && liveUrl != "about:blank" && !isAllowedLocalWebViewUrl(liveUrl)) {
-            trustedWebViewUrls.remove(key)
+            trustedWebViewUrls.remove(webView)
             return false
         }
         liveUrl.ifBlank { trackedUrl }
@@ -707,8 +705,7 @@ internal fun MainActivity.releaseWebView(wv: WebView?) {
         wv.loadUrl("about:blank")
         wv.clearHistory()
         wv.removeJavascriptInterface("AndroidBridge")
-        wv.webViewClient = null
-        wv.webChromeClient = null
+
         wv.destroy()
     }.onFailure { Log.w("MainActivity", "Could not destroy WebView cleanly", it) }
 }

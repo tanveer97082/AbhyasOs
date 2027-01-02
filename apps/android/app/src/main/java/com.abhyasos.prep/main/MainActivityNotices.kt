@@ -130,7 +130,8 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     val prefs = getSharedPreferences("bseb_notices_prefs", Context.MODE_PRIVATE)
     val archivedIds = HashSet<String>(prefs.getStringSet("archived_notice_ids", emptySet()) ?: emptySet())
 
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val locales = resources.configuration.locales
+    val isEn = if (locales.size() > 0) locales.get(0).language == "en" else false
     val dialog = BottomSheetDialog(this)
     val root = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL

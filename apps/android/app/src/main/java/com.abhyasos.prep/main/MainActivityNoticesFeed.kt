@@ -195,6 +195,7 @@ internal fun MainActivity.filterSep2026OnwardNotices(rawJson: String): JSONArray
 
 internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
     if (notices.length() == 0) return
+    if (!AppPreferences.isNotificationsEnabled(this)) return
     val prefs = getSharedPreferences("bseb_notices_prefs", Context.MODE_PRIVATE)
     val notifiedSet = HashSet(prefs.getStringSet("notified_ids", emptySet()) ?: emptySet())
     val firstSeedDone = prefs.getBoolean("notified_seed_done", false)
@@ -249,7 +250,8 @@ internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
         val pendingFlags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         val pendingIntent = PendingIntent.getActivity(this, 20271, openIntent, pendingFlags)
 
-        val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+        val locales = resources.configuration.locales
+        val isEn = if (locales.size() > 0) locales.get(0).language == "en" else false
         val title = if (isEn) {
             "AbhyasOS Official Notice (${newestUnnotified.optString("circularNo")})"
         } else {

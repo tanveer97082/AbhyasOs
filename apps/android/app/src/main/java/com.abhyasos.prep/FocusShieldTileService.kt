@@ -41,7 +41,7 @@ class FocusShieldTileService : TileService() {
         AppPreferences.setFocusShieldEnabled(this, nextEnabled)
         refreshTileState()
 
-        val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+        val isEn = resources.configuration.locale.language == "en"
         if (nextEnabled) {
             Toast.makeText(
                 applicationContext,
